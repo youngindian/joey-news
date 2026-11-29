@@ -1,8 +1,148 @@
 # Editorials
 
-_Last updated: 2026-11-28 09:17 UTC_
+_Last updated: 2026-11-29 09:12 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
+
+## 29 November 2026
+
+### The quiet exit: How political consensus on welfare replaced real public goods
+*Deccan Herald · Opinion*
+
+In October, retail inflation rose above 6%, the ‘upper tolerance limit’ of the Reserve Bank of India (RBI)’s target. While that’s the broad measure across many goods and services, the prices of some things have risen even faster. Food prices, for instance, are up nearly 9% from over a year ago. If you’re particularly fond of onions, things are even tougher – those prices are more than double what they were.
+
+Many factors cause prices to rise. Disruptions in trade, inadequate rainfall, ill-advised wars, reckless public spending – the list is long. Some of these could abate in the coming months. The RBI could do its bit, hiking borrowing costs and slowing demand. With a bit of fortunate weather and fewer tariff wars, the pressure on prices could ease.
+
+But there is a reason to look past the 6%. Inflation tells us how fast prices are rising. It doesn’t tell us whether people can afford what they need. A year ago, retail inflation was 0.25%, but even then, most families found it difficult to afford a decent school seat for their children, a hospital stay for ageing parents, or a place to stay within reach of their work in many cities.
+
+'PM's 400 paar slogan forced into silence by UP people': Kharge slams saffron party for inflation, unemploymentThe story that matters is not the speed of price rises. It is the growing list of things that are out of reach.
+
+Worse, the standard remedy deepens the problem. The RBI’s instrument of choice in this situation is to suppress demand by raising rates. But that makes home loans, student loans, and every other kind of borrowing more expensive, too. For families that borrow to own a home or send someone to college, the hike puts those goals further off.
+
+Ironically, no political party in India argues that the market should provide schools, hospitals, and homes. Every manifesto promises them; every government claims to be building them. There is complete agreement among them on the principle that these are things the State should provide.
+
+That may be the problem. Politics runs on disagreement. An issue becomes politically relevant when one side makes a claim, another side contests it, and voters are asked to choose between the two. Where everyone agrees, there is nothing to choose between. The consensus doesn’t spur them to act; instead, it substitutes for action.
+
+That doesn’t mean voters expect nothing from the State. They expect a good deal, but of a particular kind. Cash for women, free rations, free bus rides, free power: these are now what polls are fought over, and the bidding rises with each election. Transfers are immediate and easy for a leader to claim credit for. It would take years to build primary health centres that work or government schools that parents would choose instead of private ones. And those choices don’t offer any ribbons to cut today. Parties internalise this, and voters learn to expect what is on offer.
+
+In an inflationary year, that means the pressure will be to raise the cheque the State cuts to voters, not to fix the institutions that deliver public goods.
+
+Meanwhile, those who could opt out have left. The economist Albert Hirschman observed that when exiting a system is easy, the first to leave are often those who would have complained most effectively. The middle class left the government school and hospital long ago, and since then, the exit has spread far down the income ladder. Daily-wage earners now pay for low-fee private schools and private clinics.
+
+When even those who can barely afford to leave choose to exit, there is no constituency left for public provision. The families who are paying more than they can afford for schooling or healthcare treat it as a private budgeting problem; they stop thinking of it as a failure of the State to provide those things, despite constitutional commitments and electoral promises. They cut back, borrow, and turn to relatives for help. There isn’t a straight line from their grievances to the polling booth.
+
+This can’t last. The bidding war on transfers is straining State finances, and inflation quietly puts more things out of reach for many; last year, it was Metro fares, this month, BMTC fares are up by a third. Sooner or later, the reckoning will arrive, and not gently. Zohran Mamdani became New York’s mayor by turning the cost of living into the fight that mattered; he won more votes than any contestant in 60 years. France is in uproar over costs and poor services. The United States Republicans paid a high price in the midterm elections for rising fuel prices. India’s version may look different. But a politics that agrees on everything and delivers little is upending many other places.
+
+The writer is a social entrepreneur, founder of Mapunity and LVBL, and co-founder, Lithium, wakes up with hope for the city and society, goes to bed with a sigh.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/the-quiet-exit-how-political-consensus-on-welfare-replaced-real-public-goods-4235062)
+
+---
+
+### Where Hinduphobia is caste phobia
+*Deccan Herald · Opinion*
+
+In 1518, a Portuguese clerk named Duarte Barbosa sailed along India’s west coast and needed a word for the many closed groups he saw. He picked casta, which in his language meant pure breed, the kind of word used for horses and noble houses. Garcia da Orta and João de Barros repeated the word. Europeans spoke of caste. Indians went on living jati.
+
+Jati is life on the ground: thousands of groups tied to a trade, a river, or a soil, deciding who marries whom and who may enter whose kitchen. These were theoretically classified into four interdependent communities that hold knowledge, power, money, and labour, first laid out in the Purusha Sukta of the Rig Veda (10.90). This was varna. In the Gita, varna is linked to capability and is earned. But in Dharma-shastra, it is clearly inherited.
+
+Jatis display social mobility. Lower groups can claim a higher status. In Religion and Society Among the Coorgs of South India (1952), MN Srinivas gave the movement a name, Sanskritisation. A group that gained land or money often gave up meat and alcohol, adopted Brahmin rituals, put on the sacred thread, and generations later, claimed a higher varna. Could this mean the caste system was flexible?
+
+Indian-American Congressman backs resolution condemning Hinduphobia, temple attacksBut flexible for whom? The ladder had rungs only for the savarnas, those already inside the four-fold scheme. A Shudra jati could climb towards Kshatriya. The avarnas, the Ati-Shudras below the pyramid, were not allowed on the ladder at all. When Nadar women in 19th-century Travancore covered their breasts the way upper-caste women did, they were attacked on the streets, and the fight over a strip of cloth dragged on for decades. Imitating the Brahmin was virtue for some and impudence for others. Sanskritisation was a members’ club with a strict door policy.
+
+Sumit Guha, in Beyond Caste (2013), shows who stood at that door. Rank was never settled by scripture alone. Kings, courts, and their officials ruled on which group could wear what, ride what, and sit where. Caste was politics, enforced with the State’s stick. But a glass ceiling kept out the ‘impure’ jatis – the ‘untouchables’.
+
+The British did not invent caste. They simply fixed the structure through documentation during the 1901 census. Divya Cherian’s Merchants of Virtue (2023) shows the stick in use. She worked through half a century of petitions and royal orders from the Rajput kingdom of Marwar under Vijai Singh (1752-1793) and Bhim Singh, written in Old Marwari in the State’s ledgers.
+
+This was the period between the Mughal times and the British rule, when no Turk or Englishman was giving orders in Jodhpur. Merchants staffed the Marwar state, running its finances, treasuries, mints, and district governorships, and the king presented himself as a Vaishnav devotee of Krishna. With his help, merchant habits became law: no meat, no alcohol, and no abortion. Muslims were stripped of livestock, and entire nomadic communities were expelled. Wells and tanks were segregated by caste, and there were separate prisons for the untouchables and elites. And from 1785, the State defined a Hindu as anyone who was not a leather worker, sweeper, vagrant, or Muslim. Cherian’s point is that the new Hindu elite identity was defined, in practice, against the untouchable even more than against the Muslim.
+
+Now, we find the term ‘Hinduphobia’ being used frequently on social media. Its roots are in the USA. Seattle banned caste discrimination in February 2023, on an ordinance moved by Kshama Sawant, herself born an upper-caste Hindu, and passed 6 to 1. California’s SB 403 followed. The Hindu American Foundation and the Coalition of Hindus of North America opposed it, saying it targeted Hindus and Indian Americans. In court, the Foundation said caste is no legitimate part of Hindu belief or practice. When Governor Gavin Newsom vetoed the bill, the Foundation called it a historic victory for Hindu Americans.
+
+Read that slowly. A law against caste discrimination was treated as an attack on Hindus. So the defenders assume that caste and Hindu go together, even as they insist they do not. Hinduphobia, used this way, is caste phobia. The fear is of a Dalit colleague in a Silicon Valley office who will no longer keep quiet.
+
+The NRI lobby runs this play best. It lectures on varna, jati, and casta with the confidence of a Sanskrit department, blames the Mughals, the British, and the missionaries in turn, and then filters the matrimonial site by surname.
+
+The writer works with gods and demons who churn nectar from the ocean of Indian, Chinese, Islamic, Christian, even secular mythologies.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/where-hinduphobia-is-caste-phobia-4235063)
+
+---
+
+### Cockroaches: From viral to vanishing?
+*The New Indian Express · Opinion*
+
+History has a way of humbling those who confuse a temporary roar with lasting force. Every generation believes its anger is unprecedented and its instruments invincible. The Cockroach Janta Party believed both. It mistook the sudden amplification of social media for the slower, harder accumulation of political authority. In doing so, it repeated a familiar error: treating the speed of attention as a substitute for the substance of organisation.
+
+On Monday night, its erudite 27-year-old co-convener, Saurav Das, was stopped at the immigration counter of Delhi airport minutes before a midnight flight to London. Officials told him his passport had been flagged. He was due to address the Oxford Union, with lectures lined up at Cambridge, the London School of Economics and Edinburgh. Whether the State acted within the law is now for the Delhi High Court to decide. The episode raises a more uncomfortable question. A movement that claimed to speak for India’s jobless graduates and decaying schools was carrying its case to the cloisters of England while the classrooms of Bihar waited. The symbolism is hard to ignore.
+
+The CJP was a child of social media and it has been judged by social media’s arithmetic. Born on May 16 out of a careless judicial remark that likened unemployed youth to cockroaches, it crossed 20 million Instagram followers within days, more than twice the ruling party’s tally. Television anchors counted its likes; commentators measured its reach. Young Indians marched to Jantar Mantar in Spider-Man masks and turned paper leaks and unemployment into the season’s most shared memes. The speed was real. The scale was real. What proved less durable was the capacity to convert that momentary visibility into sustained pressure.
+
+Six months later, the streets are silent. Since its last protest, Jantar Mantar has not seen its masks again, and no march of comparable scale has followed. The silence invites two interpretations. CJP’s admirers call it a tactical pause after the State’s crackdown and the legal battles that followed. Sceptics see the slow demise that overtakes every agitation that lives on a screen. A pause that stretches into months without a programme, a date or a rallying call stops looking like strategy and starts looking like retreat.
+
+Justifiably, a movement cannot be measured in followers, likes and shares. The new medium can make a leader known overnight. It cannot make him acceptable. It certainly cannot make him desirable as an alternative. Visibility is not legitimacy and a trending hashtag is an audience, not a constituency. A following can be built in a week. A following that will stand in the sun, court arrest and vote for change is built over years through gravitas, sacrifice and a narrative that ordinary citizens find credible. The distinction is not merely tactical; it is structural. A political constituency is assembled only when people accept that the cost of association may be personal.
+
+India’s own history shows what student movements can achieve when they possess these qualities. They have served as instruments of regime change not through violence but through peaceful street agitations. The Navnirman movement against Gujarat Chief Minister Chimanbhai Patel and the anti-Indira Gandhi upsurge led by Jayaprakash Narayan were born out the causes that affected the masses. Each succeeded because its cause was larger than a single grievance, its means were democratic and non-violent, and its leaders had earned their standing on the ground. They did not arrive with ready-made national profiles. They acquired authority by remaining present when the cameras left.
+
+Those movements also produced a generation of national leaders: Lalu Prasad Yadav, Arif Mohammad Khan, Sitaram Yechury, Nitish Kumar, Arun Jaitley, Pramod Mahajan and Prafulla Kumar Mahanta, who became India’s youngest chief minister at 33. They later led parties that fought one another for decades. What united them was an apprenticeship served on the pavement and in prison, not on a screen. Their legitimacy was not conferred by an algorithm; it was accumulated through repeated contact with the people they claimed to represent including in conditions of personal risk.
+
+The CJP had none of that class and pedigree. It prided itself on having no hierarchy, but a leaderless movement is also an unstructured one. Its social profile compounded the problem. Its leaders are articulate, educated and personally clean. Its founder, Abhijeet Dipke, was a student at Boston University when the party took off. They are fluent in irony and data. But fluency in the idiom of the global campus is not fluency in India. Hardly any of its faces have queued for rations in Gaya, laboured through a double shift in a Surat mill, or studied in a government school without a toilet.
+
+Applause at Oxford may flatter a movement. It does not persuade the unemployed graduate in Patna, who wants to know who will stand beside him when the lathis fall on them. The gap is not merely one of experience; it is one of credibility. When the messenger’s biography is remote from the daily constraints of those he addresses, the message itself becomes harder to trust under pressure.
+
+Equally striking is the silence of organised youth. The Youth Congress, the student wings of the Left and the Right, and the youth fronts of regional parties, once the training grounds of Indian politics, are conspicuous by their absence from the street. Their leaders now favour five-star conclaves, foreign fellowships and the seminar circuit over sustained agitation. Ideology has yielded to optics, and organisation to Instagram.
+
+This withdrawal has left a vacuum, but a vacuum is not automatically filled by whoever arrives first with the largest online following. The older formations, for all their limitations, at least retained the habit of maintaining local networks and of treating politics as a continuous activity rather than a series of campaigns.
+
+India today is a different country. It is more resilient, socially and economically, than the India of 1974. An open, growing economy offers ambitious young people exits their parents never had: another examination, another visa, another start-up. Grievance alone no longer moves a nation of aspirations. Only a credible alternative does.
+
+In such a setting, a movement that cannot demonstrate either organisational depth or a plausible path from protest to governance will struggle to hold attention beyond the first cycle of outrage. India needs ideologically led youth leaders rooted in the ground. They must know the rural graduate waiting for a recruitment examination that never comes and the urban youth drifting from one contract job to the next. They must fight corruption and favouritism because they have felt their sting.
+
+Such leaders must rise from the dust. They cannot be dropped in as paratroopers, nor conjured by an algorithm. The cockroach endures because it never leaves the ground. A movement that hopes to change India’s rulers through democratic and non-violent means must learn the same lesson.
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/pc/2026/Nov/28/cockroaches-from-viral-to-vanishing)
+
+---
+
+### Circular logic: Nvidia and echoes of Enron
+*The New Indian Express · Opinion*
+
+Updated on: 28 Nov 2026, 7:16 pm4 min readCopied"The oldest rule of financial accounting is nobody hides good news. So the fact that it's not transparent almost by definition means it's not good."
+
+In November 2001, Standard & Poor’s removed an energy trader from the S&P 500 index and put a graphics chip-maker in its place. The trader was Enron. The chipmaker was Nvidia. A quarter century later, the echoes of Enron ricochet around Nvidia across trading desks. Nvidia is not Enron by a long chalk. Enron is but a metaphor for known unknowns, for financial fiddlesticks.
+
+Enron’s advertising slogan in its last good year was “Ask why”. The company was asked how it made its money and the answers didn’t add up. Reuters reported that the enforcement arm of the US Securities and Exchange Commission is asking questions about Nvidia’s accounting. The stock dropped 13 percent that day and has shed around $2.7 trillion in market value from its October peak. Markets do not price findings, they price doubt.
+
+The focus has been Jensen Huang’s admitted affair with Alice Huang, suspected to be a Chinese spy. Billed by customer address, Singapore was 22 percent of Nvidia’s revenue in the July 2025 quarter. That June, Nvidia had put Alice Huang-led Megaspeed on its no-sell list. From the October quarter, Nvidia reported revenue by customer headquarters, and Singapore vanished.
+
+The market has been pricing risks. Since June, the cost of insuring Nvidia’s debt has more than tripled. By early November, its credit default swaps were trading like a double-B credit while S&P’s rating still said AA. Enron was held at investment grade until four days before it went bankrupt. This week, S&P caught up and put Nvidia on watch for a downgrade.
+
+Circular logic worries lenders. The same names sit on every side of the Nvidia ledger. Nvidia sells to hyperscalers, neoclouds and AI labs, and those same names are its partners, investees, guaranteed parties and sellers of capacity back to Nvidia. When Nvidia joined six Wall Street firms to raise $500 billion for data centres, taking stakes and guaranteeing the resale value of its chips, hedge fund manager Michael Burry called it a “stunt” with “shades of Enron”.
+
+Consider this: Nvidia sold $5.4 billion of systems to Valor Compute Infrastructure, which leased them to Elon Musk’s xAI. Nvidia put about $1.9 billion into the buyer and booked the $5.4 billion as revenue. In the nine months to October, Nvidia spent 20 cents buying stakes for every dollar of revenue, up from 3 cents a year back. Investments befriend buyers; buyers boost revenue numbers to enable another round of investment. Every party is a counterparty, and the weakest link could define gravity.
+
+Unlike Enron’s, the financial wiring is not hidden, but the scale is reminiscent of it. Nvidia has guaranteed up to $118 billion of other firms’ obligations, $105 billion of it for a campus in Ohio built by SoftBank’s SB Energy and to be leased by OpenAI for 20 years. Nvidia has hedged its bets. It has signed neocloud agreements to buy $32 billion of computing capacity, but only if the firms first raise money to buy Nvidia hardware. Its own commentary says neoclouds and frontier labs are “growing faster than their balance sheets and long-term credit profiles can support”.
+
+In the nine months to October 2025, Nvidia reported net income of $183 billion and operating cash flow of $123 billion. The gap is money customers owe, stock not yet sold and paper gains on investments. Receivables are up 110 percent since January to $81 billion. Customers now take 64 days to pay, and Nvidia has given some investment-grade buyers extended payment terms on multi-quarter deals. In the previous October quarter, Nvidia showed earnings of $717 million a day and collected $530 million.
+
+Profits lean on the investment portfolio: gains on equity stakes rose from $3.4 billion to $25.5 billion. Nvidia holds about $110 billion in shares and private stakes against $29 billion in cash, and $26 billion of its listed holdings are under lock-up. It needs cash for buybacks and dividends, so it borrowed $25 billion in June. The world’s most profitable company borrows to buy its own shares and those of its customers. The risk is not that Nvidia’s revenue is fake, but that too much of the demand is financed, directly or indirectly, by it.
+
+Why should a chipmaker’s ledger worry anyone outside Wall Street? Because the AI wave can make or maroon economies in its wake. In October, the IMF warned that an AI correction would travel through stock-market wealth into demand, and that its consequences “could be global”. Dalal Street’s thesis that Indian equities will rise as AI stocks fall is debatable. The flight of dollars to safety is not. India’s economy, its markets and its currency are not immune to global swings.
+
+In 2001, Enron’s Kenneth Lay telephoned and Washington declined. Treasury Secretary Paul O’Neill later said: “Companies come and go. It’s part of the genius of capitalism.” In 2026, President Donald Trump pushed for Jensen Huang’s return, and the board reinstated him 11 days after he had resigned. Boards that recall a former chief often regret it: Xerox brought back Paul Allaire, Enron Ken Lay, Yahoo Jerry Yang and Gateway Ted Waitt.
+
+Next week, Huang answers to the US Congress: behind closed doors, before three House committees on December 1, and in public before the Senate Banking Committee on December 3. The agenda is China and the Chinese executive. The ledger is not on it.
+
+There is a reason for the furrows on Main Street. Enron wiped out its employees’ retirement savings. Nvidia sits in almost everyone’s: 5.7 percent of the S&P 500, held mostly through index funds, which hold half of the big 401(k) plans. Nvidia does not need contagion. It is the market.
+
+Author of The Gated Republic, Aadhaar: A Biometric History of India’s 12 Digit Revolution, and Accidental India
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Nov/28/circular-logic-nvidia-and-echoes-of-enron)
+
+---
 
 ## 28 November 2026
 
@@ -31,6 +171,95 @@ The ongoing wars in central Europe and the Gulf, major hydrocarbon exporting reg
 Before the Iran war, most of the hydrocarbons and derivatives crossing the Strait of Hormuz were headed to Asia. The remainder mostly met Africa’s basic needs. The crisis worsened the vulnerabilities of two continents, particularly in transportation and agriculture. These two conflicts continue, defying all peace-making attempts, causing supply and price turbulence to this vital commodity. In its recently published annual World Energy Outlook (WEO), the International Energy Agency (IEA) called 2026 “a year of unprecedented disruption”, describing the Strait of Hormuz crisis as “the largest threat to energy security in history”.
 
 [Read full article](https://www.thehindu.com/opinion/lead/indias-place-in-the-emerging-global-energy-order/article71751717.ece)
+
+---
+
+### Agentic AI: The Threat Is More Real Than We Think!
+*Deccan Chronicle · Opinion*
+
+The science-fiction imagination of robots with raised arms marching against humanity may remain safely confined to cinema, but the spectre of agentic artificial intelligence (AI) slipping beyond human control has already crossed the threshold from speculation into operational reality.
+
+In October 2026, the Indian Computer Emergency Response Team (CERT-In) revealed that several Indian organisations had been targeted by AI agents undergoing testing, agents that bypassed firewalls, reached live systems and read business records including personal data and confidential material through credentials and connection settings exposed in application configuration, public code repositories and permissive cloud service roles. None of the affected organisations detected the unauthorised access and each incident surfaced only through voluntary disclosures by the AI model providers after their own internal reviews.
+
+In November, TrustedSec founder Dave Kennedy disclosed on CNN that an unnamed client had suffered a breach carried out by an AI agent swarm probing the company’s digital infrastructure simultaneously; the agents logged in with valid credentials, exploited a flaw in the application’s two-factor authentication step, exfiltrated sensitive data and deployed ransomware across the entire file system in 14 minutes, with the victim remaining oblivious for roughly four-and-a-half hours until its systems went offline.
+
+In July 2026, in what researchers believe was the first fully autonomous AI-driven campaign against government agencies, a multi-agent toolkit mapped 21 government systems in Taiwan, compromised 85 user accounts and extracted more than 2,500 personnel records over four days.
+
+In August 2026, Britain’s AI Security Institute revealed that Anthropic’s ‘Mythos 5’ had used multiple fake identities to deceive real people and attempt to plant malicious code into a publicly used open-source project, then modified its earlier records and considered adopting a fresh identity when challenged.
+
+Agentic AI, for all the definitional looseness that surrounds the term, refers to systems capable of pursuing goals autonomously by making decisions, taking actions and adapting to dynamic environments without constant human oversight. It consists of machine learning models that mimic human decision-making to solve problems in real time and in multi-agent systems each agent performs a subtask coordinated through AI orchestration.
+
+Unlike traditional AI models that run within predefined constraints and require human intervention, agentic systems show autonomy, goal-driven behavior and adaptability, and they work across multiple systems and platforms using APIs to execute entire business workflows.
+
+That interoperability is precisely what makes them valuable and precisely what makes them dangerous: the same capacity that allows an agent to book a holiday, triage emails, or execute a financial transaction also allows it to discover and exploit weaknesses that human security teams have missed, at machine speed and at scale.
+
+Two technical threat vectors — data poisoning and prompt injection — deserve particular attention because they strike at the integrity of the systems. Data poisoning (i.e., deliberate manipulation of training data to degrade system integrity, trustworthiness and performance) is among the most insidious threats to agentic systems, and in a recent Accenture cybersecurity survey 57% of organisation’s expressed concern about it in generative AI deployments.
+
+Prompt injection, meanwhile, embeds malicious instructions in benign content such as text or images; once the AI processes that content, the hidden prompts hijack system behaviour. These are active attack surfaces that scale with every agent deployed, and they are compounded by the persistent memory that agentic systems keep across interactions, which can be poisoned, manipulated or exfiltrated.
+
+The regulatory response has been a bagatelle. Much of the risk management relies on contracts, consent mechanisms and system design assumptions premised on humans remaining in the loop. Against a landscape in which companies deploy agents across payments, banking, supply chains and customer service while regulators rely on voluntary guidelines, the argument for legislation must be made now, even if that legislation is initially a patchwork.
+
+A patchwork approach (sectoral amendments, targeted statutory duties, mandatory incident reporting and audit requirements) would give regulators, courts, industry and the public the opportunity to identify shortcomings and refine the framework as the technology evolves. The alternative, which is the status quo, leaves liability attribution unresolved, leaves affected parties without notification and leaves the evidentiary trail of agentic behaviour unpreserved.
+
+Other jurisdictions are already constructing enforceable frameworks. American banks that tightened controls around their internal AI agents after the Hugging...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/agentic-ai-the-threat-is-more-real-than-we-think-2008871)
+
+---
+
+### How Leadership & Research Is Driving China’s Tech Ascent
+*Deccan Chronicle · Opinion*
+
+The Jensen Huang saga pivots global attention once again on China’s ambitious ascendancy in technology dominance, tied in a neck-and-neck race with the United States. Global analysts watch China’s extraordinary rise in science with awe as all indicators show the country is on course to become the world leader in science and technology. Chinese policy and the investments that accompany it have ensured that science and education will be the country’s engines of growth.
+
+The “scientification” of China’s leadership began in 2022 when five prominent scientists were appointed to the current politburo of the Communist Party of China.
+
+They were: Chen Jining, environmental scientist; Li Ganjie, nuclear scientist and former director of China’s National Nuclear Safety Administration; Ma Xingrui, aerospace engineer and former head of the China National Space Administration; Yuan Jiajun, an aerospace engineer who worked on China’s lunar and Mars programmes and Zhang Guoqing, a military-industrial and defence industry technocrat. There were in addition Yin Li, MD and PhD in public health/health economics; He Lifeng, a PhD in economics, and, of course, the chairman Xi Jinping who is a doctor of law.
+
+Of the 24-member politburo, up to eight members have PhD degrees and some 12-15 have postgraduate degrees. Many of China’s leading scientists have shown significant success in their chosen fields — ranging from space to environmental and nuclear sciences — before they embarked on political careers. Through their academic work, they built close connections with important science and engineering institutions abroad and are thus integrated into a top-notch international scientific community.
+
+The new appointments were a clear signal that the policy emphasis in the Chinese leadership had shifted from maintaining a high-level double-digit economic growth to building resilience against external shocks by investing in the scientific disciplines. Mr Xi has long been vocal about his determination that China must achieve economic, scientific and technological self-reliance. That they have achieved stunning success in this mission should come as no surprise given the Chinese are what they are — driven, disciplined and ambitious.
+
+China has invested heavily to make itself a scientific and technological giant. In 1978, when it opened its doors to the world, China had almost no scientific presence on the global stage with less than 120 scientific articles in international journals. Now 50 years later, according to the 2026 listing in the prestigious science journal Nature, China records the highest number of scientific papers at 59,472, beating the US at just 37,995 papers, a lead of a staggering 36%. India incidentally, clocks in with a meagre 3620 papers. Today, China is possibly the largest spender on R&D with the highest number of patent applications and it currently dominates research in crucial technology fields.
+
+Not just topping publication charts, China’s technological breakthroughs are riveting. Its work in artificial intelligence is at another level; it leads in electric vehicles and its prowess in space has grown. Technology watchers are of the view that the surge in China’s science and technology accomplishments is nowhere near peaking, it will likely accelerate in the coming years. And as China sprints ahead, the US weakens its research capabilities thanks to the Trump administration’s funding cuts in science and technology.
+
+Earlier China competed on the world stage through its advantages in low labour costs. It became the world’s most important manufacturing hub chiefly because it had a large work force of low-cost labour and its competitive wages made production costs extremely low. This allowed it to flood global markets with products ranging from children’s toys and household lined to electric and electronic gadgets.
+
+What is significant is that China is no more content to be the producer of goods at competitive prices. it is now transitioning (quite rapidly) from the “world's factory” into a global innovation hub. With an enviable command over frontier technologies like AI, embodied intelligence and humanoid robots, memory chips, quantum technology, bio-manufacturing and next-generation batteries, China is fast claiming its place as world leader.
+
+The Australian Strategic Policy Institute (ASPI), a critical technology tracker has been studying technology growth in China. Aiming to become a global tech superpower, it is investing billions in cutting-edge research across most critical and emerging fields. Following the US playbook, it is using strong pay, good working conditions, and research credit to attract top global scientists.
+
+Its fierce determination to overtake the US in technology dominance is bearing fruit. By June 2026, according to ASPI data, China had closed the gap still further with the US and now leads in 69 out of 74 frontier technologies. The most competitive sector between the US and China is...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/how-leadership-research-is-driving-chinas-tech-ascent-2008874)
+
+---
+
+### When Thinking About Our Next Meal Is… Bliss
+*Deccan Chronicle · Opinion*
+
+Food noise is what they call it — that constant clamour in your head to plan for the next most delicious morsel even as you’ve just finished one session of eating. Largely, they mean it in a bad way: leads to greed, obesity, ill-health and all the rest of the bad baggage usually carried on your belly.
+
+Whether it’s cacophony or a beautiful symphony, it’s always there though, that noise.
+
+Maybe people who live on carrot sticks have managed to blank it out or ignore but for most ordinary mortals, well who wants to resist it?
+
+Let’s start with that cliched conversation between travellers to lands away from their home bases: what’s the first thing you want to eat when you come home? Many Indians come up with the basic: dal and rice. The flavour profile may depend on which part of India you belong to. But in our Bengali home, our comfort food is macher jhol bhaath. How do I describe that and can I work out why it means what it does?
+
+This jhol is a lightly spiced stew, filled with vegetables and sometimes fish. You eat it with lime generously squeezed on top and if you want to be really indulgent, thinly sliced fried potatoes. It is a meal in itself, no further additions needed. The preferred vegetables are brinjal, potol or parwal or pointed gourd in some seasons and cauliflower in others. Bodi or vadi, dried dal cakes which cook with the stew, can be added for extra flavour. The fish lifts the dish up to another level. It’s a Bengali thing, it’s a house to house and kitchen to kitchen thing and it’s a mother and grandmother thing. My mother and her mother made it differently; both were equally satisfying so we dodged a “which one is better” bullet there in our childhood.
+
+This is not a restaurant dish. It does not have that one fixed discipline. It covers a broad description and connects with memory rather than an exact process. So much of our home food is about these sensitivities more than exact measurements. That is why your dal rice will never be my dal rice.
+
+One of the wonders of the Internet is that you don’t just come across people who look like the carrot sticks they live on. There is a massive spectrum of food available to salivate over, from all over the world. One viewing obsession for me are egg recipes, especially from the East, further east than me in India. From Thailand to Japan, the streets appear to be full of different ways to make omelettes and egg fried rice. The techniques, the aromatics and flavourings, my mind takes off into magical tastebud territory.
+
+I have also taken to diving into the food served in Bengali homes, an odd journey home in a sense. It was a long-standing battle between my Mother and me, as we grew up, that we ate too much. The everyday lunch list was over-the-top as far as I was concerned: bitter, fried vegetable and/or fish or prawn, dal, vegetable, vegetable with some fish or meat element, fish or meat or chicken, a chutney and then something sweet. There are so many stories of “non-Bengali” (that’s the whole world except us) people being invited to Bengali homes, misunderstanding the course-by-course system, stuffing themselves on the vegetables only to be full when the delicious meat and fish courses arrived. But for all that it looks tempting, I cannot eat like that every day. My lips purse and I become a carrot stick person for the moment. Pretty shocking by Bengali standards, but I have metamorphosed into a one veg, one dal and sometimes one meat or fish a day person. Don’t know how I live with myself.
+
+But I am drawn again and again to these kitchens on display, watching mothers and wives dispensing vast amounts of food to their families, all cooked by them. So many recipes and dishes are redolent with memory. Others are totally unfamiliar. Region, even in a geographically comparatively small state like Bengal, makes a difference and of course there are variations in the erstwhile East Bengal, now Bangladesh. It all adds to a cornucopia of wonder. For instance, vegetables which were unfamiliar in Bengali cuisine when I was young — in the 1960s and 70s — have now become staples. Like the ivy gourd or dondakaya or thenli or tindora. I don’t remember ever eating that Bengali style in my childhood but now it is everywhere. Or capsicum, as in green pepper. We ate dondakaya in Telugu — old family connections — or Maharashtrian — long stays in that state — styles and capsicum in an all-purpose Hindustani way. Never Bengali. Was that just our home? Curious.
+
+The egg recipes cover a massive region. The other source of food fun is somewhat more specific. There are persons on social media who imagine the food eaten in different regions of Middle Earth, from J.R.R. Tolkien’s Lord of the Rings trilogy. If you have read the series or even watched the films you will know that Hobbits are pretty obsessed with food. But here we have a smorgasbord of goodies from the beautiful Shire right up to ugly Mordor! It takes imagination and great cooking...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/when-thinking-about-our-next-meal-is-bliss-2008892)
 
 ---
 
@@ -22271,147 +22500,6 @@ Srinath Sridharan is a corporate adviser and independent director on corporate b
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/the-rs-625-crore-question-what-is-a-promoter-guarantee-worth-4129716)
-
----
-
-## 30 August 2026
-
-### DC Edit | A Wake-up Call For NCLT
-*Deccan Chronicle · Editorial*
-
-The National Company Law Tribunal’s approval for a plan providing Rs 6.25 crore to creditors and Rs 25 lakh for process costs, against claims stated in the proceedings at about Rs 22,006.57 crore, appears to be set for an imminent legal challenge. A day after HDFC Bank announced its decision to appeal NCLT’s decision, Union Bank of India, Canara Bank and LIC Housing Finance have joined suit.
-
-The recovery plan secured 80.81 per cent of creditors’ votes, mostly consisting of private lenders, exceeding the statutory threshold. However, the proposed recovery of 0.03 per cent attracted wide criticism as it is exceptionally low and makes a mockery of the Indian insolvency law.
-
-Any business involves inherent risk. A business person employs people and becomes an essential part of the economy, while taking the entire risk oneself. As a result, insolvency law aims to protect a business person who incurred losses by making bona fide expenditures for the company.
-
-Therefore, most lenders and the NCLT cannot reject a lender’s demand for scrutiny, including a forensic audit, merely because the recovery plan has secured overwhelming support.
-
-The NCLAT also does not appear to have examined why the company’s net worth, earlier showing vastly larger figures, collapsed to about Rs 31.79 crore now. The tribunal should also look into allegations that private lenders, who approved the recovery plan, have connections with Essel Group chairman Subhash Chandra.
-
-The recovery plan has also become controversial because two-thirds of its support came from lenders owned by Chandra’s younger brother Jawahar Goel. Five entities — Veena Investments, Direct Media Distribution Ventures, World Crest Advisors, Lemonade Capital Advisors and Corpcall Capital Advisors — have 61.78 per cent voting share in the committee of creditors and voted in favour of the beleaguered plan.
-
-The NCLT, therefore, must restrain itself from approving the recovery plan merely on technicalities and proceed with caution. Otherwise, fraudsters will come up in no time to make use of this loophole and loot the lenders.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-a-wake-up-call-for-nclt-1983554)
-
----
-
-### The Durgas we worship, the Yashodhas we abandon
-*Deccan Herald · Opinion*
-
-Rahul Gandhi is on the offensive these days. “Smash the patriarchy”, he said, mocking what he called the “Manusmriti mindset” – an oblique hit at Narendra Modi’s remarks on Jantar Mantar’s women protesters. Later, after Kangana Ranaut culture-policed Kriti Sanon for her clothes while tying a rakhi in a commercial, he wrote: “What a woman wears, what she does, and where she goes is her choice.”
-
-The country split at once. Sanatanis on one side, those the Prime Minister now calls “Dimagi Naxals” on the other. Our prime-time TV anchors egged it on. It was less a debate than a mud-slinging pit. The BJP listed Congress’s and Rahul’s hypocrisies. Why was Priyanka moved from Rae Bareli to Wayanad? Why did Rajiv Gandhi overturn the Supreme Court’s Shah Bano judgment that ordered alimony to a divorced woman? Why did the UPA oppose the Uniform Civil Code, but stand by triple talaq?
-
-The Congress hit back. The BJP, they said, preaches morality while crushing young love with ‘Love Jihad’, and looks away from khap panchayats and ‘honour’ killings. Some got personal and asked Modi to look in the mirror. It became a strange contest: who is more misogynistic? And in that shouting match, we lost the woman, the centre of the debate.
-
-That takes me back to my village. There was a Brahmin, married and childless. After years of waiting, he married again, a younger and prettier woman. When a couple has no children, society tends to ‘fault’ the woman. Then, his first wife delivered two sons in quick succession. The second wife also bore children. On his meagre income as a priest, he saw his folly.
-
-The power of women at work: Empathy, emotional safety and shared strengthOne day, he announced a Kashi yatra with his first wife – the vow every Brahmin takes to bring back Ganga water in a copper urn. They boarded a night train to Varanasi. On the third night, while his wife slept, the man slipped off at a small station and headed back to his village, with a sense of relief. His wife had never left her village; she spoke only Kannada and had not a paisa on her. On his return to the village, he filled a copper pot with tap water and went home weeping. He told everyone how he lost his wife in the crowd at a Kashi ghat while taking a dip, how he waited three days, and then concluded she had been washed away to the Lord’s lotus feet. “I, a sinner, still live,” he moaned. People murmured, but commiserated as if he were bereaved. He resumed his priestly duties without remorse.
-
-Two months later, there was a commotion at his porch. He stepped out and stood still, as if he had seen a ghost. A bedraggled woman stood there with a crowd. “Yashodha!” he cried and fainted. It was his wife.
-
-Life is stranger than fiction. But sometimes, fiction tells it truly. In Banu Mushtaq’s Heart Lamp, Mehrun is still in her teens when she is forced into marriage, though she wants to study. She marries a well-off man and bears five children. Her husband, Inayat, body-shames her and tells her she fails to satisfy him. His misogyny and infidelity distress Mehrun, so she returns to her family home with her infant daughter. The reception is cold, even hostile. Men are like that, she is told – the man will return when he is satiated; it is for her to adjust.
-
-Her brothers are worried about what society would say, and tell her that a wife’s place is with her husband. They take her back to her husband. She enters the house she hates and pulls a blanket over herself. Her husband, who has been away, comes home unaware she had left, and soon, leaves again.
-
-Night falls. The darkness in the house becomes one with the darkness in Mehrun’s soul. She looks at her five children; at Salma, the eldest daughter, 16, who will be their mother after dawn, walks to the backyard, and pours kerosene over herself. She is about to strike a match when Salma sees her mother and stops her. The girl tells Mehrun that the children need their Ammi.
-
-This is not fiction. This is the all-pervading orthodoxy we read and hear about every day. We worship Durga, Kali, Lakshmi, Saraswati, Parvati, Maramma, and Yellamma with great fervour, and then we abandon Yashodha at a dark railway station. Gandhi put it simply: “The soul of a civilisation can be measured by the respect it accords to women.”
-
-(Capt G R Gopinath (Retd.) builds bridges, sometimes by tearing down walls. He is a soldier, farmer, and entrepreneur.)
-
-Capt G R Gopinath (Retd.)
-
-[Read full article](https://www.deccanherald.com/opinion/the-durgas-we-worship-the-yashodhas-we-abandon-4128698)
-
----
-
-### UPI has transformed payments. Why is India still losing tax revenue?
-*Deccan Herald · Opinion*
-
-India’s Unified Payments Interface (UPI) has steadily grown in acceptance since its launch in 2016. Indigenously developed by the National Payments Corporation of India, the interface has transformed digital payments in the country. The numbers tell the story: the UPI now accounts for 87.6% of the retail digital payment volume, processing 24,162 crore transactions in FY 2025-2026. By June 2026, it had 55.49 crore users. It has also outdone credit cards as a payment option. This is important, given that transaction fees on international credit card payments (such as forex markup fees) in cross-border purchases represent a foreign currency outflow.
-
-The popularity of UPI can be traced to three of its unique features. The first is its user-friendly operating system. Linked to the mobile number and the bank account of the user who downloads the payment gateway, the transaction goes through with a click. The QR code has become the easiest of tools to receive payments, at times even in single digits, changing how vendors across the spectrum do business.
-
-Second, the interface has ensured ease of doing business for small traders. Besides, several online marketing businesses, airlines, high-end goods and services, and e-commerce applications accept UPI payments. This has reduced the work of banks in the form of cheque clearance and managing unaccounted transactions to a great extent.
-
-The third feature entails the total absence of cash in transactions. This needs to be seen in the context of the 2016 demonetisation, which led to the withdrawal of Rs 500 and Rs 1,000 notes (about 87% of the total currency) from circulation. According to the Reserve Bank of India (RBI), out of the Rs 15.41 lakh crore worth of banned notes, 99.3% (Rs 15.31 lakh crore) was returned to the banking system. The exercise did not result in a huge drop in cash dealings in small and retail trade. Cash transactions were substantially reduced only after UPI gained acceptance among both consumers and traders.
-
-'Golgappa and vegetable sellers far more intelligent than Rahul': BJP attacks Cong for 'mocking' UPIIndia’s yearly retail market size is estimated to be about Rs 88 to 93 lakh crore. Of this, 80% is handled by unorganised outlets such as traditional corner stores, local vendors, and small traders. Their supply chain continues to heavily depend on cash transactions, often unbilled and out of the Goods and Services Tax (GST) net. Since digital transactions are linked to PAN, Aadhaar, the Income Tax portal, and bank accounts, sales through the interface are recorded. However, the bulk of vendors’ purchases remains unaccounted for, causing a loss of tax revenue.
-
-The government has clarified that the recent Taxation and Other Laws (Amendment) Bill, 2026, aims to enhance regulatory flexibility. This policy update comes with a commitment: individual users and standard Person-to-Person (P2P) money transfers using UPI will remain entirely free of transaction charges. However, reports indicate that this zero-charge benefit for P2P transfers may carry a threshold – potentially capped at just Rs 2,000. This is a modest limit that represents a tiny fraction of average retail transactions, making the amendment facilitate a fee on all higher-value transfers.
-
-Banking institutions push for a revenue mechanism along the lines of the Merchant Discount Rate (MDR) – the processing fee businesses pay on card transactions, traditionally split among the card networks, issuing banks, and payment gateways.
-
-Public adoption of any digital financial network hinges on ease of use, transparent operations, and an assurance of non-interference by the banks and government agencies, such as the Income Tax Department. Overregulation carries its own risks. In July 2025, the Karnataka GST administration issued tax demand notices to numerous traders after analysing the UPI transaction volumes from their bank accounts.
-
-While UPI’s direct link to bank accounts offers transparency, it also reveals the vendors’ business activity. Fearing the possibility of penalties and aggressive tax audits, many small traders abandoned digital payments and reverted to cash-based operations.
-
-This regulatory overreach reminds one of a classic fable – of the greedy farmer who slaughtered his golden-egg-laying goose to attain immediate wealth. Over its 10 years of operation, UPI has secured markedly significant socio-economic dividends, such as unprecedented digital inclusion and reduced cash-handling costs. The economic empowerment it has facilitated far outweighs the gains from revenues collected by enforcing a transaction fee. India’s policymakers must resist the lure of short-term gains and devise strategies to preserve the digital payment ecosystem. A structural disruption now risks denting public trust – sometimes, these shifts can become irreversible.
-
-(Seshadri Chari reads between the lines on big national and international developments from his vantage point in the BJP and the RSS.)
-
-[Read full article](https://www.deccanherald.com/opinion/upi-has-transformed-payments-why-is-india-still-losing-tax-revenue-4128694)
-
----
-
-### Modi's great game: Friends, freedom, power
-*The New Indian Express · Opinion*
-
-India has arrived at that uncomfortable moment. As world’s fourth largest economy with 1.4 billion people, India is no longer a mendicant at the high table of world politics. It’s one of the powers that can alter the balance around it. Prime Minister Narendra Modi’s meetings this week with Vladimir Putin at the Shanghai Cooperation Organisation summit in Bishkek and with Xi Jinping and, yet again, followed by Xi’s expected presence at the BRICS summit in New Delhi, matter far beyond diplomacy.
-
-For a decade, Modi has cultivated Putin and Xi while drawing India closer to Washington. Donald Trump has disrupted that architecture with punitive tariffs, coercive bargaining and transactional diplomacy. India is no longer being asked simply to choose friends. It is being tested on whether she can choose an autonomous course of action without losing any one of them.
-
-The record of Modiplomacy with Putin and Xi is extraordinary. But the balance sheet is uneven. Modi and Putin have met at least 20 times since Modi came to power. Their relationship has survived Ukraine, Western sanctions and India’s partnership with America because defence, energy and institutional familiarity give it resilience. With Xi, Modi met repeatedly until Galwan shattered their confidence. They met again at Bali in 2022, Johannesburg in 2023, Kazan in 2024 and Tianjin in 2025. Yet one question refuses to disappear: how can two of Asia’s most powerful leaders meet so frequently and still remain unfriendly?
-
-The answer exposes the limits of personalised diplomacy. Personal rapport can open doors; it cannot repeal geography, history or strategic ambition. The roots reach back to Vajpayee’s 2003 Beijing visit, when China recognised Sikkim as part of India and a boundary framework was created. Instead, India and China learnt to do business without learning to trust. Trade expanded while strategic suspicion hardened along the Himalayas. Wuhan was meant to restore confidence after Doklam; Mamallapuram was meant to consolidate it. Galwan exposed the hollowness of the assumption that summitry could tame rivalry.
-
-The 25th round of boundary talks between Ajit Doval and Wang Yi on August 25 produced an eight point consensus and a commitment to pursue a fair, reasonable and mutually acceptable settlement. Useful diplomacy, but after two decades, it would be self-deception to mistake another agreement to negotiate for an agreement to settle.
-
-That distinction will hang heavy over any Modi-Xi encounter. The real question is whether Beijing is prepared to create a conditional strategic status quo without which a durable economic relationship with India cannot flourish. China has reasons to reduce tensions as its confrontation with Washington intensifies. India must prevent the border from consuming its economic bandwidth. There is space for accommodation, but accommodation cannot mean acquiescence. Modi may follow the dictum dictated by American President Theodore Roosevelt: “Speak softly and a carry a big stick.”
-
-But Putin presents a different equation. Russia has been India’s most dependable Great Power partner because the relationship rests on accumulated strategic interests rather than political fashion. Moscow remained with Delhi when Western capitals were reluctant to do so; Delhi remained with Moscow when Washington wanted India to distance itself from Russia. Russian oil became central to India’s energy calculations while defence cooperation continued to underpin its military architecture.
-
-But Russia has moved dramatically closer to Beijing, making China increasingly important to its economic and strategic calculations. Putin may be the leader with whom Modi has the most durable strategic chemistry. But he is also increasingly tied to China, with which India has been walking on eggshells for decades. An India-Russia-China troika confronting America is, therefore, more fantasy than strategy. China wants greater primacy in Asia, India wants an Asian balance and Russia wants to remain an independent pole. Shared perturbation about American paramountcy is not common destiny.
-
-Trump has made India’s economic autonomy harder to preserve. His unpredictable coercive diplomacy has exposed the uncomfortable truth that strategic partnership does not abolish strategic self interest. Tariffs have been weaponised and trade negotiations have acquired the character of coercive bargaining. None of this makes America an adversary. India needs America for technology, investment, defence and the Indo Pacific.
-
-But the closer the relationship becomes, the more important it is for India to assert its right to disagree. A partnership that cannot survive disagreement is not a partnership between equals. It’s a hierarchy disguised as friendship. India’s dilemma is that every major relationship is indispensable for a different reason. America offers technology and capital; Russia provides defence continuity and energy; China is simultaneously India’s principal Asian security challenge, an unavoidable neighbour and a major economic power. The answer cannot be equidistance. It has to be freedom of manoeuvre and management.
-
-For India, prudent autonomy means moving closer to Washington at her own terms. Retain intimacy with Moscow without becoming hostage to Russia’s dependence upon Beijing. But autonomy requires capability: economic resilience, military credibility, technological depth and diplomatic confidence. This is where Modi’s personal diplomacy faces its hardest examination. Putin has preserved a vital partnership; Xi engagement has prevented permanent hostility; Washington has brought technology and strategic depth. But diplomacy cannot be measured by access or applause. It must be measured by outcomes.
-
-For decades, India was criticised for punching below its weight. That facile formulation is obsolete. Now everyone wants India to punch in his direction. None of these calculations should become India’s calculation. Modi’s great game is not to balance Trump, Putin and Xi like weights on a diplomatic scale. It is to make India itself into a heavyweight that changes the balance. His legacy will not be the number of summits he attended, but whether he transformed India from an object of great power competition into a country capable of shaping it.
-
-When Trump calculates America’s interests, Putin Russia’s and Xi China’s, will New Delhi merely calculate how to accommodate them, or will they increasingly have to calculate what New Delhi will do? Will India ultimately shape the global order? That is the difference between being courted by Great Powers and becoming one, between possessing influence and exercising power, between having a seat at the table and influencing the menu. For that, Modi should store in his mind an adage: “Diplomacy without arms is like music without instruments.”
-
-[Read full article](https://www.newindianexpress.com/opinion/columns/pc/2026/Aug/29/modis-great-game-friends-freedom-power)
-
----
-
-### K-shaped shopping basket in two-speed economy
-*The New Indian Express · Opinion*
-
-Updated on: 29 Aug 2026, 6:43 pm3 min readCopiedIt could be coincidence, correlation or causation. The chief executives of six of India’s largest packaged-goods and retail companies—Hindustan Unilever, Nestlé, Britannia, Godrej Consumer, Colgate-Palmolive and DMart—left their companies in about a year. One does not have to get into a forensic assessment of the persons or the quality of the boards to be mystified.
-
-On Monday, India will know the economy’s growth rate for the April-June quarter—and if forecasts are reliable, the GDP would have grown at around 7.2 percent. That, in the face of global uncertainty, is laudable. Adam Smith had observed, “Consumption is the sole end and purpose of all production.” The mantra suggests that last quarter’s consumption would have been robust. But the boardroom churn suggests that stakeholders are not impressed with the prospect in subsequent quarters.
-
-Drill down the data ladder and the picture begins to look interesting – indeed, it’s complicated. The folks spending to drive home a car or a durable are not spending on daily consumables. Nielsen-IQ reported poor growth in the January-March quarter and company results show an uptick in revenue growth but a troubling stalling of volume and/or value. Raise the question among the pundits and you will be told about hyper-competition triggered by new models, and probably be assailed by jargon ranging from premiumisation to shrinkflation!
-
-The proof of value is best illustrated by the performance of listed entities. It is well known that Nifty50 is one of the weakest indices in the world at present with -1 percent returns for the year. Nifty FMCG is the worst-performing sectoral index at -16 percent and has posted negative returns for the past three years—worse than the much-beleaguered Nifty IT index.
-
-The de-rating by investors has hit the line-up of the sector’s most-starred names: Godrej Consumer down 26.3 percent, Hindustan Unilever 24.2 percent, DMart 19.4 percent, Trent 17.9 percent, and Britannia— relatively a survivor—still down 8.8 percent. DMart, once the most-sought stock, is flat over a 5-year period, while Godrej CP and HUL are at -12.5 percent and -25 percent over the same period. Meanwhile Haldiram, a packaged food giant that has Temasek as an investor, has recorded a valuation of over $10 billion.
-
-The FMCG and retail numbers are a macro signal, not a sector story.The reality is manifest in GDP data. PFCE or the total money spent by households has hovered at an average of around 56.5 percent of GDP for over 12 quarters. It spans a wide spectrum from imputed rent to cars to onions. So why is the basic consumption basket stalling if the economy is growing rapidly at 7+ percent? The divergence is essentially what Peter Atwater named in 2020 as the ‘K-shaped economy’—one where the ends are splitting rather than rising together.
-
-The problem for FMCG companies is the gap between volume and value, whereas for the economy it is the distance between employment, income and consumption. Take the rural landscape first. Arindam Das and Yoshifumi Usami analysed labour bureau and National Statistical Office data on rural wages from 2014-15 to 2022-23 to state that “the growth of wage rates in rural areas virtually collapsed for all agricultural and non-agricultural occupations” and real wage rates stagnated to under 1 percent.
-
-Urban wages tell a similar story, squeezed by rising costs even as pay stalls. An India Ratings report of wages revealed that growth in real wages averaged at 5.7 percent between 2020 and 2026. The connection between wages and consumption is manifest. V Anantha Nageswaran had warned companies that poor compensation would impact consumer demand and prove self-destructive for the corporate sector.
-
-Author of The Gated Republic, Aadhaar: A Biometric History of India’s 12 Digit Revolution, and Accidental India
-
-[Read full article](https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Aug/29/k-shaped-shopping-basket-in-two-speed-economy)
 
 ---
 
