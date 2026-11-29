@@ -1,3 +1,599 @@
+## 29 November 2026
+
+### Man drowns after car falls in waterlogged ditch in Rohtak; fished out 2 days later
+*India Today News Desk · general*
+
+A 20-year-old man drowned after the car he was driving plunged into a waterlogged ditch in Haryana's Rohtak district. The vehicle remained submerged for nearly two days before it was pulled out on Saturday, November 28.
+
+The man who died has been identified as Jatin, who was on his way to his maternal aunt's house after attending a wedding ceremony on Thursday, November 26. The incident occurred after he supposedly lost control of the car.
+
+However, it only came to light on Saturday evening after passersby spotted the submerged vehicle and alerted the police. Following a strenuous operation, the car was pulled out of the ditch later the same day.
+
+,Jatin's body was recovered from inside. The body was identified by his family members.
+
+The police subsequently sent it for post-mortem examination. An investigation is underway to ascertain the circumstances that led to the accident.
+
+\- Ends
+
+(Based on inputs from Surender Singh)
+
+---
+
+### 'Working Hard On Sunday': BJP Mocks Rahul As He Jets To Chennai To Get DMK To Change Delimitation Stance
+*Shankhyaneel Sarkar · general*
+
+Rahul Gandhi, along with Sonia Gandhi, Mallikarjun Kharge and other INDIA bloc leaders, including Mamata Banerjee and Akhilesh Yadav, are expected to arrive in Chennai shortly.
+
+[Read full article](https://www.news18.com/india/working-hard-on-sunday-bjp-mocks-rahul-as-he-jets-to-chennai-to-get-dmk-to-change-delimitation-stance-ws-lrt-10445394.html)
+
+---
+
+### 'Centre Agreed To All We Insisted On': DMK Says Won’t Change Stand On Delimitation Bill Despite Congress Outreach
+*Vani Mehrotra · general*
+
+DMK sources say the Centre agreed to all Tamil Nadu's demands on delimitation, ruling out a change in the party's support ahead of a 4 pm meeting.
+
+[Read full article](https://www.news18.com/india/delimitation-bill-row-dmk-says-wont-change-stand-says-centre-agrees-to-tamil-nadu-demands-ws-l-10445387.html)
+
+---
+
+### Smarter sourcing, cost efficiencies in focus as ITC eyes inflation before fresh price moves
+*PTI · business*
+
+Diversified conglomerate ITC Ltd is focusing on cost efficiencies, smarter sourcing and product reformulation to offset higher input and packaging costs, while watching inflation before deciding on further price changes, a senior company official said.
+
+Over the last 5-6 months, ITC, which operates in the FMCG segment with a diverse portfolio of brands, has rolled out measured price hikes on select offerings ranging from 3-4 per cent to 7-8 per cent depending on category dynamics.
+
+The company is adopting calibrated, selective pricing measures where necessary, while balancing price increases with sales volumes, ITC Divisional Chief Executive, Personal Care Products Business Sameer Satpathy told PTI.
+
+"Our first lever has been cost management with focus on sourcing better, reformulating smarter and getting more efficiency from manufacturing operations and supply chain, so that consumers bear as little of it as possible," he said.
+
+The personal care segment continues to face cost pressures in key raw material inputs including crude oil derivatives, palm oil and its derivatives, which are widely used in products such as soaps, shampoos, detergents and skincare formulations.
+
+Rising prices of packaging materials, particularly plastics and other petroleum-based inputs, have added to the cost burden.
+
+When asked whether ITC was considering another round of price increases, in line with indications from several FMCG players for the third quarter, Satpathy said the company was closely monitoring input cost trends.
+
+"We are closely monitoring the evolving input cost environment. We are adopting a calibrated approach rather than taking a long-term view on pricing at this stage. Any decision on price increases will be guided by the prevailing cost dynamics, competitive environment and consumer considerations. As of now, we have not initiated any further price increases," he said.
+
+During their earnings calls for the September quarter, companies including Hindustan Unilever (HUL), Dabur India, Marico, Britannia Industries and Godrej Consumer Products said pricing interventions, including selective price hikes and pack-size changes, remain part of their strategy to manage cost pressures while balancing volume growth.
+
+In the September quarter earnings, ITC said FMCG segment EBITDA margin expanded by over 50 basis points year-on-year, despite inflationary pressures.
+
+ITC, which has a presence in the personal care segment through brands such as Fiama, Vivel, Savlon, Engage, Charmis and Nimyle, is looking to strengthen its portfolio by scaling up existing brands and expanding into underpenetrated categories.
+
+The company is also exploring adjacent segments to diversify its offerings and improve profitability, Satpathy said.
+
+"Our strategy is to build a stronger, more diversified and future-ready personal care portfolio, with a sharp focus on high-margin, underpenetrated categories that offer significant headroom for growth. In line with the portfolio strategy guided by ITC Next, we are scaling up our core brands, addressing adjacencies and building new vectors for the future," he said.
+
+As part of its expansion strategy, ITC is strengthening its presence in the personal care market through organic expansion and acquisition. It has recently announced the acquisition of Mother Sparsh, a homegrown baby and mother care products brand.
+
+The acquisition, expected to be completed in the next few months, will give ITC an entry into the fast-growing baby care segment and expand its portfolio into an adjacent category, Satpathy said.
+
+"Our overarching objective is to build a portfolio of differentiated, high-quality brands that can deliver sustained growth in both revenues and profitability," he said.
+
+Published on November 29, 2026
+
+---
+
+### Groom pulled off horse in Agra, procession attacked after DJ plays Ambedkar song
+*India Today News Desk · general*
+
+A wedding procession in Uttar Pradesh's Agra was disrupted after a dispute reportedly broke out over a song dedicated to Dr BR Ambedkar being played on a DJ system.
+
+The bride's family has accused a group of 20-25 people of stopping the procession, pulling the groom off his horse and assaulting members of the wedding party with sticks and iron rods.
+
+The incident took place on the night of November 26 in Nagla Virbhan village, under the jurisdiction of Jagner police station.
+
+According to the complaint, a wedding procession had arrived from Pratappura at the residence of a man identified as Surendra around 9 pm.
+
+The dispute reportedly began while a song dedicated to Dr BR Ambedkar was being played during the baraat.
+
+The complainant's family claimed that some local residents, along with others, objected to the music and demanded that the DJ be switched off.
+
+When members of the wedding party opposed the demand, the group stopped the procession and pulled the groom off his horse. The accused then attacked members of the wedding party with sticks and iron rods, the family claimed.
+
+### AMBEDKAR PORTRAIT DISRESPECTED, FAMILY CLAIMS CASTEIST ABUSE
+
+The complainant's family further claimed that the attackers misbehaved with a portrait of Dr BR Ambedkar and hurled caste-based slurs and abusive language at those present.
+
+According to the family, the violence continued after the lights were switched off, with some of the accused entering a house and assaulting people there.
+
+Two people, identified as Suresh, son of Mahadev Singh, and Kinnu, son of Surendra Singh, reportedly sustained serious injuries in the incident, the complainant claimed. The accused fled after threatening to kill the victims.
+
+The family said the disruption prevented the baraat procession from being completed on time and led to several hours of tension in the village.
+
+The wedding rituals, including the pheras and the bride's farewell, were completed the following morning, after which the family approached the police and submitted a complaint.
+
+### BSP, BHIM ARMY LEADERS REACH POLICE STATION
+
+The incident also drew a political response, with Bahujan Samaj Party (BSP) office-bearers and leaders reaching the police station and demanding action against those responsible.
+
+Members of the Bhim Army and Azad Samaj Party also visited the area following the incident. Azad Samaj Party chief Chandrashekhar Azad reportedly spoke to the complainant's family through a video call.
+
+### AGRA POLICE REGISTER CASE, SAY NO VISIBLE INJURIES
+
+The Agra Police Commissionerate addressed the incident through a post on its official X account, stating that a dispute had broken out between two groups over songs being played on a DJ system during a wedding on the night of November 26.
+
+Police said the Jagner Station House Officer (SHO) reached the spot immediately after receiving information and ensured that the wedding was completed peacefully.
+
+The police statement also said that no person had sustained any visible injuries in the incident. It confirmed that a case had been registered at Jagner police station on the basis of a complaint and that further legal proceedings were underway.
+
+The police added that the law-and-order situation in the area remained normal.
+
+The allegations of assault, caste-based abuse and disrespect towards Ambedkar's portrait have been made by the complainant's family.
+
+The police have confirmed the registration of a case but have not publicly detailed the specific allegations or the action taken against individual accused persons.
+
+\- Ends
+
+With inputs from Arvind Sharma
+
+---
+
+### Bajaj Auto wage talks stall; Chakan workers producing Pulsar, Avenger motorcycles warn of escalation
+*Amit Vijay Mohile · business*
+
+Wage settlement talks at Bajaj Auto’s Chakan Plant 1, which manufactures Pulsar and Avenger motorcycles, have reached an impasse, with the recognised workers’ union representing about 600 workers warning of escalating its agitation. At the centre of the dispute are differences over leave entitlements and management’s proposed wage settlement conditions, which the union says could freeze variable dearness allowance (VDA) and bonuses, eroding the financial benefits of a salary increase.
+
+While production remains unaffected, the Vishwa Kalyan Kamgar Sanghatana (VKKS) has warned that prolonged delays in resolving the dispute could lead to further industrial action.
+
+“Workers have so far ensured that production is not affected. If management does not listen to them, they will be forced to step up the agitation. Production could be affected, but that would be the final step,” Chandrakant Alsundkar, an industrial relations expert in the Talegaon–Chakan–Pune industrial belt, told _businessline_.
+
+The union called an eight-hour symbolic hunger strike today Sunday November 29, from 9 am to 5 pm, at Shaheed Dada Padalkar Maidan near Bajaj Auto’s main gate in Akurdi. It had submitted its charter of demands on April 14, seeking a new wage settlement effective from July 1, 2026.
+
+## Leave entitlement remains a sticking point
+
+VKKS is seeking 42 days of annual leave for L5 workers, bringing them on par with the entitlement it says is available to about 6,000 employees in grades L1–L4. According to the union, about 2,000 L5 employees receive 27 days of leave, with production workers generally working six days a week.
+
+Management has offered two additional exigency leave days annually, with a maximum accumulation of 12 days, alongside enhanced group term life and medical insurance benefits.
+
+In a November 17 communication to C-grade workers, Harish V. Kapse, Vice-President (Vehicle Assembly), said the company could not increase leave entitlement further, citing business stability, competitiveness, productivity and long-term viability.
+
+Management said 34 meetings had taken place since negotiations began on May 19, with no progress on wages and other matters in around 20 meetings, attributing the impasse to the union’s insistence on resolving the leave issue first.
+
+VKKS, however, disputes this contention.
+
+“The issue of leave or any other demand should not be made a precondition for discussions on wage increases. All demands must be discussed independently and positively,” the union said in its submission, signed by President Dilip B. Pawar and General Secretary Rajendra I. Mahadik.
+
+## Wage increase under scrutiny
+
+Beyond leave entitlements, the union has raised concerns over the actual financial benefits of the proposed wage increase, given the conditions attached to VDA and bonuses.
+
+“The union is ready to discuss all issues constructively. However, management’s wage proposal includes conditions such as stopping DA and bonus,” Mahadik wrote in a November 19 representation to management.
+
+VKKS is seeking protection of VDA, existing bonus and ex-gratia payments, wage arrears from July 1 and safeguards for existing financial and service benefits.
+
+The union said it recognised the importance of productivity, cost control and return on capital employed (ROCE), offering to jointly examine relevant financial and operational information.
+
+While management has indicated that it may approach statutory conciliation authorities if negotiations fail to progress, VKKS said it remains open to conciliation but prefers a mutually negotiated settlement.
+
+A workers’ representative claimed that despite Bajaj Auto having a profit per employee of ₹2.50 crore, against ₹95 lakh at Hero MotoCorp and ₹37 lakh at TVS Motor, its workers receive only 27 days of annual leave and six paid holidays, compared with 40–45 days of leave and nine–10 paid holidays at several competing two-wheeler manufacturers.
+
+The representative also pointed out that Bajaj Auto workers put in 307 working days annually with eight-hour shifts, arguing that the demand for 42 days of leave was justified given the company’s profitability and prevailing industry practices. The comparative figures shared by the representative could not be independently verified with the companies concerned.
+
+Published on November 29, 2026
+
+---
+
+### 'Have to defeat delimitation bill together': Rahul Gandhi urges DMK; Stalin says 'would not compromise on this'
+*Unknown · business*
+
+Chennai (Tamil Nadu) \[India\]: Leader of the Opposition (LoP) in the Lok Sabha Rahul Gandhi on Sunday urged Dravida Munnetra Kazhagam (DMK) chief MK Stalin to join hands with the INDIA bloc in opposing the Centre's proposed delimitation exercise, saying that the parties "have to defeat the bill together" in the national interest and to protect the Constitution.
+
+Gandhi informed that senior leaders of the INDIA bloc would meet Stalin in Chennai to urge the party to oppose delimitation, warning that increasing the Lok Sabha's strength to 850 seats could "finish democracy in India".
+
+In a post on X, the Congress leader wrote, "Senior leaders of the INDIA bloc and I are going to Chennai to meet Thiru MK Stalin and request him and the DMK to oppose the delimitation Constitutional amendment bills."
+
+  
+
+"Senior leaders of the INDIA bloc and I are going to Chennai to meet Thiru @mkstalin and request him and the DMK to oppose the delimitation Constitutional amendment bills. An expansion to 850 seats will finish democracy in India. It will give BJP-RSS unlimited space to redraw India's entire electoral map to their advantage. Brother Stalin has always stood like a rock against anti-Tamil forces. In the national interest, in Tamil Nadu's interest and to protect the Constitution, we have to defeat this bill together.- Rahul Gandhi (@RahulGandhi) November 29, 2026"
+
+The Congress leader also alleged that the move would provide the Bharatiya Janata Party (BJP) and the Rashtriya Swayamsevak Sangh (RSS) with an opportunity to redraw the country's electoral map to suit their political interests.
+
+"An expansion to 850 seats will finish democracy in India. It will give BJP-RSS unlimited space to redraw India's entire electoral map to their advantage. Brother Stalin has always stood like a rock against anti-Tamil forces. In the national interest, in Tamil Nadu's interest and to protect the Constitution, we have to defeat this bill together," he added.
+
+Responding to Rahul Gandhi's post on X, Stalin thanked him for acknowledging the DMK's historic role in protecting the Constitution and the rights of states, asserting that his party "would not compromise on this" path.
+
+He added that the DMK had always prioritised the interests of Tamil Nadu and its people while taking decisions.
+
+"My sincere thanks to brother Rahul Gandhi for acknowledging the DMK's historic role in protecting the Constitution and the rights of the States. We have always made every decision keeping the interests of Tamil Nadu and our Tamil people as the foremost consideration. We will not compromise on this path and I'm confident that history will judge us as Kattabommans and not Ettappans," he said.
+
+"My sincere thanks to brother @RahulGandhi for acknowledging the DMK's historic role in protecting the Constitution and the rights of the States. We have always made every decision keeping the interests of Tamil Nadu and our Tamil people as the foremost consideration. We will not compromise on this path and I'm confident that history will judge us as Kattabommans and not Ettappans.- M.K.Stalin (@mkstalin) November 29, 2026"
+
+—
+
+Meanwhile, Congress president Mallikarjun Kharge is scheduled to meet Stalin in Chennai and Nationalist Congress Party (Sharadchandra Pawar) chief Sharad Pawar in Mumbai on Sunday amid discussions within the INDIA bloc over the Centre's proposed delimitation and women's reservation Bills. Congress Parliamentary Party chairperson Sonia Gandhi is also likely to accompany him.
+
+The proposed meetings come ahead of the special sitting of Parliament scheduled to begin on November 30, during which the Centre is set to introduce revised legislative proposals concerning delimitation and women's reservation.
+
+The proposed legislative package includes the Constitution (132nd Amendment) Bill, 2026, the Delimitation (Second) Bill, 2026, and an amendment to laws governing Union Territories. The proposals seek to increase the maximum strength of the Lok Sabha to 850 members, comprising up to 815 members from states and 35 from Union Territories.
+
+The proposed legislative package includes the Constitution (132nd Amendment) Bill, 2026, the Delimitation (Second) Bill, 2026, and an amendment to laws governing Union Territories. The proposals seek to increase the maximum strength of the Lok Sabha to 850, comprising up to 815 members from states and 35 from Union Territories.
+
+---
+
+### ‘Heirs to a vast legacy’: Rajnath Singh addresses NDA Cadets at 151st Passing Out Parade in Pune
+*ET Online · business*
+
+Defence Minister Rajnath Singh on Sunday inspected the 151st Passing Out Parade (POP) of the National Defence Academy (NDA) at Khadakwasla in Pune as the Reviewing Officer. The 151st POP is taking place at the Khetarpal Parade Ground in Pune. A total of 364 cadets, including 14 women cadets and 12 cadets from friendly foreign countries, have completed three years of tri-service training and will now be heading to their respective service academies. Addressing the gathering, Defence Minister Singh said, "This day is one of the most important days of your life. From today on, you will embark on a new journey, and your life will get a new direction. This is the result of your firm resolution to join the Indian Armed Forces."
+
+---
+
+### What are AI chips, and what’s so special about Nvidia’s?
+*PTI · business*
+
+The commotion around Nvidia CEO Jensen Huang’s ouster and reinstatement, the central role of Nvidia in the U.S.-China AI competition, and the U.S. economy’s reliance on the AI boom might leave you asking: What’s so special about Nvidia’s chips?
+
+The answer comes down to graphics processing units, or GPUs, and how far they’ve come from their humble beginnings as sidekicks to computers’ main chips: central processing units, or CPUs.
+
+GPUs now power the most visible advances in generative artificial intelligence, but they began as modestly priced add-on cards for video games and video rendering.
+
+As a researcher of high-performance computing and computer processors, I see three factors that explain how GPUs have become so important to the modern economy and how Nvidia became their dominant supplier: software that made GPUs useful beyond graphics, a research breakthrough that showed what they could do for AI, and a global commercial and political race to build ever-larger AI models.
+
+## GPUs vs. CPUs
+
+The CPU is built to handle a wide variety of complicated tasks quickly, a few at a time. In contrast, a GPU typically operates on simpler mathematical tasks, such as multiplying two sets of numbers, but it can perform many of these simpler operations in parallel.
+
+A GPU’s design turns out to be ideal for AI. Training a neural network, the kind of AI model behind today’s chatbots and image generators, comes down mostly to multiplying enormous grids of numbers, over and over. Today’s top AI GPUs can perform more than a quadrillion, or thousand trillion, of these operations every second.
+
+## From pretty pictures to AI data centers
+
+Early GPUs could only draw graphics. Programmers controlled them with small programs called shaders, which calculate things such as the color of each pixel and which can be repeated across millions of pixels in parallel. Nvidia dominated the market for graphics chips in the late 1990s and 2000s.
+
+In the early 2000s, Stanford University researchers built software tools that let programmers use this hardware for other kinds of calculations.
+
+That work provided the basis for Nvidia’s Compute Unified Device Architecture, or CUDA, which was released in 2007. CUDA allowed scientists and engineers to run scientific and more general purpose programs using the GPU’s parallel execution model.
+
+The second major shift occurred when AlexNet, a neural network model developed and trained on GPUs, won the 2012 ImageNet challenge, an annual competition to see which software could most accurately identify objects in a set of photographs.
+
+AlexNet was trained on two Nvidia GPUs, and it made far fewer mistakes than any competitor. The result showed that GPUs made it practical to train neural networks big enough to beat the older techniques, and AI researchers quickly adopted them for their work.
+
+Because Nvidia had spent years building CUDA and the software around it, it was positioned to benefit more than anyone. Competitors, including AMD, which also makes GPUs, and Google, which designs its own AI chips, called tensor processing units, have since built strong alternatives.
+
+Nvidia and other chipmakers then began redesigning GPUs for AI with specific features. These include adding hardware specialized for the matrix multiplication math that neural networks rely on, using reduced precision numbers to improve the speed of neural network training and adding larger amounts of fast memory to keep these chips supplied with data for AI workloads.
+
+## AI takes off
+
+In 2017, Google researchers introduced the transformer, a neural network design originally built to translate between languages. Transformers turned out to perform remarkably well in terms of accuracy as the model and dataset size grew, and this design became the foundation of today’s chatbots and many other generative AI systems.
+
+The growth of these new transformer models has also led to the current boom of generative AI companies, including U.S.-based companies OpenAI, Anthropic, Meta, Google and xAI, as well as Chinese companies such as DeepSeek, Alibaba and Baidu. Each of these companies is actively focused on building large data centers composed of high-end GPUs to train next-generation foundation models.
+
+These foundation models, exemplified by Google’s Gemini, Anthropic’s Claude Fable and OpenAI’s GPT Astra, are very large neural networks that can reason, write software code and analyze information in response to plain language instructions. The companies working on foundation model training are betting that the best models will automate much of the world’s information work and generate enormous economic returns.
+
+## AI ‘arms race’
+
+Nvidia trains some AI models of its own, but most of its profit comes from selling the chips and software that other companies use to build theirs.
+
+This AI boom has led to record profits for Nvidia, but it has also drawn attention from the U.S. government, which has debated how far to restrict sales of advanced chips to China.
+
+The Trump administration tightened its export controls for advanced GPUs in the immediate aftermath of the scandal involving Huang’s relationship with an alleged Chinese spy.
+
+Demand for AI chips looks likely to keep growing as the leading AI companies compete to build more capable models, but the boom faces real limits. AI data centers require enormous amounts of electricity, raising questions about the power costs and environmental impacts to local communities.
+
+The most advanced AI chips, including Nvidia’s, are fabricated largely by one company, Taiwanese chip giant Taiwan Semiconductor Manufacturing Co., known as TSMC. Demand for AI hardware has also strained supplies of memory chips, creating shortages that reach gaming graphics cards and smartphones.
+
+Nvidia also faces direct competition from AMD, cloud companies designing their own chips, and startups, all promising to run AI more cheaply and with less power. Whether Nvidia’s software and hardware advantages can hold off these challengers is one of the biggest open questions in the industry.
+
+Published on November 29, 2026
+
+---
+
+### India’s DIGIT platform has SQL injection bug: Government databases at risk
+*Kazi Nasir · general*
+
+A free government software platform, DIGIT, developed and used across India and several other countries, reportedly has a serious security problem that could put sensitive citizen data at risk. CERT issued a serious warning on its website on November 25, asking organisations to upgrade to the latest version. As for the vulnerability, it could allow hackers to access sensitive government databases, run unauthorised queries and even modify or delete important information.
+
+First reported by The Register, it supports several public services, including birth and death certificates, revenue collection and water management. According to the report, more than 20,000 local government entities in India use DIGIT, while nine other countries, including Indonesia, Nigeria, and Sri Lanka, have adopted it as well.
+
+The Indian government promotes such software as a digital public good, allowing other countries to use technology developed for its own public services. However, a security weakness in a widely shared platform can quickly become a problem across borders.
+
+### What is the DIGIT security flaw
+
+The Indian Computer Emergency Response Team (CERT-In) issued a vulnerability note on November 25, 2026, marking the issue as High severity. The advisory, identified as CIVN-2026-0570, flags a SQL injection vulnerability in DIGIT Core version 2.9.
+
+Now, SQL injection may sound like another complicated cybersecurity term, but the idea is fairly simple. When an application fails to properly check information entered by a user, an attacker may be able to sneak malicious database commands into the system.
+
+In this case, CERT-In warns that an unauthenticated remote attacker could exploit the vulnerability by sending specially crafted input through an affected API endpoint. In other words, the attacker may not even need a legitimate account to attempt an attack.
+
+The advisory warns that successful exploitation could allow attackers to execute arbitrary SQL queries, potentially resulting in the "unauthorized disclosure, modification or deletion of database information" on the targeted system.
+
+That could mean access to sensitive government records, changes to database entries or even deletion of important information. For public services that depend on accurate records, the consequences could be serious.
+
+### Governments and administrators need to update DIGIT
+
+The vulnerability affects the User and Access Control Service components of the platform. CERT-In has advised affected organisations to upgrade DIGIT to the latest version, v2.9.3.
+
+The software is maintained by eGov India, which has released updated source code to address the issue. Organisations running their own DIGIT deployments need to ensure that the security fix is applied.
+
+According to the news outlet, more than 1,000 live deployments exist across different cities and government entities, apart from larger implementations managed by state and national governments.
+
+This is where the scale of the problem becomes important. DIGIT is not just another government application. It is part of the digital infrastructure supporting essential public services. A vulnerability in such a widely used system can have consequences far beyond a single organisation.
+
+\- Ends
+
+---
+
+### ITC looks to rework products & source smarter as Fiama, Vivel, Savlon & other FMCG brands face another price hike
+*Unknown · general*
+
+ITC Ltd is focusing on cost efficiencies, smarter sourcing and product reformulation to manage rising raw material and packaging costs, while closely monitoring inflation before taking a call on further price increases, a senior company official told PTI. Over the past five to six months, the company has implemented measured price hikes across select products, ranging from 3-4% to 7-8%, depending on category-specific market conditions.
+
+ITC is adopting a calibrated approach to pricing, balancing the need to offset higher costs with the impact of price increases on sales volumes, ITC Divisional Chief Executive, Personal Care Products Business, Sameer Satpathy told PTI.
+
+"Our first lever has been cost management with focus on sourcing better, reformulating smarter and getting more efficiency from manufacturing operations and supply chain, so that consumers bear as little of it as possible," he said.
+
+  
+  
+
+## ITC monitors raw material and packaging costs before further price hikes
+
+The personal care segment continues to face cost pressures from key raw materials such as crude oil derivatives, palm oil and its derivatives. These inputs are widely used in products including soaps, shampoos, detergents and skincare formulations.
+
+Higher prices of packaging materials, particularly plastics and other petroleum-based inputs, have added to the company's cost burden.
+
+Asked whether ITC was considering another round of price increases in the third quarter, in line with indications from several FMCG companies, Satpathy said the company was keeping a close watch on input cost movements.
+
+"We are closely monitoring the evolving input cost environment. We are adopting a calibrated approach rather than taking a long-term view on pricing at this stage. Any decision on price increases will be guided by the prevailing cost dynamics, competitive environment and consumer considerations. As of now, we have not initiated any further price increases," he said.
+
+During their September-quarter earnings calls, companies such as Hindustan Unilever (HUL), Dabur India, Marico, Britannia Industries and Godrej Consumer Products said selective price hikes and changes in pack sizes remained among their strategies to manage cost pressures while balancing volume growth.
+
+## ITC's FMCG margins expand despite inflationary pressures
+
+In its September-quarter earnings announcement, ITC said its FMCG segment's EBITDA margin expanded by more than 50 basis points year-on-year, despite inflationary pressures.
+
+The company has a presence in the personal care market through brands such as Fiama, Vivel, Savlon, Engage, Charmis and Nimyle. It is looking to strengthen its portfolio by scaling up existing brands, entering underpenetrated categories and exploring adjacent segments to improve growth and profitability.
+
+"Our strategy is to build a stronger, more diversified and future-ready personal care portfolio, with a sharp focus on high-margin, underpenetrated categories that offer significant headroom for growth. In line with the portfolio strategy guided by ITC Next, we are scaling up our core brands, addressing adjacencies and building new vectors for the future," Satpathy said.
+
+## ITC expands personal care portfolio with Mother Sparsh acquisition
+
+As part of its expansion strategy, ITC is combining organic growth with acquisitions to strengthen its presence in the personal care market.
+
+The company has recently announced the acquisition of homegrown baby and mother care brand Mother Sparsh. The deal, expected to be completed over the next few months, will give ITC an entry into the baby care segment and expand its presence in an adjacent category, Satpathy said.
+
+"Our overarching objective is to build a portfolio of differentiated, high-quality brands that can deliver sustained growth in both revenues and profitability," he said.
+
+---
+
+### Delhi records lowest November AQI since 2015, but sees most poor air days
+*India Today News Desk · general*
+
+Delhi recorded its lowest average Air Quality Index (AQI) for November since 2015, even as the number of days with ‘poor’ air was the highest during the comparison period, according to an analysis reported by news agency PTI.
+
+The city’s average AQI stood at 299 till November 27, while no ‘severe’ air quality day was recorded during the month. However, Delhi had 15 ‘poor’ air days, the highest for November during the period under review.
+
+The analysis by the Centre for Research on Energy and Clean Air (CREA), accessed by PTI, showed that the average AQI was 354 in November last year, 374 in 2024, 373 in 2023, 321 in 2022 and 377 in 2021. In 2015, the average AQI was 358. The National AQI was launched in October 2014, making 2015 the first full year available for a November comparison.
+
+Delhi’s highest daily AQI this month was 382, recorded on November 6. It was the lowest monthly peak during the comparison period. The maximum AQI had touched 428 in November 2025, 494 in 2024, 468 in 2023 and 450 in 2022. The lowest daily AQI this month was 204, recorded on November 17.
+
+Delhi recorded 15 ‘poor’ air days till November 27, surpassing the previous high of 12 such days in November 2022. It also had 12 ‘very poor’ air days and no ‘severe’ day. The city had recorded three severe days in November 2025, eight in 2024 and 10 in 2023.
+
+Average levels of the two major particulate pollutants were also the lowest for November since 2016. The average PM2.5 concentration was 162 micrograms per cubic metre, while PM10 averaged 279 micrograms per cubic metre. In November last year, the corresponding averages were 215 and 365 micrograms per cubic metre.
+
+Under the Central Pollution Control Board’s classification, an AQI between zero and 50 is considered ‘good’, 51 to 100 ‘satisfactory’, 101 to 200 ‘moderate’, 201 to 300 ‘poor’, 301 to 400 ‘very poor’ and 401 to 500 ‘severe’.
+
+An analysis of monitoring stations showed that Punjabi Bagh recorded the highest average PM2.5 concentration at 232 micrograms per cubic metre. It was followed by DTU at 229, North Campus at 228, Pusa at 220 and Jahangirpuri at 218.
+
+ITO recorded an average PM2.5 concentration of 213 micrograms per cubic metre, followed by Burari Crossing at 212, NSUT Jaffarpur at 208, Sirifort at 206 and Chandni Chowk at 201.
+
+For PM10, Chandni Chowk recorded the highest average concentration at 387 micrograms per cubic metre. IIT Delhi followed at 385, Jahangirpuri at 355, North Campus at 353 and CRRI Mathura Road at 350.
+
+Wazirpur recorded an average PM10 concentration of 346 micrograms per cubic metre, followed by IGI Airport Terminal 3 at 335, Burari Crossing at 333, NSIT Dwarka at 330 and Mundka at 330.
+
+The lower November average came after Delhi recorded its cleanest October air in more than a decade. CREA’s analysis put the city’s average AQI for October at 167, the lowest for the month since 2015, when it was 264.
+
+Pollution levels, however, rose during the festival period. Delhi recorded an AQI of 376 on Diwali, the highest reading on the festival day since 2021, when it was 382.
+
+Pollution monitoring during Diwali also came under scrutiny because of gaps in data from several air quality monitoring stations. CREA’s analysis found that 29 of the 59 stations did not report data at midnight, while 36 stations had no data at 1 am.
+
+Weather conditions also affect how pollutants build up or disperse. These factors include wind speed, wind direction, the vertical height within which pollutants can mix, and the atmosphere’s capacity to disperse them.
+
+The ventilation index is calculated by multiplying the height within which pollutants mix by wind speed. An index below 6,000 square metres per second, along with an average wind speed of less than 10 kmph, is considered unfavourable for dispersing pollutants.
+
+A lower number of farm fires was another factor in the pollution situation. Data from the ICAR-Indian Agricultural Research Institute’s CREAMS Laboratory showed 19,392 farm-fire incidents across seven states and Union territories between September 15 and November 27. It was the lowest cumulative count for the corresponding period in the 2020-2026 comparison and about 39 per cent lower than the 31,871 incidents recorded during the same period last year.
+
+Punjab reported the highest number of farm fires at 7,191, followed by Madhya Pradesh at 6,595, Uttar Pradesh at 3,095, Rajasthan at 1,898, Haryana at 359, Uttarakhand at 247 and Delhi at seven.
+
+Madhya Pradesh recorded a 59 per cent decline from 16,178 incidents during the corresponding period last year. Uttar Pradesh reported a 53 per cent fall from 6,575 incidents, Rajasthan a 34 per cent decline from 2,883, Haryana a 45 per cent fall from 652 and Uttarakhand a 48 per cent decline from 472.
+
+Delhi recorded seven farm fires on six dates during the period: one each on September 19, October 24, November 18, November 20 and November 23, and two on November 17. The city had reported five such incidents during the corresponding period last year.
+
+Despite the lower pollution averages, temperatures remained relatively high. Delhi’s average maximum temperature was 28.9 degrees Celsius and the average minimum was 13.9 degrees Celsius till November 28. Both were the highest for the corresponding period since 2024, when the full-month averages were 29.4 degrees Celsius and 14.7 degrees Celsius, respectively.
+
+The minimum temperature fell to 9 degrees Celsius on November 26, the lowest of the season so far. The maximum dropped to 26.5 degrees Celsius on November 23, also the season’s lowest.
+
+\- Ends
+
+---
+
+### India, Vietnam to lead Asia-Pacific economic growth in 2027: S&P Global
+*ANI · business*
+
+Vietnam and India will emerge as the fastest-growing economies in the Asia-Pacific region in 2027, according to S&P Global’s Economic Outlook Asia-Pacific Q1 2027 report.
+
+The ratings agency maintained its overall Asia-Pacific gross domestic product growth forecast at 4.4 per cent for 2027, unchanged from its September projection, while nudging up the 2026 forecast to 4.8 per cent from 4.6 per cent.
+
+"Our Asia-Pacific GDP forecast is still 4.4 per cent for 2027, same as in September. We only made a material upward revision to our growth forecast for Hong Kong and a significant downward revision to the Philippines. We expect Vietnam and India to be the region's fastest-growing economies in 2027," the report stated.
+
+For India, S&P Global projected GDP growth at 7 per cent in both the current and subsequent fiscal years ending in March.
+
+Growth during the June and September quarters drew support from strong goods exports, public-sector investment, and household consumption, with buoyant credit growth fueling consumer spending.
+
+"While the goods export strength has benefited from higher commodity prices, it has also been supported by trade diversification and India's increasing integration into global supply chains, with strength visible in electronic and engineering goods and chemicals," the report noted.
+
+Across the broader region, third-quarter GDP data indicated that economic momentum held up with solid quarter-on-quarter expansion.
+
+A global artificial intelligence build-out drove export growth in technology-exporting economies, including mainland China, Malaysia, Singapore, South Korea, Taiwan, Thailand, and Vietnam. 
+
+As per the report, economies with less exposure to artificial intelligence, such as India, also recorded healthy export performance.
+
+Despite the steady growth outlook, S&P Global flagged emerging macroeconomic headwinds for India in the second half of the fiscal year, noting that the growth-inflation mix will turn less favourable.
+
+"We expect higher input costs to be increasingly passed through to consumers. And we think the lagged effects of earlier disruptions will combine with fresh headwinds, most notably the uneven monsoon. Deficient rainfall during the summer season, lower reservoir levels and persistent El Niño conditions are likely to weigh on both current agricultural output and the upcoming winter crop," the agency stated.
+
+Retail inflation in India stood at 6.1 per cent in October, breaching the Reserve Bank of India's tolerance band of 2 per cent to 6 per cent. S&P Global projected inflation to average 5.3 per cent in the current fiscal year ending March, with risks tilted to the upside, before easing to 4.7 per cent in the fiscal year ending March 2028.
+
+"The broadening passthrough of costs is likely to intensify inflationary pressures. We therefore expect the RBI to raise policy rates by a further 25 basis points in December and judge it increasingly likely there will be another one early in 2027," the report added.
+
+Published on November 29, 2026
+
+---
+
+### Road blockades, arson in Bangladesh as Awami League calls nationwide shutdown
+*Yashasvi Vasistha · politics*
+
+File photo: Bangladesh PM Tarique Rahman and Sheikh Hasina
+
+Bangladesh's Awami League has launched a two-day nationwide lockdown, with road blockades and fires reported in parts of the country, as the government stepped up security amid rising political tensions over ousted prime minister Sheikh Hasina's planned return from India next month.Trees were felled to block roads in Gopalganj, Hasina's home district, and Faridpur, while fires were reported on streets, according to footage and photographs released by the Border Guard Bangladesh (BGB).The border force said its personnel were working to clear obstructions and restore traffic on the Naodoba-Bhanga-Bhatiapara highway in Faridpur, news agency ANI reported.The government has deployed additional police personnel, particularly in southern districts, while the BGB has stationed 120 platoons across the country.The deployment covers Dhaka, Gazipur, Narayanganj, Mymensingh, Gopalganj, Chattogram and Cox's Bazar, according to a BGB statement.Gopalganj has received the largest deployment, with 56 platoons. The personnel are coordinating with district administrations and other law enforcement agencies to strengthen security, monitor key installations and prevent violence.
+
+## **Hasina accuses government of persecution**
+
+The lockdown comes as Hasina continues to attack the government led by Prime Minister Tarique Rahman over alleged custodial deaths and attacks on veterans of Bangladesh's 1971 Liberation War.
+
+Addressing the 98th episode of the Awami League's virtual Dayamukti live series, Hasina accused the authorities of overseeing an “era of impunity” and systematically erasing the country's liberation history.The programme featured accounts from families of party members and citizens who were allegedly killed or persecuted amid political unrest.“Had this country not attained independence, there would have been no need for anyone to become a Prime Minister today; instead, we would have been subjected to the boots of the Pakistani military,” she said.Hasina also alleged that prisoners were tortured and denied medical treatment before their deaths. “They were denied medicine and medical care, subjected to torture, and eventually died; the authorities did not even inform their relatives,” she said.She condemned the killing of Sheikh Hossain Ali, a 1971 freedom fighter in Mymensingh district, alleging that he was killed and his body hung from a tree.“They even murdered a freedom fighter and hung his body from a tree—could there be any act more heinous than this?” Hasina said, adding that the country would not have gained independence without the freedom fighters.
+
+## **Tensions rise ahead of December 16**
+
+Hasina has said she intends to return to Bangladesh on December 16, the country's Victory Day marking the end of the 1971 Liberation War. She has been living in India since fleeing Bangladesh on August 5, 2024, after a student-led uprising toppled her 15-year government.In November 2025, she was sentenced to death in absentia for crimes against humanity over the crackdown on protesters during the 2024 uprising.Hasina has rejected the allegations. Bangladesh has sought her extradition from India under a bilateral treaty, while New Delhi has said the request is being examined through established procedures.India has also clarified that extradition and a voluntary return using travel documents are separate matters.The Bangladesh government has refused to issue Hasina fresh travel documents, saying she is a death-row convict. Her lawyers had earlier approached the Bangladesh mission in New Delhi for a new passport and national identity card.The security response has been particularly visible in Gopalganj, where residents have described heightened checks and disruptions to daily life.Authorities had reinforced security ahead of a planned rally by Hasina's supporters, while residents said they feared detention and harassment because of their association with the former prime minister.Authorities have accused Awami League supporters of staging flash processions and carrying out attacks involving petrol bombs in recent weeks, prompting a wider security crackdown.
+
+## **Political parties prepare December rallies**
+
+The unrest is unfolding as Bangladesh's political parties prepare programmes across the country in December.
+
+The ruling Bangladesh Nationalist Party (BNP), Jamaat-e-Islami and the National Citizen Party (NCP) have announced rallies and meetings amid opposition to any revival of the Awami League's political activities.The BNP has called a major rally at Dhaka's Suhrawardy Udyan on December 1, where Rahman is expected to announce the party's programme for the month.The NCP has announced a 39-day programme covering 64 districts and 13 metropolitan areas, while Jamaat has planned a separate 40-day series of rallies and meetings.The BNP came to power after the February 12, 2026 election, following the 2024 uprising that forced Hasina to flee to India.
+
+---
+
+### Trevel in talks to raise USD 2.5 mn to expand presence, plans entry into 10 cities: Co-Founder
+*SECTIONS Trevel · general*
+
+Premium electric mobility startup Trevel is in talks with investors to raise USD 2.5 million (around Rs 22 crore) to fund its expansion across major Indian markets.
+
+The company plans to consolidate its operations in Delhi-NCR before entering other key cities, targeting a presence in at least 10 cities over the next decade.
+
+In an interview with PTI, Trevel Co-Founder & Chief Growth Officer and Managing Director of the D S Jindal Group, Sahil Jindal, said the firm, which currently operates around 60 cars, is looking to scale its fleet to 1,000 vehicles by March 2028, with its immediate focus on achieving profitability at the 300-car level.
+
+  
+
+"We've raised about a million (US dollars) before... about Rs 8 crore in the past. And now we're raising about (USD) 2.5 million... to get to that stage of 300," Jindal shared.
+
+The proposed fundraise is part of the company's expansion plans, with discussions with several investors currently underway. Jindal expects funds to start coming in from December.
+
+While the company plans to consolidate its presence in Delhi-NCR until it reaches a fleet of 1,000 cars, it is looking at markets such as Bengaluru, Hyderabad, Pune and Mumbai for subsequent expansion. "We want to be in NCR till 1,000 cars. Before we want to move out to any other city," he said.
+
+Over the next 10 years, Trevel aims to establish a presence in at least 10 cities, including Delhi, Mumbai, Bengaluru, Hyderabad, Kolkata and Ahmedabad.
+
+Jindal said the company sees reaching 300 cars as an important milestone in demonstrating the commercial viability of its business model.
+
+"This is the time at 300 we can prove ourselves to get profitable," he said, adding, "Our target is that only, that, you know, reach 300, makes books positive, and then move towards the bigger goals."
+
+Trevel currently operates around 60 cars primarily in Gurugram, and provides airport transfers and other mobility services across Delhi-NCR.
+
+The company is also looking to maintain an asset-light fleet model, with a larger proportion of vehicles being leased rather than owned. Of its current fleet, 10 cars are owned while 50 are leased. Going forward, it aims to have an 80:20 ratio of leased and owned vehicles, respectively.
+
+Trevel currently has around 93 drivers and expects to require nearly 450 drivers to operate a fleet of 300 cars.
+
+He said the company would continue operating a managed-fleet model instead of shifting to an aggregator-based structure.
+
+"We will never pivot in terms of getting into the aggregation," Jindal stressed, adding that direct control over vehicles and drivers was central to maintaining service standards.
+
+---
+
+### India stands as world’s most vibrant capital market after US: Jefferies
+*ANI · business*
+
+India has emerged as the most vibrant capital market globally after the United States, bolstered by a closed capital account that shielded domestic exchanges from foreign outflows and allowed local participation to thrive, according to a Jefferies GREED & fear report.
+
+The report noted that while retail investors across Asia, Europe, and Latin America increasingly divert funds into American equities via trading apps, India’s market structure fosters internal development.
+
+This domestic focus contrasts sharply with Southeast Asian stock markets, where trading volumes declined due to capital moving toward Big Tech-dominated US shares.
+
+"India’s capital markets have been protected, by contrast, because of a closed capital account which has allowed a vibrant capital market to develop internally," the report stated.
+
+"Indeed GREED & fear would argue that India is now the most vibrant capital market globally after America’s," it added.
+
+Beyond scale, the report highlighted structural differences that make the Indian equity landscape distinct from the American market.
+
+Portfolios in India show broader diversification, supported by an active mid-cap segment and minimal reliance on passive funds.
+
+Regulatory frameworks also differ, as Indian investment applications do not permit payment for order flow.
+
+"GREED & fear would also argue that it is much healthier than America’s. Equity portfolios are much more diversified. There is a vibrant mid-cap sector while there is a marked lack of passive investing," the report said.
+
+"By contrast, passive investing in the US has led, in GREED & fear’s view, to literally mindless investing on a gargantuan scale," it noted.
+
+The report also raised concerns regarding global overexposure to US stocks, driven by institutional positioning and retail enthusiasm surrounding artificial intelligence.
+
+According to the report, America’s 67.2 per cent share of world stock market capitalisation as of December 24, 2024, on the MSCI AC World Index likely marks a peak.
+
+"For 
+
+Data from the report revealed a divergence in how foreign entities treat American debt versus equities. While overseas central banks trim their holdings of US government bonds, international buyers continue pouring money into American stocks.
+
+Foreign official ownership of US Treasuries dropped from 36.4 per cent at the end of 2011 to 11.5 per cent in September 2026.
+
+Over the same 12-month period ending in September, however, foreigners purchased a net 945 billion US dollars worth of American equities. The report warned that potential declines in US equity values carry deflationary risks for American retail investors, creating direct consequences for US monetary policy.
+
+Published on November 29, 2026
+
+---
+
+### 'Will People Get A Chance To Talk?': Shashi Tharoor Questions Centre's Intentions Behind Delimitation
+*Mallika Soni · general*
+
+Shashi Tharoor argued that increasing the strength of the Lower House could further limit opportunities for lawmakers to raise constituency-related issues.
+
+[Read full article](https://www.news18.com/india/will-people-get-a-chance-to-talk-shashi-tharoor-questions-centres-intentions-behind-delimitation-ws-l-10445379.html)
+
+---
+
+### Meghalaya govt orders 10 bagless days, 7-hr school, 200 working days from 2027-28 academic year
+*SECTIONS Meghalaya govt orders · business*
+
+Shillong: The Meghalaya government has announced that the 2027-28 academic session would commence on February 8, mandating 10 bagless days in schools to promote experiential learning and vocational exposure among students, officials said on Sunday.
+
+According to a notification issued by the Education Department earlier this week, the academic session for students from pre-school to class 2 will conclude on November 26, 2027, while that for classes 3 to 10 will end on December 16. Winter vacation will begin the following day.
+
+The department has prescribed a minimum of 200 working days and 1,000 instructional hours for classes 1 to 5, while classes 6 to 8 will have 220 working days and 1,320 instructional hours.
+
+  
+
+For classes 9 to 12, the requirement has been fixed at 220 working days and 1,540 instructional hours.
+
+As part of the new measures, all schools will have to observe at least 10 bagless days during the academic session, during which students will participate in activities designed to provide learning experiences beyond conventional classrooms.
+
+These activities will include exposure to traditional crafts, interactions with local artisans and farmers, visits to heritage sites and farms, sports, cultural programmes, nature walks, environmental conservation, financial literacy and entrepreneurship.
+
+The guidelines place particular emphasis on vocational exposure and interaction with local experts, especially for students in classes 6 to 8.
+
+The department has also made Community-Integrated Skill Learning (CISL) mandatory for students of classes 6 to 10 from the 2027-28 academic session.
+
+Introduced as part of the Health and Physical Education subject, CISL will account for 50 of the total 100 marks, with the remaining 50 marks allocated to Health and Physical Education.
+
+The programme will provide structured and supervised learning experiences in areas such as agriculture, family-based trades, sports, arts and culture, digital skills, entrepreneurship and community service.
+
+Schools will conduct initial assessments to identify children requiring additional support in reading readiness, while teachers will provide age-appropriate guidance to strengthen listening, sound and word recognition, comprehension and reading abilities, the notification said.
+
+The department has also prescribed school timings for government institutions, with lower primary classes functioning from 9 am to 2 pm, upper primary classes from 9 am to 3 pm, and secondary and higher secondary classes from 9 am to 4 pm.
+
+Morning assembly will be compulsory on every working day and will primarily be student-led, with activities including news reading, speeches, storytelling, quizzes, cultural performances and discussions on civic responsibilities, health and environmental awareness.
+
+Schools have been directed to ensure 100 per cent completion of the prescribed syllabus through advance lesson planning and regular monitoring by heads of institutions.
+
+On assessment, the department has called for a shift towards competency-based evaluation in line with the National Education Policy 2020, moving away from examinations focused primarily on memorisation.
+
+The guidelines envisage a combination of written tests, oral assessments, projects, assignments, practical activities, presentations and classroom observations.
+
+Schools will also be required to conduct regular parent-teacher meetings, particularly after mid-term and end-term examinations, to discuss students' academic progress, attendance and overall development.
+
+The department has further stressed the need to create safe, inclusive and child-centric learning environments that promote intellectual, physical, social, emotional and creative development.
+
+Heads of institutions will be responsible for ensuring compliance with the academic calendar and implementing the prescribed guidelines throughout the session.
+
+
+---
+
 ## 28 November 2026
 
 ### Understanding Different Approaches to Hair Loss: What Works and What to Expect
