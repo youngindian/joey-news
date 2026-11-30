@@ -1,10 +1,258 @@
 # Editorials
 
-_Last updated: 2026-11-29 09:12 UTC_
+_Last updated: 2026-11-30 10:24 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
 
+## 30 November 2026
+
+### Mineral melee: on Mines and Minerals (Development and Regulation) Amendment Act 2026
+*The Hindu · Editorial*
+
+The landmark judgment of the nine-judge constitution Bench in MADA vs SAIL (2024) allowed States to recover taxes on mineral rights and mineral-bearing land from April 1, 2005, waived interest and penalties applicable before July 2024, and allowed payments to be amortised over a dozen years from April 2026. However, the Centre’s Mines and Minerals (Development and Regulation) (MMDR) Amendment Act 2026 has now repudiated the fiscal compromise that the Supreme Court struck in favour of mining companies. A few non-NDA and mineral-rich States including Karnataka, Telangana, Jharkhand have said they will challenge the Act in the Court. Jharkhand has also passed a resolution demanding the Centre withdraw it. However, while Jharkhand quickly imposed moderate levies in 2024, it rapidly hiked them in 2025 for coal-, iron-ore-, and manganese-bearing land — so much so that its cesses contributed over a fifth of the State’s own revenues in the 2026-27 Budget estimates. But they were not designed to accommodate the environmental damage wrought by mining or the displacement of people. The State also significantly underutilised District Mineral Foundation funds to address the welfare of affected communities. Jharkhand’s conduct thus lent credence to Justice B.V. Nagarathna’s lone dissent in 2024, particularly her apprehension that States’ pursuit of additional revenues could undermine the orderly development of India’s mineral riches.
+
+Yet, the greater central control that she sought has emerged in a predatory form. The Seventh Schedule allows States to tax lands and buildings and mineral rights while subordinating the latter alone to Parliament’s laws. The amended MMDR Act extends the subordination to the former as well. And rather than deliberate with the States, the amendment delegates the responsibility of defining a common taxation ceiling and the circumstances in which a levy can turn excessive to the Union executive, creating a framework in which the Centre can control the conditions in which State legislatures may exercise their powers to tax minerals. The framework also contradicts the fiscal predictability that the Centre invoked to devise the 2026 Act and further increases States’ dependence on centrally regulated revenue sources. Considering that the Court had already accommodated mining companies’ financial interests in 2024, the Centre needs to withdraw the outright cancellation of outstanding liabilities, under Section 9D(2) of the Act. The consequences can be particularly devastating for Jharkhand. Just as States should avoid steep, unilateral cesses that hamper national industrial competitiveness, the Centre has a responsibility to ensure the nation does not develop at the expense of development expenditure in mining regions, which will create new pockets of deprivation and conflict.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/mineral-melee-on-mines-and-minerals-development-and-regulation-amendment-act-2026/article71757746.ece)
+
+---
+
+### Saying it as it is: on the Supreme Court’s directions to the FSSAI
+*The Hindu · Editorial*
+
+Unwilling to let inaction frustrate the urgent addressing of concerns related to health and informed food choices, the Supreme Court has hastened the process of arriving at a consensus over the labelling of packaged products. Last week, the Court ended decades of temporising when it directed the Food Safety and Standards Authority of India (FSSAI) to introduce a single-phase front-of-pack nutrition labelling regime, giving it four months to finalise the draft regulations. The Court said that concerns relating to health and informed food choices cannot be left pending indefinitely while the regulator continues to deliberate. For years now, India has been debating how nutritional information must be displayed on packaged food products. Earlier this year, the FSSAI was considering a two-stage warning system, as per which products exceeding the prescribed limits for two or more nutrients would first carry warnings. This would then be extended to products high in a single component as well. The Court found the two-phase process superfluous and called for a single-phase rollout. Any packaged product with even one ingredient higher than the prescribed amount will have to carry a front-of-the-pack warning. The Court has also urged the FSSAI to consider assessments of more than ‘added sugar’ and ‘added fat’, bringing in mentions of values of total sugars and saturated fat, plus salt. The specifications also call for a standardised pictorial representation, a certain percentage of the display on the pack, with the content legible and prominent.
+
+There can be few effective mass interventions than front-of-pack labelling to direct healthy consumption patterns. In the absence of these mandatory warning labels, consumers have little or no guidance to make decisions based on the product composition. Often products claim that they are ‘low fat’ or have ‘no added sugar’ without mentioning the actual quantities of salt or sugar or fats. Why does this assume significance, particularly for a nation such as India? The simple answer is non-communicable diseases. As per WHO, in India, the share of NCDs in death was over 70% in 2023. In India, an ICMR-INDIAB study puts the prevalence of diabetes at 11.4% of the population and hypertension at over 35%. A modern diet makes access to packaged foods, filled with high salt, sugar, fats and preservatives easier than healthy foods such as fruits, vegetables, and sources of proteins. Therefore, the urgency to handle it is warranted, an urgency that the Court has seized upon, and will hopefully inspire the FSSAI and governments to take it further, helping people figure out what they put into their mouths.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/saying-it-as-it-is-on-the-supreme-courts-directions-to-the-fssai/article71757756.ece)
+
+---
+
+### ‘Uneasy’ middle path between democracy, federalism
+*The Hindu · Opinion*
+
+After realising that both extremes of self-indulgence and self-mortification failed to end suffering, Gautama Buddha chose the Majjhima Patipada (Middle Path), which was to tread the middle path in a noble way. The current delimitation proposal is an exercise to find such a middle path, though political expediency, rather than nobility, is the driving force behind it.
+
+The Constituent Assembly had decided that the allocation of seats in the Lok Sabha to various States should be in proportion to their population, with the actual allocation being determined by Parliament after every Census. This exercise is performed by the ‘Delimitation Commission’ that is set up by an act of Parliament. The number of seats in the Lok Sabha based on the 1971 census was fixed at 543, when the population of India was 54.8 crore — translating to an average population of 10.1 lakh people per constituency. However, it has been frozen ever since in order to encourage population control measures. The boundaries of territorial constituencies were redrawn based on the 2001 Census. Now, the number of seats and territorial boundaries are to be readjusted based on the first Census after 2026 under existing provisions. In 2023, through the 106th constitutional amendment, Parliament had provided for one-third reservation of seats for women in the Lok Sabha and Legislative Assemblies. Under existing provisions, this would be implemented through delimitation, based on the next Census in 2027.
+
+The Union government has proposed the Constitution (132nd Amendment) Bill to increase the maximum number of Lok Sabha seats from the existing 550 to 850 (comprising 815 State seats and 35 Union Territory seats). The amendment provides for a 50% pro-rata increase in the number of seats for every State/Union Territory. Constituency boundaries would be drawn based on the latest published Census figures available on the date of commencement of this amendment act, namely the 2011 Census. The number of seats and territorial boundaries established after this exercise would remain frozen for 25 years, until 2051.
+
+The Delimitation Commission would comprise a chairperson who is a sitting or a retired judge of the Supreme Court of India, the Chief Election Commissioner (CEC) or an Election Commissioner nominated by the CEC, and the State Election Commissioner of the State concerned as its members. It would also have up to 10 associate members in each State, comprising Members of Parliament (MP) and Members of the Legislative Assemblies from all political parties. However, they would neither have voting rights nor the right to sign the commission’s decisions. The commission would hold public sittings to consider objections and suggestions to its proposals before publishing its orders. Article 329 bars the courts from questioning the validity of such orders.
+
+There are two main arguments in support of the proposal. First, without the proposed amendment, delimitation would take place, through a simple majority law of Parliament, based on the 2027 Census population. This could potentially prove even more detrimental to the southern States and the smaller northern States. Instead, the proposed 50% increase for all States would preserve their existing relative representation in the Lok Sabha. Second, and paramount, it would facilitate seamless implementation of one-third reservation for women, with the additional 272 seats reserved for women in the enlarged House.
+
+[Read full article](https://www.thehindu.com/opinion/lead/uneasy-middle-path-between-democracy-federalism/article71758124.ece)
+
+---
+
+### The classrooms we cannot leave behind
+*Deccan Herald · Editorial*
+
+While school students’ access to computers and the internet has vastly improved in India, a large segment remains outside the digital network. A recent NITI Aayog report emphasises the gap between the promised universal access and reality. The report notes that although 64.7% of schools in the country had computers in 2024-25, only 57.9% used them as tools for learning. As many as 4.8 lakh schools – about one-third of the total number – do not have internet access. That millions of students lack computers and internet access, both of which are essential to modern education, causes deep concern. Closing this gap should be among the top priorities for policymakers in education.
+
+The Supreme Court of India has ruled that children have the fundamental right to access the internet under Article 21 and Article 19(1)(a) of the Constitution. Several factors have stalled the mandate from being implemented across schools. Many institutions continue to struggle with funding. The absence of the requisite infrastructure, including a stable power supply and secure buildings, has been another concern. Crucially, schools have not been able to attract trained teachers or ensure efficiently curated digital content for the classes. Governments, which have a responsibility to implement the guarantees validated by the country’s top court, must start addressing these fundamental issues with greater intent. The per-student spending and the allocation for education as a share of the GDP have to improve considerably. Both central and state governments are stakeholders here, given that education is on the concurrent list.
+
+Bengaluru teen turns shipping container into classroomThe NITI Aayog has also proposed developing school clusters that can share their resources, including laboratories, libraries, and teachers. This model can be explored, but implementation will not be easy, especially in rural and far-flung regions where schools are not located close to each other. Internet connectivity is not assured in large parts of the country. But partial access to computers is better than no access. Ensuring computer education at schools is no longer a question of choice; it is a proven essential for learning and an important driver of career pathways. At the broader level, the policy should also correct regional imbalances in providing digital infrastructure. While states such as Keralam are on a strong footing, others, including West Bengal and Meghalaya, lag. The medium-term goal should be 100% school coverage with computers and the internet. This must be followed by stage-wise programmes aimed at individual access without exception.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/the-classrooms-we-cannot-leave-behind-4235811)
+
+---
+
+### Time to restore grassroots democracy
+*Deccan Herald · Editorial*
+
+Rural Development and Panchayat Raj Minister Eshwar Khandre's announcement that Karnataka's long-pending elections to Zilla Panchayats (ZPs) and Taluk Panchayats (TPs) are likely to be held in January 2027 offers hope for restoring grassroots democracy. The state government has published the final reservation notification covering 1,101 ZP constituencies in 30 districts and 3,580 TP seats in 234 taluks. Khandre says the government has completed its part and that the State Election Commission (SEC) will announce the schedule. After years of delay, will the promise finally translate into elections? The terms of the elected ZPs and TPs expired in 2021, but no elections followed. This is a poor record for a state once regarded as a pioneer of decentralised governance. Karnataka's 1983 law, shaped by Abdul Nazir Sab and Ramakrishna Hegde, helped inspire the 73rd Constitutional Amendment.
+
+The Constitution of India leaves little room for ambiguity. Article 243E fixes a five-year term for panchayats and requires elections before the term expires. The Karnataka Panchayat Raj Act, 1993, entrusts that responsibility to the SEC. In Kishansing Tomar (2006), the Supreme Court of India held that electoral roll revision cannot justify the postponement of elections and that existing electoral rolls may be used if necessary. In Suresh Mahajan (2022), the apex court reiterated that delimitation and reservation exercises cannot justify keeping local bodies unelected. Yet this constitutional mandate has been violated with impunity, not only in the state but elsewhere. The consequences extend beyond the absence of representatives. Administrators cannot substitute for elected members accountable to their constituents. Decisions on roads, drinking water, sanitation, schools, and health facilities lose local scrutiny. The delays also carry a financial cost, as the Centre withholds certain grants when local elections are not held.
+
+ZP, TP reservation out, polls likely in January: Eshwar KhandreUncertainty over the electoral rolls must not become another excuse. Questions persist over whether the polls will use post-SIR rolls or the pre-SIR voter database after the Special Intensive Revision removed about one crore names. In the Greater Bengaluru Authority (GBA) case, the SEC has approached the Supreme Court seeking permission to use the older rolls. Even if post-SIR electoral rolls are adopted, they must be mapped to the reconstituted ZP and TP constituencies. These challenges cannot justify further postponement. After years of democratic denial, Karnataka cannot afford another delay. The SEC must announce the calendar of events and conduct the elections promptly. The right to elected local self-government is a constitutional guarantee, not a concession that governments can withhold at their convenience.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/time-to-restore-grassroots-democracy-4235810)
+
+---
+
+### A confident nation doesn’t fear a Netflix show
+*Deccan Herald · Opinion*
+
+It's the season of bans in India. First, people registered protests over a book, and reading it was optional. Now the outrage has moved from the bookshelf to the watchlist. A Netflix show from Pakistan, Jo Bachay Hain Sang Samait Lo, hasn't even premiered, and the ministry has already sent Netflix a ‘reminder’, the bureaucratic word for a ban. Film bodies, like AICWA, wrote to the prime minister, the ministry nudged Netflix, and a series of about six love stories became a matter of national security.
+
+Meet the ‘Bollywood Janta Party’ — a moniker given to a ‘movement’ where membership is open to anyone who has ever said, "this shouldn't be allowed." The manifesto fits on a poster: ‘If you can't beat them, ban them’.
+
+Sukesh Chandrashekhar serves legal notice to Netflix over 'Love, Scam aur Dhokha' The logic is flawless — why improve your scripts when you can improve your ban list? Why fight for the audience when you can simply remove the competition?
+
+Pakistani dramas, according to the head of ARY Entertainment, Jerjees Seja pull in 30-35 per cent of total views without a single item number or a ₹300 crore budget. Instead of asking why, the ‘Bollywood Janta Party’ asks the only question it knows: who do we write to?
+
+The great outsourcing of choice
+
+The Constitution promises us liberty of thought, expression, and belief. The Supreme Court has said our private choices are protected. What we watch, read, and eat is meant to be decided by an audience of one — you and you alone.
+
+Yet somewhere along the way, we hired a committee. It has no elected members, and no job description. Its members decide which book is too offensive to read, which dish is too offensive to cook, and which love story is too offensive to stream. They haven't read, cooked, or watched any of it. They don't need to. Being offended is a full-time job.
+
+Because outrage over what is ‘none-of-your-business’ is cheap: It costs nothing to be offended, and it earns instant likes on social media platforms.
+
+Because the State finds it convenient: A ban is the cheapest form of governance. It creates no jobs and fixes no roads, but it makes headlines and signals strength.
+
+Because we clap when it's someone else's turn: Today it's their show, tomorrow it's your book, then your plate, and then your opinion. By then, nobody is left to object, because everyone was busy clapping.
+
+The ban that advertises
+
+Here's the irony — every ban is a free marketing campaign. A Pakistani series that might have released, without much noise, is now being widely discussed across the country. Netflix couldn't have bought such publicity.
+
+Bans in the past suggest how it ends. Fans buy VPNs and mirror channels pop up overnight, the audience moves where the content moves. The ban stops nobody from watching, it only stops the watching from being official.
+
+India has now blocked Pakistani YouTube channels, X accounts, and actors' Instagram profiles. It has banned Pakistani imports, cancelled visas, shut the Attari border, closed its airspace, and cleared Pakistani content off OTT platforms. The Netflix show is simply the latest entry on a very long list.
+
+India isn't alone in this game. Pakistan has banned Indian films for decades. If there's one thing both countries have exchanged successfully, it's bans. The audiences on both sides pay the price, and none of them was consulted about it.
+
+The government's case is that national security demands it: the advisory points to cross-border terror links after Pahalgam, and supporters argue that culture can't be separated from such attacks. Cross-border terror is a serious concern, but it's worth asking what a love story, a drama serial, or an actor's Instagram page has to do with it.
+
+Apparently, we can be trusted with voting, paying taxes, and forwarding messages. Choosing a show is where the State draws the line.
+
+A confident country lets its people watch, read, argue, and walk away. It competes with content by making better content. But a scared one writes letters to the prime minister for second-hand relief.
+
+Pakistani Netflix show row: Amid boycott calls, actor Hamza Abbasi’s old pic with 26/11 mastermind Hafiz Saeed goes viral Here's a modest proposal for the ‘Bollywood Janta Party’: give us content that is so good, so entertaining, and so enthralling and we, the audience, will choose you over ‘outside’ content. Until then, this ban in the guise of ‘national interest’ remains an unconvincing storyline.
+
+Meenakshi Jha is an educator and New Delhi-based writer.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/a-confident-nation-doesnt-fear-a-netflix-show-4236317)
+
+---
+
+### Who really built Flipkart? Founders, investors, or managers?
+*Deccan Herald · Opinion*
+
+On November 25, Flipkart announced that Kalyan Krishnamurthy would be stepping down as its CEO, ending a significant chapter in its history. On the face of it, this was another leadership transition, but it offers an opportunity to revisit a larger story.
+
+A story that began in 2007 with two entrepreneurs, an online bookstore, and an ambition to change the way India shopped. Nearly two decades later, the company has passed from its founders to institutional investors, professional management and, eventually, one of the world’s largest retail corporations. Its leaders, ownership, and ambitions have changed. Perhaps the most fascinating part of the Flipkart story is that the company has outlived almost every individual who once defined its future.
+
+Kalyan Krishnamurthy steps down as Flipkart CEO after 11 years with the company The beginnings of an idea
+
+When Sachin Bansal and Binny Bansal started Flipkart in 2007, e-commerce in India was still in its early stages. Online shopping was unfamiliar to most consumers, and many were hesitant to buy products they could not see.
+
+The introduction of Cash on Delivery (COD), easy returns, and investments in logistics helped build consumer trust and make online shopping more accessible. As Flipkart grew, so did its need for capital, bringing in institutional investors with a growing role in shaping its future.
+
+When investors became more than investors
+
+Tiger Global was among Flipkart’s most influential early investors, bringing not only financial resources but also growing influence in the company’s affairs. In 2013, when Flipkart’s accounting systems required substantial restructuring, Lee Fixel, then a senior Tiger Global figure, sent his most trusted executive, Kalyan Krishnamurthy, to address them.
+
+Krishnamurthy joined Flipkart as interim chief financial officer. As Mihir Dalal recounts in The Untold Flipkart Story, Krishnamurthy gradually became involved in business decisions, reportedly contributing to tensions with Sachin Bansal.
+
+In January 2017, Krishnamurthy was appointed CEO, replacing Binny Bansal, who became group CEO. Sachin Bansal had already stepped away from the CEO’s role in 2016.
+
+The appointment marked Flipkart’s move away from founder-led management and reflected investors’ growing role in its decisions. As Flipkart grew, its priorities changed from building the business to managing its scale, controlling costs, and competing for market share. The priorities of founders and investors do not always align perfectly. Founders may be driven by the vision of what a business can become, while investors must also consider the returns on the capital they have committed.
+
+In May 2018, Walmart announced that it would acquire approximately 77% of Flipkart for $16 billion. The deal marked the end of the founders’ chapter.
+
+Krishnamurthy remained at the helm. A company built by two entrepreneurs was now majority-owned by a global retail corporation. Tiger Global had helped finance its growth and influence its leadership, and Walmart had acquired control. Yet the acquisition was also a remarkable commercial outcome, as it had attracted a $16 billion offer from one of the world’s largest retailers.
+
+The Kalyan years and a changing business
+
+Krishnamurthy led Flipkart through intense competition and expansion. The Big Billion Days became one of India’s best-known festive shopping events, while the company strengthened its seller ecosystem and logistics. According to Flipkart’s announcement, the business grew more than fivefold under his leadership.
+
+His departure comes as Flipkart prepares for a potential public listing and faces competition from quick-commerce platforms. Flipkart has not disclosed the reasons for Krishnamurthy’s exit, and it would be premature to attribute it to any particular disagreement.
+
+Big Billion Days 2026: Top smartphone deals on Flipkart The larger question
+
+Flipkart’s journey raises a question that extends beyond the company: who really builds a business? Is it the founder who conceives the idea, the investor who provides capital to scale it, or the professional manager who leads it through its most challenging phase?
+
+Perhaps building a company is rarely the work of one individual. As a business grows, its ownership, management, and priorities evolve, each shaping what it becomes.
+
+Sachin Bansal and Binny Bansal built Flipkart. Tiger Global financed its growth and influenced its management transition. Walmart acquired control, while Krishnamurthy led the company through a significant phase of its evolution. Now, Flipkart faces another leadership transition, with its board and chief product and technology officer, Balaji Thiagarajan, overseeing the organisation in the interim.
+
+The company that began with two entrepreneurs selling books online now operates at a scale difficult to imagine in 2007. Its business model, ownership, and leadership have changed, yet it remains an important part of India’s digital commerce story. Perhaps that is the real lesson of Flipkart’s journey: individuals may build a company, but its ability to evolve beyond them is what allows it to endure.
+
+Gunjan Shrivastav is a New Delhi-based corporate lawyer.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/who-really-built-flipkart-founders-investors-or-managers-4236053)
+
+---
+
+### Why BJP refuses to name a CM face in Uttar Pradesh
+*Deccan Herald · Opinion*
+
+Recent remarks by Uttar Pradesh Deputy Chief Minister Keshav Prasad Maurya and UP Bharatiya Janata Party (BJP) president Pankaj Chaudhary — although worded differently, but conveying the same meaning — that the party will contest the 2027 Assembly elections under the ‘lotus’ symbol and decide the chief minister post-polls, point to a deliberate strategic framing by the party organisation.
+
+These statements underscore that within the party, nothing is stated in a non-calibrated manner, and little is spoken directly. Nuance and equivocalness are the norm, especially when senior leaders face the most direct questions.
+
+Maurya’s statement was neither an off-the-cuff observation nor an isolated slip, because it was made merely weeks after Chaudhary listed several potential CM-faces. The two assertions, most obviously, reiterate that Prime Minister Narendra Modi remains the primary figure in the party’s campaign.
+
+Beyond what is unmistakable, the two statements further underscore, that, despite UP having a chief minister with a relatively higher profile, alongside Maharashtra, Assam and West Bengal CMs — Devendra Fadnavis, Himanta Biswa Sarma, and Suvendu Adhikari respectively — when compared to others holding the same office in most BJP-ruled states, party discipline emphasising collective leadership, with Modi as the overarching leader, remains the centralising principle.
+
+UP Assembly Elections 2027 | BJP would contest elections with 'lotus' as party's face: CM Yogi AdityanathTo understand this moment or crucial statements on the eve of Assembly polls in India’s most politically consequential state, one must factor in the distinctive new power structure defining the BJP over the past decade. Unlike the Vajpayee-Advani era, when strong regional satraps — like Modi, Shivraj Singh Chouhan, Vasundhara Raje — were encouraged, the post-2014 dispensation under Modi and Amit Shah has largely favoured chief ministers who play supplementary roles to the central leadership.
+
+When Yogi Adityanath took over the mantle in Lucknow, he was not the personal choice of the central leadership, but secured the position because the BJP’s ideological fountainhead — the Rashtriya Swayamsevak Sangh — wanted a counter-balancing figure to Modi, to emerge within the party.
+
+The autonomous political identity that Adityanath has forged over two terms is now backed by his command over the Gorakhnath Math and an appeal among hardcore Hindutva constituents that extends well beyond UP’s borders. This political reality has resulted in a tense power equation with the central leadership.
+
+Despite assertions of the Maurya-Chaudhary duo, nominated to keep a check on Adityanath, the saffron-robed chief minister served as a reminder of his regional supremacy. He agreed that everyone contests on the lotus symbol, but added, "Who is and who is not (the face) is known to everyone". Undeniably, this was Adityanath’s nuanced counter-assertion of his own mass following and incumbency, even while adhering to the official party line.
+
+But, it would be myopic to view these statements merely as reflections of personal rivalry, despite the presence of the elephant in the room — “after Modi who” — being a constant point of friction between Adityanath and Shah. The prop given to the Maurya-Chaudhary duo — the latter was appointed to the position in late 2025, to Adityanath’s consternation — also stems from much-needed electoral and sociological reworking of the BJP’s profile and prospects in the state. This arises considerably from the 2024 Lok Sabha elections, which delivered a sobering lesson to the BJP in UP.
+
+The party’s (plus allies) insufficient tally in the state — 36 out of 80 seats — was to a considerable extent responsible for Modi stumbling and not securing a third parliamentary majority. The performance exposed the fragility of BJP’s non-Yadav Other Backward Classes (OBC) coalition in the face of the Samajwadi Party’s Pichhda, Dalit, Alpsankhyak (PDA) mobilisation. Modi also failed to localise this loss and was apportioned part of the blame. The central leadership responded by promoting Chaudhary — a seasoned Kurmi leader from Adityanath’s own Purvanchal backyard — to head the state unit. Simultaneously, projecting Maurya as the government’s most visible backward-class voice, is aimed by the central leadership at repairing a fractured social alliance.
+
+The Modi-Shah strategy, played out by Maurya-Chaudhary, to keep the CM question open, is undeniably aimed, at one level, to blunt the Opposition’s criticism that the BJP in the state is excessively tilted toward upper castes, particularly Rajputs.
+
+On a second level, by drawing attention to the elevation of OBC leaders in other states and at the Centre, the BJP opens the field for Kurmi and Maurya-Kushwaha voters, to nurture aspirations of significant representation without taking the perilous step of completely sidelining Adityanath.
+
+Yet, not entering the polls, without endorsing the incumbent CM as its repeat candidate, is open to the admission of anti-incumbency and insufficient performance by the state government.
+
+Furthermore, any perceived slight to Adityanath risks dampening enthusiasm among his core loyalists and upper-caste constituencies, already harbouring grievances over the UGC regulations. The real challenge will be to balance ticket distribution — Modi will have to prevent incensing Adityanath, even though he would want to retain the tilt in his favour.
+
+Nilanjan Mukhopadhyay is a journalist and author of ‘Narendra Modi: The Man, The Times’ and ‘The RSS: Icons of the Indian Right’. X: @NilanjanUdwin
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/why-bjp-refuses-to-name-a-cm-face-in-uttar-pradesh-4236047)
+
+---
+
 ## 29 November 2026
+
+### DC Edit | India Has No Cohesive Policy on Delimitation
+*Deccan Chronicle · Editorial*
+
+The last-minute scramble by the Opposition INDIA bloc to get all its estranged and existing members on a single platform to oppose and defeat the proposed delimitation bill betrays the lack of a cohesive policy and, moreover, a lack of understanding and appreciation of the skill set possessed by its opponent. The failure of the high-level INDIA delegation in convincing the DMK to switch sides must, hence, be seen as a fait accompli.
+
+It is not that opposition to government policies and actions have no space in India: the agitation for the resignation of then Union education minister Dharmendra Pradhan culminated in a spectacular success, thanks to the legitimacy of the cause and the leadership provided by the youth who were clear on their targets. The government, despite its image as an impregnable institution, and the minister, who enjoyed the confidence of the party and the larger Sangh Parivar, had to give in when faced with a purposeful agitation.The wrongdoings in the special intensive revision (SIR) of electoral rolls undertaken by the Election Commission under chief election commissioner Gyanesh Kumar was another legitimate object as the EC turned a regular and routine process into an abominable exercise which put most voters into untold difficulties and ended up with stripping about 13 per cent of the population of their voting rights. The agitation picked up momentum as its undertakers were able to convince the people, and even the apex court, about the undemocratic, unconstitutional and illegal route the EC had taken. It had to roll back several high-handed diktats it had issued to the voter in the face of the tough opposition. However, the agitation is unlikely to yield political dividends to the Opposition as it left the uprising midway.
+
+The latest endeavour to stop the government from getting the delimitation bill passed is a different story. The Opposition has several apprehensions about the exercise that will follow once the Constitution amendment bill is passed. Some are backed by data and logic but some are not. The government has offered an across-the-board increase in the number of seats each state has in the Lok Sabha, which is in fact beneficial for states that have not controlled population increase in the last 50 years. The Opposition alleges that it will be advantageous for parties which can command a majority in populous states, but that is the case all over the world.However, its reservations about the role the present EC under the present CEC will have in the delimitation exercise have merit, given the way Mr Kumar went about rolling out the SIR. They also see the government resorting to gerrymandering, making it easy for the present ruling side. The Opposition must then negotiate with the government and ensure that the mechanism involved in this crucial operation, perhaps one of the most important ones after Independence, is overseen by a mechanism manned by people of impeccable integrity. There will be much traction for the demand, given the negative vibes the incumbent CEC has created everywhere.National institutions, starting with the Constitution, are the products of the lager polity. In democracy, it all depends on convincing people on a particular political point. The Opposition must disabuse itself of the thought that last-minute capital-hopping can fix its weaknesses and avoid the resultant casualties. Politics is a continuous process that offers no holidays or breaks. There are no royal routes to power either.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-india-has-no-cohesive-policy-on-delimitation-2009172)
+
+---
+
+### DC Edit | Tamil Nadu Govt Bows to SC Diktat
+*Deccan Chronicle · Editorial*
+
+The Tamil Nadu government comes out of the Deepam lighting issue with egg on its face. However logical its stand may have been on the questionable consecration of the lighting of a lamp at the Deepathoon (a stone pillar on top of the Thiruparankundram Hill), it had to follow the diktat once the Supreme Court had passed the interim order to have the lamp lit there on Karthigai Deepam day.The government vacillated and then came up with the ill-advised move of defying the Supreme Court order. The consequences were so severe as to have the central security force CRPF landing in Madurai to secure the hill atop which is an ancient temple as well as a dargah that came up centuries later.The state government’s defence of its refusal to allow the lighting at the Deepathoon was so weak as to sound silly because the temple trustees, on whom the blame was passed for the non-lighting, are appointed by the government and have no great administrative acumen or knowledge of the agamas to stop a simple lighting of a lamp.The Supreme Court may not have been on the strongest of legal grounds to order the lighting at a place where it has not been lit for over a century and a half, for decades after Independence from British rule but, because the State was interfering in religion to the extent of deciding where the lamps should not be lit, the court had to step in and draw a line.It would be nice if the top court were to rule in all matters with such firmness as it did in what is essentially not so compelling an issue as to bring the house or the country down, but which had to do with a matter of faith that is in the spiritual domain. The true merits of the case are yet to be decided upon, which meant that a lot of fuss was being made about a small matter.It is in asserting itself as the final arbiter in disputes even of the religious variety that the Supreme Court must be seen in a better light than the immature decision-making of a new government run by a fledgling party and a leader who does not speak enough on public issues. The government was more a cornered lamb than a tiger in the issue of the lighting of the lamp at the pillar.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-tamil-nadu-govt-bows-to-sc-diktat-2009166)
+
+---
+
+### Bharat Bhushan | Why Southern Parties Must Think Twice on Delimitation
+*Deccan Chronicle · Opinion*
+
+The proposed delimitation bill is not simply about increasing representation. It is about changing the balance of federal power, weakening political competitiveness and entrenching majoritarian dominance.The DMK and the YSR Congress may come to regret their decision, if they support the bill. The NCP-Sharad Pawar is motivated by opportunism and protecting the future of Mr Pawar’s daughter Supriya Sule. Mr Pawar is buying insurance while Southern parties court marginalisation.The argument that a 50% hike in seats for all states suits the South misses the larger picture. What it gains in the name of proportionality, the South loses out in terms of absolute numbers, reducing its weight in politics. Congress leader P. Chidambaram has rightly pointed out that in a 50% increase, the absolute gap between the Southern states and the rest of India would increase from 413 to 620 seats — comparing 129 vs 542 currently, to 195 vs 815, post-expansion.The widening gap in absolute numbers will diminish the political leverage of the South and potentially aggravate federal tensions. The South could be routinely outvoted on linguistic policies and tax devolution. The renaming of the CrPC, IPC and Evidence Act to untranslatable Hindi names should have brought this home to them.The 50% expansion fails to address the population-per-MP imbalance. MPs from states which have failed to control their population effectively, like Uttar Pradesh and Bihar, will continue to represent significantly more voters than their counterparts from the South, like Kerala and Tamil Nadu. The freezing of the inter-state ratios till 2051 will also reward North Indian states with higher population with higher fiscal transfers from the Central tax pool.The prospect of seat loss by the Southern states if delimitation took place after the 2027 Census is scaremongering by the BJP. The fear is exaggerated as Parliament can modify the criteria for delimitation through a Constitutional amendment to ensure that Southern states do not lose seats after the 2027 census.There are historical precedents. The 31st Constitutional Amendment Act 1973, for example, exempted smaller states of population less than six million from the strict population-to-seat ratios for the Lok Sabha. The 42nd Constitutional Amendment (1976) froze inter-state reallocation of Lok Sabha and state Assembly seats based on the 1971 census till 2000 — explicitly to protect states that had stabilised population growth. The 84th amendment (2001) extended it by 25 years, while the 87th amendment (2003) permitted the redrawing of internal constituency boundaries and updating SC/ST reserved seats using the 2001 census without changing the overall Lok Sabha allocation of states.The Modi government itself departed from the population-based criteria for delimitation in Jammu and Kashmir. Southern states have little reason to panic. They must not, therefore, behave like nervous gamblers trading long-term political influence for short-term gains.The delimitation bill could also enable majoritarian consolidation by weakening bicameral checks. The expanded Lok Sabha of 814-815 members will overwhelm the unchanged Rajya Sabha of 245. Except for the Constitution amendment bills (which require separate voting by the two houses) and money bills, the government could push any bill it likes through a joint sitting, if necessary. The Lok Sabha’s share of votes in a vice-presidential election would also rise, reducing the Rajya Sabha’s share from 31% to 23%.Most fundamentally, the BJP wants to change the electoral geography by redrawing constituency boundaries to its own advantage, with the boundaries remaining frozen till 2051.The 2023 delimitation in Assam illustrates the BJP’s approach. The number of Muslim-majority seats came down from 30-35 to 22-23, while constituencies with significant Muslim influence declined from 41 to 26. In the May 2026 Assembly election, the Congress won 19 seats, 18 represented by Muslim MLAs.This was described by political observers as “packing and cracking” — concentrating Muslim voters to fewer constituencies and splitting Muslim pockets in Hindu-majority areas. In Jammu and Kashmir, the BJP similarly decided to skew the field in its favour by allocating more seats to Hindu-dominated Jammu, splitting Muslim voter concentrations and creating new reserved constituencies.In Northern India, where Hindutva already enjoys considerable dominance, redrawing constituency boundaries could further entrench the BJP. Concerns of gerrymandering in the BJP’s favour are legitimate considering the government’s choice of a retired Supreme Court judge to head its delimitation exercises and the expected role of chief election commissioner Gyanesh Kumar.Along with the proposal for “One Nation, One Election” and centralised fiscal control, this would leave few effective federal counterweights to the Union government. The regional parties will be far too weakened to act as an effective check on the...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/bharat-bhushan-why-southern-parties-must-think-twice-on-delimitation-2009206)
+
+---
+
+### Pradeep S. Mehta | Assessing the Cost of ‘Unease of Living’ to the Population
+*Deccan Chronicle · Opinion*
+
+Think of what an ordinary family pays for, beyond its tax bill. Water bottles, because the tap water is not safe to drink. Private tuition, because the school cannot give a child the attention and support needed. An auto or cab for the daily commute, because public transport is unreliable. An inverter, to get through frequent power cuts. Private tests and consultations, because public healthcare often falls short. Everyone, even the poorest, pay taxes and thus have an inalienable right to basic services which are funded by the state exchequer. The cost of Unease of Living on the poor citizens is rather high.On November 17, the venerable P.K. Mishra, principal secretary to the Prime Minister and an acknowledged economist, spoke at a Niti Aayog workshop titled “Leadership as Mission”. He told officials that the next phase of governance should be judged less by the number of programmes run and more by the experience of the citizen who comes to any officer for help. For the citizen, he said, the government is one. People expect to be heard, to get a decision quickly and to be treated with dignity. They should not be made to return again and again for the same work, or left to find their own way between departments. Our bright Cabinet secretary Dr T.V. Somanathan made a similar point at the same event. Review meetings, he said, should look at outcomes and not only at how much money has been spent. If a family has to pay privately for water, schooling, transport, power backup and healthcare, then the system has not yet delivered to them, whatever the scheme figures say. There is another side to this. When shared resources are degraded, the cost does not fall evenly. A car gives comfort to its owner, while the traffic congestion and pollution affect the entire neighbourhood. When waste is dumped into a river, the saving belongs to the person who dumped it, and the damage affects everyone who depends on that water. Those who can afford it protect themselves with air purifiers and bottled water; others are left to breathe the polluted air and depend on whatever water is available. In short, the privileges remain private while the consequences become public. This is where Ease of Living (EoL) and Ease of Doing Business (EoDB) must be seen together. The government has rightly focused on EoDB through deregulation, fewer licences, simpler approvals, less paperwork and now Regulatory Impact Assessment to scientifically remove unnecessary hurdles. That effort should continue with vigour. The Prime Minister has also stressed the need to advance both, including at the Council of Ministers meeting in May 2026. The two are not competing priorities; they reinforce each other. Businesses need reliable power, clean water, good human capital and safe roads, all of which depend on public systems that work well.
+
+For lower-income families, there is an even harder truth. Many cannot afford to buy their way out of these problems. Private tuition, a private doctor or a power backup is simply beyond their budget. They queue, wait, or go without. Even those who manage to pay often have to borrow to do so. The result is a widening gap between those who can afford protection from poor public services and those who cannot. The medical expenses of the poor are often a huge amount of the cost of treatment.How should we measure progress, then? Government performance is often counted by what goes in, schemes launched, connections given, buildings constructed. These matter. But a tap connection means little if the water is unsafe or flows for only a short while each day. A school building is of limited value if teachers are absent or children are not learning or roofs are collapsing.EoL needs measures that people can actually feel in daily life. How many hours of electricity do households receive? Is tap water safe to drink? Is safe public transport available when people need it? How long does it take to resolve a complaint? How many visits does it take to obtain a document? Such indicators, tracked and published locally, would help citizens assess public services and enable officials to identify where improvements are needed. We can also devise the cost of Unease of Living and use their results to educate our civil servants and the polity.There is a consumer dimension here too. The rights to safety, to be heard and to seek redress are basic consumer rights assured under the Consumer Protection Act, 2019. Citizens who use public services may not always be consumers in the legal sense, but they should be able to expect the same basic standards — a fair hearing, a time-bound decision and respectful treatment. Grievance systems with clear timelines and local bodies that are accountable to the people would do much more to improve everyday life than expecting people to find private alternatives. EoL cannot be measured by how many things a household can buy to cope with daily difficulties. It should be measured by how many of those difficulties the...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/pradeep-s-mehta-assessing-the-cost-of-unease-of-living-to-the-population-2009195)
+
+---
 
 ### The quiet exit: How political consensus on welfare replaced real public goods
 *Deccan Herald · Opinion*
@@ -22197,309 +22445,6 @@ Sandip Ghose is a current affairs commentator. X: @SandipGhose.
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/neither-a-cockroach-nor-a-dimagi-naxal-yet-4130987)
-
----
-
-## 31 August 2026
-
-### Drawn to defeat: On India’s chances in the ICC World Test Championship
-*The Hindu · Editorial*
-
-This was a triumph that ironically suffered the after-effects of a loss. India’s 1-0 series victory in the two-Test outing recently in Sri Lanka, in normal circumstances, would have been seen as a positive. However, in the race for key points in the ICC World Test Championship (WTC) cycle, the ideal India-centric result would have been a clean sweep at 2-0. But with Dhananjaya de Silva’s men thwarting India’s bid for a win in the second Test at Colombo’s Sinhalese Sports Club Ground, and forcing a draw, the visitors continue to occupy the fifth slot in the WTC rankings. It is a position one below Bangladesh after the eastern neighbour secured a 1-1 draw against Australia in the series Down Under. If a WTC final berth has to be secured then India has to do extremely well away against New Zealand and at home against Australia, and then hope that the various permutations cropping up will be favourable. Shubman Gill’s men find themselves in this piquant situation due to their vulnerability at home, having lost a Test series to South Africa last year. The transition angst within the Indian unit is yet to abate following the exit of R. Ashwin, Virat Kohli and Rohit Sharma. Slowly, new heroes are emerging and the results could improve.
-
-Stepping into the Emerald Isle and hamstrung by the injured Jasprit Bumrah’s absence, India did its homework. A warm-up fixture was won, while some of its players had earlier turned out for India A against Sri Lanka A and were ready. When the series commenced with the first Test at picturesque Galle, India led from the front and won by 165 runs to secure a 1-0 lead. Devdutt Padikkal’s 167 and 44 led the run charts and most importantly it also meant that the critical number three spot in the batting order had found an apt occupant for now. This is the same position that in the past had featured pedigreed men such as Dilip Vengsarkar, Rahul Dravid and Cheteshwar Pujara. Left-arm spinner Manav Suthar too did well and his classical mode is a throwback to a gentle past. Sri Lanka’s brief resistance hinged on Sonal Dinusha, who registered a ton. Soon he would become an immovable personality at the batting crease and India learnt it the hard way at Colombo. His twin hundreds helped Sri Lanka erase the ignominy of suffering a follow-on and also survive a tense final day to wrest a draw. The conclusion felt like a victory for the host and India is now placed in a must-win corner in its future Tests.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/drawn-to-defeat-on-indias-chances-in-the-icc-world-test-championship/article71407872.ece)
-
----
-
-### State of exception: On India, the UN CERD report
-*The Hindu · Editorial*
-
-In its first review by the U.N. Committee on the Elimination of Racial Discrimination (CERD) since 2007, India has elicited an expression of “grave concern” about reports of the law enforcement apparatus resorting to violence — physical and otherwise — against minority ethnic and ethno-religious groups, Dalits, and non-citizens over the years. The Committee also noted that India, which ratified the International Convention on the Elimination of All Forms of Racial Discrimination in 1968, has not provided detailed and updated information about the state’s inquiries and sanctions arising from allegations of such violence. While the government has told CERD that caste bias falls outside Article 1 of the convention because caste is not synonymous with race, CERD has allowed all forms of discrimination based on inherited status. The Committee’s concerns also span the practice of manual cleaning of sewers despite a law banning it; hate speech against, poor living conditions of, and the mass refoulement of Rohingya Muslims; the mass deprivation of citizenship via the National Register of Citizens; large-scale deletions from the Special Intensive Revisions of electoral rolls; the government’s use of the FCRA, UAPA, AFSPA, and PMLA instruments to hamper the work of civil society organisations; the Bharatiya Nyaya Sanhita not expressly criminalising racist hate speech; and the Forest (Conservation) Amendment Act exempting “national security” projects from consultative decision-making.
-
-Given these issues and the fragmented recourse available, the lack of suitably disaggregated data on disenfranchised communities, including due to a much-delayed Census and the slow release of NCRB data, has transcended the bounds of administrative lethargy to actively impeding independent checks of India’s claims about fighting caste- and faith-based discrimination. In fact, India has been implementing “special measures” based on 2011 Census data, which could mask a regression in the socioeconomic status of Scheduled Tribes and Adivasis. Together with the Global Alliance of National Human Rights Institutions recommending the downgrade of the NHRC last year, following the government appointing police officers to investigative roles and a lack of pluralism, CERD is effectively stepping into a vacuum. The road ahead remains clear, from restoring the NHRC’s independence and criminalising hate speech to supportive affirmative action, collecting and publishing disaggregated data, and improving the transparency of the electoral roll revisions, and strengthening enforcement overall. But if the government’s attempted use of a technicality to keep the issues of 200 million Dalits a “domestic matter” and avoid international accountability — and its dismissal of CERD’s concerns as politically motivated — is any guide, the task continues to fall to civil society to exert influence in multilateral fora and sustain political, legal, and administrative resistance to government choices that normalise India’s sadly widespread culture of discrimination of all sorts.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/state-of-exception-on-india-the-un-cerd-report/article71407847.ece)
-
----
-
-### The politics of calling minds ‘Naxal’
-*The Hindu · Opinion*
-
-In his Independence day address this year, Prime Minister Narendra Modi declared that his government had eliminated the threat of armed Naxals/Maoists, but added that ‘dimaagi Naxals (brainy Naxals’) remain. These dangerous individuals, he said, had been elevated to policy advisers by his predecessors. Now, they look for opportunities to ‘drag society onto the wrong path’ and ‘steer the nation’s youth’ away from the ‘mainstream effort’ to turn India into ‘a developed nation.’ He asked Indian citizens to ‘identify and isolate’ such individuals among them.
-
-Is Mr. Modi the first leader of a democratic nation to declare thoughts to be crimes, without resort to innuendo or euphemism, in a formal address to the nation? A search for other instances came up empty.
-
-[Read full article](https://www.thehindu.com/opinion/lead/the-politics-of-calling-minds-naxal/article71408423.ece)
-
----
-
-### DC Edit | Actions Must Match Words Of RSS Chief
-*Deccan Chronicle · Editorial*
-
-RSS chief Mohan Bhagwat’s statements in New York that a Hindu who believes Muslims should be driven out of India cannot remain a Hindu is not immediately at variance with a tradition of the right-wing organisation, for it has made similar noises pregnant with possibilities of multiple interpretations. What is important is how the RSS and the Government of India which is ideologically connected to it practise it back home.
-
-Taken together, Mr Bhagwat’s statements celebrate what is Indian and has been established in the thought processes of most Indians: unity in diversity. The RSS chief does not see diversity as an exclusive proposition but complementary as he explains the idea. Diversity is a decoration of our innate unity and has to be protected, he said while speaking at the Faith Leaders’ Conference, which brought together speakers from Christianity, Judaism, Hinduism and Islam.
-
-Mr Bhagwat was at his philosophical best when he explained the concept: “As I protect my own specific nature, I have to protect others as well. Diversity is the rule of nature. Unity is the truth behind nature.” He explained his thesis in the words of the sages who have advised their disciples for ages that all paths are leading to the same goal. Mr Bhagwat also recalled the fact that India had historically provided shelter to people of different denominations who could not find safety elsewhere, almost echoing Swami Vivekananda’s speech at the World Parliament of Religions more than a century ago.
-
-Those who have watched the RSS closely know that the organisation does not uphold principles of diversity. It has always espoused the theory of cultural nationalism which, according to it, is Hindu. Bunch of Thoughts, a compilation of the speeches of M.S. Golwalkar, the most vocal face of the RSS in its history, had listed the Muslims, the Christians and the Communists as the internal enemies of the Indian nation, in that order. He has his own reasoning to label them so, but that does not quite square with what Mr Bhagwat has told the world from the US.
-
-The founding fathers of India were quite convinced that India is a union of several cultures and the country can survive and succeed only if they approved of each other, making a celebration of each of them. The Constitution embodied that spirit when it made every effort to reflect India’s diversity and provided for measures to protect them. The RSS, however, never supported the fundamental principles of the Constitution, including federalism.
-
-The Sangh and its affiliates, governments included, have been looking for the possibility of dividing the people on religious lines, and not help them find common cause; the latest being the controversy over ‘Vande Mataram’. If the RSS has come to a better understanding of the idea of India other than what it has held all through the nearly 80 years of India’s Independence, then it must be welcomed.
-
-Mr Bhagwat had once advised his cadre not to go in search of a shivling under every Muslim place of worship but that has not yet stopped the trend. It remains to be seen how his nuanced position that India belongs to people of all religions will be taken by the RSS cadre. The proof of the pudding, as they say, is in its eating and nowhere else.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-actions-must-match-words-of-rss-chief-1983587)
-
----
-
-### Mr Goyal Goes To Tokyo Wooing Wary Japanese
-*Deccan Chronicle · Opinion*
-
-The Union minister for industry and commerce, Piyush Goyal, is known for hype and hyperbole. So it was entirely understandable that he would make much of a muchness about leading the biggest ever business delegation out of India when he landed last week in Tokyo. "We will set up your hotels, your restaurants for your cuisine. We will have your schools, colleges and hospitals in India.” He told his Japanese business audience, urging them to invest in India. He added for good effect, “And we will top it off with a golf course.”
-
-Mr Goyal is not the first Indian minister to try seduce Japanese business into moving away from easier pastures in its neighbourhood to what they view as daunting India. Prime Minister Indira Gandhi tried. So did Prime Minister Manmohan Singh. Indeed, even Prime Minister Narendra Modi did. A decade ago, he even appointed a Japanese speaking person in the PM’s office tasked with the responsibility of helping Japanese business cut through Delhi’s infamous red tape.
-
-For a good half century Indian governments have been trying to get Japan to invest more in India than it has, of all places, in China! Japanese companies have invested a total of US$130 billion in China compared to US$48 billion in India. In 2025 alone Japanese investment into China surged by over 55 per cent, while in India the comparable figure was just over 10%. Southeast Asian economies, including Vietnam, have been able to attract more investment from Japan than India.
-
-Several factors continue to contribute to India’s lower profile in the minds of Japanese investors. The story is a long one and begins in the 1980s when Indira Gandhi managed to persuade Osamu Suzuki to invest in the iconic small car project. I tried to place the history of the relationship in perspective gathering essays by distinguished Indian and Japanese analysts in my book The Importance of Shinzo Abe: India, Japan and the Indo-Pacific (HarperCollins, 2023). The fact is that from the mid-1980s India has been trying to attract Japanese investment, with sporadic bouts of success.
-
-Prime Ministers Gandhi and Yasuhiro Nakasone set up an India-Japan Study Committee headed by Manmohan Singh (then deputy chairman, Planning Commission) and the eminent Japanese economist Saburo Okita. They outlined a framework for increased interaction between both countries. Through the 1990s several ‘Study Groups’ arrived in Delhi from Tokyo to examine investment opportunities in India and returned home leaving behind a long list of demands.
-
-My friend the late Shoji Ito, of Tokyo’s Institute of Developing Economies, used to be a regular member of these study groups. Ito-san was always candid. Japanese investors find China, Taiwan and South-East Asia easier to do business in than India. I would, however, draw his attention to the fact that while Japan’s ‘zaibatsu’ were still ‘studying’ India, South Korea’s ‘chaebol’ were moving in fast. By 1998 Hyundai’s Santro had begun to challenge Suzuki’s Maruti. Over the next decade Korean brands began edging out Japanese ones across several markets.
-
-India came back on to the radar of Japanese corporate boards only after Prime Minister Shinzo Abe landed in New Delhi in August 2007 to launch a new phase in the relationship. Thanks to the leadership of both Prime Minister Abe and Manmohan Singh there was a spurt in Japanese investment into India after 2006 and that enthusiasm was revived after Abe’s return to office in 2012, with Modi taking charge in 2014. Japan has been an important partner for India, investing in urban infrastructure, transportation and a range of industries.
-
-However, India expects more, wants more. This is also because over the past decade the growing strategic partnership in the spheres of defence and military engagement, which has strengthened the foundations of the ‘India-Japan Special Strategic and Global Partnership’, has also generated greater expectations in India. During the visit of Prime Minister Sanae Takaichi to India in July the two heads of government re-affirmed their commitment to ‘Advancing a Partnership of Strategic Convergence and Trust for Shared Growth, Prosperity and Resilience.’ Several columns have been written since on the growing strategic convergence between the two nations and how the shadow of China’s rise and the confusion in Washington DC with respect to US policy in the Indo-Pacific have elevated the importance of the Japan-India relationship.
-
-The problem, however, is that there may be strategic convergence within the bureaucratic and political establishments of two countries without a similar commitment in corporate board rooms. The assumption that ‘trade follows the flag’, so to speak, that business-to-business relationships will develop automatically in step with government-to-government relations has often been proved wrong. This is now visible across many of India’s external relationships.
-
-One key to opening more Japanese doors to India is, ironically, China. Part of the ...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/mr-goyal-goes-to-tokyo-wooing-wary-japanese-1983592)
-
----
-
-### Plumping For Modi In 2029:  Naidu’s Gamble
-*Deccan Chronicle · Opinion*
-
-We are living in interesting times. At a time when chips are down for Narendra Modi, his foe-turned-friend N. Chandrababu Naidu has come out backing the PM for the fourth term, sending the message that this time he is no longer the kingmaker in the NDA like during Atal Behari Vajpayee’s time but one ‘dutiful’ ally doing his bit to boost up the alliance.
-
-The Andhra Pradesh CM’s sudden act of declaring Mr Modi as the next PM after the 2029 polls is intended to keep the BJP in good humour, knowing full well that the Prime Minister is the most unpredictable person politically and could swing things either way for him in Andhra Pradesh.
-
-Like the PM, Mr Naidu, 76, has crossed the 75 mark and wants time to stabilise the TDP rule. More prominently, to settle his son Nara Lokesh politically. The fear of the future is making Mr Naidu bend over backwards.
-
-Mr Naidu’s gesture is also aimed at sending a message to the world’s largest party that he is its most prominent backer in the South among the non-BJP parties in the NDA, a region that has remained a difficult one to crack for the saffron outfit.
-
-The sudden emergence of actor Vijay’s TVK in Tamil Nadu and the Congress’ easy victory in Kerala polls, coupled with the grand old party appearing to be settling in power in Karnataka, have brought fresh challenges to Mr Modi and home minister Amit Shah in the South.
-
-What is worrying for the opposition is that the surprise action of Naidu indicates that the BJP has “pocketed” the AP CM like it did Nitish Kumar earlier.
-
-Both the leaders, once leading figures of the Opposition and detractors of Mr Modi, have been “plucked by the BJP like ripe fruits”.
-
-In fact, both the TDP chief and the JD-U supremo look like willing comrades of the BJP. It appears that they have realised the nuisance value and destructive power of the “bulldozer BJP”. “If you can’t beat them, join them” looks like the strategy of a hapless Naidu as well as Kumar.
-
-Mr Kumar was some time ago “persuaded” to resign as the Bihar CM by a resurgent BJP, which installed its own man, Samrat Chaudhary, in his place.
-
-It was a sort of bloodless coup performed by Mr Modi and Mr Shah, as Mr Kumar, dubbed “Paltu Ram” by his detractors, frequently changed sides to remain the CM for a record 20 years.
-
-Mr Kumar has been ailing for some time and has failed to install an effective second line of leadership in his party. Despite him being brought to the Rajya Sabha, the JD-U chief has so far remained a “mauni baba”, realising that silence is golden in these ticklish times.
-
-It also means that Mr Modi, knowing the worth of each person, has taken “ample care” of both these non-BJP leaders, willingly forcing them to fall in line.
-
-The politics of Andhra Pradesh has been revolving around Mr Naidu and his arch-detractor, N. Jagan Mohan Reddy of the YSRCP, for the past decade. Earlier, it saw a tussle for power between Mr Naidu and the late Y.S. Rajasekhar Reddy, who was in the Congress. He is the father of Jagan Mohan, who parted ways with the Congress and marginalised the party since his departure.
-
-Though Jagan Mohan’s sister is the state Congress chief, she has not been able to make any inroads in the Opposition space to establish the Congress.
-
-Chandrababu wants to complete his term without any trouble, which could pave the way for his son to succeed him. He cannot be friendly with the Congress for obvious reasons, while a credible alternative to the BJP-led front is impossible without the Congress. Therefore, the kingmaker of a third front has no options but to remain with the BJP bandwagon.
-
-The ease with which Mr Modi has ruled since the last Lok Sabha polls despite failing to get a majority for the BJP is due to the fact that he has taken sufficient care of both Mr Naidu and Mr Kumar without making much ado about anything.
-
-Opposition claims after the 2024 Lok Sabha polls that the two leaders would play their game and make Modi uncomfortable at the drop of a hat not only were belied, but they also turned out to be extra-loyalists.
-
-On their part, TDP and JD(U) had no option but to back Mr Modi, as the Opposition did not have the numbers to form the govt even if they joined the opposition camp. Besides. the TMC and AAP were not ready to back a Congress PM.
-
-Right or wrong, the talk in political circles is that Mr Naidu is facing an anti-incumbency even before his half-term is over. He also wants to ensure that the BJP remains on his side and does not overtly or covertly help Jagan Mohan.
-
-Mr Naidu’s other worry is the growing ambition of the Jana Sena chief and his deputy CM Pawan Kalyan, the actor-turned-politician who was instrumental in formulating the BJP-JSP-TDP alliance in the 2024 polls that toppled the Jagan Mohan Reddy regime. There have been reports of a rift between the two leaders over the seat-sharing in the local body polls.
-
-When Jagan Mohan was the CM, he had put Mr Naidu in jail in one case of alleged corruption. Political observers believe that it...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/plumping-for-modi-in-2029-naidus-gamble-1983586)
-
----
-
-### A sword of Damocles over GBA elections?
-*Deccan Herald · Editorial*
-
-The sword of Damocles once again hangs over Bengaluru’s much-postponed civic body elections. The previous BBMP council's term ended in September 2020, leaving the city without an elected civic body for nearly six years. The latest complication is the Special Intensive Revision (SIR) of electoral rolls, which has thrown up an extraordinary situation: nearly 45% of voters risk exclusion from the rolls. Bengaluru had about 1.03 crore registered voters before the exercise began; the draft roll now recognises only 56.99 lakh. As many as 46.88 lakh names fall under the Absent, Shifted, Dead, Duplicate and Other (ASDDO) categories. Another 24 lakh, flagged for discrepancies, must establish their eligibility through claims and objections by personally appearing before electoral registration officers.
-
-The timing poses a serious challenge to elections for the Greater Bengaluru Authority (GBA), which replaced the 198-ward BBMP with five corporations — Bengaluru Central, North, South, East and West, spread across 369 wards. The Supreme Court has accepted the state's submission that polls would be held by December, given Booth Level Officers’ preoccupation with the SIR exercise. Once the SIR is completed by October-end, unless extended, the State Election Commission must incorporate the revised electorate into all newly-formed wards. Cutting the electorate nearly in half could sharpen disparities in voter bases — some wards may swell disproportionately, while others shrink to as few as 10,000 voters — necessitating a fresh look at ward boundaries and reservations. A heavily contested roll, with lakhs seeking inclusion, could also invite legal challenges. The Election Commission of India must conduct the claims and objections process efficiently, transparently, and with every reasonable opportunity for genuine voters to be heard and included. But these concerns cannot become a pretext for postponing elections indefinitely.
-
-The state government may not control every aspect of the SIR exercise, but it does control how quickly subsequent processes move. It must ensure ward-level electoral preparation begins without delay, and that any necessary redrawing of boundaries is completed at the earliest. Political parties, too, must be held to account: legislators across the spectrum have reasons to be wary of these elections, since they stand to cede power — and control over purse strings — to newly-elected corporators. But a global city of Bengaluru's scale and importance cannot be governed indefinitely by bureaucrats without democratic accountability. Bengaluru has waited long enough. The electoral process must be completed with urgency so that citizens can finally exercise their right to choose those who govern their city.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/a-sword-of-damocles-over-gba-elections-4129381)
-
----
-
-### Meta ruling a fillip for tech accountability
-*Deccan Herald · Editorial*
-
-Meta’s decision to pay up to $18 billion to settle claims in the United States over harm caused to children by Facebook and Instagram marks an acknowledgment of its responsibility to its users and society, especially children. Forced by legal suits, the company can no longer rely on routine statements about its awareness of its own social responsibility. The penalty is meant to redress the damage it has done, and will fund youth mental health programmes and online safety training in the US. Importantly, the judgment recognises that addictive features on Meta’s platforms severely damaged teenagers’ mental health. Evidence showed that Meta ignored data about the damage it caused to mental health, sticking to its design and policies for commercial reasons.
-
-Under the agreement, Meta must implement safety features, including a two-hour daily time limit, a night-time block, school-hour restrictions, hidden likes and responses, and other changes curbing constant engagement. Age-assurance measures and parental controls will be added, though parents may not access what children view. The ruling will impact features like infinite scrolling, personalised recommendations, notifications, and other tools that are designed to capture attention and tempt users to return. If other platforms are also made to adopt similar restrictions, daily limits and other features could be made more stringent. Meta’s chief executive Mark Zuckerberg has said that there should be a level playing field lest children switch to another social media platform. He insists that if Meta has to comply, competitors like YouTube and TikTok should also do the same.
-
-Making other companies abide by the restrictions is the next challenge. There is a political move in the US to make the rules apply to other companies too, since the harm done by all companies is the same. Children have suffered depression, self-harm, and have otherwise been affected in many ways in their individual and social behaviour and academic performance because of their addiction to the platforms. But the ruling now is about Meta, and it should not be allowed to get away with it on the grounds that others are not yet bound by it. The settlement is applicable to the company only in the US. Children in India and other countries are not entitled to the protections Meta has agreed to offer in the US. Regulators in other countries must press Meta to adopt similar safeguards. The agreement in the US provides a benchmark that can be used elsewhere.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/meta-ruling-a-fillip-for-tech-accountability-4129387)
-
----
-
-### BRICS 2026 | India's bilateral diplomacy confronts strategic fault lines
-*Deccan Herald · Opinion*
-
-All doubts and speculations about holding a full complement 18th BRICS Summit next month in New Delhi and its attendance have ended with a categorical statement by the Ministry of External Affairs (MEA) on August 27 that “BRICS member and partner countries as well as outreach invitees” will strengthen “intra-BRICS cooperation on common priorities and share perspectives on global and regional matters of mutual importance” at their two-day deliberations.
-
-The MEA statement tells only half the story. The three previous BRICS leaders’ gatherings hosted by India in 2012, 2016 and 2021 — the last by video conference because of COVID-19 — were designed to strengthen strategic political and geo-economic partnerships within this plurilateral group. The upcoming New Delhi Summit will have unprecedented bilateral dimensions within BRICS.
-
-India not in favour of BRICS currency, we do not support any such scheme: Piyush GoyalTake for instance, Brazil, one of this organisation’s founding members. Brazil is attending the New Delhi Summit at a time when the South American country has become existentially vital for India’s season of autumn/winter festivities. The sweetness of Diwali, Dussehra, Durga Puja, and many more such celebrations will depend on timely Brazilian supplies of sugar to overcome the shortfall in the domestic market and confront a price surge of 40-50% in retail purchases this month. India will use Brazil’s presence at the summit to press for speedy shipments of one million metric tonnes of sugar to reach Indian ports by early October. Thailand has declined India’s request for sugar supplies because it has contracted elsewhere. In the current global sellers’ market for sugar, Brazil is India’s big hope not to compound mass public discontent.
-
-BRICS nations adopt joint declaration for industrial cooperation, promotion of innovationIt is an open secret within BRICS that India has been less than comfortable with Brazil’s chairships and its positions on the perspectives of the organisation. At the second BRIC — without an S — Summit in 2010 in Brasilia, India and Brazil clashed behind closed doors on the induction of South Africa as a member. Then Prime Minister Manmohan Singh wanted consolidation of BRICS before expansion while Brazil’s President Luiz Inácio Lula da Silva said South Africa’s inclusion had a special meaning for BRICS. Lula got his way with support from China and Russia. South Africa attended the next summit in Sanya (China) as a full member. The same scenario was repeated in Johannesburg in 2023 when the South Africa presidency, supported by all except Prime Minister Narendra Modi — but especially Brazil — successfully pushed for including six new member countries. Differences are also rife between India and Brazil within BRICS on Gaza, Ukraine, de-dollarisation of global finance, and other subjects. The New Delhi Summit will show if bilateral economic diplomacy is enough to put political differences in the shade.
-
-China backs India to hold ‘successful’ BRICS summit but remains evasive about Xi’s attendanceChina’s ​President Xi Jinping did not bother to attend the last BRICS Summit in Rio de Janeiro. Two things will stand out when Xi is in New Delhi in a fortnight. His participation will signal China’s support to multipolarity at a time when United States President Donald Trump has taken a wrecking ball to the existing world order without creating a replacement. The second is the size of Xi’s delegation to New Delhi. When he last visited India seven years ago, he brought a 200-member team with him. Bilateral ties between the two countries had then not plunged the post-Galwan depths after the deadly 2020 military clashes. Rare leaks in Beijing and standard leaks in New Delhi converge on the size of Xi’s delegation to India. It will be double that of the Chinese delegation on that bilateral visit. Its importance cannot be understated. China’s leadership, like Brazil’s, is giving bilateral elements extraordinary importance within BRICS.
-
-The India-China boundary dispute is unlikely to be resolved during the lifetime of the current generation of Indian rulers or even the next. It is far too complex and there are unseen external considerations. It is leftover by history and history is rarely made in an instant. Therefore, it doesn’t stand to reason or logic that whenever Special Representatives (SR) of both countries meet, the outcomes are blown out of all proportion. Turf battles in external ties in India have a lot to do with such exaggerations. The eight-point consensus at the SR meeting on August 25 is merely meant to satisfy uninformed, but inflammatory public opinion. Yet, Xi will arrive in September with a 400-member team. It points to the importance of two sentences in the joint statement after the latest SR meeting. “Both sides appreciated the reopening of three designated border trading points. The two sides agreed to strengthen exchanges and cooperation in border trade, pilgrimage and other areas…to create an atmosphere featuring dialogue, peace, consultation and cooperation in the border areas.” This, taken into account with India’s recent relaxation of rules for Chinese investments, would mean the scope for bilateral economic cooperation is brightening.
-
-'Ongoing conflicts, economic uncertainties and climate are shaping global landscape': India at BRICSExternal Affairs Minister S Jaishankar’s visit to Moscow this month for a meeting of the India-Russia Inter-governmental Commission on Trade, Economic, Scientific, Technological and Cultural Cooperation will similarly increase the prospect of their bilateral relations during BRICS. India wanted ties with Bangladesh to be visibly improved before the BRICS meeting to which Prime Minister Tarique Rahman has been invited. But a secretly planned trip by Rahman in August fell through on the extradition issue of his predecessor Sheikh Hasina. The intractable problem of September 12-13 will, therefore, remain the contentious presence of Iran and its Arab Gulf rivals at the Summit.
-
-K P Nayar has extensively covered West Asia and reported from Washington as a foreign correspondent for 15 years.
-
-Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH
-
-[Read full article](https://www.deccanherald.com/opinion/brics-2026-indias-bilateral-diplomacy-confronts-strategic-fault-lines-4129691)
-
----
-
-### Faulty sugar estimates leave a bitter taste
-*Deccan Herald · Opinion*
-
-On the eve of the festival season, the retail price of sugar is about Rs 60-65/kg. In August 2025, it was about Rs 46/kg. Despite the government’s decision to allow duty-free import of 1 million metric tonnes (MMTs) of raw sugar, and cutting the stock limit for bulk buyers (who purchase over 10 tonnes a month) to 15 days of their requirement, retail prices have not come down.
-
-The core reason for the price rise is not the diversion of 3.5 MMT of sugar to ethanol or even the export of about 0.8 MMT. It is the overestimation of sugar production in 2025-2026. The decisions on sugar exports and ethanol diversion were taken based on these inflated production estimates.
-
-India is now estimated to have a closing sugar stock of about 3.5 MMT on September 30, below the usual comfort level of about 6 MMT.
-
-The government estimates crop production based on inputs from State governments. In the case of sugar, the Indian Sugar & Bio-Energy Manufacturers Association (ISMA) also provides its estimate. The government also takes estimates from the Mahalanobis National Crop Forecast Centre, which uses tech-driven and satellite-based estimates of production. The government can also take inputs from intelligence agencies. Finally, the decision is taken by the Ministry of Agriculture, which releases estimates of production in several tranches. But State-wise estimates are not released simultaneously.
-
-The market, including the sugar industry and trade, also relies on estimates of ISMA. In 2025-2026, the production was revised several times.
-
-In its initial estimates on July 31, 2025, ISMA projected gross production of sugar at 34.9 MMT. This was in anticipation of a good monsoon last year and a strong post-monsoon cane rebound.
-
-On November 4, it released the first advance estimate in which gross production was projected at 34.35 MMT. After an estimated diversion of 3.4 MMT of sugar toward ethanol, the net production was still projected at 30.95 MMT.
-
-Based on these estimates, the government allowed the export of 1.5 MMT of sugar on November 14. On February 13, the government approved an additional quota of 5 lakh tonnes for export.
-
-Clearly, the government’s estimate of production did not take into account the damage to crops in Maharashtra, Karnataka, and Gujarat due to excessive rainfall in September and October. The crop in Uttar Pradesh was also affected by red rot fungal disease and top shoot borer insect pest, causing lower recovery. It seems that the expertise available with ICAR’s own Indian Sugarcane Research Institute, Lucknow, was not used to assess the damage.
-
-On February 25, ISMA released the third advance estimate in which production was reduced to 32.4 MMT and diversion of 3.1 MMT for ethanol. So, the net sugar production was estimated at 29.3 MMT.
-
-By August 24, ISMA acknowledged that net sugar production would be much lower at 27.9 MMT. The estimated production was much lower in Karnataka, Maharashtra, and UP as compared to initial estimates. In UP, highly successful variety, Co-0238 was attracting pests, causing lower recovery.
-
-Because the production shortfall was recognised late, policymakers had little reason early in the season to revisit either sugar exports or the planned diversion of sucrose towards ethanol.
-
-In the case of sugarcane, the industry uses agri-tech extensively and yet, the estimates did not prove to be even nearly accurate. This experience also shows the limitation of agri-tech startups that claim that they can provide much better estimates of production than the government.
-
-Sugarcane is not the only crop where wrong estimates led to import of sugar. In 2003-2004, an incorrect estimate of wheat production led to large wheat exports, and the central pool stock came down to 2 MMT against the buffer norm of 4 MMT. It led to the import of 5.5 MMT of wheat in the next two years.
-
-Going forward, the government should invest more in estimating crop production. For most crops, trade estimates of production are lower than the government estimates. Releasing estimates provided by the states may help in bringing transparency and more scrutiny, which can lead to better estimates.
-
-Siraj Hussain is former Union Agriculture Secretary and Professor of Practice at the Institute of Development and Communication, Chandigarh. Shweta Saini is an agricultural economist and CEO of Arcus Policy Research.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/faulty-sugar-estimates-leave-a-bitter-taste-4129719)
-
----
-
-### The Rs 6.25 crore question | What is a promoter guarantee worth?
-*Deccan Herald · Opinion*
-
-The headline number in the Subhash Chandra insolvency case is Rs 6.25 crore. Against admitted claims of about Rs 22,006.57 crore in the personal-guarantor proceedings, that represents a recovery of roughly 0.03 per cent, or an apparent 99.97 per cent haircut.
-
-HDFC Bank is considering an appeal to the National Company Law Appellate Tribunal (NCLAT), while LIC Housing Finance has indicated it will challenge the outcome. Several other lenders opposed the plan.
-
-The more consequential question is what a promoter’s personal guarantee is actually worth when creditors seek to enforce it.
-
-The Rs 22,006.57 crore represents claims admitted against Chandra in his capacity as personal guarantor for borrowings by several Essel/Zee-linked companies. It is not Rs 22,000 crore personally borrowed by him. Only about Rs 2,574 crore of the admitted claims relate to loans for which Chandra’s personal guarantee was provided when the borrowing was originally undertaken.
-
-Most of the other guarantees were furnished later as additional security. The corporate borrowers remain liable and lenders retain other recovery avenues. It does not, however, resolve the central question of what economic value Chandra’s personal guarantee ultimately delivered.
-
-HDFC Bank mulling appeal against NCLT ruling in Subhash Chandra caseA personal guarantee is meant to provide protection beyond the company’s balance sheet. It also creates accountability: a promoter who stands behind corporate borrowing knows that failure can reach personal assets. If that guarantee ultimately produces almost no recovery, banks must confront a basic question: what, precisely, did they believe they were securing when they took the promoter’s signature?
-
-What does the haircut tell the market?
-
-So what message does a near-100 per cent haircut deliver? To promoters, it risks suggesting that the personal consequences of failure can be far smaller than the liabilities their guarantees once supported. To lenders, it exposes the danger of treating a promoter’s signature as credit enhancement without establishing what stands behind it.
-
-To the public, it risks reinforcing a more damaging belief: that when financial power and legal complexity converge, the obligations of the powerful can shrink faster than those of everyone else.
-
-Credit markets ultimately run on trust and discipline. A guarantee has value only when the assets, liquidity, and continuing capacity behind it are real and enforceable. This makes the case a governance issue as much as an insolvency one.
-
-When banks lend on the perceived strength of a promoter, a weak guarantee does not merely weaken one loan. It weakens the credibility of the entire promise on which credit was extended.
-
-When legal structures meet economic reality
-
-The case also raises a difficult question about creditor voting. The repayment plan secured 80.814 per cent of the votes cast, comfortably above the statutory threshold. Yet five entities supporting it together accounted for 61.78 per cent of the total voting share.
-
-Several institutional lenders challenged their participation, alleging connections and potential conflicts with Chandra and the wider promoter ecosystem. The NCLT did not accept family or commercial proximity, by itself, as establishing the statutory relationship required for disqualification.
-
-That legal test must remain precise. But modern business families operate through networks of companies, investment vehicles, and relatives with overlapping economic interests.
-
-In today’s corporate world, the regulatory and insolvency architecture should be capable of tracing ultimate beneficial ownership and economic control wherever those relationships are relevant to recovery. The law should neither equate family connection with control nor allow separate legal identities to obscure genuine economic relationships.
-
-The tribunal’s proceedings deepen the unease. The two-member bench was divided before a third member approved the plan, while creditors had sought a forensic examination of Chandra’s financial affairs. At this scale of admitted claims, the decision not to pursue such scrutiny inevitably raises the question of whether the recoverable value of his assets and economic interests was fully tested.
-
-That question becomes sharper when Chandra reported a personal net worth of Rs 31.79 crore in 2024, including about Rs 25 crore attributed to his mortgaged residence, while lenders pointed to substantially larger historical wealth figures.
-
-A fair process must leave room for scrutiny, but also for the borrower’s rights and reputation to be respected until the judicial process reaches finality.
-
-Wealth held through family members, companies, trusts or other structures is not automatically concealed wealth, and sophisticated taxpayers are entitled to structure their affairs within the law. Yet it also revives a long-standing market perception that Indian promoters can see their companies fail without themselves becoming visibly poorer or materially changing their lifestyles.
-
-It makes any question of whether assets or economic interests were transferred or structured beyond legitimate creditor recourse particularly important. The issue is, therefore, not what Chandra’s net worth looks like on paper, but whether the process established what economic value was legally available to satisfy the guarantee.
-
-Where finance meets public confidence
-
-There is another dimension that cannot be ignored. Chandra has long been perceived as a businessman whose influence and relationships extend beyond the corporate sphere. He has also spent years fending off creditors, including attempts to wrest control of enterprises associated with him. But it explains why a case involving him will inevitably attract greater public scrutiny, particularly when the recovery appears so small against the claims admitted.
-
-That is also why the case has acquired political resonance despite being fundamentally commercial and judicial. The Opposition has understandably seized on it, questioning whether India has ‘two systems’. In a democracy, such scrutiny is legitimate.
-
-The answer, however, must come through evidence, due process, and appellate adjudication, not political assertion.
-
-The larger political-economy question is whether India has genuinely built an IBC regime in which financial consequences are determined by assets, contracts, and law, rather than by the stature or standing of the borrower.
-
-What banks, promoters and IBC must learn
-
-Businesses can fail. That is part of capitalism. But a promoter who voluntarily guarantees corporate borrowing cannot treat that guarantee as binding only while the business is thriving.
-
-Insolvency must maximise realistic recovery, and that realism must work both ways. If a guarantor genuinely has limited recoverable assets, creditors cannot recover what does not exist. If economic interests have not been adequately examined, the process must have the tools and resolve to establish that fact.
-
-'Neta-Company Loot Tribunal': Congress on NCLT haircut approval for Subhash ChandraThe Chandra case, therefore, tests more than one repayment plan. It tests whether promoter guarantees carry real economic value, whether creditor voting is genuinely free of conflicts, and whether the IBC can see through sophisticated structures used to hold wealth, ownership, and influence.
-
-A guarantee cannot be valuable when credit is sanctioned and virtually worthless when recovery begins. Nor should complex ownership structures become a maze through which economic value slips beyond legitimate creditor reach.
-
-The NCLAT may uphold, modify, or overturn the plan. That is the proper judicial course. The larger institutional question will remain: does the outcome reflect the guarantor’s genuine economic capacity, or simply the limits of what the process was able to identify and recover?
-
-For a law designed to restore credit discipline and end the expectation that banks will indefinitely absorb the consequences of promoter failure, that distinction is fundamental.
-
-If admitted claims of this scale can yield such a negligible recovery, the IBC must be able to demonstrate that every legitimate avenue of recovery was pursued. Otherwise, legal finality may arrive long before public confidence does.
-
-Srinath Sridharan is a corporate adviser and independent director on corporate boards. (X: @ssmumbai)
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/the-rs-625-crore-question-what-is-a-promoter-guarantee-worth-4129716)
 
 ---
 
