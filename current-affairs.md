@@ -1,3 +1,399 @@
+## 30 November 2026
+
+### 'Rahul Gandhi Came Back Empty-Handed From Tamil Nadu': Anurag Thakur Adds Insult To Injury For Congress
+*Apoorva Misra · general*
+
+Thakur pointed out that the Congress had broken its alliance with the DMK and suggested that the party was now regretting the decision
+
+[Read full article](https://www.news18.com/india/rahul-gandhi-came-back-empty-handed-from-tamil-nadu-anurag-thakur-adds-insult-to-injury-for-congress-10446462.html)
+
+---
+
+### 24-year-old says she makes nearly Rs 8 lakh a month, but internet isn't buying it
+*India Today Trending Desk · general*
+
+## 5 clients, 3 income streams, Rs 7.91 lakh a month, but the internet was still not convinced about a 24-year-old content creator's claim.
+
+A 24-year-old woman claimed that she earns nearly Rs 8 lakh per month. (Photos: @shirshaahaa/Instagram)
+
+New Delhi,Nov 30, 2026 14:00 IST
+
+A 24-year-old content creator's claim of earning nearly Rs 8 lakh every month through freelance marketing and consultancy work has left social media users divided, with many questioning whether her income breakdown adds up.
+
+Shirsha Bhattacharjee shared a detailed account of her three income streams on Instagram, even posting payment screenshots as proof. However, the figures have not convinced everyone.
+
+In the video, Shirsha introduced her earnings breakdown, saying, "I make Rs 7 lakh per month as a 24 year old girl living in India and here are all my income sources explained but with income proof so all you guys don't tell me that this is fake."
+
+She explained that the biggest chunk of her monthly income comes from working with five marketing clients, each paying her Rs 1 lakh. This brings her earnings from marketing assignments to Rs 5 lakh a month. Her work involves handling their overall marketing strategies, go-to-market (GTM) plans and creative requirements.
+
+Copywriting is her second source of income. Shirsha said she earns Rs 2.19 lakh every month through a dedicated assignment for a client, creating marketing-
+
+Her third income stream comes from consultancy, which earns her Rs 72,000 a month. In this role, she advises a company on its social media strategy, marketing plans and creative content, while helping it improve the reach of its posts and increase their chances of going viral.
+
+Together, the three assignments bring her monthly earnings to Rs 7.91 lakh.
+
+Shirsha also stressed that the money did not come overnight. She attributed her earnings to six years of consistent hard work, suggesting that building multiple income streams took time and sustained effort.
+
+**Watch the video here:**
+
+However, her claims have not gone down well with everyone online. While some users questioned how she managed to handle so many clients and assignments simultaneously, others raised concerns about the legal and tax implications of working with multiple businesses.
+
+Some were also unconvinced by the income claims, pointing to the setting visible in her video and questioning whether it matched the lifestyle they would associate with someone earning nearly Rs 8 lakh a month. Others simply found the figures difficult to believe, particularly given her age.
+
+Despite sharing payment screenshots to back her claims, Shirsha's video has left viewers debating whether her earnings are a testament to the possibilities of freelance work or a little too good to be true.
+
+\- Ends
+
+---
+
+### Supreme Court refuses to stay order on singing all 6 stanzas of Vande Mataram
+*India Today News Desk · general*
+
+## The Supreme Court refused to stay the Centre's six-stanza Vande Mataram notification. The challenge will proceed after the government responds to claims of fundamental rights violations.
+
+The Supreme Court refused to stay the Centre's six-stanza Vande Mataram notification.
+
+New Delhi,Nov 30, 2026 13:56 IST
+
+The Supreme Court on Monday refused to stay the Centre's notification mandating the singing of all six stanzas of Vande Mataram, saying interim relief could not be granted at this stage, Press Trust of India reported.
+
+The court was hearing petitions challenging the requirement on the grounds that the last four stanzas violate India's secular character. It said the question of whether the notification infringes any fundamental right would require a response from the government and a hearing on the merits.
+
+A bench of Justices Joymalya Bagchi and V Mohana said the notification had not been stayed earlier. The bench said it had interpreted the notification in accordance with the law laid down by the Supreme Court.
+
+At the outset, counsel appearing for Carnatic vocalist TM Krishna told the court that the singing of all six stanzas had been enforced "vigorously and forcefully" across the country, including at events not covered by the government memorandum, PTI reported.
+
+The counsel said all the stanzas were sung at a Supreme Court event even though it was not covered by the memorandum and the matter was pending before the court.
+
+Justice Bagchi said the court would not comment on the issue at this stage and would set an early date for the hearing.
+
+The counsel said he was bringing the matter to the court's attention to underline the urgency of deciding the issue. "This humiliation being inflicted on a big section of the population, they have to be sensitive," he submitted.
+
+Krishna's petition challenges Section 3 of the Prevention of Insults to National Honour Act, 1971, as amended in 2026, along with Ministry of Home Affairs orders dated January 28 and July 9, 2026.
+
+The amended Section 3 provides for imprisonment of up to three years, a fine, or both, for anyone who intentionally prevents the singing of the National Anthem or the national song, or disrupts an assembly engaged in such singing.
+
+The Supreme Court has declined to grant interim relief for now and will hear the challenge after receiving the government's response on whether the notification violates fundamental rights.
+
+\- Ends
+
+---
+
+### The Delimitation Gambit: Sharad Pawar Keeps Congress Guessing, And His Options Open
+*Abhro Banerjee · general*
+
+NCP(SP)'s move to keep its position on delimitation open for months before signalling support for Centre's revised proposal is vintage Sharad Pawar. Is there a bigger game at play?
+
+[Read full article](https://www.news18.com/india/the-delimitation-gambit-sharad-pawar-keeps-congress-guessing-and-his-options-open-ws-l-10446473.html)
+
+---
+
+### Lucknow Metro is changing the way the city travels and its markets do business
+*India Today News Desk · general*
+
+## Lucknow Metro is drawing more commuters to markets and commercial hubs across the city. Record ridership and planned expansion underline its growing role in daily travel.
+
+The growing popularity of Lucknow Metro is also reflected in its passenger numbers.
+
+Lucknow,Nov 30, 2026 13:50 IST
+
+Lucknow Metro is doing more than easing the city's traffic woes. Better connectivity, shorter travel times and easier access to commercial hubs are bringing more people to markets, helping businesses and making public transport an increasingly popular choice in the city.
+
+For traders, commuters and residents, the Metro has gradually become a part of everyday life, changing how people travel across Lucknow and access its busy commercial areas.
+
+### MARKETS SEE MORE FOOTFALL
+
+Local trader Zulfi says the Metro's construction phase brought some initial challenges, but improved connectivity has since changed the market's fortunes. He says customer visits have increased, with people from areas such as Jankipuram and Indira Nagar now able to reach markets more conveniently.
+
+The improved connectivity has made it easier for shoppers to travel without having to deal with traffic congestion and the hassle of finding parking. Zulfi believes the expansion of the Metro network will further increase footfall in the area and make local markets more accessible to customers.
+
+For businesses, easier access could mean more shoppers, greater visibility and increased opportunities, particularly as the city's Metro network continues to expand.
+
+COMMUTERS FIND TRAVEL EASIER
+
+For daily commuters, the Metro has made travelling across Lucknow more convenient and predictable.
+
+Aman, a daily passenger, says the direct connectivity from the airport to areas such as Indira Nagar and Munshipulia has made commuting easier. Passengers can also use stations such as Polytechnic to access busy commercial areas, including Hazratganj, without having to navigate the city's traffic.
+
+He believes the Metro's future looks promising, particularly as expansion towards areas such as Balaganj and Dubagga progresses. The expansion is expected to bring more parts of the city within reach of the network and provide relief to residents who currently depend on road transport.
+
+### RIDERSHIP HITS RECORD HIGH
+
+The growing popularity of Lucknow Metro is also reflected in its passenger numbers.
+
+According to the Uttar Pradesh Metro Rail Corporation's annual report for 2024-25, the North-South corridor, stretching 22.878 kilometres from Chaudhary Charan Singh International Airport to Munshipulia, has 21 stations.
+
+The Metro recorded its highest daily ridership on November 3, when around 1.10 lakh passengers travelled on the network. Passenger numbers also remained above one lakh per day for four consecutive days, reflecting growing demand for Metro services.
+
+Hazratganj and Charbagh stations have emerged as among the busiest stations, recording the highest passenger movement.
+
+The rising ridership suggests that more residents are choosing the Metro for daily travel, whether for work, shopping or other commitments.
+
+### PUSH TO PUBLIC TRANSPORT
+
+UPMRC's Operations and Public Relations departments conduct an average of around 300 awareness and outreach programmes every month. Social media campaigns are also being used to encourage people to adopt public transport.
+
+The corporation says reliable and punctual services are helping passengers save time, while reducing dependence on private vehicles could also help ease congestion and lower pollution levels in the city.
+
+UPMRC Managing Director Sushil Kumar said the growing trust of Lucknow residents in Metro services was encouraging. He said the corporation would continue working towards improving passenger facilities and conducting awareness campaigns to encourage more people to use public transport.
+
+As Lucknow continues to grow, the Metro is increasingly becoming more than a transport network. Its impact is being felt in the city's markets, commercial hubs and everyday commute, with improved connectivity opening up new possibilities for both businesses and residents.
+
+\- Ends
+
+---
+
+### Amit Shah Defends Delimitation Bill, Owaisi Fires Back With ‘Razia’ Remark | Lok Sabha | News18
+*News · general*
+
+A heated exchange in the Lok Sabha as Union Home Minister Amit Shah defends the proposed Delimitation Bill, rejecting allegations that the exercise is unconstitutional. Taking aim at the Congress, Shah claims the party prevents Parliament from functioning nearly 80% of the time, adding another sharp...
+
+[Read full article](https://www.news18.com/videos/breaking-news/amit-shah-defends-delimitation-bill-owaisi-fires-back-with-razia-remark-lok-sabha-news18-10446510.html)
+
+---
+
+### US team in India for trade pact talks: Official
+*SECTIONS US team · business*
+
+New Delhi, India and US teams on Monday began negotiations on the first phase of their bilateral trade agreement, days after a US Trade Representative's report proposed a 25 per cent tariff on Indian imports, an official said.
+
+Brendan Lynch is the Assistant US Trade Representative (AUSTR) for South and Central Asia and the US chief negotiator for bilateral trade pact talks with India. Darpan Jain, Additional Secretary in the Department of Commerce is the chief negotiator from the Indian side.
+
+The US deputy chief negotiator is also in India to participate in the negotiations, which are expected to continue for two to three days.
+
+  
+
+"The negotiations will happen for two to three days. The US team landed here last night. The meeting started this morning. The US team has held a meeting with Commerce Secretary Rajesh Agrawal this morning," the official said.
+
+The visit assumes significance as the US Trade Representative's (USTR) report on November 25 proposed 25 per cent tariffs on imports from India, with a provision to cap them at 17 per cent if the two countries agree to a bilateral trade deal, giving it a slight edge over Asian competitors. The report followed a Section 301 investigation by the USTR against 16 countries on issues pertaining to excess manufacturing capacity.
+
+In response to the report, India has stated that the country is committed to working closely with the United States for an early conclusion of a bilateral trade agreement, while rejecting Washington's allegation of having structural excess manufacturing capacity.
+
+The commerce ministry has said that the two countries are engaged in negotiations for a bilateral trade agreement and it has been India's position that any trade-
+
+Commerce and Industry Minister Piyush Goyal, last week, said that the India-US trade deal is nearing completion, with the process and roadmap for finalising the pact, which had earlier held up negotiations, now taking shape.
+
+India and the US in February announced finalisation of contours for the first phase of the Bilateral Trade Agreement (BTA). However, changes in the tariff landscape have led to further negotiations on the agreement. India is seeking lower tariffs for its goods in the US market than its competitor nations such as Bangladesh, Vietnam and Cambodia.
+
+Earlier this month, a two-member team of US officials visited India for talks on trade and customs facilitation issues.
+
+Meanwhile in an event, the commerce secretary said that "with the United States, an interim trade framework as agreed to in February 2026 now provides a foundation for deeper engagement".
+
+---
+
+### TMC Or NCPI? Whose Whip Must 20 MPs Follow On Delimitation Bill, And What If They Defy It?
+*Vani Mehrotra · general*
+
+Former Lok Sabha Secretary-General PDT Achary tells News18 if the 20 MPs remain bound by the TMC whip and if they could face disqualification if they defy it.
+
+[Read full article](https://www.news18.com/india/delimitation-bill-row-tmc-whips-kakoli-ghosh-abhishek-banerjee-20-mps-tmc-ncpi-pdt-achary-ws-l-10446397.html)
+
+---
+
+### Best Stocks To Buy: What Global Brokerages Say About Siemens Energy, Tata Steel And Other Shares
+*Shilpy Bisht · business*
+
+Nomura has maintained a Buy recommendation on Zydus Life, with a target price of Rs 1,450 per share. JP Morgan has upgraded Siemens Energy to Overweight. Know other assessments
+
+[Read full article](https://www.news18.com/business/markets/best-stocks-to-buy-what-global-brokerages-say-about-siemens-energy-tata-steel-and-other-shares-shil-ws-el-10446452.html)
+
+---
+
+### KL Rahul's Quiet Defiance: Closing In On Sunil Gavaskar, And A Glimmer Of Hope In Christchurch
+*Unknown · sports*
+
+India would need to bat through the last day to draw the match and possibly win if the target was revised. There is also the prediction of rain.
+
+[Read full article](https://sports.ndtv.com/new-zealand-vs-india-2026-27/kl-rahuls-quiet-defiance-closing-in-on-sunil-gavaskar-and-a-glimmer-of-hope-in-christchurch-12395708)
+
+---
+
+### From tourist guides to petha shops, Agra women are breaking barriers and building businesses
+*India Today News Desk · general*
+
+## Women across Agra are entering tourism, hospitality, retail and laboratory work. Their journeys reflect growing independence despite continuing family and social resistance.
+
+Women in Agra are increasingly finding space to build careers, businesses and lives on their own terms.
+
+Agra,Nov 30, 2026 13:40 IST
+
+For years, stepping out to work was not an easy choice for many women in Agra. Family restrictions, social expectations and the fear of travelling alone often stood in the way. But things are changing. From guiding tourists through the city's monuments to running hotels, managing traditional sweet businesses and working in laboratories, women are increasingly finding their footing in professions once dominated by men.
+
+### FROM TOURIST GUIDES TO HOTEL OWNERS
+
+For Monika Sharma, becoming a tourist guide was not an easy journey. Her family was initially reluctant to let her work, particularly because the profession required her to travel and interact with people from different places. But over time, she managed to convince them.
+
+Today, she says the change has been significant. The restrictions she once faced at home have eased, and she has greater freedom to travel and work outside. What was once a difficult conversation with her family has gradually become an accepted part of her life.
+
+The shift is also visible in the hospitality sector, where women are increasingly stepping into roles that were traditionally seen as male-dominated.
+
+Rashmi Singh, who runs a hotel in Agra, began her journey with just five rooms. Starting a business was not easy, with questions and scepticism from people around her. But she continued to build it, and her hotel has since expanded to four times its original size.
+
+For Singh, the growth of the business has also meant a change in how she sees herself. She says she no longer carries the fear and hesitation she once felt while stepping into the business world.
+
+### TAKING OVER THE FAMILY BUSINESS
+
+In Agra, where petha is one of the city's most recognisable products, women are also taking charge of businesses that have traditionally been run by men.
+
+Ananya and Tanya, two sisters, stepped into their family's wholesale and retail petha business after their grandfather died. While their father continues to handle the manufacturing side, the sisters took responsibility for running the shop.
+
+Initially, the experience was uncomfortable. They were not used to managing customers or handling the business independently. But as they learned the ropes, that hesitation began to fade.
+
+Today, they manage the shop with confidence, taking decisions and handling the everyday responsibilities of the business.
+
+Their experience reflects a wider change in how women are participating in family businesses. Rather than remaining on the sidelines, they are increasingly becoming active decision-makers and taking ownership of the work.
+
+### WORKING WOMEN, CHANGING ATTITUDES
+
+The change is not limited to entrepreneurship. Women are also entering professions that require them to travel, work long hours and operate in environments where men have traditionally been more visible.
+
+Ritika Jadon and Chhavi, who work at a pathology laboratory, said their families were initially hesitant about their decision to work. Concerns about commuting and safety were among the reasons for the resistance.
+
+But with time, their families became more supportive. The women say they now travel to work with greater confidence and no longer feel the same fear they once did.
+
+They also say the respect they receive has changed, as their work has helped them become more independent and confident.
+
+### A SHIFT THAT IS STILL UNDERWAY
+
+The stories of these women point to a gradual change in Agra's social landscape. Women are increasingly entering the workforce, taking up business responsibilities and making decisions that were once largely left to men.
+
+The change has not happened overnight, and many still face resistance at home and in society. But for women such as Monika, Rashmi, Ananya, Tanya, Ritika and Chhavi, the ability to work, travel and run businesses represents a shift in both opportunity and independence.
+
+From tourist guides and hotel owners to shopkeepers and laboratory workers, women in Agra are increasingly finding space to build careers, businesses and lives on their own terms.
+
+\- Ends
+
+---
+
+### Product(RED) Apple devices are coming back, new HomePod Mini leaks before launch
+*Kazi Nasir · general*
+
+Apple could be getting ready to paint some of its popular products red again. After keeping its signature Product(RED) range away from recent launches, the company is reportedly preparing to bring it back with new special-edition devices. And the first one may have already made an early appearance on a store shelf.
+
+According to Bloomberg's Mark Gurman, Apple is planning to revive its Product(RED) lineup with several new products. Gurman has shared updates on the upcoming launches on X, including reports that Apple Stores have already started receiving inventory. Now, an image of what appears to be a red HomePod mini 2 retail box has surfaced online, giving us an early look at one of the expected products.
+
+### Red HomePod mini 2 spotted before official announcement
+
+The leaked image appears to show the red version of Apple's second-generation HomePod mini in its retail packaging. The box features the speaker in a bright red finish, with matching branding on the side. It also appears to have been photographed inside a store, although the location has not been identified.
+
+Apple has not officially announced the new colour yet. However, the timing is interesting. The special-edition products are expected to arrive on or around December 1, which is World AIDS Day. It is also the 20th anniversary of Apple's partnership with (RED).
+
+The red HomePod mini 2 is not expected to bring any major hardware changes. The second-generation speaker already comes with Apple's S10 chip, 360-degree audio, smart home features and support for stereo pairing. The new version is likely to offer the same experience, with the red finish being the main attraction.
+
+### More red Apple products could be on the way
+
+The HomePod mini 2 may not be the only device getting a fresh coat of red. Gurman has also pointed towards new Product(RED) versions of the AirPods Max 2 and Apple Watch Sport Band.
+
+There could also be a new wrist strap for the iPhone and AirPods Pro. Another reported design detail is a silver-and-white AirPods Max 2 finish with a red Digital Crown.
+
+Apple has not confirmed the products or their launch prices yet. So, we will have to wait for the official announcement to know exactly what is coming.
+
+For those unfamiliar, Apple has partnered with (RED) since 2006. A portion of the proceeds from selected Product(RED) products goes towards supporting the Global Fund's work to fight HIV/AIDS. The return of the red lineup would therefore be more than just a colour refresh.
+
+\- Ends
+
+---
+
+### Within A Week of April Defeat, Opposition MP Exodus Began. By November, BJP Had The Numbers
+*Manjiri Joshi · general*
+
+Delimitation, Defections And 38-MP Shift: From Trinamool Congress, Aam Aadmi Party (AAP) to Shiv Sena (UBT), Bjiu Janata Dal (BJD), how BJP benefited from Opposition's unravelling
+
+[Read full article](https://www.news18.com/india/delimitation-and-defections-how-aap-tmc-sena-ubt-tmc-mp-exodus-that-began-within-a-week-of-april-failure-bolstered-bjp-for-nov-ws-klrt-10446435.html)
+
+---
+
+### Alleged carpet fraud brings Kashmir’s GI verification system into focus
+*Gulzar Bhat · business*
+
+Kashmir has a QR-code-based certification system for hand-knotted carpets, introduced by the Indian Institute of Carpet Technology (IICT) in 2022. | Photo Credit: NISSAR AHMAD
+
+A chargesheet in an alleged fake Geographical Indication (GI) tag case involving a machine-made carpet passed off as a Kashmiri hand-knotted product has brought the region’s carpet authentication system under scrutiny.
+
+Kashmir has a QR-code-based certification system for hand-knotted carpets, introduced by the Indian Institute of Carpet Technology (IICT) in 2022, allowing buyers to scan labels attached to carpets to verify their authenticity and access other details.
+
+Buyers can also enter a unique alphanumeric code printed on the label on the institute’s website if QR-code scanning fails.
+
+## How authenticity is verified
+
+Director of IICT Srinagar, Zubair Ahmed, said the labels carried security features and could not be removed or cloned.
+
+“Labels affixed on the carpets can’t be removed or cloned,” Ahmed said.
+
+He said the labels also contained concealed information that could be detected using ultraviolet rays.
+
+“There is information hidden in the labels which is not visible to the naked eye. It can be seen by using ultraviolet rays,” he added.
+
+Ahmed said the accused was caught because of the stringent security measures put in place to protect the certification labels from tampering and duplication.
+
+However, a recent case investigated by the Crime Branch Kashmir has raised questions about the safeguards against fraudulent use of GI certification.
+
+## Forging certification
+
+The Special Crime Wing of Crime Branch Kashmir has filed a chargesheet before the Judicial Magistrate First Class, Tangmarg, against two persons accused of attempting to sell a synthetic, machine-made carpet as an authentic Kashmiri hand-knotted carpet using allegedly forged GI certification.
+
+The case stems from a complaint by the then Director of Handicrafts and Handloom, Kashmir, alleging that a tourist was induced to purchase the carpet for ₹2.55 lakh. An advance of ₹25,000 was reportedly received and subsequently refunded.
+
+During the investigation, IICT examined the carpet and found it to be synthetic and machine-made rather than hand-knotted. Forensic examination also corroborated digital communications and photographs showing the carpet with the purported GI tag and QR code, according to the Crime Branch.
+
+The chargesheet has been submitted to the court for judicial determination.
+
+The case has renewed questions about whether buyers can independently verify not just a certification label but also the carpet it identifies.
+
+“A buyer should not have to depend solely on a seller’s assurance while purchasing an expensive carpet. The verification system should be simple, transparent and accessible, so that anyone can check whether the carpet is genuinely hand-knotted and GI-certified before making a purchase,” a buyer said.
+
+## Calls for stricter measures
+
+Carpet industry bodies have welcomed the chargesheet and called for stricter monitoring of outlets selling carpets to tourists and a transparent verification mechanism.
+
+“Misuse of the GI tag undermines the credibility of Kashmir’s carpet industry and affects genuine artisans. There should be strict monitoring of outlets selling carpets to tourists and a transparent mechanism that allows buyers to verify the authenticity of products before purchasing them,” a carpet industry representative said.
+
+Published on November 30, 2026
+
+---
+
+### Sensex climbs 1,100 pts as Banks lead midday rally
+*Anupama Ghosh · business*
+
+The Sensex and Nifty 50 extended their opening gains into the afternoon on Monday, led by banking and financial stocks, ahead of India’s second-quarter GDP data due this evening and the Reserve Bank of India’s policy decision on December 4.
+
+At 1.01 pm, the Sensex was at 84,502.02, up 1,162.76 points, or 1.40 per cent, from its previous close of 83,339.26. It had opened at 83,979.03. The Nifty 50 was at 25,914.95, up 307.75 points, or 1.20 per cent, from a previous close of 25,607.20. It had opened at 25,785.70.
+
+## Top gainers and losers
+
+Among Nifty gainers, Kotak Mahindra Bank rose 3.10 per cent to ₹515.50, Axis Bank gained 2.43 per cent to ₹1,413.70, Asian Paints rose 2.39 per cent to ₹2,593.10, Hindustan Unilever gained 2.39 per cent to ₹2,167.80, and Bharat Electronics rose 2.31 per cent to ₹420.95.
+
+Among losers, IndiGo fell 2.44 per cent to ₹5,521.50, Bajaj Auto declined 2.16 per cent to ₹10,258, Max Healthcare lost 1.31 per cent to ₹1,057.30, Hindalco Industries fell 1.05 per cent to ₹913.30, and Coal India slipped 0.80 per cent to ₹385.75.
+
+On the BSE, 4,579 stocks traded, of which 2,450 advanced, 1,833 declined and 296 were unchanged. A total of 118 stocks hit 52-week highs and 94 hit lows. In all, 201 stocks were in the upper circuit and 186 in the lower circuit. The Nifty’s advance-decline ratio was 34:14, according to SBI Securities.
+
+## Banking stocks shine
+
+Banking and financial stocks led the gains. HDFC Bank, ICICI Bank and Kotak Mahindra Bank were the top three contributors to the Nifty’s rise, SBI Securities said. Realty stocks rose more than 2 per cent in early trade, and small-cap stocks drew strong buying, according to Enrich Money. Defence was the best-performing sector, building on Friday’s breakout in the Nifty India Defence index, while media was the weakest. Autos and metals were among the pockets of weakness, with Bajaj Auto and Hindalco in the red.
+
+Consumer stocks also advanced, with Hindustan Unilever and Asian Paints among the top gainers. Healthcare was mixed, as Max Healthcare fell. Coal India’s decline reflected weakness in energy and mining shares, while IndiGo led losses in aviation.
+
+## RBI decision keenly awaited
+
+Investors will watch whether the rally holds. “The market’s ability to sustain these gains at higher levels will be critical in determining whether the recovery develops into a more durable upward move,” said Ponmudi R, CEO of Enrich Money.
+
+For investors weighing rate-sensitive stocks, the central bank’s decision is the next test. Economists expect a 25-basis-point rate increase, which could affect banks, realty and consumer companies, said Hariselvan Radhakrishnan, founder and CEO of HST Wealth. He said the composition of growth, particularly consumption and private investment, would matter most for earnings.
+
+On charts, SBI Securities placed Nifty support at 25,690–25,710 and resistance at 26,000–26,020. A move above 26,020 could take the index to 26,170, it said. For the Sensex, support is at 83,800 and resistance at 84,700. Call writing was heavy at the 25,900 and 26,000 strikes.
+
+## Commodities markets
+
+In commodities, MCX gold traded near ₹125,600, up 0.32 per cent, while MCX silver was near ₹158,600, up 4.13 per cent. COMEX gold was near $3,690, up 0.60 per cent, and COMEX silver near $44.50, up 1.81 per cent. Traders are pricing a near-certain Fed rate hike in December, and the dollar is near its strongest level since April 2025, Enrich Money said.
+
+WTI crude traded in the $83–84 per barrel range, up 0.89 per cent, while MCX crude was near ₹7,839, up 1.37 per cent. Iran has claimed new mine strikes in the Strait of Hormuz, and OPEC+ ended Sunday’s meeting without agreement on key issues. The rupee traded near 92.83 against the dollar, up from about 92.98 at the open.
+
+### More Like This
+
+Published on November 30, 2026
+
+
+---
+
 ## 29 November 2026
 
 ### Man drowns after car falls in waterlogged ditch in Rohtak; fished out 2 days later
