@@ -1,3 +1,599 @@
+## 1 December 2026
+
+### Indian equities eye consolidation after November rally
+*BL Mumbai Bureau · business*
+
+##### CRUDEOIL   7,771.00
+
++ 62.00
+
+##### CRUDEOIL   7,771.00
+
++ 62.00
+
+##### CRUDEOIL   7,771.00
+
++ 62.00
+
+1.  Home 
+2.  Markets 
+
+## Turakhia, CEO of Equirus Securities, said the outlook remains constructive, but investors should expect intermittent profit-booking, not November’s pace
+
+Updated - December 01, 2026 at 09:38 PM.
+
+Indian equity markets may enter a phase of consolidation in December after a sharp rally in November, according to Vishad Turakhia, Chief Executive Officer of Equirus Securities. He said the sustainability of foreign portfolio investor (FPI) inflows will be a key factor.
+
+Turakhia said the underlying outlook remains constructive, but investors should expect intermittent profit-booking rather than a continuation of November’s pace. He described Equirus’s stance as cautiously optimistic and said large-cap stocks appear better positioned, while mid- and small-cap stocks could see greater volatility.
+
+The Reserve Bank of India’s monetary policy meeting on 2–4 December is among the main triggers. In October, the RBI raised the repo rate by 25 basis points to 5.50%. Investors will also track FPI and domestic institutional flows, global liquidity, US bond yields, the dollar, crude oil and the rupee.
+
+November saw record foreign inflows, but Turakhia said buying may continue at a more measured pace. Some inflows may have come from short-covering, reversal of underweight positions and year-end allocations brought forward. He added that India’s limited exposure to the global AI investment cycle has helped as investors reassess technology valuations, though this rotation may not be permanent. Taiwan and South Korea remain competing destinations for foreign capital.
+
+A busy pipeline of IPOs, QIPs and block deals could absorb institutional liquidity and moderate gains. Turakhia said investors should watch subscription levels and post-listing performance.
+
+He said December will test the durability of November’s rally and advised investors to stay selective, focusing on sound fundamentals and reasonable valuations.
+
+Published on December 1, 2026
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+---
+
+### Nykaa opens nationwide contest for brides and bridesmaids
+*BL Mumbai Bureau · business*
+
+Beauty and lifestyle company Nykaa has opened a nationwide contest under its “Nykaa Waali Shaadi” platform, inviting brides-to-be to apply or be nominated by friends and family. Entries are open now.
+
+Selected brides will receive personalised skin consultations and professional hair and makeup from makeup artists, dermatologists and hair stylists. The same services will be extended to their bridesmaids. Winners will be called “Nykaa Wali Brides” and will share the stories behind their weddings.
+
+Cameras will follow the winning groups through pre-wedding skin preparation, look trials, getting-ready moments and the final reveal on the wedding day.
+
+Applicants and nominators can find the entry form through the link on Nykaa’s Instagram handle, @mynykaa. The company said wedding season is already underway.
+
+Nykaa said bridal beauty decisions in Indian weddings are rarely made alone, and are shaped by friends, sisters and other women around the bride. Opening nominations to friends and family, and including bridesmaids in the makeovers, is meant to reflect that, the company said, while encouraging discovery across skincare, makeup and haircare.
+
+The contest builds on Nykaa Waali Shaadi, which began in 2024 as an original series following four real brides. Earlier this year, the company took the platform offline with a wedding pop-up in Chandigarh, where brides, bridesmaids and visitors could try beauty routines ahead of the festive season.
+
+Nykaa said the contest moves the series from following selected brides to featuring winners chosen from across the country.
+
+Published on December 1, 2026
+
+---
+
+### Kindle’s India shift: Amazon moves to US store, readers face a new chapter
+*Jyoti Banthia · business*
+
+Introduced in India in 2012, Kindle gave readers a convenient way to carry hundreds of books in one device. For many, it also meant instant access to titles that were otherwise difficult to find in local bookstores. | Photo Credit: MURALI KUMAR K
+
+For India’s Kindle readers, the next chapter of digital reading will come with a change in address. Amazon is shutting down its India-specific Kindle operations on February 26, 2027, moving readers to its US storefront to buy e-books.
+
+While existing libraries will remain intact and new Kindle devices will continue to be available, the shift raises questions about payment options, publisher access and the future of a digital reading ecosystem that Amazon has spent over a decade building in India.
+
+## Against the tide
+
+For Ishika, a marketing professional who has owned a Kindle since 2016, the device has been a constant through multiple city changes, higher education and work. At a time when social media and AI compete for readers’ attention, she sees reading a book as an effort to swim against the tide. Amazon’s decision, she feels, makes that effort harder.
+
+Introduced in India in 2012, Kindle gave readers a convenient way to carry hundreds of books in one device. For many, it also meant instant access to titles that were otherwise difficult to find in local bookstores.
+
+According to Amazon’s blog post, Kindle e-books will be available to Indian customers only through Amazon.com. All Kindle e-readers will automatically connect to the US Kindle Store, where users can purchase books directly. Readers can continue using their existing Amazon credentials across Kindle devices, the app and the web, without migrating their accounts.
+
+The catch, however, is payments. Customers will need internationally enabled credit or debit cards, or Amazon.com gift cards, to purchase e-books. The widely used Unified Payments Interface (UPI) will no longer be supported. Amazon is also discontinuing Kindle Unlimited, its e-book subscription service, and Prime Reading, which was bundled with its Prime membership in India.
+
+## Cost addition
+
+For readers, the change is not necessarily about losing access to books they have already bought. All previously purchased titles will remain in their libraries and can be downloaded and read on Kindle devices, compatible smartphones and tablets, or through Kindle on the web. The Kindle app and e-readers will also continue to be supported in India.
+
+But the ease of buying a book in a few taps could take a hit. International card requirements could make even an impulsive purchase less straightforward, while currency conversion and additional bank charges could add to the cost.
+
+“Losing UPI is the big one, and with only internationally enabled cards or Amazon.com gift cards accepted, a lot of people who paid with local options will find it harder to buy. Impulse purchases will take a hit for sure,” said Yashraj Sharma, Founder and CEO of Wyzr, a Bengaluru-based non-fiction publishing house.
+
+For publishers, the bigger concern is pricing. E-books are typically priced differently across markets, reflecting local purchasing power and demand. A shift to the US storefront could alter that equation for Indian readers.
+
+“If Indian readers are now charged US-level prices, including for international titles that are popular here, Kindle becomes much harder to justify. If prices stay close to what Indians were paying earlier, I don’t expect a dramatic impact,” Sharma said. He added that Kindle in India had largely remained a small, premium market, comprising people who bought the device or read on tablets.
+
+## New avenue
+
+The move could also open up opportunities for competing digital reading platforms. Kashyap Kompella, Analyst, author, and organiser of LIT Fest, said Amazon’s decision could create room for international competitors as well as homegrown digital reading platforms.
+
+Rakuten’s Kobo, for instance, offers an e-book subscription in India at ₹149 a month, while Google Play Books supports UPI payments and benefits from Android’s reach in a predominantly smartphone-first market.
+
+For readers, then, the question is no longer just whether their old Kindle library will survive. It is whether buying the next book will remain as effortless, and affordable, as it once was.
+
+Published on December 1, 2026
+
+---
+
+### Editorial. Bigger House
+*The HinduBusinessLine · business*
+
+Voting on the Constitution (131st Amendment) Bill, 2026, the Delimitation Bill, 2026, and the Union Territories Laws (Amendment) Second Bill, 2026, underway in the Lok Sabha during the special session of Parliament, in New Delhi on Tuesday. (Sansad TV/ANI Video Grab) | Photo Credit: ANI
+
+The ruling BJP has successfully managed to gather a two-third majority in the Lok Sabha to push through perhaps the most critical legislative package of its tenure. The passage in the Lok Sabha of a clutch of bills — including the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, the Union Territories Laws (Amendment) Second Bill, 2026 and the Delimitation (Second) Bill, 2026 — is not merely about implementing women’s reservation. It seeks to recast the representational map of the country through delimitation that would redraw the boundaries of parliamentary and assembly constituencies and take the total number of seats in the Lok Sabha from 543 to 850 with a comparable expansion in all provincial legislatures.
+
+Politically, it has the potential of moving the needle for the BJP from being on the backfoot after the students’ agitation to a renewed triumphalism on the eve of crucial Assembly elections in five States. Indeed, the promise of 33 per cent reservation to women is a potent rallying point. So far as the letter of the law is concerned, the 132nd Constitution Amendment Bill appears to have addressed the central anxieties that had doomed its predecessor. By providing a uniform 50 per cent expansion of Lok Sabha seats for every State, it preserves their relative share of representation, while extending the freeze on inter-state allocation until 2051. The Constitutional text offers a reassurance that States which have successfully pursued population stabilisation will not be disadvantaged in the arithmetic of representation.
+
+Yet, the spirit of the law tells a different story on adequate representation and federal equity. Simply expanding the House in line with population growth does not guarantee effective representation. Even at 543 Members, MPs struggle to find floor time to raise issues. How will adding 272 more ensure voters’ concerns are better heard? A mature deliberative process before the passage of the legislation would have examined global precedents. In the US, the House of Representatives has retained a strength of 435 since 1929. The EU Parliament has a principle of degressive proportionality where every small State has a minimum number of seats and every large state has a ceiling.
+
+Now that the Bills have been passed, the real test will lie in the fairness, transparency and integrity of delimitation. The SIR process and delimitation in Assam and J&K leave little cause for complacency. In Assam, delimitation has led to allegations of manipulation of electoral boundaries, with villages being shifted to constituencies far removed from them and islands of territory created within constituencies to be attached to others far away. Home Minister Amit Shah’s assurances on the floor of the House must translate into verifiable safeguards and appointment of persons of high integrity in the proposed Delimitation Commission. Delimitation must not turn into another contentious exercise that raises doubts over credibility of the electoral process.
+
+Published on December 1, 2026
+
+---
+
+### Indian consumers may have to pay more for chicken and eggs soon
+*V Sajeev Kumar · business*
+
+Egg and chicken prices are set to turn pricey for consumers as the poultry sector is embarking on a twin strategy of increasing prices and cutting production to tide over the current crisis of rising input costs.
+
+Prices of inputs, mainly feed materials such as maize, soybeans and edible oils, are surging, as their kharif production has been affected due to El Niño-caused dry conditions.
+
+“Maize prices have touched ₹34,000 a tonne, and soybean is now touching ₹77,000-78,000 a tonne. The cost of production has gone up significantly. With ethanol production also absorbing more maize, the availability of feed raw materials has become a major concern,” said Naveen Pasuparthy, President, Karnataka Poultry Farmers and Breeders Association.
+
+## Can’t absorb hikes
+
+A  poultry farm owner based in Chennai said prices of chicken could be hiked by ₹50 a kg in view of the high maize and soybean prices. These are used in the feed for chicken. 
+
+Sumit Sureka, Chairman, CLFMA of India, said the poultry industry could not be expected to absorb rising input costs indefinitely while continuing to supply affordable protein to millions of Indian consumers. “With feed accounting for nearly 65–70 per cent of poultry production costs, the sustained increase in maize and soybean meal prices has pushed producers into an increasingly unviable situation,” he said.
+
+When production costs rise, but market realisations fail to keep pace, the industry is left with very little room to sustain operations, said Surekha.
+
+## Materials’ shortage
+
+With shortages of maize and soya driving up production costs, the poultry industry is facing severe cost pressures. “Costs have gone up by up to 50 per cent, with prices of maize going up to ₹33 a kg from ₹20 a kg last year. Soybean prices have also risen to ₹76 from ₹45 a kg. As a result, the overall costs have gone up, while the poultry meat prices are depressed due to the negative sentiment in the consumer market,” said Ravinder Reddy, General Secretary of the Telangana Breeders Association.
+
+Poultry feed costs will increase by as much as 30 per cent, according to T.P. Sethumadhavan, former Director of Entrepreneurship, Kerala Veterinary and Animal Sciences University.
+
+The overall poultry production cost will increase by up to 40 per cent, he said, adding that the break-even price of chicken could cross ₹100 per kg
+
+Pramod TS, secretary of the Poultry Farmers and Traders Samithy, said a rise of around 30 per cent in the prices of key raw materials, including maize, soya oil and imported medicines, was creating hurdles for broiler production. Labour shortages have further compounded the difficulties faced by poultry farmers.
+
+## Unremunerative at current prices
+
+Karnataka poultry association’s Pasupathy said with feed costs rising sharply, poultry companies have decided to reduce production rather than continue to incur losses. 
+
+“We cannot produce at the current levels and sell at a loss. The entire industry is bleeding. We have decided to reduce production by around 25 per cent,” he said, adding that the impact of the production cuts will be visible by January. 
+
+The industry is also reducing chick placements and considering premature culling of breeding stock to bring down output.
+
+Telangana association’s Reddy said retail prices might go up by 5-10 per cent over the next three weeks with the auspicious _Karthika_ month getting over next week.
+
+Farm-gate price of broiler chicken is currently ruling at around ₹107-115 per kg, amid higher bird production. With the production cost estimated at ₹121-130 per kg, farmers are incurring losses, making the prevailing prices unsustainable. Retail prices of processed poultry products are estimated at around ₹300 per kg. Edible oil prices are up by about 5 per cent at about ₹150 a kg.
+
+## Kharif estimates
+
+“However, prices are likely to move up by January as farmers may be forced to curtail production in response to rising input costs,” he said.
+
+Pasupathy said that based on his association’s satellite data crop survey, maize production is 25 per cent and soybeans 26 per cent lower due to an erratic south-west monsoon. 
+
+According to the Ministry of Agriculture and Farmers’ Welfare, maize production is estimated 14 per cent lower this crop year to June 2027 at 26.06 million tonnes (mt) and soybeans output is projected to slip by 18 per cent to 10.24 mt. 
+
+“The consumer will unfortunately see prices rise by January. We have to pass on the higher cost of production to the consumer and reduce output so that prices improve to a sustainable level,” Pasuparthy said. 
+
+The poultry industry believes that reducing production is necessary to stabilise prices and ensure the financial sustainability of companies and the wider poultry value chain. The industry has been trying to convince the Government to open up imports.
+
+## Reflection of economic stress
+
+Sureka said the proposed reduction in chick placements is not a price manipulation exercise; it is a reflection of the economic stress the sector is facing and an attempt to bring supply in line with market demand. 
+
+“Producers cannot be expected to continue producing at a loss simply to maintain artificially low market prices. Price realisation must reflect the actual cost of production if the industry is to remain sustainable,” he said.
+
+Poultry associations have appealed to the Government to support the industry through timely policy interventions and ensure that quality protein remains available to the common man at affordable prices.
+
+“Otherwise, the burden will ultimately fall on consumers, further aggravating the existing challenges of protein deficiency and malnutrition in the country,” said Reddy.
+
+_(With inputs from Subramani Ra Mancombu in Chennai)_
+
+Published on December 1, 2026
+
+---
+
+### Gold loan woes: Falling prices put family jewellery at risk as lenders issue auction notices, says report | Mint
+*Garvit Bhirani · economy*
+
+Thousands of families who pledged gold jewellery to secure loans are facing the prospect of losing their heirlooms as a sharp correction in bullion prices pushes loan-to-value (LTV) ratios beyond permissible limits, prompting lenders to issue repayment demands and auction notices. The growing stress in the gold-loan market has brought generational wealth into focus, with borrowers being asked to repay part of their dues or provide additional collateral to prevent their jewellery from being sold.
+
+The scale of the concern became apparent after Fedbank Financial Services (Fedfina) published an extensive newspaper auction notice covering an estimated 25,000 gold-loan account numbers, according to a _Business Today_ report on December 1. The notice listed pledged ornaments scheduled for auction on December 24. Bajaj Finance has reportedly issued a similar auction advertisement.
+
+The developments come amid a steep decline in gold prices from their January 2026 highs, reducing the value of jewellery held as security by banks and non-banking financial companies (NBFCs).
+
+## Why are gold loan borrowers receiving auction notices?
+
+According to an _Economic Times_ report published on November 26, gold finance companies have started issuing legal auction notices after falling gold prices pushed LTV ratios beyond regulatory limits. The breaches were reported in nearly 40% of gold-loan portfolios at some financiers, with the ratio exceeding 95% in certain cases, people familiar with the matter told the publication.
+
+Gold prices have fallen around 35% from their January peak and 11% in November, according to the report. The correction has triggered margin calls for a substantial number of borrowers, marking a significant development for lenders after nearly four years.
+
+The LTV ratio measures the loan amount against the value of the pledged gold. When gold prices decline, the collateral becomes less valuable even if the borrower's outstanding loan remains unchanged. Consequently, the LTV ratio rises, potentially breaching the limit prescribed by the Reserve Bank of India (RBI).
+
+For example, a borrower who takes ₹75,000 against jewellery valued at ₹1 lakh starts with an LTV ratio of 75%. If the gold's value falls by 15%, the collateral is worth ₹85,000 and the ratio rises to approximately 88%. A 25% decline would push the ratio to 100%, despite no increase in the original borrowing.
+
+## What are lenders asking borrowers to do?
+
+Lenders are contacting affected customers and offering them an opportunity to restore the required collateral coverage before proceeding with auctions.
+
+According to executives cited by _ET_, borrowers can either make an upfront partial repayment or pledge additional gold to address the shortfall. Legal auctions are generally conducted 30 days after the notice is served.
+
+The RBI's revised lending directions prescribe maximum LTV ratios of 85% for consumption loans up to ₹2.5 lakh, 80% for loans above ₹2.5 lakh and up to ₹5 lakh, and 75% for loans exceeding ₹5 lakh.
+
+## Gold loan market expands as repayment stress builds
+
+The pressure on borrowers comes against the backdrop of rapid expansion in gold-backed lending. According to credit information company CRIF, India's gold-loan portfolio reached approximately ₹23 lakh crore as of September 30, accounting for around 12% of the country's ₹185 lakh crore retail-loan market.
+
+The RBI's concern has also been linked to the growing share of lending to existing customers through higher loan amounts, renewals and top-up facilities, rather than a proportionate increase in borrowers or the quantity of gold pledged.
+
+Data from TransUnion CIBIL showed that gold-loan non-performing assets (NPAs) increased to 0.3% at the end of August 2026, compared with 0.16% on March 31.
+
+Mayank Sharma, president-lending at IIFL Finance, told _PTI,_ "At the current gold price, there will be a greater focus on customer collections and interest collections."
+
+He also indicated that gold auctions could increase across the industry as lenders step up recovery efforts following the price correction.
+
+## Can borrowers prevent their jewellery from being auctioned?
+
+An auction notice does not mean that pledged jewellery will be sold immediately. Borrowers can approach their lenders to understand the shortfall and explore repayment or additional collateral options within the notice period.
+
+According to an _ET BFSI_ report, lenders must provide borrowers adequate notice to settle outstanding dues before initiating auction proceedings. The first auction's reserve price cannot be lower than 90% of the current value of the pledged gold. If two auctions fail, the reserve price can be reduced to 85%.
+
+After an auction, lenders must share details of the sale proceeds and the amount adjusted against the borrower's outstanding dues. Any surplus must be returned within seven working days of receiving the full auction proceeds.
+
+### About the Author
+
+Garvit Bhirani
+
+Garvit Bhirani is a journalist based in Gurugram. He is a Deputy Chief Content Producer at LiveMint, where he covers national and international news stories, focusing on accuracy and compelling storytelling for readers. <br><br> With a total of six years of experience in journalism, he has previously worked with Vaco Binary Semantics for Google, taking on the role of news curation lead, and reported from the field on health, education, and agriculture stories for 101reporters and News9. He has also served as a content editor for entertainment and news media organisations. <br><br> Garvit holds bachelor’s and master’s degrees in journalism and mass communication from Guru Gobind Singh Indraprastha University and Gurugram University, respectively. During college days, he joined India’s only non-profit student journalism network, where he anchored daily news updates and produced his own weekly show called ‘Data Fix’. <br><br> He was selected for the YES Foundation Media for Social Change Fellowship in Delhi, the Talking Data to the Fourth Pillar residential workshop, and the VOICE Fellowship in Pune. <br><br> He holds certificates in COVID-19-verification reporting, data journalism, food & agriculture, tech policy, media literacy and countering misinformation, and tackling election disinformation courses from Thomson Foundation, IndiaSpend, The Dialogue, US Mission in India, and AFP. <br><br> He can be reached on <a href="https://www.linkedin.com/in/garvit-bhirani">LinkedIn</a> or on <a href="https://x.com/GarvitBhirani">@garvitbhirani</a> on X
+
+---
+
+### Gold customs tariff value revised from December 1, 2026: CBIC sets rate at US$1,169 per 10 grams for specified imports | Mint
+*Ravi Hari · economy*
+
+## The revision does not automatically increase the customs duty rate. However, assuming the applicable duty rate and other factors remain unchanged, a higher tariff value can increase the customs duty payable on covered imports.
+
+The revised tariff value of US$1,169 per 10 grams applies to two categories of gold imports. (AI image for representational purpose)
+
+The Central Board of Indirect Taxes and Customs (CBIC) has revised the customs tariff value for specified gold imports to US$1,169 per 10 grams, effective December 1, 2026, up from US$1,149 per 10 grams notified on November 24, 2026.
+
+The revision increases the tariff valuation by US$20 per 10 grams. The tariff value serves as the prescribed basis for calculating customs duty on specified gold imports and does not, by itself, change the applicable customs duty rate.
+
+According to a report by TaxGuru, the revised tariff value has been notified dated November 30, 2026, issued under Section 14(2) of the Customs Act, 1962. The notification replaces the earlier tariff values with effect from December 1, 2026.
+
+## Which gold imports are covered?
+
+The revised tariff value of US$1,169 per 10 grams applies to two categories of gold imports:
+
+\- Gold covered under specified customs notification benefits: Gold in any form eligible for the benefit under serial number 194 of Notification No. 45/2025-Customs dated October 24, 2025.
+
+\- Specified gold bars, coins and findings: Gold bars, excluding tola bars, bearing the manufacturer's or refiner's engraved serial number and weight in metric units; gold coins with a gold content of at least 99.5%; and gold findings, subject to the notification's exclusions for imports through post, courier or baggage.
+
+Gold findings refer to small jewellery components such as hooks, clasps, clamps, pins, catches and screw backs used to hold jewellery together.
+
+## How does the revised tariff value affect importers?
+
+The customs tariff value is a prescribed valuation benchmark used to calculate import duty on specified goods. The increase from US$1,149 to US$1,169 per 10 grams raises the prescribed valuation by approximately 1.74%.
+
+The revision does not automatically increase the customs duty rate. However, assuming the applicable duty rate and other factors remain unchanged, a higher tariff value can increase the customs duty payable on covered imports.
+
+---
+
+### Bajaj Life launches global equity fund tracking S&P Global 100
+*BL Mumbai Bureau · business*
+
+Bajaj Life Insurance on Tuesday launched the Bajaj Global Diversified Equity Fund, which aims to give investors long-term capital appreciation through exposure to global developed-market equities. The New Fund Offer (NFO) closes on December 13, 2026.
+
+The fund seeks investment results that correspond to the performance of the S&P Global 100 Index. It offers exposure to established global businesses in sectors such as technology, financial services, healthcare and consumer goods.
+
+Investors can access the fund through USD-denominated life insurance policies offered by Bajaj Life IFSC Insurance Office, under the International Financial Services Centre (IFSC) framework in GIFT City.
+
+The company says geographical diversification is a key feature of the fund, allowing investors to look beyond domestic markets while potentially reducing concentration in a single economy.
+
+“Global markets offer access to established businesses and growth opportunities beyond domestic boundaries,” said Srinivas Rao Ravuri, Chief Investment Officer, Bajaj Life Insurance. He said the fund aims to help customers diversify their portfolios and take part in the long-term growth of leading global companies.
+
+The launch adds to the insurer’s existing investment offerings, letting customers broaden their exposure beyond India through a single fund.
+
+Bajaj Life Insurance, formerly Bajaj Allianz Life Insurance Company, has operated since 2001 and is a subsidiary of Bajaj Finserv Limited. As of March 2026, it served over 3.47 crore customers through 598 branches and managed assets worth ₹1.34 lakh crore. Its Gross Written Premium rose 21 per cent in FY 2025-26, and its claim settlement ratio stood at 99.33 per cent.
+
+Published on December 1, 2026
+
+---
+
+### Air India resumes Tel Aviv-Delhi flights after long suspension over security concerns
+*Press Trust · general*
+
+## Air India resumed its Tel Aviv-Delhi service on Tuesday after a long suspension. The five-times-weekly operation restores a direct link amid continuing regional travel disruption.
+
+The airline, which had suspended its Tel Aviv-Delhi flights due to security concerns in West Asia, will operate five weekly flights on the route. (File Photo)
+
+Air India on Tuesday resumed operations on the Tel Aviv-Delhi route after a long suspension, restoring a direct air link between India and Israel.
+
+Air India flight AI140 took off from Tel Aviv on Tuesday at 12:45 hours (local time), delayed by two hours and 15 minutes, due to the late arrival of flight AI139 from Delhi to Tel Aviv.
+
+The airline, which had suspended its Tel Aviv-Delhi flights due to security concerns in West Asia, will operate five weekly flights on the route.
+
+With the Fly Dubai operations to Tel Aviv still suspended following an attempt by an Omani pilot to crash the aircraft -- saved by the heroic efforts of the lead Indian pilot Smit Machchhar -- the resumption of Air India operations brings a major relief to people looking to travel eastward.
+
+\- Ends
+
+Tune In
+
+---
+
+### Ramco Systems appoints Gayathri R as new CFO
+*BL Chennai Bureau · business*
+
+Ramco Systems has announced the appointment of Gayathri R as the company’s new Chief Financial Officer.
+
+Gayathri will be replacing Ravikula Chandran R, who superannuated from the services on November 30, 2026, the company said in an exchange filing.
+
+Gayathri is a Chartered Accountant and joined Ramco Systems in February 2003. “Over the years, she has played a key role in strengthening financial controls, supporting strategic decision-making, and contributing to overall governance and operational excellence,” the company added.
+
+Published on December 1, 2026
+
+---
+
+### Karnataka poultry firms to raise minimum grower charge to ₹8/kg
+*Vishwanath Kulkarni · business*
+
+Poultry industry in Karnataka has agreed to increase the minimum growing charge paid to contract poultry farmers to ₹8 per kg, the highest in the country.
+
+This follows discussions with the State government and the industry representatives, after a section of farmers staged protest recently and disrupted the supplies to Bengaluru market demanding an increase in minimum growing charges of ₹10 per kg.
+
+Previously, the poultry integrators paid a minimum growing charge of ₹6.20 per kg in Karnataka.
+
+“We have agreed to increase the minimum growing charge to ₹8 per kg,” said Naveen Pasuparthy, President, Karnataka Poultry Farmers and Breeders Association. This will be the highest minimum growing charge being paid to poultry farmers in the country, he added.
+
+Poultry companies work with farmers under the contract farming arrangement. The contract farming in poultry operates on a minimum growing charge, with additional incentives linked to performance parameters such as feed conversion ratio, yield and livability among others, Pasuparthy said.
+
+The minimum growing charge paid to farmers by poultry integrators stood at ₹6.50 per kg in Tamil Nadu and Kerala, ₹5.50 in Telangana and Andhra Pradesh and ₹5.75 in Maharashtra. In other States such as Gujarat, Chhattisgarh, Madhya Pradesh, West Bengal, Odisha, Jharkhand, Bihar, Assam, Haryana, Punjab, Uttar Pradesh, Uttarakhand, Rajasthan and Jammu & Kashmir, there is no concept of fixed minimum standard growing charges. Instead growers are paid based on the performance and efficiency, he said.
+
+Beyond the minimum growing charge, there’s an incentive system, based on the performance and most farmers earn between ₹9 and ₹16 per kg depending on their performance, Pasuparthy said. The minimum charge was intended to cover the basic costs of raising birds, while the incentive component rewarded farmers, who achieved better performance.
+
+While the industry has agreed to increase the minimum growing charge to ₹8 per kg, the sporadic disruption by a small number of agitating farmers was affecting the poultry farmers, traders, logistic operators and consumers in Bengaluru, Pasuparthy said. Some instances of poultry vehicles entering Bengaluru were obstructed causing delays and affecting operations of the companies, he said adding that the industry association has sought the help of police to carry out their operations smoothly.
+
+Published on December 1, 2026
+
+---
+
+### Letters to the Editor dated December 1, 2026
+*The HinduBusinessLine · business*
+
+1.  Home 
+2.  Opinion 
+3.  Letters 
+
+Updated - December 01, 2026 at 09:32 PM.
+
+## Robust economy
+
+Despite elevated energy prices and global uncertainties, the Indian economy has maintained its growth momentum, surpassing most expectations.
+
+This underscores the resilience of the Indian economy amid challenging global conditions.
+
+The disaggregated data reveal that the industrial sector continued to expand at a robust pace, while utilities (electricity, gas and water supply) and construction also registered strong growth.
+
+With inflation having already breached the upper threshold of the RBI’s inflation-targeting framework and economic growth gathering greater-than-expected momentum, the Monetary Policy Committee (MPC) faces an increasingly delicate balancing act.
+
+It must ensure that the pursuit of price stability does not undermine the growth momentum, while avoiding inflationary pressures that could erode the economy’s hard-won gains.
+
+M Jeyaram
+
+Sholavandan (TN)
+
+## Policy challenges
+
+With reference to the article “Tailwinds boost GDP growth in Q2” (December 1). Growth is encouraging, but policymakers should not mistake favourable conditions for permanent strength.
+
+Elevated inflation, uncertain conditions and uneven sectoral performance could weaken momentum.
+
+The Reserve Bank must therefore weigh price stability against the cost of higher borrowing for households and businesses.
+
+A rate increase may restrain inflation, but excessive tightening could discourage investment and employment.
+
+Better coordination between monetary policy and targeted fiscal measures is essential, to ease food-supply pressures and support productive capacity.
+
+The test is whether growth generates secure jobs, rising incomes and affordable essentials for all.
+
+Economic confidence must rest on broad-based improvement, not headline GDP alone.
+
+BA Avyaan
+
+Perundurai (TN)
+
+## AI risks
+
+With reference to ‘Understanding balance, context in policy’ (December 1), it is pertinent to note the conservative attitude of India towards AI policies, either based on the natural rigid risk consciousness or emanating from circumstantial favourable conditions precipitated from unexpected geographical moments, ultimately paving way for creation of prudent risk-free regulations and policy making.
+
+The opinion that the country’s potential hinges on comparative advantage in services, agriculture and manufacturing and diversification in a volatile world is an excellent risk moderating strategy, instead of the unpredictable dependence on AI.
+
+Sitaram Popuri
+
+Bengaluru
+
+## Tariff threat
+
+It is with reference to the article ‘US tariff turbulence’
+
+(December 1).
+
+The USTR’s 25 per cent tariff proposal has led to uncertainties for Indian exporters.
+
+These developments necessitate proactive strategies to mitigate risks in both short and long term. Implementing immediate and forward looking strategies is critical now to minimise risks, maintain stability and drive sustainable growth.
+
+For Indian firms diversifying export market, renegotiating trade agreements, shifting focus to value added services and enhancing supply chain resilience is the way forward.
+
+P Victor Selvaraj
+
+Palayamkottai (TN)
+
+Published on December 1, 2026
+
+---
+
+### Supreme Court firms up DGP appointment norms
+*The Hindu Bureau · business*
+
+The Supreme Court directs UPSC to amend its empanelment guidelines within eight weeks, reinforcing seniority-based selection | Photo Credit: KSL
+
+The Supreme Court on Tuesday tightened the appointment norms for Directors General of Police in States, holding that eligible police officers who have completed 32 years of service (Level-16 pay matrix) will be considered by the Empanelment Committee of the Union Public Service Commission (UPSC) in the first instance.
+
+The judgment by a three-judge Bench headed by Chief Justice of India Surya Kant directed that officers in the rank of Additional Director General of Police (ADGP) or Level-15 would be considered only if no officers in the Level-16 pay matrix under the Indian Police Service (Pay) Rules, 2016 (IPS Pay Rules) were found either available or suitable in the zone of consideration for appointment.
+
+“The two tiers of the zone of consideration shall not be conflated, and no State shall forward a combined list of Officers in Level-16 and Level-15 for consideration by the Committee,” the judgment authored by Chief Justice Kant directed.
+
+The decision should be incorporated in the UPSC’s ‘Guidelines for Empaneling Officers for appointment as Director General of Police (Head of Police Force)’ within the next eight weeks.
+
+“Once a proposal has been forwarded to the Commission \[UPSC\], the State shall not alter or enlarge it on its own. Any revised proposal may be forwarded only with the leave of the Supreme Court,” the court directed.
+
+The judgment is the latest development in a series of litigation concerning the DGP appointment.
+
+In a 2006 judgment in the Prakash Singh case, the court had stressed that the office of DGP should be divorced from political or other external pressures. It had invoked its extraordinary powers under Article 142 to direct that DGPs must be selected by State governments from among the three seniormost and meritorious officers empanelled by the UPSC. The court had thrown out the “concept” of acting DGPs. It had held that State police chiefs should have a minimum fixed tenure of two years.
+
+Subsequent apex court orders in July 2018 and March 2019 detailed the appointments mechanism, which would start with the State government sending a proposal to the UPSC three months ahead of the retirement of the incumbent DGP. The UPSC would prepare a panel of suitable officers. The State would appoint one of the empanelled officers as DGP “immediately”.
+
+The December 1 judgment was based on petitions alleging that the Odisha DGP appointment was in violation of the Prakash Singh judgment.
+
+The court directed that the process of empanelment for the DGP appointment for Odisha would stand restored to the stage of the initial proposal on May 14, 2026.
+
+The court directed that the Committee would, within a week, assess the suitability of the three Level-16 officers, namely, Sudhanshu Sarangi, Susanta Kumar Nath and Raosaheb Punjabrao Koche, included in the May 14, 2026 proposal. If these officers are found unsuitable, for reasons to be recorded in writing, the State should forward a list of Level-15 officers to the UPSC for consideration.
+
+“The rule of law depends, in no small measure, upon the independence of those entrusted with its enforcement. Nowhere is that imperative more exacting than in the office of the Director General of Police (Head of Police Force) (DGP (HoPF)), who leads the police establishment of an entire State,” the court observed. Eom
+
+Published on December 1, 2026
+
+---
+
+### It's history, not opinion: India raps Bangladesh Speaker over 1971 war, Pak remarks
+*India Today News Desk · general*
+
+The Ministry of External Affairs on Tuesday (December 1) firmly defended India's "consistent support for the 1971 Liberation War" after Bangladesh Parliament Speaker Hafiz Uddin Ahmad **questioned New Delhi's intentions during his visit to Pakistan**. Speaking at the Pakistani Parliament, Ahmad had claimed that India's intervention that resulted in Pakistan's defeat and the birth of Bangladesh, was aimed at weakening the Islamic Republic, rather than helping Bengalis.
+
+On Tuesday, responding to a question at the Ministry of External Affairs' weekly press briefing, official spokesperson Randhir Jaiswal said India's support for Bangladesh's liberation was a matter of historical record and could not be disputed.
+
+Jaiswal's statement came after a journalist asked him about Ahmad's remarks in Islamabad, where he questioned India's role in the 1971 war and accused New Delhi of using the pretext of helping Bengalis to weaken Pakistan.
+
+"Sir Bangladesh speaker Hafiz Uddin Ahmad in Islamabad questioned India's role in the 1971 Liberation War, saying India only wanted to weaken Pakistan and used Bengalis. He's even called India a Muslim-hating country sheltering Sheikh Hasina. But when he returned to Dhaka, he said Bangladesh remains grateful for India's assistance in 1971. How does India view these contradictory remarks and has New Delhi sought a clarification from Dhaka?" the journalist asked Jaiswal.
+
+"As we prepare for Vijay Diwas, which is to be held this month, the events of 1971 and India's unstinting support for the Liberation War of Bangladesh are a matter of documented history, not of opinion," Jaiswal answered.
+
+Recalling the Pakistani military crackdown in what was then called East Pakistan, Jaiswal referred to Operation Searchlight, launched on March 25, 1971, which marked the beginning of a brutal campaign directed against the Bengali population.
+
+"It will be useful to recall that Operation Searchlight, which was launched on 25th of March 1971, led to horrific atrocities in Bangladesh, and no amount of whitewashing of these historical realities can change things," the MEA spokesperson stated.
+
+Jaiswal also underlined that India's "approach and relationship with Bangladesh, continued to be open, friendly and people-centric."
+
+When a different journalist separately asked about Hafiz Uddin Ahmad's remarks, Jaiswal said, "I would say that we have noted them."
+
+> VIDEO | Delhi: When asked about the comments made by the Bangladesh Parliament Speaker Hafiz Uddin Ahmad during his visit to Pakistan, MEA spokesperson Randhir Jaiswal says, "...As we prepare for Vijay Diwas, which is to be held this month, the events of 1971 and India's consistent support for the liberation war of Bangladesh are a matter of documented history, not opinion. It will be useful to recall that Operation Searchlight, which was launched on March 25, 1971, led to horrific atrocities in Bangladesh, and no amount of whitewashing of these historical realities can change things. Our approach to our ties and relationship with Bangladesh continues to be open, friendly and people-centric..."— Press Trust of India (@PTI\_News) December 1, 2026
+
+### WHAT DID THE BANGLADESH SPEAKER SAY DURING PAKISTAN VISIT?
+
+The MEA's response came days after Bangladesh's Parliament Speaker **Hafiz Uddin Ahmad questioned India's role** in the 1971 Liberation War during his official visit to Pakistan from November 23 to 29.
+
+Speaking to reporters in Islamabad, Ahmad, himself a veteran of the Liberation War, claimed that India had not helped Bengalis during the war but had instead sought to weaken Pakistan. He also accused New Delhi of turning Bangladesh into a "colony" during former Prime Minister Sheikh Hasina's 15-year rule.
+
+"In 1971, India did not help the Bengalis but played a role in weakening Pakistan. Bengalis had demanded democracy, but they were not given their rights. It had become a colony of the neighbouring country, because of which the people suffered greatly," BBC Urdu quoted Ahmad as saying.
+
+However, after returning to Dhaka on November 30, Ahmad struck a different note, **acknowledging India's assistance during the Liberation War** and expressing gratitude for it. "We are very grateful that India helped us in the Liberation War. However, I have already spoken to the motive for its help," he told reporters.
+
+He also demanded that Pakistan acknowledge its wrongdoing and apologise for the genocide committed by its forces in 1971. "We will never support the genocide they committed. That is why they should admit their mistakes," he said.
+
+The Speaker subsequently maintained that his remarks questioning India's intentions were his personal opinion and did not undermine Bangladesh's Liberation War.
+
+### INDIA'S CONTRIBUTIONS TO BANGLADESH'S WAR OF LIBERATION
+
+India's role in Bangladesh's Liberation War was extensive, and as Randhir Jaiswal noted, "documented history".
+
+After the Pakistani forces launched Operation Searchlight in East Pakistan in March 1971, nearly 10 million refugees came into India fleeing the violence. India provided them with shelter and sustenance.
+
+New Delhi also trained and equipped thousands of Bengali freedom fighters, known as the Mukti Bahini (Army of Freedom). And after Pakistan launched Operation Chengiz Khan, its failed pre-emptive strike on Indian Air Force bases on December 3, 1971, the Indian Armed Forces entered the war on both the eastern and western fronts, fighting alongside the Mukti Bahini.
+
+In a campaign lasting only 13 days, Indian forces swept aside Pakistani defences in what is now Bangladesh and marched to the gates of Dhaka. The war culminated with the surrendering of 93,000 Pakistani soldiers on December 16, 1971, which is celebrated in Bangladesh as Bijoy Dibosh (Victory Day).
+
+On December 6, 1971, Bangladesh was recognised as an independent nation.
+
+Now, as India prepares to mark 55 years of the victory of 1971, New Delhi's response serves as a reminder of the shared history of the two countries. While the Bangladeshi Speaker questioned India's motives, the MEA has made it clear that India's contribution to Bangladesh's liberation is a matter of historical record, not interpretation.
+
+\- Ends
+
+---
+
+### Delhi Police launches 24x7 MANAS 1933 control room for drug tip-offs
+*India Today News Desk · general*
+
+Delhi Police on Tuesday launched a round-the-clock control room for the national narcotics helpline MANAS 1933, allowing people to directly report drug trafficking, peddling and the sale of narcotic substances, news agency PTI reported.
+
+Calls made to the toll-free helpline from Delhi will now be received directly by the Delhi Police control room, enabling faster verification of information and action on tip-offs. Police said the identity of informers would be kept strictly confidential.
+
+Police Commissioner Anurag Kumar inaugurated the control room at the Anti-Narcotics Task Force office of the Crime Branch in Daryaganj. Senior officials of Delhi Police and the Narcotics Control Bureau attended the event.
+
+MANAS, or Madak Padarth Nishedh Suchna Kendra, is the NCB's national narcotics helpline initiative under the Ministry of Home Affairs. It was launched on July 18, 2024, and expanded in January 2025 to include Anti-Narcotics Task Force units from all states and Union Territories, including Delhi Police.
+
+People can use the helpline to anonymously share information about the trafficking, peddling, sale, supply and distribution of narcotic substances.
+
+The control room, set up with assistance from NCB Delhi, is intended to strengthen coordination between citizens and law enforcement agencies in tackling the drug problem in the national capital, PTI reported. It also aims to encourage people, particularly youngsters and families affected by drug abuse, to seek timely help and support while assisting the police in taking action against drug traffickers.
+
+At the inauguration, Kumar urged police personnel to work towards making Delhi drug-free by 2029, in line with the Centre's vision of a “Nasha Mukt Bharat”. The round-the-clock facility is expected to help Delhi Police act more quickly on information received from citizens while protecting the confidentiality of informers.
+
+\- Ends
+
+---
+
+### Aquatech to Provide the Water Technology Behind America's Largest Natural Gas-Fired Power Plant
+*Unknown · commodity, natural-gas*
+
+, /PRNewswire/ -- Aquatech has been selected as water technology partner for the 3,200-acre Homer City Energy Campus, which will be a state-of-the-art natural gas-powered energy campus with 4.4 gigawatts (GW) of power. The Homer City Energy Campus is now the largest natural gas-powered plant under construction in the United States.
+
+Located 50 miles east of Pittsburgh, the Homer City Generating Station was once the largest coal-burning power plant in Pennsylvania. In April 2025, Homer City Generation and Kiewit Power Constructors Co. (Kiewit) announced that the site's coal-burning plant would be transformed into a natural gas-powered energy campus ready to power America's energy future and its next industrial era.
+
+The Homer City project carries special significance to Aquatech, which was founded in the Pittsburgh area in 1981 and has been headquarted in Canonsburg, PA, ever since. Having delivered water technology for hundreds of power generation projects in the U.S. and overseas, the Aquatech team is honored to support such a pivotal project so close to home.
+
+This comprehensive, end-to-end water management project will be delivered using Aquatech's Water Island™ model, which brings all water processes into a single accountable partnership, unlocking opportunities to accelerate project delivery, minimize freshwater withdrawals, and incorporate minimum liquid discharge (MLD) capability for responsible management of residual streams.
+
+By integrating these technologies into a single, holistic management platform, Aquatech's solution will deliver operational reliability for any large load customer(s) that take up residence at the Homer City Energy Campus. Aquatech's scope at Homer City covers all of the site's water and wastewater treatment needs, including raw water treatment, high-purity water for boiler feed, and advanced wastewater recycling.
+
+"This project represents a significant milestone for Aquatech," said Ashwin Thakkar, VP of Project Development, Industrial Water at Aquatech. "It is a powerful demonstration of our Water Island execution model, which is designed to manage project risk while delivering reliable, fully integrated water infrastructure. We are proud to play a role in supporting the nation's largest natural gas-powered energy campus under construction today, and we look forward to working alongside Kiewit to help build America's most critical energy infrastructure."
+
+"Responsible stewardship is a core part of how we are approaching the redevelopment of the Homer City Energy Campus," said Corey Hessen, CEO of Homer City Generation. "Our investment in a modern water treatment system, and specifically in Aquatech's best-in-class Water Island model, demonstrates our commitment to managing water resources responsibly as we build a world-class energy facility. By managing water usage campus-wide, our water treatment system will enable us to keep the Homer City Energy Campus' water usage in line with historical usage levels of the former coal plant when it was operational."
+
+The water treatment system is designed to capture, treat, and recycle water on the Homer City Energy Campus. The system will also collect and reuse stormwater from on-site stormwater ponds, reducing demand on withdrawals from the local Two Lick Creek. For further information on how water will be sourced, treated, reused and returned at the Homer City Energy Campus, Homer City Generation's comprehensive fact sheet is available for download here.
+
+**About Aquatech**
+
+Aquatech enables the world's most recognized companies to solve complex challenges in water reuse, desalination, minimal and zero liquid discharge, and critical minerals processing. We leverage technological leadership and innovative engineering to accelerate global progress toward solving water scarcity and ensuring critical minerals security.
+
+Our research and development spans membrane manufacturing, performance chemicals, digital service solutions, lithium refining, and all major water and wastewater treatment technology areas. The depth and breadth of Aquatech's services, technology portfolio, and project execution capabilities are grounded in four decades of performance excellence, with thousands of facilities using our solutions in over 60 countries.
+
+www.aquatech.com
+
+**About Homer City Generation**  
+Homer City Generation is transforming the former Homer City Generating Station in Indiana County into what is the largest natural gas-powered energy facility currently under construction in the United States. In partnership with a hard-working community steeped in generations of energy expertise, Homer City Generation is building world-class energy infrastructure while bringing an unprecedented level of economic opportunity to the region. For more information, visit: www.homercityredevelopment.com or email \[email protected\].
+
+SOURCE Aquatech
+
+---
+
+### Emami Group announces entry into compressed biogas sector with planned investment of ₹2,000 crore
+*BL Kolkata Bureau · business*
+
+The MoU follows discussions between Aditya V Agarwal and Manish Goenka, Directors at Emami Group, and Tamil Nadu Chief Minister C Joseph Vijay, along with S Keerthana, Minister for Industries, Investment Promotion and Commerce, at the Vettri Tamil Nadu Investment Conclave in Chennai last month. | Photo Credit: -
+
+Diversified Emami Group on Tuesday announced its entry into the compressed biogas (CBG) sector with a planned investment of around ₹2,000 crore across Tamil Nadu, West Bengal, Odisha and Uttar Pradesh over five years.
+
+Kolkata-headquartered Emami has signed a tripartite agreement with Indian Oil Corporation (IOCL) and GAIL (India) for the offtake and supply of CBG from the initial phase of the project, providing strong market linkage, the group said in a statement.
+
+The project will utilise Napier grass and agricultural residues to produce clean, renewable fuel for transportation and industrial applications. Aligned with the Government of India’s clean-energy and GOBARdhan initiatives, it will strengthen energy security and support rural development. Long-term feedstock sourcing arrangements will create an additional and sustainable income stream for farmers. The project will also generate organic manure as a valuable by-product, promoting sustainable agriculture and improving soil health.
+
+The MoU follows discussions between Aditya V Agarwal and Manish Goenka, Directors at Emami Group, and Tamil Nadu Chief Minister C Joseph Vijay, along with S Keerthana, Minister for Industries, Investment Promotion and Commerce, at the Vettri Tamil Nadu Investment Conclave in Chennai last month.
+
+Aditya V Agarwal said, “India’s transition to cleaner energy presents a significant opportunity to build businesses that are both future-ready and responsible. Compressed biogas is set to become a meaningful part of India’s fuel mix, backed by the national blending mandate and strong policy support. Beginning with Tamil Nadu, we aim to build a scalable clean-energy platform.”
+
+Manish Goenka said, “CBG sits at the intersection of sustainability, energy security and economic value creation. Building on our experience in biodiesel, we see strong long-term potential in this sector. Supportive government policies, abundant feedstock availability and rising demand for cleaner fuels create a compelling growth opportunity. We believe CBG can deliver scalable growth while generating tangible environmental and social benefits.”
+
+Published on December 1, 2026
+
+
+---
+
 ## 30 November 2026
 
 ### 'Rahul Gandhi Came Back Empty-Handed From Tamil Nadu': Anurag Thakur Adds Insult To Injury For Congress
