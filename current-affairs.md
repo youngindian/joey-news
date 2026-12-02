@@ -1,3 +1,480 @@
+## 3 December 2026
+
+### US market ends mixed as Nvidia slips, Amgen lifts healthcare stocks
+*Somanjali Das · general*
+
+Synopsis
+
+The US stock market concluded on a mixed note, with the Dow Jones Industrial Average gaining ground while the S&P 500 slipped slightly. Nvidia stocks faced a downturn amid worries surrounding CEO Jensen Huang's allegations. Conversely, Amgen rose in the healthcare sector fueled by a Wells Fargo upgrade. Furthermore, U.S.
+
+ETMarkets.com
+
+Companies that borrow heavily to build capacity or make the most cyclical components have fallen the most, according to JM Financial. CoreWeave shares have fallen 69% from their peak. AMD is down 42%, Broadcom 41%, Nvidia 37.6%, while Alphabet has lost nearly 30% of its value.
+
+US market ended mixed on Wednesday as Nvidia and other AI-linked stocks fell, while Amgen helped lift the healthcare sector, Reuters reported.
+
+The Dow Jones Industrial Average rose, while the S&P 500 edged lower and the Nasdaq declined. Nvidia shares fell ahead of Chief Executive Jensen Huang’s testimony before the Senate Banking Committee on Thursday.
+
+US lawmakers said on Tuesday they remained unconvinced by Huang’s explanations about his affair with a woman alleged to be a Chinese spy. Nvidia has sought to reassure investors that tighter export controls and recent executive changes would not derail its growth.
+
+“Investors have basically decided to give Jensen a pass, but lawmakers and regulators have not,” Jed Ellerbroek, a portfolio manager at Argent Capital told euters. “The market is struggling to price the importance of congressional anger at Nvidia and Jensen.”
+
+**For live updates on US Markets, click** here
+
+The S&P 500 healthcare sector rose, with Amgen gaining after Wells Fargo upgraded the drugmaker to “overweight” from “equal weight.”
+
+Despite November’s losses, the S&P 500 remained up about 8% for the year. Apple was the biggest contributor to the benchmark’s gains, while Nvidia’s decline weighed on it the most.
+
+“The backdrop is still pretty supportive for risk assets, but I do think it’s one of these times where you want to be a little bit more selective in what you’re buying and where you’re getting your exposure,” said Tim Urbanowicz, chief investment strategist at Innovator ETFs from Goldman Sachs Asset Management.
+
+“Part of why we would say it is an attractive entry point is you still have global growth that we think remains pretty firm,” Urbanowicz said.
+
+Preliminary data showed the S&P 500 lost 1.98 points, or 0.03%, to end at 7,402.22. The Nasdaq Composite fell 111.03 points, or 0.45%, to 24,689.01, while the Dow gained 326.15 points, or 0.64%, to 51,260.41.
+
+Other AI-linked stocks were mostly lower. Data storage component maker Sandisk and server maker Hewlett Packard Enterprise both fell.
+
+U.S. private payrolls increased moderately in November, data showed on Wednesday, ahead of Friday’s jobs report.
+
+Traders were nearly fully pricing in a 25-basis-point rate increase by the Federal Reserve next week, according to CME FedWatch.
+
+Treasury yields rose across the curve, with the 10-year yield above 5% for a second straight session, reflecting expectations of a more aggressive Fed.
+
+Rocket Companies gained after S&P Dow Jones Indices said the mortgage lender would join the S&P 500 before the market opens on December 4.
+
+(Disclaimer: This article is based on inputs from agencies. These do not represent the views of The Economic Time)
+
+(What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets. Also, ETMarkets.com is now on Telegram. For fastest news alerts on financial markets, investment strategies and stocks alerts, subscribe to our Telegram feeds .)
+
+Subscribe to ET Prime and read the Economic Times ePaper Online.and Sensex Today.
+
+Top Trending Stocks: SBI Share Price, Axis Bank Share Price, HDFC Bank Share Price, Infosys Share Price, Wipro Share Price, NTPC Share Price
+
+...moreless
+
+_(You can now subscribe to our ETMarkets WhatsApp channel)  
+_
+
+(What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets. Also, ETMarkets.com is now on Telegram. For fastest news alerts on financial markets, investment strategies and stocks alerts, subscribe to our Telegram feeds .)
+
+Subscribe to ET Prime and read the Economic Times ePaper Online.and Sensex Today.
+
+Top Trending Stocks: SBI Share Price, Axis Bank Share Price, HDFC Bank Share Price, Infosys Share Price, Wipro Share Price, NTPC Share Price
+
+...moreless
+
+---
+
+### RBI proposes doubling cut-off for wilful defaults
+*TNN · business*
+
+MUMBAI: RBI proposes to raise the threshold for classifying and reporting wilful defaulters from Rs 25 lakh to Rs 50 lakh, effective April 1, 2027. The move follows representations from banks citing operational difficulties in reviewing large volumes of loan accounts under the existing framework.
+
+RBI also proposed to streamline the process for labelling loans as wilful defaults.The Rs 25 lakh threshold has remained unchanged since 1999. Wilful defaulters with outstanding amounts below Rs 50 lakh account for about 30% of cases by number but only 0.6% of their total outstanding liabilities. The proposed norms are part of a draft notification which will be finalised after feedback from lenders.
+
+RBI has issued the draft Reserve Bank of India (Commercial Banks - Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026, for public comments.
+
+The draft also seeks to streamline the identification process while retaining safeguards under the principles of natural justice. Under the proposed framework, the board of each regulated entity will establish a system for identifying, classifying, monitoring and preventing wilful defaults.The existing two-stage process involving an identification committee and a review committee will be replaced with a single-stage process handled by a competent authority designated under the board-approved policy. A special committee of the board will review material cases of wilful default.The draft directions currently apply to commercial banks. After examining the feedback, RBI will issue separate final directions for other categories of regulated entities, repealing the existing instructions.
+
+---
+
+### Jio Platforms, Accenture to pump $480 million into venture
+*TNN · business*
+
+MUMBAI: Jio Platforms and Accenture will form a 50:50 joint venture to build and sell products that allow large enterprises to run operations autonomously, the companies said Wednesday.The two will invest $240 million each in the new company, which is expected to become operational by mid-to-late 2027. Senthil Ramani, previously Accenture's chief offerings and products officer, will serve as chief executive of the new company when it is formed.The venture will develop products to run complex, always-on operations on top of customers' existing enterprise systems, initially targeting US and Europe. Its first focus will be telecom, retail and commerce, and energy. The products will first be developed with Reliance group companies for use in their own operations, then adapted for other customers.
+
+---
+
+### India Set For Fifth Delimitation Commission: How Four Previous Exercises Redrew Electoral Map
+*Pathikrit Sen Gupta · general*
+
+Since independence, India has constituted nationwide Delimitation Commissions only four times—in 1952, 1963, 1973, and 2002
+
+[Read full article](https://www.news18.com/explainers/india-set-for-fifth-delimitation-commission-how-four-previous-exercises-redrew-electoral-map-ws-lrt-10450460.html)
+
+---
+
+### Trump tours 'The People’s House', White House museum featuring Oval Office replica
+*ET Online · world*
+
+US President Donald Trump made an unscheduled visit to The People’s House, a White House history museum across the street from the White House campus that features replica rooms of the historic complex. The impromptu visit, which included a tour for the president and the White House press pool, took place late in the morning. The first stop on the tour was a replica of the White House’s South facade. “They’ve done a great job,” Trump said of the White House Historical Association, which runs the museum.
+
+---
+
+### Cost cuts, R&D can boost manufacturing: Ficci chief
+*Shiva Rajora · business*
+
+Ficci chief Vijay Shankar
+
+NEW DELHI: Calling for a major manufacturing push, Ficci president Vijay Sankar, who is chairman of the Sanmar Group, has said that higher costs in India, along with limited innovation and R&D and some of the rules are hobbling the sector's rapid expansion in the country.He called for setting up a dedicated financial institution and tapping the talent that can return to India. The chamber's wishlist also includes rationalisation of long-term capital gains tax on listed shares."The one big difference (with China) is India's got such a big market... We want this demand to be met from Indian manufacturing, not from imports from other countries, because that will spur investment, manufacturing, jobs, leading to cost reduction.
+
+The key is how do we get manufacturing as a percentage of GDP to go up," Sankar told TOI in an interview.Days after PM Narendra Modi exhorted industry leaders at Ficci's annual meeting, Sankar said both hiring and wages are rising in the corporate sector. "I would argue that this (wage) rise is in line with the increase in profits as well. I would only urge you to look at it sectorally... the more formalised companies pay better, whereas in the informal sector, there is definitely the repression of wages.
+
+The four new labour codes that have come in, have made a big difference.
+
+More formalisation will lead to better hiring practices, more hiring, better pay, more social security."While backing the deregulation efforts of the Centre and the states, Sankar said that things can move faster. "Whether it's bureaucracy, govt, judiciary or us, everybody has to come together in national interest to pick that up. For the animal spirits (to unleash) we need everybody working together."
+
+He pointed to rules, such as classification of a loan as non-performing even if it is restructured before a borrower defaulted in repayment. "We are one of the few countries... No other country has this anomaly."Sankar argued that instead of a possible 50 basis points increase in interest rates, industry wanted greater focus on ease of doing business and unclogging of supply chain-
+
+---
+
+### When Warren Buffett exited India $75 million in red
+*TNN · business*
+
+Representative image
+
+MUMBAI: Warren Buffett made only a few small investments in India, despite praising the country's potential. In 2018, Buffett's Berkshire Hathaway invested about $300 million in One97 Communications (Paytm) to buy a 2.6% stake.
+
+By 2023, Berkshire had exited Paytm at an estimated loss of about $75 million. Buffett had also started an insurance distribution platform in India for Bajaj Allianz General Insurance but shut it in mid-2013.
+
+Money habits form by age 7. Is your child learning the right ones? Join the TOI Money Masterclass.
+
+---
+
+### An Australian farmer has spent decades growing a strange fruit that resembles a human hand; known as Buddha's hand citrus, it is now used by chefs in restaurants across the country.
+*TOI World Desk · politics*
+
+Buddha's hand looks like a bunch of long yellow fingers growing from a single base. Image Credit: FAVU
+
+A unique citrus fruit that resembles a human hand has become a sought-after ingredient in Australian restaurants, thanks to its distinctive appearance and strong fragrance. Known as Buddha's hand, the fruit has been grown by Australian farmer Gerard Buchanan at Buck's Farm in Chillingham, New South Wales, for more than three decades.
+
+What began as a relatively uncommon crop has found a place in professional kitchens, where chefs use its aromatic rind in dishes, drinks and creative food presentations. Its unusual structure and limited supply have also made it an interesting product for specialist growers.
+
+## How the Australian farmer turned Buddha's hand into a niche crop
+
+According to ABC Rural's report, Buchanan has been cultivating Buddha's hand citrus at Buck's Farm for more than 30 years. Located in Chillingham, the family-run operation supplies the fruit to markets and restaurants across different Australian states.Buddha’s hand is not grown for the normal citrus fruit, but to produce a fruit that is valued as much for its appearance and smell as for its culinary uses. The fruit is made up of long, finger-like sections that radiate out from a common base, like an open hand.Buchanan’s familiarity with the crop has aided in spreading the word to chefs and consumers who might not have encountered it otherwise. It is still a niche agricultural product, but its increasing popularity with restaurants has created a market for Australian growers willing to grow unusual varieties of citrus.
+
+ABC Rural also reported on another Australian grower, Mike Arnold, who had approximately 250 Buddha's hand trees at his family farm in Waikerie, South Australia, in 2019. His experience highlighted the potential of the fruit as an additional crop for farmers, although patience and careful management are needed to make it successful.
+
+## What makes the fruit different from ordinary citrus varieties
+
+Buddha's hand belongs to the citron family and is botanically known as Citrus medica var.
+
+sarcodactylis. According to the guide by Favu, it is believed to have originated in South or East Asia, particularly north-eastern India or China. It is now cultivated in small numbers in Australia, including parts of South Australia and northern New South Wales.The fruit is particularly different because it does not have the juicy segments found in lemons, oranges or grapefruits. Instead, it consists mainly of thick white pith and an aromatic outer rind.
+
+The finger-like sections develop as the fruit grows, with some varieties producing widely spread fingers while others have sections that remain closely joined.The Citrusmen in its guide explains that the fingers develop from parts of the flower that do not join together as they do in other citrus fruits. This gives every fruit a distinctive appearance, with no two specimens necessarily looking alike.Its fragrance is another defining feature. The fruit releases a strong, fresh citrus aroma, with a combination of lemon-like and floral notes.
+
+According to Our Permaculture Life, the zest has a flavour similar to lemon blossom and can be used in much the same way as ordinary lemon zest.
+
+## Chefs are finding creative ways to use Buddha's hand
+
+The fruit's lack of juice has not stopped it from becoming a useful ingredient in professional kitchens. Instead, chefs make use of its aromatic rind, which can add a citrus flavour to different dishes without relying on the juice of a conventional lemon.ABC Rural reported that the fruit had been gaining popularity among chefs and restaurants, with Melbourne fruit seller Emma Guo observing that customers in the hospitality industry were using it in cocktails and meals featuring fish.
+
+Buchanan also explained that some restaurants place candles in the centre of larger fruits, while others use the opened sections as an interesting way to present food.Its versatility extends to everyday cooking. Buchanan told ABC Rural that the rind could be added to tossed salads, while the individual fingers could be chopped and included in stir-fries.The fruit can also be used in sweet preparations. Some Chinese consumers turn its pith into candied citrus, making use of the fruit in a traditional sweet.
+
+Its rind can also be used in cakes, biscuits and other baked goods.Our Permaculture Life lists several additional ways to use Buddha's hand. These include grating it over steamed vegetables, adding it to salad dressings and marinades, shaving thin slices over tofu and fish, and brewing pieces in hot water to make tea. It also suggests using the fruit in aromatic baths or simply keeping it on a table to naturally perfume a room.
+
+## The shape carries cultural significance
+
+Buddha's hand is valued for more than its appearance and culinary uses. The fruit has a long association with religious traditions and cultural beliefs in parts of Asia.According to ABC Rural, the fruit is believed to have originated in India before being brought to China by Buddhist monks. Buchanan explained that it has traditionally been used in religious ceremonies, with some people believing it brings good luck and happiness.The Buck's Farm website also describes the fruit's importance in Buddhist temples, where it is offered as a symbol of prayer.Favu's guide notes that Buddha's hand represents happiness, long life and good fortune in Chinese tradition. It is also given as a New Year gift and has historically been used in China and Japan to scent rooms and clothing.
+
+## Why the fruit remains a specialist crop for Australian farmers
+
+Despite its growing reputation among chefs, Buddha's hand is unlikely to become a large-scale commercial crop.
+
+Its unusual shape, limited demand and labour-intensive harvesting make it better suited to smaller farming operations.Favu explains that the fruit is harvested by hand and that its irregular appearance makes packing and transportation more complicated. Its trees are also sensitive to frost, extreme heat and drought, which can affect the quality and quantity of the harvest.At Buck's Farm, however, the fruit has become part of a wider range of exotic produce. The farm's website states that Buchanan has diversified his agricultural operation over the years, growing native finger limes, bush foods and several unusual Asian fruits. His Buddha's hand harvest is also used in the farm's own cosmetic range, which includes shampoo, conditioner and moisturising cream.
+
+---
+
+### Akasa gets 2 investors, sees funds from existing ones
+*TNN · business*
+
+NEW DELHI: A day after Air India group got the nod for fresh equity infusion of about Rs 20,000 crore from promoters Tata Sons and Singapore Airlines, another Indian carrier Akasa Air announced Wednesday it has two new investors and existing ones have also committed an additional capital infusion in the airline.
+
+Akasa did not disclose the amount of capital raised from the two new investors - Amansa Capital and Massachusetts Institute of Technology Investment Management Co."Reflecting continued confidence, Akasa's existing investors, including 360 ONE Asset, Claypond Capital, the Jhunjhunwala family and Premji Invest, have also committed an additional capital infusion in the airline," it said in a statement." Akasa Air founder and CEO Vinay Dube said: "We are delighted to welcome new investors to Akasa journey."
+
+---
+
+### Pernod Ricard moves Allahabad HC over customs guarantees
+*TNN · business*
+
+Allahabad high court (ANI)
+
+NEW DELHI: Spirits major Pernod Ricard India (PRI) has approached Allahabad high court challenging the conditions imposed by customs authorities for provisional release of its seized consignments of concentrate of alcoholic beverages (CAB), terming them "harsh, arbitrary and onerous".PRI, the Indian unit of French alcohol major Pernod Ricard, filed a writ petition on Nov 23, which a division bench of the high court heard on Nov 27 and has now set for Feb next year. In its writ petition, the liquor maker has sought quashing of an order dated Nov 11, 2026, which allowed provisional release of its seized goods subject to furnishing a bond of Rs 8.9 crore and a bank guarantee of Rs 8.5 crore.
+
+This move comes amid growing concerns among foreign spirits maker, which are saying that the imported bulk Scotch whisky are not receiving the tariff concessions under the India-United Kingdom Comprehensive Economic and Trade Agreement (CETA).PRI has submitted that the Directorate of Revenue Intelligence (DRI) Mumbai had directed Internal Container Depot Dadri to withhold its containers.It had asked the company to furnish a bond of Rs 8.9 crore, which is 100% of the assessable value of the goods, and a bank guarantee of Rs 8.5 crore, which, according to PRI, is nearly 110% of the alleged differential duty of Rs 7.8 crore.
+
+---
+
+### How Warren Buffett influenced top money managers
+*Partha Sinha · business*
+
+Warren Buffett (AP file photo)
+
+MUMBAI: Retail investors cannot relate to terms like 'QGLP', 'value investing', 'intrinsic value' and 'margin of safety' when they invest their hard-earned money in stock markets, especially through mutual fund schemes.
+
+These, however, are the very terms and investing processes that leading Indian money managers have learnt by following Warren Buffett, one of the most astute stock market investors of our times.Raamdeo Agrawal, co-founder of home-grown financial services major Motilal Oswal Group, and Rajeev Thakkar, chief investment officer at PPFAS Mutual Fund, spoke to TOI about how Buffett influenced their long-term investment processes, helping them make money for investors.While Thakkar grew the assets under management for his flagship fund nearly 1,300 times in a little over 13 years, the company that Agrawal co-founded has seen its market capitalisation jump over 26 times in 19 years.Agrawal told TOI about two major learnings from Buffett. "It was in 1994 that I started reading about Buffett's investing philosophy. In one of his writings, he had professed to going for quality stocks and buying just a few companies.
+
+In plain words, he preferred quality over quantity. At that time I had 225 stocks in my portfolio. By 1995, I had trimmed it down to just 15. And that was also the year my portfolio value doubled," Agrawal said.Agrawal, who often went to Omaha in US to attend the annual shareholders' conference of Berkshire Hathaway, the investment company that Buffett chaired till a few months ago, used another learning from the billionaire investor to build his own investing process.
+
+"I call it QGLP. It stands for quality, growth, longevity and at a fair price."Thakkar of PPFAS told TOI that one of the major learnings from Buffett's investing processes was the 'value of patience'. "You don't buy and sell stocks very frequently. You need to wait for the right time to enter a company." He narrated a recent incident. Since mid-to-late 2023, Indian stocks looked expensive. So, in his flagship scheme, PPFAS Flexicap Fund, he started selling stocks and increased cash holdings.
+
+By Sept 2024, leading stock indices peaked and by early 2025, Thakkar's fund had a 25% cash holding, a level unheard of in equity schemes. But since then, as the stock market corrected, he has been picking up 'good companies at reasonable prices', again a textbook process lifted from Buffett's investing style.Thakkar, who has been a founding member of PPFAS MF, has always been a follower of Buffett. In May 2013, soon after PPFAS MF launched its Long Term Value Fund (now Flexi Cap Fund), its total assets under management (AUM) were about Rs 114 crore, AMFI data showed. In over 13 years, as of Oct 31, 2026, the fund's AUM was about Rs 1.5 lakh crore, a growth of 1,288 times. The fund's compounded annual growth rate since inception was 15.8%, meaning it doubled investors' money every four-and-a-half years.
+
+---
+
+### A Colorado couple’s 7,800-square-foot estate served as a wedding venue and holiday rental, but a sale collapsed amid a bank’s bid to enforce a $3.5 million judgment; appeals judges have now sided with the bank
+*TOI Real Estate Desk · politics*
+
+Representative Image (AI-generated)
+
+A luxury estate in Colorado's Vail Valley became the centre of a legal dispute after a bank sought to enforce a multimillion-dollar judgment against a businessman who had transferred the property into trusts.
+
+The 7,800-square-foot home, spread across two acres with panoramic mountain views, had been operated as a holiday rental and wedding venue by his wife. A proposed sale to new buyers fell apart after the bank recorded legal documents asserting its interest in the property, prompting the couple and associated trusts to accuse the lender of interfering with the transaction. However, a federal appeals court has upheld the decisions in the bank's favour.The US Court of Appeals for the Tenth Circuit examined the dispute in EagleBank v. Yajia Hu Schwartz Revocable Trust. In its November 30, 2026, order and judgment, available on Justia, the court considered challenges involving the enforceability of a Maryland judgment in Colorado, the alleged interference with a property sale, claims of slander of title and the bank's decision to withdraw its fraudulent-transfer lawsuit after the property was sold through foreclosure.
+
+## Bank obtained a $3.5 million judgment
+
+The property was originally transferred in 2016 by Mark Alan Schwartz, acting as trustee of his revocable living trust, to Axis Investment Holdings Trust, of which he was also trustee. His wife, Yajia Hu Schwartz, began operating the estate as a vacation rental and wedding venue in 2019. In January 2020, EagleBank obtained a judgment in Maryland worth approximately $3.5 million against Mark, Axis Investment Holdings Trust and Tax Lien Law Group, his law firm.In October 2020, Mark and Yajia, acting as co-trustees of Axis Trust, executed a quitclaim deed transferring the property to Yajia's revocable trust. The deed was recorded in May 2021, while the Maryland judgment was still under appeal. The judgment became final in November 2021. In January 2022, Yajia's trust entered into a contract to sell the estate to the James and Christina Adams Family Trust. The transaction appeared to be moving towards completion until EagleBank took steps to enforce its judgment in Colorado.
+
+## Property sale collapsed after bank's legal action
+
+In February 2022, EagleBank filed documents concerning its Maryland judgment in Colorado state court. This prompted the title insurance company to revise its commitment, requiring the sellers to obtain a new title commitment. The closing date was extended from April 4 to April 8, 2022. However, the transaction never went through.On April 5, EagleBank filed a lawsuit against Yajia's trust and Axis Trust, alleging that the transfer of the estate to Yajia's trust was fraudulent under the Colorado Uniform Fraudulent Transfer Act.
+
+The following day, the bank recorded a notice of lis pendens, informing interested parties that litigation could affect the property's title. Chicago Title subsequently declined to insure the proposed transaction, and the Adamses terminated their purchase contract.
+
+The property carried two mortgages, which the appellants argued would have been paid off through the proposed sale.
+
+## Couple accused bank of interfering with transaction
+
+After the lawsuit moved to federal court, Yajia, Mark and the associated trusts filed five counterclaims against EagleBank.
+
+These included claims seeking declarations about the enforceability of the Maryland judgment and the bank's rights over the property. They also accused the lender of tortious interference with contract and slander of title.The federal district court rejected the tortious interference and slander of title claims, finding that the appellants had not adequately pleaded that EagleBank acted improperly or that its statements were false and malicious.
+
+The appeals court acknowledged that the district court may have erred in focusing on whether the buyers breached the contract. However, it agreed that the appellants had not plausibly shown that EagleBank acted improperly by pursuing its fraudulent-transfer claim or recording the notice of lis pendens.The court also ruled in the bank's favour on the enforceability-
+
+Meanwhile, the estate went through foreclosure proceedings and was sold to a third party. Following the sale, EagleBank requested permission to voluntarily dismiss its fraudulent-transfer claim without prejudice. The district court granted the request and awarded the bank litigation costs.
+
+## Appeals court upholds decisions in bank's favour
+
+The Tenth Circuit rejected the appellants' challenges, finding that they had failed to demonstrate errors in the district court's decisions.
+
+It noted that Mark and Yajia had raised objections concerning personal jurisdiction and service of process more than two years into the litigation, meaning those objections had been waived. The court also agreed that EagleBank's notice of lis pendens was not shown to be improper because the bank had a legal basis to pursue its fraudulent-transfer claim.The appeals judges further found that the appellants had not adequately supported their arguments against summary judgment with relevant evidence and legal authorities. They also found no abuse of discretion in allowing the bank to dismiss its remaining claim after the foreclosure sale.The Tenth Circuit therefore affirmed the district court's judgment and upheld the award of costs to EagleBank. Its November 30, 2026, order and judgment is not binding precedent, although it may be cited for its persuasive value.
+
+---
+
+### Four Indians among those who signed Giving Pledge
+*Shilpa Phadnis · business*
+
+BENGALURU: Bengaluru's rich have long had a reputation for giving back. Warren Buffett gave a big push to that in 2010 when he started his Giving Pledge initiative that invites billionaires to commit to giving away the majority of their wealth to charitable causes.
+
+Today, all four Indian billionaires on Giving Pledge's South Asia list hail from the city, underscoring Bengaluru's distinction as a hub of purposeful philanthropy.Wipro promoter Azim Premji was the first Indian to sign the pledge, and he did it in its founding year, 2010. Others who subsequently committed were Biocon chairperson Kiran Mazumdar-Shaw, Infosys co-founder Nandan Nilekani and his writer-wife Rohini Nilekani, and Zerodha co-founder Nikhil Kamath. Kamath made the pledge in 2023, at the age of 35, becoming its youngest Indian signatory.The Giving Pledge initiative was started by Buffett, Bill Gates and Melinda French Gates to address pressing global challenges. It was a testament to the idea that wealth creation comes with a responsibility to give back.
+
+---
+
+### An Ohio woman’s dispute with neighbours continued even after a 2019 settlement; an appeals court upheld an order to remove a pole holding her security cameras and light, while a proposed $25 daily fine remained conditional
+*TOI World Desk · politics*
+
+Representative Image (AI-generated)
+
+A neighbourhood dispute that had been settled in 2019 continued for years, eventually leading to a court order requiring an Ohio woman to remove a pole supporting her security cameras and an outdoor light.
+
+The pole became another point of disagreement between the woman and her neighbours, who maintained that it stood on their property. After challenging the order and the proposed financial penalty for failing to comply, the woman took the matter to an appeals court, which upheld the trial court's judgment.The Ohio Court of Appeals for the Eighth District examined the dispute in Williams v. Ripich, decided on October 15, 2026. The opinion, available on Justia, considered the woman's challenges to the trial court's handling of the long-running property dispute, including its decision to require the pole's removal and the provision for a daily $25 fine if she failed to comply.
+
+The ruling also addressed her arguments concerning the earlier settlement, court procedures and the neighbours' efforts to enforce the judgment.
+
+## Dispute continued despite the 2019 settlement
+
+Linda Williams had originally filed a lawsuit against her neighbours, Robert Ripich and others, seeking the removal of structures erected along the boundary between their properties. Her complaint included allegations of private nuisance, defamation, false-light invasion of privacy, intentional infliction of emotional distress, menacing by stalking and conspiracy.
+
+In 2019, the parties reached a settlement through a memorandum of understanding, and the court dismissed the case with prejudice. However, the disagreement resurfaced several years later when Williams filed a contempt motion concerning landscaping lattices that her neighbours, Brian and Stacy Acker, had placed near the property boundary. She considered the structures eyesores and continued disputing their placement.During a hearing in January 2025, the Ackers presented evidence concerning a pole Williams had installed. According to photographs submitted to the trial court, the pole was approximately twice the height of the boundary fence. It supported security cameras positioned at fence height, with a light mounted at the top. The neighbours maintained that the pole stood on their side of the property line. A property survey also indicated that the structure was located on the Ackers' property.
+
+## Court ordered the pole removed or lowered
+
+Following the January 2025 hearing, the trial court ordered that the pole be removed or reduced to a height of no more than six feet. The court initially described its position as being on or about the property line, although the survey evidence indicated that it was on the neighbours' property.Williams did not initially appeal that decision because the clerk had not served the judgment entry on the parties. Instead, she filed a motion seeking relief from the judgment, arguing that the pole was on her own property and that its light shone only onto her land.
+
+The Ackers opposed her request and also sought attorney fees and a finding of contempt because she had not complied with the order.In September 2025, the trial court denied Williams' request for relief and directed her to remove the pole by October 1, 2025. The order also provided for a daily $25 fine if she failed to comply. Williams subsequently appealed the January and September orders.
+
+## Appeals court rejects the woman's challenges
+
+The Eighth District Court of Appeals considered several arguments raised by Williams, including claims that the trial court had violated her due process rights, improperly changed the terms of the 2019 settlement and exceeded its authority by imposing the daily fine.
+
+The appeals court found that the failure to serve the earlier judgment entries had delayed the start of the 30-day appeal period. The appeals court therefore treated her appeal as timely and concluded that the recognition of the extended appeal period and the trial court's decision not to hold Williams in contempt rendered her due process argument moot.It also overruled her arguments concerning the settlement and the pole dispute, noting that she had not provided supporting legal authority for her challenge to the January order.
+
+On the proposed daily fine, however, the court made an important distinction. Williams had not actually been found in contempt, and no fine had yet been imposed. The $25 provision was linked to the neighbours' pending contempt motion. It therefore considered a challenge to the proposed penalty premature and outside its jurisdiction.
+
+## Judgment affirmed, but one judge dissented in part
+
+The appeals court ultimately affirmed the trial court's judgment, rejecting Williams' assignments of error.
+
+It also denied her request for attorney fees, explaining that people representing themselves in court are not entitled to recover such fees. The neighbours' request for attorney fees was also denied.However, Judge Timothy W Clary concurred in part and dissented in part. He agreed with the majority on the other issues but disagreed with the trial court's September 2025 order identifying the pole as being on the Ackers' property and imposing additional obligations on Williams. He believed the trial court had exceeded its authority by making a new factual finding about the pole's location and imposing additional obligations on Williams.
+
+Thus, the appeals court left the removal order intact, while the $25 daily fine remained a conditional measure rather than a penalty already imposed.
+
+---
+
+### Thirteen happiness researchers with about 600 years of combined experience compared notes on what makes life good, and the one thing they kept coming back to was not money or success but other people
+*TOI Science Desk · politics*
+
+Representative Image (Canva)
+
+We spend most of our lives running after things: money, fame, houses and whatnot, and take what we have for granted, assuming that the people around us will remain there forever. Until it is too late, we don't realise how much they add to our lives.
+
+Instead of seeing life as a beautiful journey to take together, helping each other along the way, we treat it as an attempt to conquer the mountaintop. But what is the point of being at the top when there's no one to take your picture, hug you, smile at you and congratulate you for making it there? This was understood by Aristotle himself when he said,"Without friends no one would choose to live, though he had all other goods."— Aristotle, Nicomachean Ethics, Book VIIINow, researchers have brought together their combined experience of six centuries, finding a striking similarity in what makes life meaningful and what makes a person keep going. And it was not money, success or fame but people. People we love, people we care about and people we want to spend our lives with.According to a paper published in the Journal of Happiness Studies, titled "Reflections on the Past, Present, and Future of Well-Being Science from Several of Its Pioneers", 13 leading researchers in the field of happiness and well-being came together to reflect on what decades of scientific research had taught them about living a fulfilling life.
+
+The discussion brought together approximately 600 years of collective research experience, with the researchers examining the role of personal relationships, financial security, meaningful work and individual choices in shaping happiness.
+
+## **Why the people around us make life meaningful**
+
+Representative Image (Canva)
+
+Among the strongest recurring themes, the importance of human relationships was the most prominent, with researchers emphasising that having someone we can rely on, share our experiences with and turn to during difficult phases of our lives plays a significant role in our overall well-being.In movies, you might have heard the phrase spoken by a dying person: "lost the will to live". While financial stability and personal achievements certainly contribute to a rather comfortable life, they are not necessarily what we as humans live for. The researchers' reflections suggest that happiness is not simply about what we achieve for ourselves, but also about the people with whom we share those achievements.
+
+## **Despite changing times, our need for companionship remains the same**
+
+Representative Image (Canva)
+
+We are living in a time when technology is advancing faster than ever before. AI, social media and the internet have changed the way we talk, work and even understand the world around us. We have access to more people than ever before and can talk to someone sitting thousands of miles away in a matter of seconds. Amidst all these technological changes, we think this generation is very different from the ones before us. Yet, despite having access to everyone, we are turning to machines to talk to.
+
+This shows that our need for attention and love has not changed. We still need reassurance, and we still need someone to rely upon. We have just changed the direction in which we look for it. The feeling that we belong somewhere has not changed much. The ways in which we meet people might have changed, but the importance of having them in our lives has remained the same.
+
+## **Why having someone to count on matters more than we think**
+
+Representative Image (Canva)
+
+One of the things that the researchers highlight is that it is not always about having a large circle of friends or knowing hundreds of people.
+
+Sometimes, having even one person whom we can turn to during difficult times or call during our midnight existential crisis can make a significant difference to how we experience life. It could be a friend who listens to us without judging, a family member who stands by us when things do not go as planned, or simply someone who makes us feel that we are not alone in dealing with everything that life throws our way.We often underestimate the importance of such people because their presence becomes a part of our everyday lives. We might not even realise how much they contribute to our happiness until we find ourselves in a situation where we need someone to lean on. The researchers' observations remind us that human relationships are not merely an addition to an otherwise successful life. They are an important part of what makes that life worth living.So, maybe the next time, at 2 AM, you think about texting AI, call a friend. They might have been missing you as much as you are missing them. Because life is too short to have clashes with the ones we love and care about.
+
+---
+
+### Credit-related complaints rise, ATM grievances fall
+*TNN · business*
+
+Representative image (ANI)
+
+MUMBAI: Complaints against banks and NBFCs over credit-
+
+Complaints against banks over credit cards rose 64% from 33,198 to 54,450 during the same period.
+
+Their share of bank complaints increased from 13.7% to 18.7%. Complaints against non-bank payment system providers over mobile and electronic banking rose 71.4% from 2,825 to 4,841, with their share increasing from 57.8% to 65.7%.Complaints under banks' other products and services more than doubled, rising 119.5% from 15,337 to 33,671. Their share increased from 6.3% to 11.6%, indicating a rise in grievances outside conventional banking categories.
+
+In contrast, complaints 
+
+However, several other categories involved failures in subsequent servicing.Merchant and e-commerce refunds and chargebacks accounted for 8.7% of resolved complaints. Continued recovery attempts despite loan repayment or settlement accounted for 7.2%, while delays in loan closure and the release of security documents made up 5%. Another 4.9% involved loans or credit cards that continued to appear as active in credit reports despite closure.
+
+---
+
+### Karnataka BJP MLA's Son Absconding After Allegedly Shooting RTI Activist Dead At Wedding
+*Yimkumla Longkumer · general*
+
+Bidar Superintendent of Police Pradeep Gunti confirmed that Prateek Chauhan, son of BJP MLA Prabhu Chauhan, was allegedly involved in the killing.
+
+[Read full article](https://www.news18.com/india/karnataka-bjp-mlas-son-absconding-after-allegedly-shooting-rti-activist-dead-at-wedding-ws-l-10450452.html)
+
+---
+
+### A wild wolf was filmed pulling a submerged crab trap out of the sea to steal its bait in Canada; scientists say the animal may have demonstrated one of the first documented cases of tool use by a wolf
+*TOI Science Desk · politics*
+
+A wild wolf in British Columbia has been filmed pulling a submerged crab trap out of the sea and eating the bait inside. Remote cameras set up near Bella Bella recorded the animal on after Haíɫzaqv Nation Guardians found their crab traps repeatedly damaged.
+
+The traps are used to control a European green crab invasion. According to the study published in Ecology and Evolution, titled ‘Potential Tool Use by Wolves (Canis lupus): Crab Trap Pulling in Haíɫzaqv Nation Territory’, a sophisticated understanding of the trap, they know of no reported tool use by canids outside of captivity.
+
+## How did wolves damage crab traps in Canada
+
+The traps belong to a Haíɫzaqv Nation-led programme to control a European green crab (Carcinus maenas) invasion. From 2023, traps in an area near Bella Bella, in present-day British Columbia, were repeatedly damaged.
+
+The traps have rigid frames enclosed by netting, with plastic baited cups fixed inside. They have been in continuous use since 2021, first with herring as bait, and from 2023 also with portions of Steller sea lion carcasses.
+
+The authors state that the exact location is confidential under data-sharing agreements with the Haíɫzaqv Nation and to safeguard the wolves.The paper says the damage ranged from minor tears in the netting to destruction of a trap, and every damaged trap had at least some harm to its bait cup.
+
+Most of the damaged traps sat in the intertidal zone, exposed at low tide and submerged at high tide. Bears and grey wolves appeared to be possible culprits. However, some damaged traps lay in deeper water that stayed submerged at all tides, which led to speculation that marine mammals such as seals, sea lions or otters were responsible.
+
+### What did the wolf do after retrieving the crab trap
+
+To identify the animal responsible, a pilot set of remote cameras was aimed at traps where damage had occurred.
+
+The paper reports that they were deployed from 28 to 30 May 2024. On 29 May, at mid-to-high tide, a wolf was recorded emerging from the water with a buoy attached to a crab trap line in her mouth. She carried the buoy up the beach and dropped it. She then went back down the beach, picked up the line and pulled it further up until a trap partly emerged from the water.
+
+She repeated the descent and pull, then lifted the trap in her mouth and carried it into shallower water.According to the authors, she then chewed and manipulated the bait cup through the netting until it fell from its lid. In the next recorded sequence, the bottom netting had been torn open, and she was carrying the cup in her mouth. She dropped it, ate the bait and left. The paper states that the whole encounter lasted three minutes. It also notes that the camera's date was set incorrectly to April, and that the recording was made on 29 May 2024.
+
+### Scientists interpret the wolf's multi-step behaviour
+
+The authors write that the sequence appears to show a sophisticated understanding of the multi-step link between the floating buoy and the bait inside the out-of-sight trap. They point out that the trap was fully submerged and not visible from shore. They also set out an alternative reading: complex behaviours can often be explained by simpler processes such as trial-and-error learning. Even so, the paper says that when animals repeat multi-step behaviours efficiently, the most parsimonious explanation might include at least some causal understanding.
+
+The authors describe the wolf's focus as "unwaveringly purposeful", a term they borrow from Köhler's 1917 account of chimpanzees.On whether this is strictly tool use, the paper says it might depend on the definition. Tool use is typically understood as using an external object to achieve a specific goal with intent. The authors note that some definitions, including one set out by Shumaker and colleagues in 2024, exclude rope pulling.
+
+They suggest the sophistication of this sequence might justify an exception, as might the fact that pulling the rope is the key mechanism by which humans retrieve crab traps.
+
+The paper adds that tool use has disproportionately been observed in domestic animals, which makes observations in nondomesticated settings particularly noteworthy.
+
+### How might wolves have learned to retrieve submerged crab traps
+
+The authors say they do not know whether this is the only wolf showing the behaviour or whether it has spread among others.
+
+On 14 February 2025, a different individual was recorded pulling a line attached to a partially submerged trap. The camera was triggered eight minutes later, when that trap and a second one were on the beach with their bait cups removed. According to the paper, it is not known whether this wolf has learned to extract fully submerged traps.
+
+Permanent camera stations are now installed, but they have not yet captured another fully submerged trap being pulled from the water.The paper offers possible origins. The wolf may have learned by watching Guardians, though they lift traps vertically from boats rather than pulling them to shore. The behaviour may also have been learned step by step, starting with exposed traps, then slightly submerged ones, then fully submerged ones. The authors note that wolves in this area face relatively low levels of human persecution, which might allow more time for exploring new behaviours.
+
+They credit the Haíɫzaqv Guardian Program, the only entity conducting year-round research and monitoring there, with making the observation possible. The work was invited by the Heiltsuk Integrated Resource Management Department, which asked: "Who is attacking the traps?" The authors add that the Haíɫzaqv Wolf and Biodiversity Project, run by SUNY ESF and the department with support from the Woodland Park Zoo and others, aims to answer some of the questions the paper raises.
+
+---
+
+### A Green New Deal Should Be Back on the Table. Here's What It Could Look Like. | Truthout
+*Unknown · energy*
+
+The blue wave in the 2026 elections was a historic repudiation of Trump administration policies. Donald Trump’s war on Iran, the resulting dramatic increase in the cost of fossil fuels, and the consequent increase in inflation were core factors that led to the overwhelming rejection of Republican rule last month. This repudiation of imperialism and the economic vulnerability that comes with dependency on fossil fuels opens the way to finally address the climate crisis through federal policy. Trump will undoubtedly continue trying to stymie all energy transition policies for the remaining two years of his term, so cities and states must keep fighting for bottom-up change. But we also need to begin planning now for a post-Trump federal climate mobilization. What should be the key elements of an eventual Green New Deal (GND) 2.0?
+
+As the climate movement contemplates the future, it needs to ask itself hard questions about the failures of the Biden administration’s climate policies. The most important shortcoming of Joe Biden’s Inflation Reduction Act (IRA) was the assumption that flooding the market with clean-energy tax credits would make solar, wind, batteries, and electric vehicles cheaper than fossil fuels, causing domestic fossil fuel demand and production to shrink without any direct supply-side production bans. This proved to be a totally wrongheaded strategy. Under Biden, oil and gas production soared to record levels alongside rapid renewable growth. We got energy addition instead of energy transition. Ultimately, the policies of the Biden administration were founded on a baseless hope that the invisible hand of the market would throttle fossil capital unobtrusively and without a fight. This was never going to happen.
+
+GND 2.0 cannot repeat this foundational error. It therefore must hinge on specific, mandatory, escalating cuts in fossil fuel production and consumption, leading ultimately to an absolute cessation in the use of fossil fuels. But for such a fossil fuel phase-out to work, it will have to be carefully synchronized with renewable energy build-out to prevent politically disastrous electricity blackouts or ruinous swings in the cost of power. Yet another reason why we can no longer rely on the invisible hand of the market for GND 2.0.
+
+## A 10-Year Timeline
+
+Time, we all know, is no longer on our side. Under the Intergovernmental Panel on Climate Change’s carbon budget math, every year of delayed emissions cuts requires steeper annual reductions afterwards to avert catastrophic warming. Following federal climate rollbacks, Paris Agreement withdrawals, and paused clean energy investments between 2025 and 2028, U.S. emissions trajectories diverged sharply from earlier net-zero paths. With the world having blown past the 1.5° Celsius warming guardrail, we cannot afford any more reversals like those of the Trump Dark Age. Green New Deal 2.0 needs to move fast — and on the scale of an immense wartime mobilization — to prevent further deterioration of the conditions for planetary life.
+
+We all know that there are serious political, regulatory, and even physical obstacles to the kind of emergency mobilization that I am proposing, barriers that help explain why most transition plans stretch out to 2050 — a point that is effectively a convenient science fiction future for most politicians. These obstacles must be taken seriously by proponents of GND 2.0_,_ who will have to come up with material workarounds and political strategies to overcome them. But there are manifestly compelling reasons to move fast.
+
+Since federal policy tends to swing every four to eight years, current planning for a 25- to 30-year transition timeline leaves clean energy programs vulnerable to rollbacks or freezes by climate change deniers before they reach critical mass. We cannot afford that. In keeping with the gravity of the climate crisis, GND 2.0 should be laid out across a 10-year span. This will prevent politicians from deferring difficult decisions about infrastructure until the 2040s by forcing immediate emissions cuts during the critical decade of the 2030s. The 10-year horizon of GND 2.0 will also ensure political durability by creating irreversible market lock-in. A concentrated 10-year industrial sprint will deploy enough grid infrastructure, electric vehicles (EVs), heat pumps, and domestic manufacturing plants within two presidential terms to make fossil fuels economically uncompetitive and politically impossible to restore.
+
+A 10-year plan for GND 2.0 also has historical precedent and justice on its side. Just as the original New Deal and subsequent wartime industrial conversion reshaped the U.S. economy in a decade, the 10-year window justifies the use of emergency executive powers such as the Defense Production Act, the establishment of public factories to build essential energy transition infrastructure, and the overriding of multi-year permitting bottlenecks for grid modification. Not only has the window for gradualist market-based reform closed, but maintaining such policies means additional fossil gas and oil infrastructure will be built during the 2030s, locking in 30- to 40-year carbon liabilities. A 10-year window sends a clear signal to investors to cease directing capital to such stranded assets.
+
+Lastly, an emergency 10-year mobilization would also offer tangible relief to frontline communities in this country, where tens of thousands of people die every year from the particulate pollution and other noxious compounds emitted by refineries, highways, and power plants. A 10-year horizon for GND 2.0 binds climate policy directly to near-term improvements in public health, to the creation of millions of good green jobs, and to a dramatic plan to cope with the affordability crisis by slashing household energy bills.
+
+## The Blueprint
+
+What would a potential GND 2.0 plan for the climate emergency look like? What follows is a strategic overview of such a plan. It is offered as a conversation starter, based on my belief that we need to begin organizing now, during the remaining bleak years of the Trump Dark Age. It is only through such planning, and the organizing that will follow from it, that we will win a new Green New Deal.
+
+In the first three-year phase of GND 2.0, which will kick off with the inauguration of a new presidential administration in 2029, fossil fuel extraction will be ramped down and supply caps put in place. An immediate moratorium on new fossil fuel infrastructure will be established, leading to a ban on all new federal onshore and offshore oil and gas leases, new gas peaker plant permits, interstate pipelines, and liquefied natural gas export terminals. Coal will be phased out for good, with strict emissions rules enforced by the Environmental Protection Agency, leading to the retirement of all the nation’s remaining coal-fired power plants by 2032. The new administration will also establish a system of extraction caps through which a binding annual cap-and-decline quota will cut domestic fossil extraction and imports by approximately 9 percent per year.
+
+In tandem with this fossil fuel shutdown, GND 2.0 will catalyze an emergency-scale clean energy generation and grid build-out. According to Princeton’s “Net-Zero America”study and the National Renewable Energy Laboratory’s “100% Clean Electricity” modeling, achieving economy-wide net-zero with minimal new nuclear or carbon capture projects requires roughly 2,500 to 3,500+ gigawatts (GW) of combined wind and solar capacity, alongside existing hydropower (~80 GW) and expanded geothermal. Utility scale solar and onshore wind additions of roughly 110 GW per year will be installed during the initial three-year phase of the plan, as will roughly 40 GW of battery storage per year. This rate far exceeds the current annual renewables installation rate of 75-85 GW in the U.S. The proposed rate of installation will undeniably be a challenge, but it is not impossible. After all, China’s rate of renewable energy deployment was 440 GW in 2025, down slightly from the previous year. The Chinese example shows that while there are many logistical hurdles to be overcome, it ultimately boils down to finding the political will.
+
+> There are over 1.1 million workers in coal, oil, and gas industries who will face concentrated job losses, so locally visible replacement jobs and guaranteed wage and pension protections will be essential.
+
+This kind of massive infrastructure build-out will face significant material obstacles, including increasing global demand for lithium and copper. Creativity and technical panache will be necessary here but workaround solutions are also available, including substituting aluminum conductors for chronically scarce copper in high-voltage transmission lines, as well as exchanging sodium-ion and iron-air batteries for lithium batteries.
+
+Another major obstacle is the transformers, which play a vital role in electricity transmission. Currently, these essential parts of the grid are basically produced on a bespoke basis, leading to yearslong backlogs. Under GND 2.0, public factories will be established to mass produce standardized modular transformers rather than custom-building every unit, thereby massively speeding up grid construction. Alongside this physical build-out, GND 2.0 will reform the nation’s current weak regulations for connecting new energy to the grid.
+
+To pay for this new interstate transmission infrastructure and public clean manufacturing, a federal national investment authority or Green Bank will be established. The cost of the emergency GND 2.0 will be high, possibly approaching $1 trillion per year. But this expense needs to be seen in relative terms. According to estimates from the Brookings Institution, for instance, total investment in energy-guzzling data centers and 
+
+Building all this new infrastructure will come with many significant benefits. Beyond simply saving the planet from burning up, GND 2.0 will employ huge numbers of skilled, unionized laborers. There are over 1.1 million workers in coal, oil, and gas industries who will face concentrated job losses, so locally visible replacement jobs and guaranteed wage and pension protections will be essential. But GND 2.0’s clean energy and electrification programs alone will require 6.5 to 8.5 million workers — a net increase of 3 to 5 million jobs over current clean energy sector employment. GND 2.0 will be a giant good green jobs program for the country.
+
+The grid is not the only infrastructure that needs to be decarbonized — every aspect of the economy needs to be electrified. The first phase of GND 2.0 will include installation of millions of heat pump retrofits in low-income communities across the country. The government must ban new gas hookups and subsidize the purchase of heat pumps to move residences and commercial properties off fossil gas. Dirty cars, trucks, and buses must be speedily taken off the roads, starting with a requirement that all new federal and municipal vehicle fleet purchases be 100 percent zero-emissions. To ensure that support for the decarbonization of transit isn’t seen as simply an enticement for yuppies to buy Teslas, the federal government must support a massive expansion of attractive and accessible public transit. The new administration will also establish an industrial policy for small, affordable EVs rather than the expensive trucks and luxury SUVs that automakers currently favor. Rather than forcing working-class people to take on ruinous auto loans, a specially denominated Green Bank will establish social leasing programs offering EV leases at steeply discounted rates to income-qualified drivers with zero down payment.
+
+Phase 2 of GND 2.0, from 2033-2036, will see the retirement of the country’s remaining toxic peaker plants, which cost ratepayers millions of dollars while sitting idle most of the year. Meanwhile, as neighborhoods achieve 100 percent heat pump adoption, block-by-block shutoffs of urban residential gas distribution mains will take place. As these local shutdowns unfold, the federal government will begin the process of closing the nation’s oil refineries, with domestic petroleum refining capacity cut during this phase of GND 2.0 by 45 percent through binding fuel-supplier quotas.
+
+As these elements of fossil capital wind down, the clean energy buildout will pick up speed. Offshore wind farms along the Atlantic and Pacific coasts whose construction began during the previous phase will come online, bringing 40-60 gigawatts of power to densely populated urban areas along the coasts. With the solar, wind, and battery construction rates initiated during the plan’s first phase holding steady, the country will achieve 90 percent carbon-free electricity by 2035 and 100 percent fossil fuel-free electricity generation by 2036.
+
+At the same time, major high-voltage direct current transmission corridors linking Midwest wind and Southwest solar farms to coastal cities will come online after the construction work begun in the previous phase is completed. As the pace of electrification increases, GND 2.0 must also begin decarbonizing the nation’s industrial production. Industrial heat pumps will be installed to electrify low- and medium-temperature industries, including food, paper, and textile manufacturing, as well as other forms of light manufacturing.
+
+During the final phase of GND 2.0, in years 2037-2040, the full-scale decarbonization of the economy will not only be locked in but come to glorious fruition. A final fossil fuel combustion shutdown will take place, with decommissioning of the country’s remaining gas baseload plants and the full cessation of fossil fuel extraction and imports for combustion to zero. Former refineries, coal mines, and oil wells will be converted into solar farms, battery parks, ecological reserves, and museums to remind people of both the power and destructiveness of the now-bygone Age of Fossil Fuels. The renewable energy build-out will culminate with the deployment of 100-200 GW of long-duration energy storage to cover multi-day winter wind and solar lulls without gas backup, deploying new technologies such as iron-air batteries and enhanced geothermal systems, as well as pumped hydro and existing nuclear baseload. In tandem, virtual power plants in the form of smart home batteries and bidirectional EV chargers that can feed power back into the grid when people aren’t driving will be organized across tens of millions of homes to act as distributed grid stabilizers.
+
+This blueprint for a Green New Deal 2.0 is necessarily schematic. There are many technical, regulatory, and economic challenges that will only become clear as it is rolled out. Nor has this blueprint tackled some of the obvious political obstacles that will have to be overcome. A Supreme Court stacked with corrupt bribetakers and free market fanatics will surely do the bidding of the fossil fuel industry by trying to block GND 2.0 at every stage. We will have to plan carefully how to overcome adamant ideological opposition within both political parties. There are also entire sectors of the economy, such as agriculture, that this blueprint has not tackled.
+
+> After a half century of climate denial and inaction, the 2030s will inevitably be a decade of intensifying climate disaster.
+
+Nor has this blueprint discussed the question of global climate justice and energy transition. After all, our efforts to win domestic decarbonization will be futile if the U.S. ignores the rest of the world. We bear a huge responsibility as the world’s foremost climate change-denying and fossil fueled state. The American people are currently spending nearly a trillion dollars a year on the military. GND 2.0 must redirect significant amounts of this absurdly ill-spent treasure toward debt cancelation, adaptation funding, and technology transfer for the countries of the Global South if we are to win true, long-lasting security for ourselves and for the world.
+
+The blue wave of 2026 reminded us that the American people can unite and rise to defend democracy. The election has also given the climate movement in the United States a chance to imagine a radically different future. We must begin planning and organizing now for the crucial decade to come. After a half century of climate denial and inaction, the 2030s will inevitably be a decade of intensifying climate disaster. But all hope is not lost. The 2030s can also be the decade of the Green New Deal 2.0. All we need is a good plan and the will to make it real.
+
+##### Media that fights fascism
+
+Truthout is funded almost entirely by readers — that’s why we can speak truth to power and cut against the mainstream narrative. But independent journalists at Truthout face mounting political repression under Trump.
+
+We rely on your support to survive McCarthyist censorship. **Please make a tax-deductible one-time or monthly donation.**
+
+
+---
+
 ## 1 December 2026
 
 ### Indian equities eye consolidation after November rally
