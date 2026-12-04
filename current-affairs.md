@@ -1,3 +1,584 @@
+## 4 December 2026
+
+### Record 123 companies launch IPOs in 2026 as India Inc raises Rs 1.77 lakh crore
+*Ravindra Sonavane · finance, ipo*
+
+Synopsis
+
+Corporate India has raised a record amount of money through initial public offerings in 2026. December alone has seen 11 IPOs valued over ₹9,000 crore. The increase includes 123 companies launching IPOs this year, the highest since 1996. This trend reflects increased domestic participation and the depth of India's capital markets. Analysts expect the small-ticket IPO pipeline to remain active, emphasizing the importance of business quality.
+
+Agencies
+
+So far in December, 11 IPOs worth more than ₹9,000 crore have hit the markets, helping India Inc garner ₹1.77 lakh crore.  
+
+Mumbai: Corporate India has raised more money than ever in its history through initial public offerings (IPO) in 2026, eclipsing last year's record of ₹1.76 lakh crore four weeks before the calendar is flipped.
+
+So far in December, 11 IPOs worth more than ₹9,000 crore have hit the markets, helping India Inc garner ₹1.77 lakh crore. A total of 123 companies have launched IPOs so far in 2026, the highest number since 1996, when 1,067 companies had tapped the primary market.
+
+This compares with 103 companies that launched IPOs in 2025. Among the 11 companies announcing their IPOs in December so far are Encube Ethicals, Integris Medtech, Milestone Gears, InCred Holdings and Swara Baby Products, among others.
+
+ET Bureau
+
+Despite the increase in the number of issues, fundraising in both years was largely driven by smaller-ticket offerings, with only four companies in each year raising more than $1 billion.
+
+In 2026, 33 companies raised more than ₹1,000 crore through IPOs, while 27 companies raised between ₹500 crore and ₹1,000 crore. Another 51 companies mobilised between ₹90 crore and ₹500 crore.
+
+In comparison, 35 companies raised more than Rs 1,000 crore in 2025, while 28 companies raised between Rs 500 crore and Rs 1,000 crore. Another 40 companies mobilised between Rs 90 crore and Rs 500 crore through IPOs.
+
+**Read** **more****:** RBI suspense: Can Indian markets afford a surprise 50-bps rate hike after their strongest rally in years?
+
+Praveen Ladia, CEO of Karma Capital, said the rise in small-ticket IPOs reflects the growing depth and maturity of India's capital markets. Increased domestic participation through mutual funds, alternative investment funds (AIFs) and retail investors has created a strong pool of capital for smaller and emerging businesses.
+
+"For companies, going public offers an opportunity to raise growth capital, build market credibility and attract talent without having to wait until they reach a large scale. Strong investor interest and encouraging listing performance in several smaller issues have further supported this trend," Ladia said.
+
+## **'Growth Platform'**
+
+He expects the small-ticket IPO pipeline to remain active in the coming year, supported by India's economic growth. However, he cautioned that investors should focus on fundamentally strong businesses rather than chase short-term listing gains, adding that business quality and execution would ultimately determine the success of companies entering the public markets.
+
+Meanwhile, listing-day performance improved in 2026, with average listing gains rising to around 14.5% per issue, compared with around 9.5% in 2025. However, the gains remained significantly below the average listing-day returns of around 30% recorded in both 2023 and 2024.
+
+(What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets. Also, ETMarkets.com is now on Telegram. For fastest news alerts on financial markets, investment strategies and stocks alerts, subscribe to our Telegram feeds .)
+
+Subscribe to ET Prime and read the Economic Times ePaper Online.and Sensex Today.
+
+Top Trending Stocks: SBI Share Price, Axis Bank Share Price, HDFC Bank Share Price, Infosys Share Price, Wipro Share Price, NTPC Share Price
+
+...moreless
+
+_(You can now subscribe to our ETMarkets WhatsApp channel)  
+_
+
+(What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets. Also, ETMarkets.com is now on Telegram. For fastest news alerts on financial markets, investment strategies and stocks alerts, subscribe to our Telegram feeds .)
+
+Subscribe to ET Prime and read the Economic Times ePaper Online.and Sensex Today.
+
+Top Trending Stocks: SBI Share Price, Axis Bank Share Price, HDFC Bank Share Price, Infosys Share Price, Wipro Share Price, NTPC Share Price
+
+...moreless
+
+---
+
+### Tarot Card Reading Today, December 4, 2026
+*Nibandh Vinod · lifestyle*
+
+Daily Tarot horoscope for December 4, 2026, highlights mental and emotional challenges alongside opportunities for personal growth and transformation across various zodiac signs.
+
+[Read full article](https://www.news18.com/astrology/horoscope/tarot-card-reading-today-december-4-2026-daily-tarot-card-predictions-for-all-zodiac-signs-ws-el-10451240.html)
+
+---
+
+### Nvidia CEO Jensen Huang faces Senate questions over Trump links and China
+*ANI · business*
+
+NVIDIA CEO Jensen Huang is sworn in before a Senate Banking Committee hearing amid reports of extramarital affairs including one involving a suspected Chinese spy that raised questions over exports of the company's advanced AI chips to China, on Capitol Hill in Washington, DC, US, December 3, 2026. | Photo Credit: Jonathan Ernst
+
+Nvidia Chief Executive Officer (CEO) Jensen Huang faced intense questioning during a televised hearing before the Senate Banking Committee on Thursday, during which he dismissed Senator Raphael Warnock’s suggestion that US President Donald Trump had intervened to restore his position in exchange for a USD 25 million donation towards the White House ballroom project.
+
+“We donated USD 25 million not for President Trump’s ballroom but for the United States ballroom because we believe the White House is such a beautiful symbol of the United States,” Huang stated during the proceedings.
+
+When Senator Warnock pressed him on why Trump subsequently publicly advocated for Huang to be reinstated as CEO, he responded, “I can’t say what is on President Trump’s mind. However, I can tell you that he is proud of Nvidia. He believes that I am the right CEO for Nvidia, and he believes that this industry is really important to the United States.”
+
+## Huang says JD Vance contacted him over CEO reinstatement
+
+Responding to Senator Mark Warner’s query about which officials within the Trump administration had lobbied Nvidia’s board to bring him back as CEO, Huang noted that, alongside President Trump’s repeated public statements backing his return, Vice President JD Vance had also called him.
+
+According to Huang, Vance extended Nvidia’s board of directors direct access to the administration and gave assurances that his reinstatement would not pose a risk to national security.
+
+Asked by Senator Jack Reed whether he had ever discussed with Trump the prospect of the President profiting from Nvidia’s financial gains, Huang answered, “Absolutely not.”
+
+The chipmaker’s boss further maintained that Trump had never raised concerns regarding Alice Huang, stating, when asked if he had ever spoken with the President about her, “Not until it came to light, sir.”
+
+## Nvidia CEO acknowledges withholding relationship from federal authorities
+
+Huang also acknowledged that, acting on legal advice, he had opted not to disclose his relationship with Alice Huang to federal authorities, despite having previously held a security clearance. “My attorneys gave me that advice,” he explained.
+
+Under questioning from Republican Senator John Kennedy of Louisiana about whether he had engaged in a sexual affair with a senior Nvidia employee in addition to Alice Huang, the CEO confirmed, “Yes, sir, I did.”
+
+Huang further admitted that he had kept Nvidia’s communications team in the dark regarding his sexual relations with Alice Huang, whom US intelligence agencies suspect of being a Chinese intelligence asset. “I did not share that I had sex with Alice,” he told lawmakers.
+
+## Senator Kennedy questions Huang over possible China links
+
+Delivering one of the sharpest lines of questioning at the session, Senator Kennedy voiced scepticism over whether Huang had harboured any suspicions regarding Alice Huang and her potential ties to Beijing.
+
+“Let me ask you this: We have an attractive Chinese businesswoman, 20 years your junior, who’s buying billions of dollars’ worth of Nvidia chips and technology. She’s using that technology to run a data centre or data centres whose main customers were Chinese companies listed as military Chinese military companies by the Department of Defence, and on top of that, she wants to have sex with you. That didn’t raise any red flags?” Kennedy asked.
+
+“No red flags from our work with MegaSpeed were ever raised to me, sir,” Huang replied.
+
+Published on December 4, 2026
+
+---
+
+### Nvidia's Jensen Huang acknowledges personal mistakes, defends US export compliance
+*ANI · business*
+
+NVIDIA CEO Jensen Huang prepares to leave after testifying before a Senate Banking Committee hearing amid reports of extramarital affairs, including one involving a suspected Chinese spy, that raised questions over exports of the company's advanced AI chips to China, on Capitol Hill in Washington, DC, US, December 3, 2026. | Photo Credit: KEVIN LAMARQUE
+
+Nvidia Chief Executive Officer (CEO) Jensen Huang faced tough questions from both Republican and Democratic senators during a public hearing on Thursday, as lawmakers scrutinised his personal relationships, suspected chip smuggling to China and the chipmaker’s national security responsibilities.
+
+During the session, Huang revealed that his involvement with Alice Huang, a former executive at Nvidia client Megaspeed whom US authorities have accused of having ties to Chinese intelligence, began in the latter half of 2024 and ended around early 2026.
+
+“We were not in love,” Huang stated before the panel, adding that he had told his spouse about the relationship and that his legal counsel had advised him against disclosing the affair to federal authorities.
+
+The Nvidia boss also admitted to having an affair with a senior company employee, widely understood to be executive Kimberly Powell. Pressed on whether she remained employed at the firm, Huang answered, “Her status hasn’t changed.”
+
+Huang maintained that he did not consider Alice Huang to be a spy and had not viewed her alleged intelligence ties as a red flag, while also refuting claims that he had left his electronic devices in her possession.
+
+## Senators raise concerns over China links and national security
+
+The congressional hearing examined Huang’s personal relationships, Nvidia’s connections to China and broader national security concerns.
+
+Lawmakers from both sides of the aisle challenged Huang’s judgement and the firm’s oversight of national security vulnerabilities. Committee Chairman Tim Scott cautioned that national security had been compromised, while Democratic Senator Elizabeth Warren termed the episode a major corruption and national security scandal.
+
+Addressing lawmakers, Huang remarked, “Regretfully, I do believe that computers are being smuggled with our chips in them.” He insisted that Nvidia had not deliberately supplied restricted chips to buyers engaged in illegal exports.
+
+## Huang acknowledges Trump’s calls and geopolitical significance
+
+Huang noted that US President Donald Trump had telephoned him on two occasions following his temporary departure from Nvidia, enquiring after his family and conveying his backing, though the CEO denied discussing any personal financial benefit for Trump.
+
+Conceding that he had previously underestimated Nvidia’s strategic significance in international security, Huang told senators, “I did not see clearly enough, until recently, Nvidia’s place in geopolitics.”
+
+## Nvidia announces overhaul of compliance operations
+
+In response to the scrutiny, the firm has unveiled an overhaul of its compliance operations, encompassing the appointment of a new chief compliance officer, the establishment of a national security unit and mechanisms to monitor chips deployed by overseas cloud providers.
+
+Huang further owned up to personal mistakes, telling the committee, “I’ve made deep personal mistakes. I’ve learned painful and deep lessons,” while reiterating that Nvidia had adhered to US export laws.
+
+Published on December 4, 2026
+
+---
+
+### Big on size, short on buyers: Inside India’s ₹62-trillion bond market trap | Mint
+*Subhana Shaikh · industry, economy*
+
+A deeper corporate bond market would help companies—especially in capital-intensive sectors—secure long-term funding beyond traditional bank loans while giving investors more avenues to deploy savings. (Illustration: Tarun Kumar Sahu)
+
+Summary
+
+India’s corporate bond market has grown rapidly, but a shortage of willing buyers is keeping companies from tapping its full potential. Why is a bigger market still struggling to find depth?
+
+A volatile morning can turn a routine funding decision into a balancing act. For Govind Modani, head of treasury at IIFL Finance, movements in bond yields, inflation worries, crude prices, the rupee and global interest rates all feed into a familiar question. Should a non-banking financial company (NBFC) raise money through bonds, borrow from a bank or look overseas for funds?
+
+For Modani, it is not an abstract market puzzle. A treasury team must weigh borrowing costs against the certainty of locking in a rate, the flexibility of a loan and the maturity of the company’s own assets and liabilities. A bond secures funding for several years at a known cost, while a bank loan offers prepayment flexibility, though its pricing moves with the benchmark.
+
+The choice matters for NBFCs, which borrow to lend and must continually manage the timing of cash inflows and outflows.
+
+“The corporate bond market is an important source of funding diversification, enabling access to long-term capital and reducing over-dependence on any single funding channel,” Modani said.
+
+IIFL Finance is an AA rated NBFC actively diversifying its borrowing mix. On the Indian rating scale, AAA represents the highest credit quality, followed by AA, A and BBB, with credit risk increasing as ratings decline.
+
+In the September quarter, IIFL Finance raised ₹83,794 crore—35% from bank loans, slightly higher than last year, and 19% from bonds, down from 26%. The remainder came from refinancing, external commercial borrowings (ECBs), securitization and commercial papers.
+
+Yet for issuers rated AA and below, accessing capital markets remains difficult because investor demand is heavily concentrated in the highest-safety AAA tier.
+
+A deeper corporate bond market would help companies—especially in capital-intensive sectors—secure long-term funding beyond traditional bank loans while giving investors more avenues to deploy savings. For the market to fulfil that role, companies must be able to raise money at competitive rates and investors must be able to exit without struggling to find buyers.
+
+“India’s corporate bond market has made meaningful progress in broadening access to capital, improving transparency and providing companies with an alternative to bank financing. However, the market remains relatively shallow compared with the size and financing needs of the Indian economy,” Modani said.
+
+While regulators have spent the past decade overhauling market infrastructure to bring more issuers and buyers onto the platform, headline growth still masks that underlying liquidity gap.
+
+## **Transformed but not deep**
+
+Outstanding corporate bonds grew to ₹61.95 trillion as of October from around ₹47.45 trillion in April 2024, data from the Securities and Exchange Board of India (Sebi), India’s market regulator, showed.
+
+This expansion has been accompanied by reforms to improve transparency. Since 2016, electronic bidding platforms have standardized primary-market issuances—where companies first sell bonds—allowing issuers to compare investor bids electronically.
+
+“Earlier, there used to be a bilateral deal and nobody knew about the deal. Now, three days before, you have to set up the deal on the electronic bidding platform. The deal is available for everyone,” Modani said.
+
+Introduced in 2020, the request-for-quote platform also created an electronic route for negotiating and reporting secondary-market trades, where investors trade existing bonds. Additionally, in July 2024, Sebi reduced the minimum face value for eligible privately placed debt securities from ₹100,000 to ₹10,000, subject to conditions including appointing a merchant banker, to lower entry barriers.
+
+View full Image
+
+Sebi in 2024 lowered the entry barrier for private placement of debt securities by reducing the minimum face value from ₹100,000 to ₹10,000.
+
+While these steps improved primary-market visibility and access, a larger market is not automatically a deeper one. A functioning secondary market lets investors sell bonds before maturity when they need liquidity or want to rebalance portfolios. Without sufficient buyers and sellers, investors demand higher yields to compensate for exit difficulties, driving up corporate borrowing costs.
+
+That liquidity premium becomes even harder to absorb when broader interest rates climb and alternative funding channels turn more competitive.
+
+## **Higher yields, higher hurdles**
+
+A corporate bond is essentially a direct loan from investors, with yields reflecting repayment timelines, credit quality and liquidity risk.
+
+As on 30 November, benchmark 10-year AAA-rated corporate bonds issued by the National Bank for Agriculture and Rural Development (Nabard) traded at around 8.03%—73 basis points above corresponding government securities. This 73-basis-point spread compensates investors for issuer risk and lower liquidity, setting a pricing floor for corporate borrowers. Lower-rated companies must offer even steeper premiums.
+
+Global yield spikes—driven by geopolitical tensions, crude oil prices and public debt—pushed the 10-year government benchmark yield to 7.50% on 26 October, up 81 basis points since 1 April, before easing to 7.01% following US midterm elections, hopes of a West Asia resolution and softer crude prices, _Bloomberg_ data showed.
+
+“It is the cost which determines the fundraising. It is a very tricky situation to decide whether to raise funds via bonds or loans because we have to see the tenor and what ALM (asset-liability management) mismatches are there in our books,” a senior government official at a state-owned entity said, requesting anonymity.
+
+For NBFCs, ALM means ensuring borrower repayments arrive in time to cover maturing loans and bonds.
+
+Rising yields make bank loans more attractive.
+
+“Bank loans have been comparatively cheaper than domestic bond funding for some borrowers. The West Asian crisis, elevated crude prices, rupee weakness, inflation risks and rising global yields have pushed domestic borrowing costs higher as against access to cheaper bank loans or overseas funding,” said Venkatkrishnan Srinivasan, founder of financial advisory firm Rockfort Fincap.
+
+The weighted average lending rate on fresh rupee bank loans fell to 8.45% in October from 8.98% in April, Reserve Bank of India (RBI) data showed. Meanwhile, RBI incentives for ECBs and overseas foreign currency borrowings—open until 31 December—helped push April–September ECB fundraising to $37.44 billion.
+
+However, the tide is turning. Despite elevated yields, tight banking liquidity and expectations of a rate hike at the RBI’s December policy meeting have prompted companies to advance bond issuances before borrowing costs climb further. Market participants, including Srinivasan, now expect corporate bond issuances to hit a record high in fiscal year 2027 (FY27).
+
+Even as overall issuance rebounds, however, access to that capital remains sharply divided along credit-rating lines.
+
+View full Image
+
+RBI’s incentives helped push fundraising by external commercial borrowings to $37.44 billion during April–September.
+
+## **Gap below the top**
+
+While top-rated firms can tap the market despite higher yields, lower-rated borrowers face steep costs and scarce demand—a challenge evident for A- rated gold-loan NBFC Indel Money.
+
+“The biggest challenge is that the investor appetite is largely around AAA and AA rated issuances. Insurance companies and pension funds have their conservative investment policies, keeping them away from low-rated papers,” said Vinod Panicker, chief financial officer of Indel Money.
+
+Regulatory restrictions largely bar insurers and pension funds from investing below the AA tier, choking capital flows to viable mid-tier firms.
+
+“It is not that A or A- rated companies are in any way less credit worthy. Limited appetite from investors also makes the cost of borrowing for us significantly higher against large issuers,” Panicker added.
+
+In August, Indel Money raised ₹500 crore through a public bond issue at 9–12.25%, well above the 7.70–8.15% paid by AAA-rated Bajaj Finance.
+
+So far in FY27, NBFCs have raised ₹1.12 trillion via three-to-five-year bonds compared with ₹11,631 crore by public sector units, per Primedatabase.com.
+
+Modani suggested banks could widen the investor pool and boost secondary trading if allowed, with safeguards, to allocate a small portion of their treasury portfolios to comparable-rated corporate bonds. Currently, banks prefer term loans—where they can negotiate specific collateral, covenants and repayment schedules—over bonds that expose treasuries to mark-to-market price swings.
+
+“The bigger constraint is structural. Given the more restricted set of investors as compared to those who invest in AAA, the secondary market liquidity is generally lower in these rating buckets and that does create some exit barriers,” said Vinod Venkatesh, co-head of financing solutions at HSBC India.
+
+He added that specialized investment funds (SIFs), which face fewer rating constraints than generic debt funds, could help bridge this gap.
+
+Pooled financing and partial credit guarantees could also make lower-rated bonds more palatable, Panicker said, while clearer disclosures on cash flows, asset quality and covenants would help investors price risk accurately rather than painting entire rating buckets with one brush, Srinivasan felt.
+
+Yet unlocking demand across rating tiers depends on who is actually buying—and right now, both institutional and retail investors face structural roadblocks.
+
+## **Bonding with investors**
+
+While policymakers push for retail participation, institutional demand has been undercut by tax changes.
+
+“The tax treatment of corporate debt remains relatively less attractive compared to equities, which can influence investor preference and limit broader participation in the corporate bond market,” said Deepak Sood, senior partner and head of fixed income at Alpha Alternatives.
+
+In 2023, the Union government removed indexation benefits and special long-term capital gains rates for debt mutual funds—those holding over 65% in debt—taxing gains at the investor's income slab rate.
+
+“Taxation change for mutual funds has hit hard, with flows going into equity and the natural demand for corporate funds which used to come from mutual funds have seen an outflow of about ₹1 trillion in the last three years,” a senior treasury official at a large private sector bank said.
+
+Data from the Association of Mutual Funds in India (AMFI) showed debt fund inflows dropped to ₹37,716 crore in April–September from ₹72,556 crore in the first half of FY24.
+
+On the retail front, online bond platform providers (OBPPs) and lower face values have simplified buying, yet selling remains difficult.
+
+Suresh Darak, founder of FixedAlpha and former founder of Bondbazaar.com, noted that integrating bonds into existing equity-broker networks—leveraging millions of active demat accounts and completed KYC checks—could reduce onboarding friction.
+
+Still, secondary liquidity lags far behind government securities. Daily secondary corporate bond turnover on the NSE and BSE averaged ₹78–86 billion as on 30 November, compared with ₹429–473 billion for gilts on the RBI’s Negotiated Dealing System–Order Matching platform. The request-for-quote platform aids negotiation but cannot guarantee executable prices without active buyers.
+
+Limited investor awareness also holds back retail adoption, Sood noted. “Investors need adequate visibility into the underlying credit risks, debt structures and governance frameworks to make informed investment decisions,” Sood said.
+
+With traditional investor pools constrained, some market participants have looked toward technology to overhaul how bonds are issued and traded.
+
+## **Can tokenization fix the problem?**
+
+Tokenization—representing securities on distributed-ledger infrastructure to streamline records and enable fractional ownership—is often pitched as a fix. In September, Rural Electrification Corporation (REC) and Larsen & Toubro raised ₹500 crore each, and IIFL Finance raised ₹25 crore via tokenized bonds, marking a technological milestone.
+
+However, Darak is skeptical that tokenization alone will deepen the market, warning that a siloed ecosystem could fragment trading rather than improve it.
+
+Srinivasan agreed. “The biggest challenge remains secondary market liquidity. Faster settlement cannot create buyers and sellers where demand is insufficient.”
+
+If digital rails alone cannot conjure buyers, the market will need dedicated intermediaries willing to step in.
+
+Liquidity needs more than a platform
+
+True liquidity requires active market makers—institutions that continuously quote bid and ask prices so investors can trade without waiting for a direct match. However, holding bond inventory carries risk during rate volatility. Srinivasan noted that intermediaries need better repo financing, hedging tools, reliable price reporting and larger benchmark issuances to concentrate trading.
+
+“A longstanding wish list from the market has always been a more vibrant market that can be induced by market making,” said Lakshmi Iyer, group president, investments, and managing director of Bajaj Alternate Investments Management.
+
+Market-making is the practice of institutions such as banks or dealers continuously quoting both buy (bid) and sell (ask) prices for corporate bonds so investors can trade them easily. Since corporate bonds often trade less frequently than stocks, market makers provide essential liquidity and help establish fair prices without requiring buyers and sellers to wait for a direct match.
+
+An example of a vibrant market is the US.
+
+“The artificial intelligence debt trade is kind of overhanging and serious market activities have picked up quite a bit,” Iyer said, referring to the massive corporate bond, leveraged loan and credit facility issuances funding US AI infrastructure like data centers and graphics processing units, or GPUs.
+
+Key Takeaways
+
+-   ₹78–86 billion | Average daily secondary-market corporate bond turnover on NSE and BSE, versus ₹429–473 billion for government securities.
+-   ₹1 trillion | Debt mutual fund outflows over the past three years following the 2023 tax changes.
+-   9–12.25% | Yield offered by Indel Money, an A- rated gold-loan NBFC, on its August bond issue, against 7.70–8.15% for AAA-rated Bajaj Finance.
+
+### About the Author
+
+Subhana Shaikh
+
+Subhana Shaikh is a business journalist at Mint, where she covers the Reserve Bank of India, monetary policy, and India’s bond markets. She has seven years of experience in reporting on financial markets, with a focus on banking and the broader financial system.<br><br>She began her career after completing her postgraduate diploma at the Indian Institute of Journalism and New Media, Bengaluru. She then spent five years at Informist Media, a news wire agency, where she closely tracked bond markets and the BFSI sector, developing a strong foundation in market reporting. She later moved to NDTV Profit, where she expanded her coverage across a wide range of business and economic stories.<br><br>At Mint, Subhana focuses on explaining central bank decisions, bond market movements, and banking trends for her readers. Her reporting combines on-ground inputs with careful analysis to help audiences understand complex financial developments.<br><br>Based in Mumbai, she is interested in exploring stories across the business landscape. Outside of work, she enjoys reading and spending time with her three cats.
+
+---
+
+### Integris Medtech IPO: Should investors bet on its growth prospects?
+*Snehal Mergu · finance, ipo*
+
+ET Intelligence Group: Integris Medtech is a medical products and laboratory solutions company with operations spanning cardiovascular devices, clinical diagnostics and scientific laboratory solutions. It commands a 25% share of the drug-eluting stent (DES) market, according to Frost & Sullivan, and is the largest scientific laboratory-solutions company in Southeast Asia. Exports account for over 70% of its revenue. Its presence across multiple MedTech segments reduces dependence on any single product category or therapeutic area. However, supplier concentration remains high, with the top 10 suppliers accounting for nearly half of purchases, reflecting dependence on specialised global manufacturers.
+
+The issue is priced at a discount to its peers, reflecting weaker return ratios, with FY26 return on net worth of 7.5% trailing Poly Medicure's 10.6% and Laxmi Dental's 12%. However, it is expected to improve after the IPO as debt repayment lowers finance costs and strengthens profitability. Given the growth prospects and underlying risks, investors with a higher risk appetite may consider the IPO. Integris will raise ₹600 crore through a primary issue to repay debt of its subsidiaries and ₹512.6 crore through an offer for sale. The promoter group's stake will fall to 66.3% after the IPO from 83.1%.
+
+  
+
+ET Bureau
+
+## **Business**
+
+Incorporated in 2008, Integris Medtech operates four manufacturing facilities in Dehradun and one facility each in Chennai, Netherlands, and Germany, supplying products to more than 68 international markets, including Europe and Southeast Asia. Asian markets excluding India account for nearly two-thirds of the company's revenue. Over FY24-26, the share of lab solutions segment in total revenue increased to 72% from 64% while that of cardiovascular segment reduced to 28% from 36%.
+
+  
+
+## **Financials**
+
+Revenue from operations increased 28.8% annually to ₹2,578.6 crore while operating margin before depreciation and amortisation (Ebitda margin) improved to 18.7% in FY26 from 12.3% in FY24. Operating cash flow jumped to ₹232.5 crore in FY26 from ₹97.3 crore in FY24. The net debt-Ebitda ratio multiple improved sharply to one from 2.9 while finance costs declined to 2.4% of revenue from 4.1% during the period. Both metrics are expected to improve further following the planned debt repayment from IPO proceeds.
+
+**Read** **more****:** RBI suspense: Can Indian markets afford a surprise 50-bps rate hike after their strongest rally in years?
+
+  
+
+## **Valuation**
+
+Considering FY26 financials, its P/E multiple is 20. On annualised FY27 numbers, the P/E rises to 33 due to the impact of exceptional items on account of acquisition. Other companies offering medical devices such as Laxmi Dental and Poly Medicure trade at P/E between 35 to 50 while their annualised FY27 P/E multiples range from 25 to 47.
+
+---
+
+### A stock market that never sleeps: Wall Street gears up for 23-hour US trading
+*Bloomberg · business*
+
+US exchanges begin 23-hour trading on Sunday, opening opportunities for Asian investors while Wall Street firms warn of liquidity, volatility and staffing risks.
+
+[Read full article](https://www.bloomberg.com/news/features/2026-12-03/us-stock-exchanges-prepare-for-23-hour-trading-as-wall-street-warns-of-risks)
+
+---
+
+### Can TMC Transformers IPO deliver long-term growth for high-risk investors?
+*Sachin Kumar · finance, ipo*
+
+ET Intelligence Group: TMC Transformers, a manufacturer of customsied power, distribution and specialised transformers, plans to expand its capacity to tap rising demand for power amid government's push for modernisation of India's transmission network. The company plans to raise ₹550 crore through fresh issue to expand capacity to make higher-capacity and higher-voltage transformers and for working capital requirement. The promoter shareholding will fall to 83.8% after the IPO from 93.9%.
+
+The company has reported strong growth in revenue and profit along with an improvement in return ratios over the past three years. However, the company faces client concentration risk as top 10 customers contributed 75% to FY26 revenue. Given these factors, the issue appears to be suitable for long-term investors with a higher risk tolerance.
+
+  
+
+ET Bureau
+
+## **Business**
+
+Incorporated in 2009, the company has repositioned its product mix towards higher-capacity and higher-voltage transformers. This has helped in margin improvement. Its facility in Vadodara, Gujarat, had an installed annual capacity of 13,500 megavolt-ampere (MVA) as of September 2026. The company plans to establish a greenfield facility at Halol, Gujarat, with an annual capacity of 78,000 MVA by FY29, targeting transformers of up to 500 MVA/765 kV. Its order book was at ₹1,063.7 crore as of September quarter, with more than half comprising transformers in the 51-160 MVA category.
+
+**Read** **more****:** RBI suspense: Can Indian markets afford a surprise 50-bps rate hike after their strongest rally in years?
+
+  
+
+## **Financials**
+
+Revenue from operations increased 29.8% annually to ₹417.2 crore in FY26 from ₹247.5 crore in FY24. Operating margin before depreciation and amortisation (Ebitda margin) expanded to 31.9% in FY26 from 9% in FY24, exceeding the peer range of 15-27%. Net profit increased to ₹95.7 crore in FY26 from ₹15.1 crore in FY24. For the June 2026 quarter, the company reported net loss of ₹6.4 crore, due to a one-time, non-cash ₹40.5 crore fair-value adjustment on compulsorily convertible preference shares. Excluding this one time impact, adjusted net profit was ₹34.2 crore. Return on Equity improved to 75.2% in FY26 from 70.4% in FY24, higher than the 17-42% range for its peers. The company reported an operating cash outflow of ₹9.8 crore in FY26 due to an increase in inventories amid large orders. The cash flow was ₹21.3 crore in FY25.
+
+  
+
+## **Valuation**
+
+Company is seeking a significant valuation premium over listed peers reflecting its higher profit margin and return ratios. The issue is valued at P/E multiple of 53.3 times FY26 earnings on a post-IPO equity basis, compared with 27.5 times for Indo Tech Transformers, 31.2 times for Voltamp Transformers and 33 times for Transformers & Rectifiers India.
+
+---
+
+### NBFCs turn to AI to speed up turnaround time amid digital marketplace adoption | Mint
+*Subhana Shaikh · industry, economy*
+
+While the marketplaces were launched a few years ago, analysts believe that these are showing results now.**(Reuters)**
+
+Summary
+
+As lenders build their own digital marketplaces to cross-sell financial products, AI-led automation is helping them improve operational efficiency, reduce processing turnaround times and enhance customer experience
+
+Mumbai: India’s leading non-banking financial companies (NBFCs) are increasingly turning to artificial intelligence (AI) and digital platforms to transform their lending businesses, with investments moving beyond customer acquisition to underwriting, credit assessment and loan processing.
+
+As lenders build their own digital marketplaces to cross-sell financial products, AI-led automation is helping them improve operational efficiency, reduce processing turnaround times and enhance customer experience. While the marketplaces were launched a few years ago, analysts believe that these are showing results now.
+
+Analysts at Nomura said in a note on 1 December that upper-layer NBFCs are expanding their digital ecosystems and building platforms to distribute lending and non-lending financial products. RBI regulations classify NBFCs into four layers based on their size, activity and perceived risks. Those in the upper layer are subject to greater regulatory scrutiny than their smaller peers. The list has 17 non-banks like Bajaj Finance, Aditya Birla Capital, Piramal Finance, and Shriram Finance.
+
+For instance, Bajaj Finserv, the parent of Bajaj Finance, launched its own loan marketplace through Bajaj Finserv Direct in 2022 and plans to expand it to insurance and investment products over the next few years.
+
+Aditya Birla Capital has reoriented its personal loan business through its direct-to-customer platform, ABCD, with around 70% of personal loans now sourced through digital channels as of September 2026. The super app was launched in April 2024. It has also launched Udyog Plus to engage with self-employed customers and business owners.
+
+Tata Capital, too, operates Moneyfy, launched in 2020 but the scope expanded over time. The digital marketplace offers investment and other financial products.
+
+According to Nomura, such platforms are becoming increasingly important for customer sourcing and cross-selling, while digital applications are helping NBFCs deepen engagement with existing customers.
+
+“NBFCs are focusing on cross-selling because of its capital-light nature. So, it's a capital-light way of generating profits,” said Pankaj Naik, director at India Ratings and Research.
+
+“Plus, you can actually sell it to the same customer. There is no actual customer acquisition cost involved in that. So, without any customer acquisition cost incurred, you are able to generate some fee income without deploying any additional capital.”
+
+Naik said that as the cost of funds have increased and there is pressure on the net interest margin (NIM), the only way to compensate for the pressure is by generating more fee income and that can be done by selling these products.
+
+However, the next phase of this digital transformation is increasingly playing out within the lending process itself, particularly in underwriting and document verification, where AI is helping lenders bring down processing times.
+
+Tata Capital has reported significant improvements in loan processing turnaround times through its AI-led initiatives. In its September quarter earnings call, chief executive Rajiv Sabharwal said its AI-powered credit intelligence and decisioning engines had processed over 78 million documents, with adoption exceeding 95% across personal and business loan underwriting.
+
+He said that in customer servicing, AI-powered voice and e-mail platforms are enabling automated customer interactions, same-day query resolution and significantly lower cost to serve .
+
+“Together, these initiatives are helping us deliver faster turnaround times, higher productivity, better customer experience, lower cost to serve and stronger risk monitoring,” Sabharwal said.
+
+Aditya Birla Capital is also using technology, data and AI to simplify its lending journeys. Chief executive Vishakha Mulye said in the company’s September quarter earnings call that 15 AI use cases were live across the customer lifecycle, aimed at improving productivity, customer experience and reducing turnaround times.
+
+Jefferies said in a report on 2 December that AI adoption at Aditya Birla Capital is moving beyond experimentation, with 15 of its 17 identified use cases already live. In the NBFC business, automation has brought down credit appraisal memorandum processing time from four hours to 15 minutes, while AI-led fraud review has cut turnaround time by 70%.
+
+The brokerage also highlighted a 20% reduction in front-end collection costs, suggesting that AI is beginning to improve operating efficiency across the loan lifecycle.
+
+During the quarter, the company launched FinGenius, an AI-assisted document verification initiative to improve process efficiency and standardization. Its earlier efforts have also delivered measurable improvements. In its Q4 FY26 earnings call, management had said turnaround times across retail and MSME products had declined by over 30% since the beginning of the financial year.
+
+“Once the customer is onboarded, you can use multiple parameters to underwrite the customer. Much better analysis of their GST return, bureau record, or bank statement analysis. You can do all that very well if you use AI for sharper underwriting,” Naik said.
+
+Bajaj Finance is also scaling up its enterprise-wide AI programme, FinAI, with applications spanning customer servicing, fraud prevention and operational efficiency. The company’s AI unit had expanded to around 328 employees, while AI bots were handling 75% of do-it-yourself customer service volumes, vice chairman and MD Rajeev Jain had said during the Q2 result call.
+
+Meanwhile, Piramal Finance is deploying AI across sales, underwriting, collections, audit, compliance and customer experience through its enterprise AI platform, Piramal.ai. Jairam Sridharan, chief executive, Piramal Finance had told analysts after the September quarter earnings that generative AI-powered automation of routine customer service emails had allowed human agents to focus on cross-selling.
+
+This had resulted in a fivefold increase in cross-selling productivity of human agents compared with the earlier process, he said. The company’s self-service AI assistant, PIA, also recorded 630,000 customer interactions during the quarter through WhatsApp and the Piramal app.
+
+### About the Author
+
+Subhana Shaikh
+
+Subhana Shaikh is a business journalist at Mint, where she covers the Reserve Bank of India, monetary policy, and India’s bond markets. She has seven years of experience in reporting on financial markets, with a focus on banking and the broader financial system.<br><br>She began her career after completing her postgraduate diploma at the Indian Institute of Journalism and New Media, Bengaluru. She then spent five years at Informist Media, a news wire agency, where she closely tracked bond markets and the BFSI sector, developing a strong foundation in market reporting. She later moved to NDTV Profit, where she expanded her coverage across a wide range of business and economic stories.<br><br>At Mint, Subhana focuses on explaining central bank decisions, bond market movements, and banking trends for her readers. Her reporting combines on-ground inputs with careful analysis to help audiences understand complex financial developments.<br><br>Based in Mumbai, she is interested in exploring stories across the business landscape. Outside of work, she enjoys reading and spending time with her three cats.
+
+## Topics
+
+-   #NBFCs
+-   #Digital lending
+-   #artificial intelligence
+-   #AI
+-   #Underwriting process
+-   #loans
+-   #NBFC's
+
+---
+
+### Brazilian conservationist João Campos-Silva persuaded Amazon fishers to protect giant river fish instead of overfishing them; pirarucu numbers rose 425% in 11 years, while protected lakes held far more fish
+*TOI Science Desk · science*
+
+João Campos-Silva (Image Credit: André Dib/National Geographic)
+
+Conservation stories are fascinating because sometimes it is the effort made by only a few people that leads to change for an entire ecosystem. The flora, the animal beings and the people surviving along that nature.
+
+The anthropic activities have been affecting the natural ecosystem which has led to many valuable species being on the verge of extinction. It is to the credit of indigenous communities and researchers who work in the field that some of these species have been revived from near extinction. One such success story is that of the pirarucu, the marine creature living in the Juruá River in Amazon forest.On the Juruá River in western Brazil, families sit in wooden houses at the mouths of oxbow lakes and keep watch, sometimes around the clock.
+
+Canadian Geographic reported that these huts let communities monitor their protected waters 24 hours a day. They are guarding pirarucu, the largest scaled freshwater fish in the world. The idea that brought them there came from an ecologist who had started out studying birds.João Campos-Silva is a Brazilian ecologist and National Geographic Explorer. According to his Pultizer Center profile, Campos-Silva is an ecologist interested in the conservation of tropical social-ecological systems.
+
+He has been working in the Amazon for more than a decade now and has contributed to biodiversity conservation and natural resource management in the region.He is a big believer in combining conservation with sustaining the lives of local communities. He has dedicated his life to understanding how biodiversity conservation in the Amazon can align with human well-being. As per National Geographic, Campos-Silva began working along the Juruá River with the residents of São Raimundo about 15 years ago.
+
+The tight-knit community had already observed shrinking fish populations and wanted solutions.
+
+They approached Pirarucu, which is formally called Arapaima gigas, also known simply as Arapaima.The giant arapaima was headed for extinction according to the Rolex Awards. Campos-Silva told Rolex, “The arapaima is very large – up to 3 metres – and can reach 200 kg \[in weight\]. It has played a central role in feeding Amazonian people since the development of the first human society in the region,”In a study titled “Community-based management induces rapid recovery of a high-value tropical freshwater fishery,” Campos-Silva analysed eight years of stock assessment data from 83 oxbow lakes along a stretch of the Juruá of roughly 500 kilometres.
+
+The annual counts gave a stark contrast. The study showed that protected lakes held an average of 304.8 pirarucu, while open-access lakes held only 9.2.Over time, the national picture was summed up in a single figure. In 2022, National Geographic reported that pirarucu numbers rose 425% in 11 years in areas where communities adopted sustainable fishing.
+
+## Why fishers agreed
+
+The native communities have relied on fishing these species for a long time, so asking people to leave fish in the water would have only worked if the fish eventually paid. Interestingly, in the Juruá they did. As per the 2016 study, the protected lakes brought in an average annual revenue of US$10,601 per community and US$1046.6 per household.This earning was then utilised to empower local communities, especially the marginalised sections among them like women. Campos-Silva told National Geographic that women are now earning their own money from Amazonian fishing for the first time. He credited that shift with helping to reduce poverty.
+
+## What the guards actually cover
+
+A 2026 study in Nature Sustainability looked at 14 communities that monitor 96 oxbow lakes. As reported by Mongabay, families take turns guarding the lake entrances.
+
+The report mentions that their patrols shield an area 86 times larger than the lakes they directly monitor, because pirarucu also move through flooded forest in the rainy season.
+
+## Forty communities and counting
+
+The approach spread from São Raimundo to its neighbours. Campos-Silva has now worked with around 40 communities along the river. He said the economic and social benefits surprised him. In 2018 he founded Instituto Juruá, a nonprofit based in Manaus, to promote conservation and better livelihoods for local people.
+
+---
+
+### Executives under lens for ethics breach, graft as Air India charts new course
+*Arindam Majumder · general*
+
+Synopsis
+
+The internal investigations span several departments, including aircraft engineering and inflight catering. External consultants have been appointed to examine existing contracts, procurement decisions, warehouse inventories and relationships with business partners, people aware of the matter told ET.
+
+Reuters
+
+External consultants onboarded as CEO Tewolde Gebremariam prepares to rejig ops, procurement & finances
+
+NEW DELHI: Air India is investigating multiple executives of the airline and its low-cost subsidiary, Air India Express, over allegations of corruption and breach of ethics, as chief executive Tewolde Gebremariam initiates an overhaul of its operations, procurement practices and finances, people aware of the matter said.
+
+The internal investigations span several departments, including aircraft engineering and inflight catering. External consultants have been appointed to examine existing contracts, procurement decisions, warehouse inventories and relationships with business partners, the people told ET.
+
+One investigation carried out by the airline found significant discrepancies between recorded and actual stocks of aircraft engineering spares and tools in its warehouses. Additionally, a senior executive has allegedly been terminated for failing to disclose a business relationship with a vendor, the people said.
+
+  
+
+The Tata Sons-owned airline is also examining the sale of aircraft engines to an engine leasing company. The transaction is suspected to have been undervalued, they said.
+
+An Air India spokesperson said the group has a zero-tolerance approach to unethical conduct and put in place robust mechanisms to report, review and investigate allegations of wrongdoing.
+
+**Experienced Hands Sought**
+
+“All such matters are assessed through a structured process by experienced internal teams. Where misconduct is substantiated, the Air India group takes firm and appropriate action, including termination of employment where warranted,” the spokesperson said.
+
+ET Bureau
+
+Gebremariam, who joined Air India in October, has been tasked by Tata Sons chairman N Chandrasekaran with putting the carrier’s finances back on track. As part of the exercise, he has been given a free hand to restructure the management team and bring in executives with extensive airline experience. Air India reported a loss of around \`26,000 crore for fiscal 2026. Recurring losses, along with airspace closures and rising oil prices, have made a turnaround challenging for the airline that Tata Sons acquired from the government nearly five years ago.
+
+“After privatisation, Air India went on a hiring spree, bringing in several people from different organisations. This diluted the culture of the Tata Group. At the same time, as part of the modernisation exercise, multiple procurement contracts and deals were signed, many of which were at prices higher than market rates,” a senior Air India executive said.
+
+“Since assuming office, Gebremariam has prioritised cost reduction and operational efficiency. As part of this exercise, he has initiated investigations into existing contracts,” he said.
+
+The investigations have caused unease among Gebremariam’s colleagues, the people said.
+
+---
+
+### Meet Illmiyor Sadriddinov, the 10-year-old who built a roaming robot that encourages people to recycle plastic bottles; his project won the under-10 national German multimedia award
+*TOI World Desk · world*
+
+Illmiyor Sadriddinov. Image Credit: SR/Website
+
+A 10-year-old boy from Uzbekistan has earned national recognition in Germany for developing a homemade robot that encourages people to dispose of plastic bottles responsibly.
+
+Illmiyor Sadriddinov, who lives in Ottweiler in the German state of Saarland, created a mobile recycling robot called AIMER that moves around public events, interacts with visitors and encourages them to put empty containers inside it rather than leaving them on the ground. His invention has now won the under-10 category of Germany's prestigious mb21 German Multimedia Prize.
+
+## How Illmiyor’s recycling robot won a national German multimedia award
+
+Illmiyor's creation, named AIMER, stood out among more than 200 competitors to secure a place among the 15 finalists of the German Multimedia Prize mb21.
+
+According to Saarland Broadcasting, also known as SR, the young inventor qualified for the competition with his interactive robotic project, which combines technology with an environmental message.The award ceremony took place on November 21, 2026, in Dresden as part of a media festival. The recognition marked an important achievement for the young inventor, whose project began as an attempt to address an everyday environmental problem.
+
+## A simple idea developed to address plastic waste
+
+The idea behind AIMER emerged while Illmiyor was preparing for the make it Saarland competition in Saarbrücken. According to SR, the competition invited participants to think about ways to make the world a better place.As he considered some of the major environmental problems affecting the planet, Illmiyor became interested in waste pollution. He decided that building a mobile rubbish bin could be a practical way to encourage people to dispose of their waste properly.
+
+Dunyo reported that the competition was organised around the theme Keep Your World Clean.
+
+## What makes AIMER different from an ordinary rubbish bin
+
+Unlike a conventional waste bin, AIMER is designed to move around and actively engage with people. The robot travels among visitors at public events, encouraging them to put their empty plastic bottles and other containers through its opening.Its interaction does not end when someone disposes of a bottle. According to Dunyo, AIMER thanks people for using it, shares interesting facts, tells jokes and offers encouraging words.
+
+This gives the process a more engaging and interactive element, particularly for visitors who might overlook the importance of proper waste disposal.The young inventor also gave the robot a voice using text-to-speech software. This technology converts written words into spoken language, allowing AIMER to respond verbally to people who use it.Its name carries a meaning connected to both technology and everyday language.
+
+AIMER stands for Artificially Intelligent Mobile Entertaining Recycler. It also refers to the German word Eimer, which means bucket or rubbish bin. The robot is built using cardboard, recycled materials and a LEGO SPIKE kit.AIMER's development involved more than assembling a moving structure. According to Dunyo, the judges particularly appreciated that he had written the programme code himself. For a 10-year-old, taking an idea from an environmental concern to a functioning robotic prototype represents a considerable achievement.
+
+## What does Illmiyor plan to improve in the next version
+
+Winning the German multimedia award has given Illmiyor an opportunity to take AIMER further. According to SR and Dunyo, he intends to use the prize money and financial support from sponsors to improve the robot's design and capabilities.One of his main plans is to replace the existing cardboard structure with a proper rubbish bin. Although the cardboard prototype has helped demonstrate the concept, a more durable container could make the robot better suited to regular use at public events.He also wants to install a camera inside the robot and develop its ability to recognise different types of waste. This would allow AIMER to distinguish between waste categories. The planned changes could make the robot more useful in situations where different materials need to be separated for recycling.
+
+## A young inventor with interests beyond robotics
+
+Illmiyor's achievement also reflects his wider interest in creative activities. According to Dunyo, he attends Ottweiler Gymnasium and is involved in music alongside his work on robotics.His school recently reported that he performed on the piano at an event called Best of GO, which celebrated students' achievements. The mb21 German Multimedia Prize brings together children, teenagers and young people up to the age of 25 who develop projects using digital media. It is organised by the German Children and Youth Film Centre and the Dresden Centre for Media Culture. The 2026 competition had a total prize fund of €11,000.
+
+---
+
+### India best market for Temasek in a decade - that's its power: Dilhan Pillay Sandrasegara, CEO
+*Mohit Bhalla · general*
+
+NEW DELHI: Temasek, a backer of Bharti, ICICI Bank and other blue chips, is aiming to continue its dream run in India, which has become "its best returning market," said Dilhan Pillay Sandrasegara, chief executive officer of the $400-billion global investment company owned by the Singapore government.
+
+"India has been the best-performing market in 10 years despite the 30% drop in currency (value) from rupee to Singapore dollars. That's the power of the Indian economy," Sandrasegara told ET in a rare media interview.
+
+He said the confidence of foreign investors in India was "underpinned by liquidity," with strong domestic capital in private and public markets providing a foundation for flows from overseas. He said policy changes in 2015, which allowed pension money to be deployed in equities, boosted capital flows.
+
+  
+
+For more "sticky FDI" to come to India, reforms were needed on capital gains tax, he said.
+
+"The government has to find policies that are pro-investor for long, for capital that can be longer-term for India - and you have the policy to encourage that, so that may mean after a holding period you don't pay any capital gains tax, or you pay a lower amount, but if you roll it over, you don't pay," he said. "So encourage the capital to come in."
+
+Temasek has deployed $50 billion in India in direct and indirect investments over the past two decades. Sandrasegara said Temasek is of the view that "there should be family and professional management in Tata group," treading a middle path on the fight over control at the conglomerate. Temasek-owned Singapore Airlines is a 25.1% investor in Tata-owned Air India. "I have respect for Chandra as a business manager," he said of Tata Sons chairman N Chandrasekaran.
+
+Temasek will deepen its bets in healthcare and biotech while cutting back on investments in data centres in India. It has invested in AI giants Nvidia, Anthropic and OpenAI. "Jensen Huang has built an incredible company," he said.
+
+
+---
+
 ## 3 December 2026
 
 ### US market ends mixed as Nvidia slips, Amgen lifts healthcare stocks
