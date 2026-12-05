@@ -1,5 +1,331 @@
 # Editorials archive — 2026-09
 
+## 5 September 2026
+
+### Out of neglect bin: On perimenopausal policy
+*The Hindu · Editorial*
+
+Women’s health care can be accused of being focused entirely on the reproductive age group. Menopause, for instance, is a natural transition phase, but even when its symptoms are severe and debilitating, women seldom have access to health care, and are forced to ‘just endure’. Given the huge care gap that exists here, it is appreciable that Tamil Nadu and Karnataka have taken the step to move ahead with the announcement of a perimenopause/menopause policy. Both the States made the announcement within a short while of each other, in August. The primary benefit, besides retrieving women’s mid-life care from the neglect bin it has been languishing in so far, is that the physical and mental-health needs of women in this stage of life will become part of routine government health care, making access to care easier. Tamil Nadu Health Minister K.G. Arunraj made the announcement of a perimenopausal care policy in the Assembly on August 17. He said the aim was to facilitate early identification of physical and mental health needs of perimenopausal women, with screening, counselling and treatment services through PHCs and higher centres. On August 4, Karnataka Health and Family Welfare Minister U.T. Khader, introduced ‘Ruthu Thare’ as the country’s first dedicated women’s health policy with a strong focus on perimenopause and menopause, at a meeting in Bengaluru. Menopause is the permanent end of menstrual periods and reproductive ability, confirmed after 12 consecutive months without a cycle. It happens when the ovaries naturally slow down and produce lower levels of the hormones oestrogen and progesterone. The transition time, leading up to menopause, is the perimenopausal period which can bring irregular periods and bodily changes over several years. Common symptoms include hot flashes, sleep trouble, extreme mood changes, joint pain, debility and fatigue, and for many women these can be disruptive.
+
+Both States are planning outreach screening and counselling at the community level, women’s-health clinics, district-level well-women screening, and community outreach, besides referrals to district hospitals and government medical colleges. No doubt, this is a progressive measure which will also give legitimacy to the complaints of menopausal women, but the proof of any pudding is in the eating. How effective these policies are will be measured only during implementation. Among the critical points today is that the symptoms of menopause are not treated with adequate seriousness even by the medical community; so, adequate awareness generation among medical professionals and the beneficiaries and their families as well is a must.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/out-of-neglect-bin-on-perimenopausal-policy/article71428165.ece)
+
+---
+
+### Warning on warming: On the UNEP report, Limiting Overshoot
+*The Hindu · Editorial*
+
+The United Nations Environment Programme’s report, Limiting Overshoot, is a reminder that breaching the 1.5°C global warming limit would bring irreversible losses that adaptation cannot undo. Were all countries to deliver on their climate pledges today, the globe is still poised to heat 1.8°C and on current policies, 2.6°C. Given that the limit has already been breached — and, with the ongoing heating in the central equatorial Pacific expected to burgeon into one of the strongest El Niños in recent history, likely again in 2027 — the report is an acceptance of the scientific reality that we are in a 1.5°C world, while resisting the conclusion that nothing more can be done. The authors describe an “overshoot, peak and decline” pathway under which average global temperatures rise above 1.5°C but countries collectively hold the peak as low as possible and then bring them back below the limit by the end of the century. Neutralising the heating effect of even a tenth of a degree, the report argues, is far harder than preventing that rise in the first place. This in itself is nothing new. What is new is the emphasis on greenhouse gases beyond carbon dioxide. Action on methane, responsible for about 0.5°C of current warming, is considered the most effective way to slow warming in the near-term. Over 155 countries — India is not among them — have joined the Global Methane Pledge to cut anthropogenic methane at least 30% below 2020 levels by 2030.
+
+That absence reflects the familiar tension between reports of this nature, which emphasise mitigation, and major developing economies such as India. They stress that they are already en route to moving away from fossil fuels and, being vulnerable to the impacts of historical stocks of carbon, deserve greater financial support and affordable technology from richer developed countries responsible for the crisis. The latest report unfortunately has little to say on adaptation finance, though there are previous assessments on the topic. With countries set to convene in Türkiye in November for COP31, familiar disagreements are likely to surface — but in the aftermath of the Bhotekoshi disaster in Nepal, India’s position too has been complicated. Nepal’s Foreign Affairs Minister, Shisir Khanal, has said that major industrial emitters such as China, the United States and India must consider the impact of rising temperatures on small countries such as Nepal. For India, this list means that a section of the world — despite India’s position as a victim of climate change with below-world-average per capita emissions — sees it as part of the problem. India must take such perceptions seriously and, rather than ignore the reality of a 1.5°C world, should calibrate its messaging to adapt to it.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/warning-on-warming-on-the-unep-report-limiting-overshoot/article71428123.ece)
+
+---
+
+### The Gulf is calling and New Delhi must listen
+*The Hindu · Opinion*
+
+For decades, India’s relationship with West Asia operated under a doctrine of deliberate ambiguity and even of some strategic distance. Delhi treated the “Middle East” primarily as an economic hinterland: a critical source of crude oil, a reliable destination for outbound labour, and a vital conduit for remittances. When regional crises flared, Indian foreign policy defaulted to hedging, balancing relations between competing power centres such as Riyadh, Tehran, Tel Aviv, and Abu Dhabi without tying itself to the security obligations of any single capital. Of late, we called that approach “multi-alignment”.
+
+But while India was careful to be friendly to all, it was not too friendly to any, in an effort not to offend any of the various capitals in the mix. The logic was clear: there was much to be gained from all parties in what was widely seen to be a likely West Asian economic renaissance. The region was seen through a macroeconomic vision that highlighted its convenient geographic features, its immense natural resources of oil and gas, massive capital accumulation, and its receptivity to imported labour and skills, of which India has a surplus. In this framing, the global economic centre of gravity was seen as inexorably shifting away from an aging, debt-burdened West toward a highly dynamic Asia, positioning West Asia as the ultimate maritime and terrestrial bridge between a declining West and a rising East.
+
+[Read full article](https://www.thehindu.com/opinion/lead/the-gulf-is-calling-and-new-delhi-must-listen/article71428972.ece)
+
+---
+
+### DC Edit | Is Govt’s Growth Story Only Half-Told?
+*Deccan Chronicle · Editorial*
+
+About five days ago, India was pleasantly surprised by the Central government’s quarterly economic data, which pegged the country’s economic growth at an enviable 7.6 per cent. The rate of economic expansion beat various growth forecasts, including that of the Reserve Bank of India (RBI), by a wide margin.Though India had witnessed economic growth rates higher than 7.6 per cent, this number was exceptional in view of global economic and geopolitical uncertainty. The nation rejoiced until former finance secretary Subhash Chandra Garg raised doubts about the reliability of the growth figure following a downward revision of the economic activity recorded in the corresponding quarter of the previous year.Garg, a cost accountant and an IAS officer from the Rajasthan cadre, was not an ordinary career civil servant. He was an executive director of the World Bank from September 2014 to June 2017. He served in various roles at the finance ministry and as a director of the Reserve Bank of India from July 2017 to July 2019. His educational background, profile and lack of any connection with Opposition parties — his rise coincided with the emergence of the BJP as the pre-eminent power in New Delhi — lent credence to his words.The former finance secretary’s argument is very simple: if you shorten the yardstick used to measure growth, the resulting growth will obviously be extraordinary.According to him, the country’s economy grew by 7.6 per cent in Q1 of fiscal 2026-27 because the government had lowered the size of the gross domestic product in Q1 2025-26 — the previous year’s output used as the yardstick — from Rs 86 lakh crore to Rs 80 lakh crore. If the government had not shortened the yardstick (GDP size in Q1 FY 2025-26), the data would have shown a growth rate of 2.6 per cent — approximately Rs 88.26 lakh crore in Q1 FY 2026-27 compared with Rs 86.05 lakh crore in Q1 FY 2025-26.The government and many economists countered Mr Garg’s argument by stating that revision of the base year is an accepted principle in statistics. They also argued that one cannot compare data calculated using an old base with numbers produced using a new base because they represent different sets of numbers and are, therefore, incomparable.The government’s stand is plausible from a statistical point of view, but Mr Garg’s argument is easily comprehensible to the average citizen of this country. The “2.6 per cent growth rate” could create a narrative against the government, especially in the wake of the jobless economic growth and premiumisation of the economy that the country has been witnessing in recent years.Irrespective of the battles over narratives in which political parties have been engaged, a manufactured doomsday scenario would not be good for the country because it would slow down the investment cycle. Similarly, a manufactured growth narrative would not be good for the country because it would prevent timely interventions required to get the economy back on track.If the government wants to avoid speculation about the economy, it should be forthcoming in releasing data. If the Ministry of statistics had calculated growth figures using both base years for the initial three years, it would have left no room for unwarranted speculation.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-is-govts-growth-story-only-half-told-1984947)
+
+---
+
+### Between AI & Humans,Who Makes ‘Better’ Slop?
+*Deccan Chronicle · Opinion*
+
+Raghavan and Murthy turned up on my doorstep together one evening, carrying a bottle of scotch. “What’s up?” I asked as I led them into the drawing room.
+
+“Ask him,” replied Raghavan, pointing at Murthy. “He’s got a new client.”
+
+Murthy’s cellphone dinged with an incoming message. He looked at it and said, “Ah! My master’s been experimenting with AI!”
+
+“What do you mean?” Raghavan asked.
+
+“Politicians now use AI,” he said. “They think AI can replace party spokespersons. Someone I know who’s been accused of corruption put out a statement in response, but it’s AI slop.” He handed the phone over to Raghavan. “Every sentence in here is ok, but when you put it all together it means nothing at all.”
+
+Raghavan looked at it for a moment and passed it on to me before replying, “It’s not fair to call this AI slop,” he said. “It’s human slop.”
+
+“What’s slop?” I asked.
+
+“Stuff that looks as if it means something but doesn’t,” said Raghavan.
+
+The statement said something about the allegations being baseless and wondering who benefitted from them, and something about the people deserving good governance and not fake controversies. There were lots of long words but it was all hot air. “Why call it AI slop?” I asked.
+
+“An AI agent generated it,” said Murthy. “That makes it AI slop.”
+
+“No,” said Raghavan. “It’s slop generated by an AI agent obeying a human too lazy to write it out themselves. So it’s human slop. Besides, it’s humans who wrote the programs that run the AI system, so, I repeat, it’s human slop.”
+
+“At the end of the day, it’s the AI system that produced the slop, so it’s AI slop,” said Murthy with the air of someone clinching an argument.
+
+“If you use an earthmover instead of a spade to dig a hole in the wrong place,” said Raghavan, “who's responsible? The earthmover or the operator?”
+
+“The operator,” replied Murthy.
+
+“Well, there you are, then,” said Raghavan.
+
+“You can’t compare them!” replied Murthy. “AI stands for Artificial Intelligence. It’s supposed to think for itself, unlike an earthmover.”
+
+Prita joined us then, and after a samosa break, Raghavan continued. “It only appears to think. That’s why you get a little warning each time you use AI, telling you that it can make mistakes. The bigger point is that slop has been around as long as humanity. AI made it plentiful, that’s all… There’s a lot of good work being done by people using AI. Of eight of last year’s Pulitzer Prize winners, five used AI to help them with drafting. But there’s lots more slop coming from people who don’t think as hard as Pulitzer winners, so it’s human slop, not AI slop.”
+
+Murthy was unconvinced. “Without AI agents the guy who produced this statement wouldn’t have been able to produce it. So it is AI slop. And AI at least generates higher quality slop than humans do.”
+
+Raghavan burst into laughter. “Nonsense!” he said. “The best ever piece of slop came not from AI but from a human. Whoever gets AI to generate slop of that quality has to be a genius. What to hear about it?”
+
+“Sure,” said Prita and Murthy and I together.
+
+“Back in 1996 an American physicist called Alan Sokal wrote a paper on sociology and sent it off to an academic journal on sociology called Social Text. The title of the paper? ‘Transgressing the Boundaries: Toward a Transformative Hermeneutics of Quantum Gravity.’
+
+“The editors of this journal went through the paper, found it okay, and placed it in the next issue. After it was published, Sokal wrote an article in another journal called Lingua Franca saying that the Social Text paper was a test to see if a cultural studies journal would ‘publish an article liberally salted with nonsense’.”
+
+“What was the point of all that?” asked Murthy.
+
+“There was criticism of science in cultural studies saying that there’s no objective reality, that scientific facts don’t exist,” replied Raghavan. “Sokal had taken pains putting together a paper that used the right buzzwords and was complex enough to hide that it meant nothing. To show that cultural studies were off the mark.”
+
+“That’s nonsense about science!” Prita said. “The next time those guys take a flight somebody should tell them that the aircraft isn’t real and might crash any time!”
+
+“Exactly,” said Raghavan. “You might question the directions science takes, but to deny that science has meaning…”
+
+I couldn’t understand much of what was going on but there was an edge of venom in the air, so I asked, “What happened after?”
+
+“The editors of Social Text said they knew it was a poor paper but published it anyway because they thought it was a ‘symptomatic document’, whatever that is, that they’d been deceived because they weren’t geared to catch malicious deception. But Social Text had gotten caught because their slop check wasn’t good enough to catch Sokal.”
+
+“So what?” asked Murthy.
+
+“So nothing,” replied Raghavan. “Public memory is short. After the initial ruckus, you could say that slop won.”
+
+“That’s sad,” said Prita. “Just think of the power and water and...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/between-ai-humanswho-makes-better-slop-1985111)
+
+---
+
+### Farrukh Dhondy | UK Jails Are Overflowing: Should Jury Trials Be Fewer?
+*Deccan Chronicle · Opinion*
+
+“Say ‘no’ to everything proposedBe negative, don’t give a shitThe Positivists have overdosedThe Negativists must use their witDenial is a strong beginningOf alternative ways to goDeterminations deliveringNewly defiant ways to grow!”From Kismet Haddi by BachchooThey say the UK jails are overflowing and its courts are overwhelmed with cases? The obvious conclusion is that crime requiring the law to be exercised and custodial sentences to be passed, is on a steep increase.Not so. Statistics tell us that in the past decade crime has dramatically decreased. And yet the sceptred Isle has a court jam crisis and its jails are overflowing with condemned criminals.Like the behaviour of sub-atomic particles in quantum mode, the reality eludes common sense. The new government of Prime Minister Andy Burnham has in its first weeks faced a public outcry against the attempt to alleviate jail overcrowding by releasing some prisoners. The media, and the public through it, have stated their strong objection to the early release of, say, prisoners whose actions have led to the death of police officers. These convicts may not have killed their victims with murderous intent, but their action nevertheless led to the death of the innocents and they were convicted of manslaughter. The previous government moved to free up prison cells by releasing some of these. Huge outcry. Burnham has now decreed that no prisoners convicted of manslaughter will be released before the completion of their sentences. This government and the prison service have to find other ways of tackling overcrowding in jails.One of these ways has to be, for instance, the release of a young man who has been in prison for 20 years for stealing a mobile phone. He was given a two-and-a-half-year sentence which was considered proportionate to the petty crime, but then was kept in jail through an ordinance called IPP, imprisonment for ‘public protection’. Burnham and the prison secretary Catherine McKinnell have now announced the possible release of very many of those held in prison through this ordinance. And the queue of court cases? The last justice secretary passed an ordinance, abolishing jury trials for crimes for which the mandatory sentence is less that three years. A significant section of the public, and now important parts of the media, are opposed to such a restriction of jury service. They contend that it degrades the civil rights of accused citizens who have traditionally been tried by a jury of their peers. Channel 4 TV has decided to tackle this debate head-on. They have commissioned a four-part drama based on the real trial of two young male offenders, one aged 14 and the other in his early twenties, who brutally murdered their mother’s new husband (whom neither regarded as a stepfather) as he slept. They stabbed him 69 times and slit his throat. The drama re-enacts the trial exactly as it happened but with all the names changed, using a jury of 12 citizens of Cambridge, where the murder took place, who knew nothing previously of the crime or the trial. They come fresh to the case and we, the audience, are invited to determine whether the verdict this drama jury pass will be the same as the former actual jury in the case of the two young accused.
+
+So far, one fascinating episode has been transmitted, with the drama jury being filmed commenting to each other and to camera what judgements they progressively make as the trial proceeds.In my early, though short and happy, life in India, jury trials were abolished after a jury acquitted a naval officer called Nanavati when he shot and killed a Mr Ahuja who had had consensual sex with Nanavati’s wife in their Mumbai neighbourhood, while the commander was away on naval training. The case became sensational. People adapted the pop song ‘Tom Dooley’ to sing: “Hang down your head NanavatiHang down your head and cryHang down your head Nanavati Poor boy you’re bound to die…” He didn’t die, the jury pronounced him innocent, though he shot Ahuja in cold blood, and the judge subsequently declared it a ‘perverse verdict’. End of jury trials which had proved that social mores against adultery outweighed strict legal considerations. The navy intervened and spirited Nanavati away to prevent him being retried and executed. I even believe he eventually reconciled with his wife.
+
+I am inclined to believe in the British reform restricting jury service to non-trivial cases because the only time I was conscripted on a jury I had to give up five days of work to attend to cases which a magistrate would have dealt with in a day. One of these was a young man accused of breaking into a car and stealing a country-and-western music cassette. He pleaded not guilty saying he hated that particular song which was entitled ‘Ruby Don’t Take Your Love to Town’. The presiding judge was clearly a South Indian gentlemen of the British bench. The defence explained to the court that the song was about an ex-US soldier who had has his...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/farrukh-dhondy-uk-jails-are-overflowing-should-jury-trials-be-fewer-1984943)
+
+---
+
+### How India’s Exam Crisis Is Really A Jobs Crisis
+*Deccan Chronicle · Opinion*
+
+The recent protests over examination leaks have focused attention on paper security, malpractices, institutional weaknesses and administrative failures. These are serious problems that require quick remedies. However, they also point to a larger issue. India’s examination crisis is closely tied to its employment crisis. An examination becomes highly competitive when the number of people seeking secure employment far exceeds the number of desirable jobs. A leaked paper becomes more valuable when the job at the end of the process is scarce and highly valued. This pressure has grown as India has expanded its school and higher education systems, bringing more young people with secondary, higher-secondary and university qualifications into the labour market.
+
+The problem, however, is not simply unemployment. It is the shortage of decent, reasonably secure employment that matches the qualifications and expectations of the youth. The Economic Survey has identified quality employment as a major policy concern. The Periodic Labour Force Survey shows that youth unemployment remains high: among 15-29-year-olds, it was 17 per cent in January-March 2024, rising to 22.7 per cent among young women. Against this background, demand for government jobs remains strong. In 2024, about 30 lakh candidates competed for roughly 17,700 government posts, according to reported figures.
+
+Why does government employment attract such intense competition? Government jobs offer security, predictable career progression and social protection. For many young people, alternatives are low-paid, informal or insecure, with limited prospects. Higher education has raised aspirations, but the labour market has not expanded opportunities at the same pace. The Economic Survey has stressed the need to bridge this education-employment gap. When alternatives are uncertain, spending years preparing for a government examination can seem like an investment in one of the few reasonably secure employment options. Recruitment examinations thus allocate scarce desirable jobs among a large pool of applicants. When secure employment is scarce, the stakes rise sharply. Candidates may spend years preparing, while families bear the costs of coaching, accommodation and repeated attempts. This also means losing opportunities to earn, gain work experience or develop skills. The burden is unequal, however. Better-off families can more easily finance coaching, living expenses and repeated attempts. A formally merit-based examination can, therefore, still depend partly on the resources candidates have before entering the examination hall. The longer recruitment takes, the greater this advantage becomes.
+
+The same scarcity also helps explain why malpractice becomes more consequential. Scarcity does not, by itself, cause leaks or cheating. Weak security, corruption, collusion and administrative failures are the immediate causes and must be addressed directly. But scarcity increases the incentive to gain an unfair advantage. When very large numbers compete for a small number of desirable positions, the potential benefit of obtaining examination material in advance becomes greater. So does the damage when an examination is compromised. A leaked paper is, therefore, not merely an examination failure. It can undermine the process by which thousands of candidates believe they have a fair chance of improving their economic circumstances.
+
+This competition has also created a large examination economy. Coaching institutes, publishers, online platforms and hostels provide useful services. But prolonged preparation can create a cycle: scarce jobs intensify competition, competition encourages longer preparation, longer preparation increases financial and personal investment, and that investment raises the stakes attached to each examination. A cancelled or delayed examination then becomes far more costly for candidates who may have spent years preparing.
+
+The government, therefore, faces two tasks. First, examinations must be secure, transparent, and free from malpractice. Question papers must be protected, procedures independently monitored, and allegations of leaks or manipulation investigated quickly and credibly. Candidates must have confidence that the process is fair. Second, the time and uncertainty attached to recruitment must be reduced. Recruitment calendars should be predictable. Vacancies should be identified and advertised regularly, examination schedules followed, and results and appointments not delayed for years. Where possible, recruitment processes should be simplified so candidates do not spend years moving through multiple stages. But administrative reform can only go so far. India also needs more good-quality employment outside the government. The Economic Survey has identified manufacturing, agro-processing and the care economy as areas with employment potential, while stressing the need to bridge the education-employment gap. Asking young people to acquire more...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/how-indias-exam-crisis-is-really-a-jobs-crisis-1985133)
+
+---
+
+### Shobhaa De | Belonging: Should the Sphinx Have Spoken?
+*Deccan Chronicle · Opinion*
+
+Indian publishing’s biggest hot potato is causing major heartburn much before its publishing date. Jo kuch hua, fact remains Penguin Random House India developed cold feet and decided to “unbelong” to a book (Belonging — A Journey of Love, Sonia Gandhi’s much-awaited memoir) that they were committed to publish for the desi market. But here comes an even bigger question: Should she… or shouldn’t she, have written Belonging — A journey of Love?’’ Does the Sphinx lose its mystique, its power as it were, if it miraculously opens its mouth after centuries of silence? Are enigmatic publicfigures, far more intriguing when little or nothing is known about their private selves? Does the nation — and the world — need to know every tiny hiccup and burp that escapes a celebrity’s mouth? Would Greta Garbo have been less Greta Garbo had she given multiple interviews, chronicled her extraordinary life through a candid memoir? Does history change its own script depending on what a famous person has said or left unsaid? Are star politicians obliged to regurgitate their own, dramatically lived stories for public consumption? And yes — when did privacy stop being sexy?In Sonia Gandhi’s case, the most relevant question to ask is: Why a memoir? And why now? Memoirs are tricky, wily, nasty beasts. Every single person on earth has a story to tell and share. But who’s interested in the lives of nobodies? Not even family and friends! Naah… they are the last personsto shell out money and buy the book. Then, who? Strangers and other animals? That’s a question for publishers. Sonia Gandhi has exercised her individual right to pen her memoir. There are countless takers for the book. Particularly because Sonia Gandhi’s persona has been scrupulously structured around her closed and inaccessible image.Reader curiosity is at an all-time high. Her political career has been meticulously built on multiple illusions surrounding her ‘’real self’’. She has studiedly contributed very little to the public’s understanding of who she is, what she represents, and where her emotions reside. This self-created wall, has served her well. Guesswork and speculation about her political ambitions and goals have kept rivals insecure and on their toes as they second-guess her every move. Her expressionless face, cold demeanour, distant manner and overall aloofness have helped shield her from the unwanted proximity of hangers-on. For an attractive woman like Sonia Gandhi, the public gaze has been a constant ever since she set foot in her husband’s country — India. And made it her own. It’s safe to guess Belonging is about just that.Publishing is a small, snarky, incestuous world in India. Editors and senior marketing executives play non-stop musical chairs. There are only a handful of competent publishing professionals who count.
+
+The margins are skimpy. The gambles, risky. There are more books than readers. Hungry publishers in search of the next big thing, brazenly poach talent, offer crazy incentives… and the merry go round keeps revolving. This also means, there are no secrets. Everyone pretty much knows everything about a marquee book deal. Belonging, with an initial print run of one lakh copies, is a sure shot. After the controversy, sales will treble, leading to blood on the bookstores’ floor! This is a phenomenon that takes places once every 10 years. Sonia Gandhi’s book has the commercial potential of a political Harry Potter. Now what?If HarperCollins India acquires the abandoned rights, as rumoured, Diwali bonuses of its employees will go through the roof. It hardly matters that the book may not be what readers expect and contains very little that can be called “juicy” mirch masala. Penguin Random House India will be thanked forever by the new publishers for propelling the book to giddy heights, based on a few deleted passages.Frankly, if political pressure was indeed brought into play (hotly denied by PRHI), it’s a short sighted, foolish move. Most of Sonia’s ‘disclosures’ are already in the public domain.
+
+But her personal take on certain events, forms the real hook and has become the main bone of contention. Come on — it’s her opinion. Her prerogative. Her story. By giving so much importance to issues that have already been processed, digested and discarded, those insisting on the deletions have displayed undue weakness and panic.Then comes the question of who actually wrote the book?
+
+Since no co-author or ghost writer has been mentioned, it is assumed the book contains words penned solely by Sonia Gandhi. But according to the buzz in Delhi, some invaluable ‘’help’’ was provided by two or three brilliant writers and literary critics. Why not? Inputs, suggestions and contributions from close family friends and well-wishers are frequently incorporated when the writer is a first-time author who has undertaken the daunting task of compressing a staggeringly complex life (defined by monumental tragedy) into a 544-page tome.Alfred A. Knopf pulled off a ...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/shobhaa-de-belonging-should-the-sphinx-have-spoken-1984953)
+
+---
+
+### What The ‘Forever Wars’  Today Will Leave Behind
+*Deccan Chronicle · Opinion*
+
+The recently concluded Shanghai Cooperation Organisation Summit (SCO) summit in Bishkek, the capital of Kyrgyzstan, brought together a very interesting cast of characters.
+
+As an aside the city of Bishkek or Pishpek was called Frunze between 1926-1991 when Kyrgyzstan was a part of the erstwhile Soviet Union. It was named after General Mikhail Vasilyevich Frunze (1885–1925), a brilliant Soviet army officer and military theorist, who is revered to this day as one of the founding fathers of the Red Army. I had the occasion of visiting this picturesque city way back in 1986-87 at the invitation of the Students Council of the USSR (SCSU).
+
+Coming back to the SCO summit, beyond the platitudes and homilies contained in the ritualistic Bishkek declaration and the 27 other documents it adopted, it assembled an interesting cast of characters some of whom very actively engaged in creating a new order of things through physical and technological wars. Collectively, these trends will have a profound impact on the remaining 74 years of the 21st century.
+
+First and foremost, there is Russia and its President Vladimir Putin who launched an unnecessary transgression into sovereign Ukrainian territory in the February of 2022 after first occupying Luhansk, three quarters of Donetsk and Crimean regions of Ukraine over the previous seven years. Russia today occupies close to 20 per cent of Ukrainian territory that translates into 1,26,000 square kilometres of land area.
+
+However, Ukrainian mastery over elements of asymmetric warfare has effectively checkmated the Russian advance after initial gains in the first year of the invasion. The frontline has not moved beyond an exchange of mere metres of territory with both the Russian and Ukrainian bogged down in a battle of attrition more representative or reminiscent of the bloody trench warfare of World War-1.
+
+The sobering reality for Russia is the casualty rate in this Ukrainian misadventure. According to an estimate by the Centre of Strategic and International Studies (CSIS) released on July 1, 2026, “Russian battlefield costs continue to mount, with as many as 4,50,000 battlefield deaths and 1.4 million casualties between February 2022 and June 2026. These rates are astounding. Russian fatalities in Ukraine are more than four times greater than all US fatalities in all wars combined since World War-2, and more than nine times greater than all Soviet and Russian fatalities in all wars combined since World War-2. In addition, Russia’s monthly casualty rates of over 30,000 per month in 2026 have likely exceeded Russia’s recruitment rates of roughly 27,000 new recruits per month.”
+
+Despite being actively aided and abetted by Nato and incrementally now once again by the US, Ukraine is also absorbing a lot of punishment. The same report states: “Ukrainian forces have suffered somewhere between 5,25,000 and 6,25,000 casualties (killed, wounded and missing) and between 1,25,000 and 1,50,000 fatalities between February 2022 and June 2026. Combined Russian and Ukrainian casualties have exceeded two million.” The same report
+
+further summarises Russian battlefield casualties and fatalities are significantly greater than Ukrainian casualties and fatalities. “For much of the war, the Russia-Ukraine casualty ratio was between 2:1 and 3:1 (between two and three Russian casualties for every one Ukrainian casualty), though the rate has likely risen to nearly 8:1 in the first half of 2026…” The outcome of this conflict either as a battlefield victory or as a ceasefire agreement or even a broader armistice will determine the reconfigured European Security Architecture in the decades ahead.
+
+Then there is Iran represented by its President Masoud Pezeshkian though the real power lies with an ‘invisible person’ Supreme leader Mojtaba Khamenei not seen in public since his father’s assassination who acts through the Supreme National Security Council whose current secretary Mohsen Rezaei, in turn, was recently appointed in August 2026. Iran has absorbed over six months of US-Israeli strikes but still stands defiant backed in part by both Russia and China. It has by certain independent estimates lost over 6,000 people so far, including civilians, with another 26,500 wounded.
+
+In Lebanon, which is an extension of the Hamas, Muslim Brotherhood and Iranian battlefield, Israel has killed 8,920 people and injured 30,559 others from October 8, 2023, until September 1, 2026, according to a report published by the Lebanese health ministry.
+
+In the Gaza Strip, according to the website Statista, till June 2026, 72,945 people were killed and 172,484 wounded in Israeli operations. Countless others are still unaccounted for as they lie buried under millions of tons of rubble.
+
+Then there is the endless civil war in Yemen between the Iranian-backed Houthis and the Saudi-backed Presidential Leadership Council, its internationally recognised government. How the Iran-US/Israel conflict ends or gets stalemated would...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/what-the-forever-wars-today-will-leave-behind-1985126)
+
+---
+
+### Kyrgyzstan signals shared roads for SCO
+*Deccan Herald · Editorial*
+
+The Shanghai Cooperation Organisation (SCO)’s two-day summit in Bishkek, Kyrgyzstan, was notable for the united positions it projected in spite of the diverse political, economic, and security interests of the constituent members. The Bishkek Declaration reflected shared interests arising from a sense of territorial contiguity and an awareness of common challenges and possibilities. Its condemnation of the United States-Israel war on Iran is significant, not only for the support it extends to Iran, a member of the group, but also for its strong messaging against the Donald Trump administration. India joining the other members in this position is an important development. Members strongly criticised Western sanctions that violated the United Nations Charter. The Declaration also underlined the rights of all countries to pursue peaceful nuclear programmes.
+
+At the summit, members chose a broadly accommodative approach on some of the polarising issues. The Declaration expressed the grouping’s commitment to fight terrorism, including cross-border transgressions. This reflected Prime Minister Narendra Modi’s call to dismantle terror infrastructure and end double standards in handling the issue. His words were aimed at Pakistan, which signed the declaration after Prime Minister Shehbaz Sharif noted that his country, too, was a victim of terrorism. The summit underlined the role of China as the leader of the Global South and an evolving multipolar world. President Xi Jinping called upon the member states to support multilateralism and contribute towards reforming global governance. Xi’s words and China’s positions are seen as providing direction to a world order that has a diminished role for the US. These developments align with China’s continuing efforts to shape a yuan-based international system and Russia’s moves to de-dollarise trade.
+
+PM Modi, Kyrgyz Prez reaffirm commitment to further strengthening Strategic PartnershipSince its origins as a security-oriented organisation, the SCO has widened its scope, now covering economic cooperation, trade, and infrastructure. The Bishkek Declaration has called for industrial cooperation and the development of transport corridors, multimodal connectivity, digital commerce, and national currency settlements. The idea of a transport corridor connecting South Asia to Europe through Central Asia has immense potential. India’s continuing focus on the Central Asian region draws on economic and security objectives. Before attending the summit, Modi visited Uzbekistan, where an agreement was firmed up for the long-term supply of uranium and critical minerals to India. The two countries have upgraded their ties to a strategic partnership and expanded their trade and economic relations. India’s increasing engagement with the SCO members marks an important turn in the shifting geopolitical environment.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/kyrgyzstan-signals-shared-roads-for-sco-4135626)
+
+---
+
+### Real growth, beyond branding
+*Deccan Herald · Editorial*
+
+NITI Aayog’s suggestion that Karnataka develop a “second Bengaluru” to ease the growing pressure on the state capital deserves serious consideration. It comes at a time when Bengaluru’s success is constraining its future. The state government’s decision to prepare a plan in response is welcome, but the exercise must go beyond identifying another satellite suburb. Bengaluru has grown from a relatively compact city of about 40 lakh people in 1991 into a sprawling metropolitan region of more than 1.3 crore people. The municipal footprint expanded from just 69 sq km in the mid-20th century to 226 sq km by 1995, and now exceeds 710 sq km under the Greater Bengaluru framework. Roads, public transport, water supply, drainage, and other civic infrastructure are under relentless pressure. Traffic congestion, water scarcity, groundwater depletion, and the loss of green spaces are now structural challenges. Simply extending the city’s administrative or economic boundaries cannot resolve them.
+
+NITI Aayog asks Karnataka to build second BengaluruThe urgency is greater because Karnataka and Bengaluru are among India’s principal growth engines. The GSDP for 2025-26 was Rs 32.81 lakh crore, with growth at 8.1%. Services contribute nearly 70% of GSDP, reflecting the extraordinary concentration of technology, startups, finance, research, and global businesses in Bengaluru. The city’s success has benefited the entire country, but excessive concentration is neither sustainable nor desirable. The government’s policy of rebranding neighbouring areas as Bengaluru’s extensions is therefore misplaced. Renaming Ramanagara as Bengaluru South or proposing Bengaluru North for Tumakuru may create a stronger real-estate brand, but it does not build a new economic centre. Such measures risk encouraging speculative development, longer commutes, and greater pressure on the capital’s infrastructure.
+
+A “second Bengaluru” should ideally be a tier-2 city with a salubrious climate, established educational institutions, good connectivity and, crucially, an operational airport. Belagavi and Shivamogga merit consideration, among others. The objective should be to set up a complete economic ecosystem – technology, manufacturing, research, education, and services – rather than another residential township. The Centre, however, must do more than offer policy advice; it should provide targeted capital grants, viability-gap funding, and concessional financing for transport, digital infrastructure, industrial parks, water, and urban services in the chosen growth centre. The aim should not be to create another Bengaluru in size, but to replicate its opportunity. Such a growth centre would ease pressure on the capital while spreading Karnataka’s prosperity more evenly. NITI Aayog has identified the problem; the Centre and the state must now turn the suggestion into a funded, time-bound project.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/real-growth-beyond-branding-4135627)
+
+---
+
+### Gandhi, Bose, Saha, Ramachandran: Why did India’s great minds miss the Nobel?
+*Deccan Herald · Opinion*
+
+As this is written, small committees in Stockholm and Oslo are moving towards their final choices for the 2026 Nobel Prizes. We do not know whether an Indian name remains under consideration. Nobel nominations and committee deliberations are kept secret for 50 years. That secrecy helps make each October announcement appear inevitable. A name is revealed, and history seems to have delivered its verdict. The real story is less tidy.
+
+Mahatma Gandhi was nominated in five different years and never chosen. Satyendra Nath Bose developed the quantum statistics from which the word “boson” was derived. Meghnad Saha provided astronomers with a method to interpret the spectra of stars. G N Ramachandran helped reveal the structure of proteins and devised a tool that structural biologists still use. None received a Nobel Prize.
+
+Were they ignored because they were Indian? The evidence does not support so simple a conclusion. Their stories instead reveal a chain of recognition. Important work must fit a Nobel category. Its significance must become clear in time. For a science prize, credit must be assignable to no more than three living people. Influential scientists or institutions must carry the achievement into the nomination system. Its claim must then survive competing discoveries and the judgment of a small committee. Indian achievements have fallen out at different points in that chain.
+
+Nobel Peace Prize for Pak PM Shehbaz Sharif, army chief Asim Munir? Gandhi is the clearest moral omission. The Nobel organisation’s own historical essay calls him “the missing laureate”. He was nominated in 1937, 1938, 1939, 1947, and 1948. Yet the Peace Committee struggled to fit him into its established idea of a peace activist. He led a national struggle rather than a conventional peace organisation. His commitment was to non-violence, but the movement around him unfolded amid repression, riots, and Partition.
+
+After Gandhi’s assassination in January 1948, a posthumous award was considered. The absence of a will or an organisation that could receive the prize money added to the legal and practical difficulties. The committee awarded no Peace Prize that year on the ground that there was “no suitable living candidate”. Gandhi’s case shows how greatness can become clearer to history than it was to a committee working within the assumptions of its time.
+
+The most revealing scientific comparison involves three physicists associated with Calcutta’s extraordinary early twentieth-century scientific community: C V Raman, Meghnad Saha, and Satyendra Nath Bose.
+
+Raman won the 1930 Physics Prize. Saha and Bose did not. The difference was not simply that Raman’s work mattered while theirs did not. Raman’s discovery was unusually ready for recognition. The Raman effect was a clear experimental result. Other laboratories could reproduce it quickly. His nominators included Ernest Rutherford, Niels Bohr, Louis de Broglie, and CTR Wilson, scientists of immense standing in European physics.
+
+Saha’s ionisation equation became fundamental to astrophysics. He received seven Nobel nominations between 1930 and 1955, including two from American laureate Arthur Compton. Bose’s 1924 work was recognised and extended by Einstein, yet Bose’s first recorded nomination came only in 1956. The archive lists eleven nominations through 1972, nearly all from Indian scientists. Nomination counts can therefore mislead.
+
+A peer-reviewed 2019 study reconstructed almost 17,000 Nobel nominations in the sciences between 1901 and 1965. It found that candidates endorsed by prestigious, well-connected nominators were more likely to become laureates than those supported from the edges of the network. No finding of this kind can prove what would have happened to an individual candidate. It does show that recognition travels through relationships as well as ideas.
+
+Bengaluru provides another part of this history. Raman moved to the Indian Institute of Science in 1933 and later founded the Raman Research Institute here. Ramachandran studied under him at IISc before doing foundational work on collagen and protein structure. The Ramachandran plot remains a standard way to test whether a proposed protein structure is physically plausible.
+
+Raman nominated Ramachandran for the 1964 Chemistry Prize. He was not selected. His work crossed the borders of physics, chemistry, and biology, which may have made it harder to place at the time. Later, Nobel Prizes recognised several advances in structural biology, but Nobel rules do not permit a prize to be used as a retrospective roll call.
+
+Arogyaswami Paulraj presents a different problem. His pioneering work on multiple-input, multiple-output wireless technology, or MIMO, helped make high-capacity Wi-Fi, 4G, and 5G possible. Before his academic career at Stanford, Paulraj held important scientific and technical leadership roles in India, including in Bengaluru. He later received the Marconi Prize, one of telecommunications’ leading honours. Why no Nobel? There is no Nobel Prize in engineering. There is also none in mathematics or computer science.
+
+Making the breakthroughs count
+
+A prize created from Alfred Nobel’s nineteenth-century categories cannot serve as a complete census of modern achievement. Gandhi, Saha, Bose, and Ramachandran raise questions about Nobel decisions. Paulraj exposes the limits of the Nobel map.
+
+Nor does every omission prove injustice. Nobel committees choose among competing claims under rules that exclude posthumous awards and normally limit a science prize to three people. Recent deliberations remain sealed. National pride cannot substitute for evidence.
+
+The lesson for India is therefore more demanding than complaining about Stockholm. India must fund original work long enough to mature, protect researchers from needless bureaucracy, and connect its institutions more deeply to international scientific communities. It must also become better at explaining, defending, and sustaining the visibility of important work.
+
+The Nobel institutions can widen their own networks of nominators and experts. That would not guarantee India, or any country, another prize. It would reduce the chance that achievement remains unseen because it arose outside the familiar centres of reputation.
+
+The phone in our hands offers a useful final reminder. Its speed depends in part on MIMO, work that could never win a Nobel Prize “in engineering”. The technology works whether Stockholm has a category for it or not. Prizes do not create achievement. They influence which achievements enter the world’s shortest version of history.
+
+(The writer is a consulting professional who has worked in India, Australia, and the US. He writes on innovation, institutions, and the recognition of ideas)
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/gandhi-bose-saha-ramachandran-why-did-indias-great-minds-miss-the-nobel-4135625)
+
+---
+
+### Teachers at the heart of India's development journey
+*Deccan Herald · Opinion*
+
+Teachers shape destinies. This Teachers’ Day, on behalf of all Indians, I convey my gratitude to all teachers who instil knowledge, skills, values, and motivation into the lives of crores of our students.
+
+It is well known that Sarvepalli Radhakrishnan, the second President of India, wished that his birthday be observed as Teachers’ Day. He was an intellectual of international repute, a renowned author, and an esteemed statesman, yet he regarded his role as a teacher as the most important of all. A P J Abdul Kalam, one of India’s most beloved former presidents, was once asked whether he thought people would remember him more as a scientist or as a president. He replied that he would like to be remembered as a teacher.
+
+Beyond blackboards: How Karnataka govt teachers are changing the course of experiential learningThe teachers whose competence and character make them venerable, and the students devoted to such teachers, have always been our ideal. Our ancient texts prescribe that teachers should love their students as their own children, they should treat them all equally and fairly, they should not lose their temper on students, they should remain patient, keep the well-being of their students foremost, and teach them according to their ability to learn. It is in the spirit of deep respect for such teachers that, Shikshavalli in Taittiriya Upanishad, gave the timeless message, ‘Acharyadevo Bhava’, nearly three millennia ago.
+
+It has been my greatest fortune to have been guided by many wise and affectionate teachers. Sometimes, our teachers would teach us in their homes even beyond school hours, and would look after us with great care. After completing Class VII, I was the first girl to venture out of the village to pursue further studies. Later, while studying in Bhubaneswar too, I was blessed to receive abundant love and encouragement from my teachers. I mention my teachers here with humility, because their story illustrates a profound truth: a loving and dedicated teacher can awaken limitless potential and inspiration within a student. Strengthened by that encouragement, students develop the courage to face life’s toughest challenges and the confidence to pursue the loftiest of goals. Teachers do far more than teach a curriculum. Through their own conduct and example, they also instruct their students in the art and skills needed to live a fruitful life. Besides being a mentor, a teacher is also a well-wisher, a friend, and a fellow-traveller in the students’ quest for learning.
+
+India cannot achieve quality education without empowering teachersThe insight about what makes a good teacher, handed down through our culture and tradition since ancient times, remains entirely relevant even today. Centuries ago, in his play ‘Malavikagnimitram’, Mahakavi Kalidas writes that a good teacher is one who possesses profound knowledge and can transmit this knowledge effectively.
+
+A well-known Sanskrit maxim tells us: ‘Sarvatra vijayam icchet, shishyat icchet parajayam’ — one may wish for victory everywhere, except before one’s own student, where one should wish to be defeated. To encourage independent thinking in students, to ignite their curiosity, to promote the tendency to ask questions, to sharpen their capacity for argument and judgement, and to help them grow into independent individuals — these are among the most useful and rewarding dimensions of teaching. It is only through such inspiring education that we will raise generations of successful entrepreneurs, brilliant scientists, artists, and citizens capable of finding innovative solutions to emerging challenges.
+
+Teaching is not merely a vocation; it is a vow. It is more than a career or a job; it is the sacred task of shaping humanity. It is the noble responsibility of illuminating the path for generations to come.
+
+My memories associated with teaching give me a special sense of fulfilment. I taught children at the Sri Aurobindo Integral School in Rairangpur, Odisha. Apart from teaching them various subjects, I used to be fully involved in helping the children prepare for their musical performances, sports activities, and plays. Even today, it is exhilarating for me to reminisce about our preparations for Independence Day and Republic Day celebrations and the joyful excitement of the children during the functions. I also found great satisfaction and meaning in taking students on picnics to beautiful natural surroundings and, through play and exploration, introducing them to the world of animals, birds, trees, and plants.
+
+Years after leaving school, my students still invite me to their family functions. I not only distinctly recall the names of many of my students but also the nicknames we would fondly address them by. I have also learnt much from the students I taught. I believe that teachers too learn a lot from the spontaneity and curiosity of children.
+
+On the occasion of completing the second year of my term as President of India, I spent time with the students at the school located in the premises around Rashtrapati Bhavan and taught them about environmental conservation. I am always keen to meet students and understand their thoughts and ideas. What they share stays on with me.
+
+About 11 years ago, I established a residential school at my village home. Students from disadvantaged families, and children who have lost their parents, study in that school. I have been visiting the school from time to time to meet the children. This year, on June 20, I was delighted to meet the children on my birthday. Prime Minister Narendra Modi also visited the school with me and motivated the students. The extraordinary experience of meeting him will remain an enduring source of inspiration for them. Watching those children thrive fills me with a special sense of meaningfulness.
+
+The teacher we celebrate is not the teacher we supportThe task of imparting education is not the responsibility of teachers alone. Those who become role models for children through their conduct and achievements are also a valuable source of learning and inspiration.
+
+Parents and guardians repose the highest trust in teachers when they send their children to study. They believe that the teachers will treat the children as their own, and take utmost care of the child’s safety and development. It is the dharma of every teacher to uphold this sacred trust placed in them. A teacher’s attitude, conduct, and behaviour should not generate fear and anxiety in the children, break their morale or allow any sense of inferiority to develop. Good teachers help their students become the best versions of themselves.
+
+It is the sacred duty of teachers to guide their students to be good human beings. Students who achieve prosperity and glory while remaining ethical in their thoughts and actions are living embodiments of a teacher’s success.
+
+India is moving steadily towards the goal of becoming a developed nation with social inclusion at the core. As we advance on this journey, I want our teachers to shape generations of students who value the richness of our cultural heritage and traditions; who develop a scientific outlook and work for the welfare of humanity; who uphold the ideal of Antyodaya; who protect the environment and all living creatures; who strive for individual and collective excellence, and who move forward with the spirit of ‘Nation First’.
+
+To every citizen, I appeal: always hold our committed and sincere teachers in the highest esteem. I ardently wish that with the contribution of our dedicated teachers, India continues to learn and goes on to lead.
+
+Droupadi Murmu is the President of India.
+
+[Read full article](https://www.deccanherald.com/opinion/teachers-at-the-heart-of-indias-development-journey-4135608)
+
+---
+
+### When ‘Basanti’ taught an Iranian girl English: A teacher’s unforgettable memory
+*Deccan Herald · Opinion*
+
+Teachers’ Day evokes memories of 1986, when I accompanied my husband to Iran. While I missed my former students, I was fortunate to teach English to enthusiastic youngsters in Ahvaz, a city in the southwest of the country. A certain session, in particular, shines brightly in my recollection.
+
+One evening, Nadia could hardly wait to show me her homework. I had asked her to write about a person she admired, and she appeared to have produced a thesis on the topic. At first, I could make nothing of the title. “Basanti?” I inquired, puzzled.
+
+“Sholay!” exclaimed Nadia, her eyes shining and tone conveying amazement at my ignorance. It dawned on me that the subject of Nadia’s essay was Hema Malini, widely known to Iranians as Basanti, owing to the immense popularity of the film in which she plays that role. The composition was full of praise for the actor’s looks and talent and laced with exalted epithets.
+
+Nadia had evidently put her Farsi-English dictionary to good use, but the adjectives appeared after the nouns they qualified, as they do (except for superlatives) in her native tongue. Thus, Nadia’s warm appreciation was expressed in such poetical, if not strictly grammatical, phrases as ‘The lady beautiful’ and ‘A dancer graceful’.
+
+'Iran conflict is not a war, declines to offer timeline for end': J D VanceAfter I had explained to Nadia how to correct the compliments, I told her to frame a few sentences to describe the furniture and other objects in my living room. Keeping in mind what I had just told her and recalling all she had learnt about singular and plural and the use of the articles, Nadia rattled off confidently: “This is a pretty picture.” “That is an oval table.” “These are soft cushions.” I had been in Iran long enough to know that neither in the interests of veracity nor variety would Nadia’s innate courtesy allow her to declare, ‘This is an old rug,’ or ‘Those are faded curtains.’
+
+As Nadia read aloud a simplified English translation of the story of Rostam and Sohrab from her nation’s great epic, The Shahnameh, she faltered at the ending, and not just because of unfamiliar words. Young Sohrab’s tragic fate reminded her of the death of her 20-year-old cousin, a month earlier, in the ongoing Iran-Iraq war. It was a conflict more real and relevant to Nadia and her compatriots than the battles so rousingly recounted in Firdausi’s monumental masterpiece.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/when-basanti-taught-an-iranian-girl-english-a-teachers-unforgettable-memory-4135628)
+
+---
+
 ## 4 September 2026
 
 ### Forging consensus: On India and the SCO meeting
