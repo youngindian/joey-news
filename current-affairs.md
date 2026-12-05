@@ -1,3 +1,349 @@
+## 5 December 2026
+
+### Parliament Winter Session Row: Opposition Slams December 21–30 Schedule | Congress | News18
+*News · general*
+
+A fresh political confrontation has erupted over the Winter Session of Parliament, scheduled from December 21 to December 30, 2026. Union Parliamentary Affairs Minister Kiren Rijiju announced that President Droupadi Murmu has approved the summoning of both Houses, saying the session will focus on co...
+
+[Read full article](https://www.news18.com/videos/breaking-news/parliament-winter-session-row-opposition-slams-december-21-30-schedule-congress-news18-10454091.html)
+
+---
+
+### Ashley Westwood hails Adrian Luna's Leadership at Kerala Blasters, makes Candid Admission over Captaincy Decision
+*Sauradeep Ash · sports*
+
+Kerala Blasters head coach Ashley Westwood has heaped praise on Adrian Luna, describing the Uruguayan midfielder as a natural leader, a consistent professional and an influential figure in the dressing room.
+
+Westwood made the comments during the pre-match press conference ahead of Kerala Blasters' Indian Super League (ISL) 2026-27 fixture against Churchill Brothers on December 6.
+
+Luna, who previously captained the Blasters, has remained an important figure at the club following his return. However, questions surrounding the captaincy have emerged after Westwood handed the armband to Indian midfielder Vibin Mohanan, with Freddy also taking up the responsibility during the season.
+
+Asked about Luna's influence and what he brings to the team as an experienced midfielder, Westwood insisted that his assessment of the player was based on his performances and conduct rather than his past reputation.
+
+"I judge people based on what I see rather than their history. Of course, I respect his history and the connection he has with the Kerala fans, the city and the state. That's something special and a given for him," Westwood said.
+
+The Englishman particularly highlighted Luna's leadership qualities and the respect he commands among his teammates, both Indian and foreign.
+
+"What has impressed me most is his leadership, reliability and consistency as a professional. I know the Indian players, as well as the foreign players, look up to him, and that's always great to have in a squad," he added.
+
+## Kerala Blasters: Westwood admits captaincy mistake with Adrian Luna
+
+Westwood also clarified that his decision regarding the captaincy was never intended to undermine Luna's standing within the team. Explaining his preference for Indian captains, he admitted that he might have made a different decision regarding the leadership group.
+
+"Perhaps I shortchanged him a little as a coach, and I don't mind admitting that on record because I'm an honest person. Maybe I should have kept it with him," he said.
+
+However, Westwood stressed that the absence of the armband does not diminish Luna's influence.
+
+"But with Luna, you have someone who is such a professional and a natural leader. For the foreign players, having the armband or not having it doesn't really change anything. For me, he remains a leader and a captain, and he has been a fantastic professional. His playing ability has never been in question. He's a top guy, a top man and a great character to have around the squad. He's a top guy, a top man and a great character to have around the squad. Hopefully, that continues because all the players look up to him," he concluded.
+
+The Uruguayan has been a mainstay with the Blasters and is destined to be their player with the most appearances for the Manjappada along the course of the season. Kerala Blasters will hope Luna's experience and leadership help them secure a positive result against Churchill Brothers at the Jawaharlal Nehru Stadium in Kochi.
+
+Story first published: Saturday, December 5, 2026, 13:17 \[IST\]
+
+Other articles published on Dec 5, 2026
+
+---
+
+### PM Kisan 25th Instalment 2027: When will farmers receive the next ₹2,000 payment? Check the expected date and status | Mint
+*Shivam Shukla · economy*
+
+## PM Kisan 25th instalment 2027: Farmers may receive the next ₹2,000 payment in February 2027, based on the usual payment cycle. However, no official date has been announced. Check the expected timeline, eligibility requirements and payment status.
+
+An AI-generated representational image showing an Indian farmer checking his smartphone while standing in an agricultural field, symbolising the wait for the 25th PM-KISAN instalment.
+
+Millions of farmers across the nation are eagerly waiting for the 25th instalment of the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) scheme. They are keen to know when the next ₹2,000 payment will be credited to their bank accounts.
+
+Currently, February 2027 is emerging as a possible timeline; the central government has not officially announced or confirmed the date yet. As a result, farmers should wait for the official notification rather than relying on speculative information and dates circulating on social media.
+
+## **When can the 25th PM Kisan instalment be released?**
+
+It is vital to note that the government released the 24th instalment of PM-Kisan on 30 October 2026, transferring more than ₹18,690 crore to over 9.34 crore eligible farmers across the nation.
+
+As per the rules and regulations of this scheme, instalments are generally released at four-month intervals. The payment cycle is divided into three periods:
+
+1.  April-July,
+2.  August-November and
+3.  December-March.
+
+Since the previous instalment was released in the month of October 2026, that is why the next payment is now due during the December 2026-March 2027 cycle. Based on the usual payment pattern, February 2027 could be a possible month for the 25th instalment. Still, this is only an estimate. This is not a confirmed government announcement.
+
+## **How much will farmers receive?**
+
+Eligible farmer families are entitled to ₹6,000 annually under PM-KISAN. The amount is transferred directly to beneficiaries' bank accounts in three equal instalments of ₹2,000 each through Direct Benefit Transfer (DBT).
+
+Now, until and unless the government announces a revision, increases the payment amount, or makes any other amendments to the scheme, all eligible beneficiaries can expect ₹2,000 in the upcoming 25th instalment as well.
+
+## **How to check PM Kisan payment status?**
+
+Eligible beneficiaries and farmers can visit the official website, pmkisan.gov.in, and utilise the ‘Know Your Status’ facility to carefully check their personal details, along with beneficiary and payment details. It is also essential for the eligible beneficiaries to make sure that their basic details, contact details, bank account details, name, etc., are in proper order. In case of any discrepancy, a legitimate complaint should be raised through the appropriate channels to get the matter resolved amicably.
+
+In summary, until an official date is announced, farmers should treat the February 2027 date as a tentative possibility. Further, for any recent developments, the latest updates, and other aspects, the government’s official portal remains the most prudent and reliable source for confirmation of the next instalment.
+
+### About the Author
+
+Shivam Shukla
+
+Shivam writes on personal finance, equity markets, and mutual funds. He has previously contributed to several leading publications, including Moneycontrol. He can be reached at shivam.shukla@htdigital.in
+
+---
+
+### Sold As Amul, Made With Dalda? Inside Mumbai's 2,740-Kg Fake Butter Racket
+*Parishmita Saikia · general*
+
+A raid in Mumbai and Thane has exposed an alleged counterfeit butter operation involving thousands of kilograms of stock. Earlier cases show the problem is not new
+
+[Read full article](https://www.news18.com/cities/mumbai-news/sold-as-amul-made-with-dalda-inside-mumbais-2740-kg-fake-butter-racket-ws-l-10454018.html)
+
+---
+
+### Dragged by hair, slapped: UP woman, on way to work, thrashed by neighbours
+*India Today News Desk · general*
+
+A case has been registered in Uttar Pradesh's Jhansi against two sisters after CCTV footage showed them physically assaulting a third woman from the same neighbourhood, while her seven-year-old daughter screamed and pleaded for help. The accused women have been identified as Shilpi Yadav and her sister.
+
+The complainant, Archana, works as an office superintendent at the Railways' wagon repair workshop in the city.
+
+The video of the incident has surfaced on social media. It shows Archana and Shilpi's sister engaged in a heated argument before it escalates into a physical altercation.
+
+The incident took place on December 2. During the scuffle, Shilpi's sister is seen dragging Archana a short distance, before Shilpi herself joins in and the duo thrash her together.
+
+One of the accused is seen slapping Archana while she was being dragged on the ground near a car.
+
+Meanwhile, the complainant's daughter is seen screaming and crying for help. However, the lane appeared deserted besides the four people in the frame.
+
+In her complaint, Archana has said that the incident took place as she was leaving home for work. She said that she was confronted by Shilpi's sister outside her home.
+
+She alleged that the two sisters also used casteist slurs against her and threatened her to leave the locality.
+
+\- Ends
+
+(Based on inputs from Pramod Kumar Gautam)
+
+---
+
+### Dr Reddy's gets USFDA nod for biosimilars to treat bone complications in cancer patients
+*PTI · business*
+
+##### SENSEX   83,796.94
+
++ 429.57
+
+##### CRUDEOIL   7,728.00
+
+ -198.00
+
+##### SILVER   162,212.00
+
+ -912.00
+
+##### SENSEX   83,796.94
+
++ 429.57
+
+##### CRUDEOIL   7,728.00
+
+ -198.00
+
+##### CRUDEOIL   7,728.00
+
+ -198.00
+
+1.  Home 
+2.  Companies 
+
+## Developed and manufactured by Alvotech under a May 2024 licence and supply agreement, the two products will be commercialised exclusively by Dr Reddy's in the US
+
+Updated - December 05, 2026 at 01:08 PM.
+
+| New Delhi
+
+Dr Reddy's Laboratories on Saturday said it has received USFDA nod for two Denosumab biosimilars - Sybdensi and Fidoncy - to treat osteoporosis and prevent bone-
+
+Sybdensi is approved as a biosimilar to Amgen's Prolia, while Fidoncy is a biosimilar to Xgeva, the Hyderabad-based drugmaker said in a regulatory filing.
+
+Denosumab is used to treat osteoporosis and prevent serious bone-
+
+Developed and manufactured by Alvotech under a May 2024 licence and supply agreement, the two products will be commercialised exclusively by Dr Reddy's in the US, the filing said, adding that these will be the first biosimilars that the company plans to commercialise directly in the US through its own commercial infrastructure.
+
+"By bringing Sybdensi and Fidency to the US, we have an opportunity to expand access to established biologic treatment options for patients who may benefit from them," Dr Reddy's CEO Erez Israeli said.
+
+Alvotech CEO Lisa Graver said the US Food and Drug Administration (USFDA) approval of AVT03 further demonstrates the strength of the company's dedicated biosimilars platform.
+
+"Together with Dr Reddy's, we look forward to broadening access to this important biologic medicine," she added.
+
+Published on December 5, 2026
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+---
+
+### Wrong name or date of birth in your PF account? EPFO Joint Declaration facility can help you fix these 11 errors online | Mint
+*Sheetal Goel · economy*
+
+## EPFO's Joint Declaration facility allows members to correct 11 details in their EPF accounts, including name, date of birth and Aadhaar number. Check which corrections can be made online, when employer approval is required, what documents you may need and how to submit a request.
+
+Wrong name or date of birth in your PF account? EPFO Joint Declaration facility can help you fix these 11 errors online. (AI-generated image for representational purposes only)
+
+An error in your Employees Provident Fund (EPF) account may create problems when you try to transfer your provident fund balance, withdraw money, or access other EPFO services. A mismatch between your Aadhaar and Universal Account Number (UAN) records can also affect online claim processing.
+
+To address such issues, the Employees' Provident Fund Organisation (EPFO) has simplified its member profile correction facility.
+
+Since January 2025, members with Aadhaar\-validated UANs can update several personal details themselves, without uploading supporting documents in eligible cases. However, not every correction follows the same process. Here is what EPF members should know.
+
+## Which details can you correct in your EPF account?
+
+Under EPFO's Joint Declaration procedure, members can request corrections to 11 profile details:
+
+-   Name
+-   Gender
+-   Date of birth
+-   Parents name
+-   Relationship
+-   Marital status
+-   Date of joining
+-   Reason for leaving
+-   Date of leaving
+-   Nationality
+-   Aadhaar number
+
+## Can you update your UAN details without employer approval?
+
+Yes, in eligible cases.
+
+According to a _Ministry of Labour & Employment_ press release published by the _Press Information Bureau (PIB)_ on 19 January 2025, “Under the revised procedure, the members whose Universal Account Number (UAN) has already been validated through Aadhaar can update their profile like name, date of birth, gender, nationality, father/mother’s name, marital status, spouse name, date of joining and date of leaving themselves without the requirement of uploading any document.”
+
+However, members whose UAN was issued before 1 October 2017 would still require employer certification for these updates. Members without complete Aadhaar-based e-KYC will also need employer verification.
+
+## How can you correct your EPF account details online?
+
+Follow these steps to submit a correction request:
+
+-   Visit the EPFO Unified Member Portal.
+-   Log in using your UAN and password.
+-   Go to Manage and select Modify Basic Details.
+-   Enter the correct information you want reflected in your EPF profile.
+-   Ensure the details match your Aadhaar records wherever Aadhaar verification applies.
+-   Submit the request for verification.
+
+If your UAN is eligible for self-approval, the correction can be processed without employer intervention. Otherwise, the request may be routed to your employer for verification and subsequently to the concerned EPFO office for approval.
+
+## What should you check while submitting a correction request?
+
+-   Check Aadhaar details: Ensure your name and date of birth match your Aadhaar records to avoid verification issues.
+-   Keep supporting documents ready: Depending on the correction and your UAN's verification status, EPFO may require documentary evidence.
+-   Check employer verification: If your request requires employer approval, follow up with your employer to avoid unnecessary delays.
+-   Track your request: Check the status through the member portal and respond if additional information is requested.
+
+_Disclaimer: This is for informational purposes only. Please refer to the official EPFO website for the latest updates and applicable procedures._
+
+### About the Author
+
+Sheetal Goel
+
+Sheetal Goel is a Content Producer at Livemint, where she covers corporate developments, personal finance, business trends, markets, and SEBI-
+
+---
+
+### Coal India and Infosys among 5 stocks with highest dividend yield. Check details - Dividend yield history
+*ET Bureau · general*
+
+Dec 05, 2026, 01:01:16 PM IST
+
+1/6
+
+## Dividend yield history
+
+Are you searching for stocks with the highest dividend yield? Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of November 26, 2026)
+
+ET Bureau & Agencies
+
+Coal India had a dividend yield of around 6.9%. Around 89 mutual funds hold this stock in their portfolio and the stock is given a five star rating by Value Research.  
+
+ETMarkets.com
+
+3/6
+
+## Chennai Petroleum Corporation
+
+Chennai Petroleum Corporation had a dividend yield of around 4.5%. Around seven mutual funds hold this stock in their portfolio and the stock is given a five star rating by Value Research.
+
+ET Online
+
+4/6
+
+## Tata Consultancy Services
+
+TCS had the lowest dividend yield of around 4.4%. Around 132 mutual funds hold this stock in their portfolio and the stock is given a five star rating by Value Research.
+
+Agencies
+
+5/6
+
+## Oracle Financial Services Software
+
+Oracle Financial Services Software had a dividend yield of around 4.3%. Around 151 mutual funds hold this stock in their portfolio and the stock is given a five star rating by Value Research.
+
+Reuters
+
+Infosys had a dividend yield of around 4.3%. Around 212 mutual funds hold this stock in their portfolio and the stock is given a five star rating by Value Research.
+
+Agencies
+
+---
+
+### Rs 1 Crore-Plus Placement Offers At BITS Pilani As Average Salary Climbs 8% To Rs 30.5 Lakh
+*NDTV Profit News · general, business*
+
+Companies including IMC Trading, TrexQuant, Optiver, Rubrik and WorldQuant offered Rs 1 crore plus packages for positions based in various cities.
+
+[Read full article](https://www.ndtvprofit.com/education/rs-1-crore-plus-job-offers-at-bits-pilani-as-average-salary-climbs-8-to-rs-30-5-lakh-12420977)
+
+---
+
+### In 1988, a scientist placed 12 identical bacterial populations in separate flasks; after 31,500 generations, one had evolved the ability to consume a new food source
+*TOI Science Desk · science*
+
+In 1988, researchers founded twelve populations of Escherichia coli bacteria from the same clone and kept them in identical conditions, with glucose as the limited food supply.
+
+The liquid they grew in also held citrate, which E. coli cannot normally use as food when oxygen is present. For more than 30,000 generations, none of the populations managed it. Then, by 31,500 generations, one population, known as Ara-3, evolved a variant that could. According to the study published in the Proceedings of the National Academy of Sciences, titled ‘Historical contingency and the evolution of a key innovation in an experimental population of Escherichia coli’, the change increased the population's size and diversity, and later tests showed it depended on that population's earlier history.
+
+## How one E. coli population evolved to consume citrate after 31,500 generations
+
+According to the authors, the growth liquid contains citrate at a high concentration as well as glucose. Being unable to use citrate when oxygen is present has long been a defining trait of E. coli as a species. The paper states that the only known barrier is the bacterium's inability to move citrate into the cell under those conditions. Even so, none of the 12 populations evolved the ability to use citrate for more than 30,000 generations, although each one went through billions of mutations.
+
+The authors report that a citrate-using variant, called Cit+, finally appeared in Ara-3 by 31,500 generations. They describe it as the most profound adaptation observed during the experiment. After about 33,127 generations, the Ara-3 cultures became much cloudier than usual, and the cloudiness kept rising for several days. Sequencing showed that the Cit+ bacteria carried the same mutations in two genes, pykF and nadR, as earlier Ara-3 bacteria.
+
+The researchers therefore concluded that the variant arose within the experiment and was not a contaminant.
+
+### Experiments revealed why only later-generation E. coli could consume citrate
+
+According to Blount, Borland and Lenski, they tested two explanations. Either the Cit+ ability needed an unusually rare mutation, or it depended on earlier mutations in that population. The researchers had frozen samples of the population over the years, and these remain viable, so they could restart the experiment from different points in its history.
+
+A rare mutation should appear at the same low rate whichever sample they started from.
+
+If history mattered, later samples should produce Cit+ more often. The first experiment used 72 populations, each grown for about 3,700 generations. Four produced new Cit+ variants, all from later-generation clones.The second and third experiments spread the bacteria on plates with citrate as the only food. The paper reports that the second produced Cit+ mutants on five plates, all from clones of generation 32,000 or 32,500.
+
+The third tested about 4.0 × 10^13 cells and produced Cit+ mutants from eight cultures, representing seven clones. The authors found none among the 200 ancestral cultures or the 600 cultures from clones older than generation 20,000.
+
+Statistical tests on all three experiments pointed the same way, and the authors described the combined result as extremely significant (P < 0.0001).
+
+### Why later-generation E. coli were more likely to evolve citrate use
+
+The paper states that the upper limit on the ancestral rate of change to Cit+ is 3.6 × 10^-13 per cell per generation.
+
+The authors describe this as the lowest upper limit ever reported for an experimentally measured mutation rate. For the later clones, Cit+ mutants arose in 2 of 280 new cultures, giving an estimate of 6.6 × 10^-13. The authors conclude that these later bacteria were at least twice as likely to make the change as the ancestor.To check whether these bacteria simply mutated faster in general, the team measured a different, un
+
+The rate was 2.3 × 10^-10 per cell per generation for both the ancestor and the later clones. The authors therefore concluded that general hypermutability was not responsible. According to the paper, the Cit+ bacteria did not take over the whole population as it expanded.
+
+The Cit− bacteria, which cannot use citrate, persisted as a minority. When the researchers mixed Cit− and Cit+ clones at different starting proportions, the Cit− cells gradually settled at roughly 1% of the mixture.
+
+The authors attribute this to negative frequency-dependent selection.The authors explain that Cit− cells have a shorter lag phase and a higher growth rate on glucose than Cit+ cells. In the authors' words, the population became "an ecological community with two members", one a resource specialist and the other a generalist.
+
+
+---
+
 ## 4 December 2026
 
 ### Record 123 companies launch IPOs in 2026 as India Inc raises Rs 1.77 lakh crore
