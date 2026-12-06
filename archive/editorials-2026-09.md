@@ -1,5 +1,247 @@
 # Editorials archive — 2026-09
 
+## 6 September 2026
+
+### DC Edit | A Wasted Opportunity To Connect With Gen Z
+*Deccan Chronicle · Editorial*
+
+Prime Minister Narendra Modi’s engagements of late have displayed a pattern in which he makes a conscious effort to charm Generation Z which has hit the streets against the policies and actions of the government he leads, and win them over. However, he appears to fall short in every attempt to complete the arduous task. His engagement with the students in a Delhi college was yet another missed opportunity.
+
+Mr Modi was on the campus 13 years after he last visited. Between his last visit and the latest, a lot of water has flowed down the Yamuna and many things happened in the lives of millions of Indians, including Mr Modi’s. The former Gujarat chief minister won three back-to-back elections to the Lok Sabha, the first on the strength of his promise that good days are ahead for all Indians, and became Prime Minister on all three occasions. He was leading the BJP which claimed to be a party with difference and enjoyed an absolute majority in the lower house on the first two occasions, giving him immense leeway for walking the talk.
+
+However, 13 years later, Mr Modi went back to the campus trumpeting about the GDP growth story which the government insists stupendous, but is taken with loads of salt by a section of economists. If that was the case, and the government is right, his detractors ask, then why doesn’t it create jobs? Their question reverberates with the Generation Z, for it touches their lives.
+
+Mr Modi made no efforts to defend the GDP growth story except offering the standard line that the Opposition always indulges in negativity. When he insists that India is creating employment opportunities despite wars and disruptions, demonstrating the country's strength, he must attach convincing data; a snipe at “those responsible for pushing the economy into the fragile five (cannot digest it)” alone hardly works.
+
+Even the BJP’s detractors would admit that the governments under Mr Modi caused mega-infrastructure projects to materialise, preparing the platform for the youth to take off. Mr Modi could have presented them with a package which will appear as the government’s share of the bargain and asked them to present theirs. He could have laid out what he would be able to do for them, and then asked them to work hard for making them materialise. Instead, he asked them to dream big and work hard, something all motivation speakers with zero investment and resources do. Thus, he wasted his energy, and opportunity, citing those who have been in the Opposition for the last 12 years.
+
+Mr Modi may be wanting to portray himself as the OG (shorthand for ‘original gangster’), but it appears that he will have to do a lot of homework to make the Gen Z convinced that he has the credentials to be one. This irreverent generation puts substance over style, and it is tough to enter their good books with the same planning, strategy and tools using which he won over their parents. Innovation is not something that the young generation alone requires.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-a-wasted-opportunity-to-connect-with-gen-z-1985360)
+
+---
+
+### DC Edit | Hope In Nepal-Tibet Rubble
+*Deccan Chronicle · Editorial*
+
+Humanity can be said to alive and kicking considering how hard rescuers are trying to get to the last possible man or woman standing in the tunnels or lying buried in the mud after the Bhote Koshi river carried floodwaters downstream on Aug. 26, washing away dreams of young people while taking lives indiscriminately and sweeping away homes, roads and bridges.
+
+Keeping aside thoughts of their comforts and their lives for the moment, rescuers have been doing a herculean job trying to give anyone still alive after 12 days of the biggest ever tragedy to have struck Nepal-Tibet, the toll of which is still being counted, with the toll past 1,300 in terms of body counts but 5,500 people still missing. The toll on the Tibet side in China, appears lesser, at 21, but there are at least 500 missing.
+
+The tales of young survivors who were away at school while the rest of their families were swept away would bring tears to the eyes. The plight of around 4,500 people who have been rendered homeless after the ice-rock avalanche crashed to the Himalayan valley with a bang and exhibited the raw power of nature in a 40-foot tsunami of mud, rock and debris, which swamped the Chinese immigration centre in the Gyriong Port, renders this a heartbreaking episode of contemporary history.
+
+Amid the story of death and destruction, what stands out is that more than 13,000 people have been rescued and no one has given up yet on finding more survivors, however bleak the scenario looks. According to experts and Nepal officials, there is reason to believe that at least 100 people may still be alive in 12 hydropower tunnels.
+
+What kind of cataclysm is this that carries away people on a pilgrimage, or a trekking holiday, or simply at home in the relative cool of the Himalayas and just hoping to see how their life goes to the end of another quotidian day.
+
+Many of the kin of those dead or missing may not find closure for weeks, or months, or even years as the haunting story of a possibly human existence-induced calamity lingers.
+
+The cost of reconstruction on the Nepal side, estimated at around $2.5 billion plus 50 million in rescue efforts pales in comparison to the human suffering. Will the tragedy help humans understand how their interventions are leading to climate change and consequent global warming is the question. And we don’t know yet what suffering the ‘Super El Nino’ will bring in its wake soon.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-hope-in-nepal-tibet-rubble-1985381)
+
+---
+
+### The Himalayas Can By No Means Become China’s Hydraulic Frontier
+*Deccan Chronicle · Opinion*
+
+The catastrophic flood along the Nepal-Tibet frontier on August 26, 2026, should become a turning point in Asian water diplomacy. The disaster struck the Bhote Koshi-Trishuli system and assessments point towards a glacier collapse and enormous ice-rock avalanche. By August 27, reportedly at least 359 people died across Nepal and China, with nearly 1,000 people missing. The flood and debris travelled far downstream, destroying settlements, border infrastructure and hydropower facilities. Its message is stark: The Himalayas are becoming increasingly unstable precisely when enormous engineering projects are being inserted into some of their most fragile terrain.
+
+India has already received an equally sobering warning. In October 2023, a Glacial Lake Outburst Flood (GLOF) from South Lhonak Lake in Sikkim surged into the Teesta. ISRO satellite imagery showed that approximately 105 hectares of the lake drained away. The Government subsequently reported that the Teesta rose by 50-60 feet and breached the 1,200-MW Teesta-III project at Chungthang, swept away bridges, roads, Indian Army garrisons and caused devastation far downstream. Later assessments placed the death toll at 179.
+
+These are not isolated accidents. The Hindu Kush Himalaya is undergoing profound climatic change. The Kathmandu based, eight-nation International Centre for Integrated Mountain Development (ICIMOD) found that glaciers disappeared 65 per cent faster during 2011–2020 than during the preceding decade; its 2026 assessment states that regional ice-loss rates have doubled since 2000. Floods, landslides, glacial-lake outbursts and destabilised mountain slopes must therefore increasingly be regarded as structural risks rather than exceptional events.
+
+It is against this background that China has embarked upon perhaps the most audacious hydropower project ever attempted — the mega-project on the lower Yarlung Tsangpo in Tibet, the river that enters India as the Siang and eventually becomes the Brahmaputra before flowing into Bangladesh. Construction formally began in July 2025. Beijing says the project will comprise five cascade hydropower stations, costing US$168 billion and will generate 60 GW, nearly three times that of the Three Gorges project.
+
+China undoubtedly has the right to generate renewable energy. But no upstream country should possess an unfettered right to transform a great transboundary river without meaningful downstream consultation. The strongest case against the project need not rely on exaggerated claims that China will simply “turn off” the Brahmaputra. The real dangers are serious enough: reservoirs can alter seasonal flows and sediment movement; filling and emergency releases can affect downstream conditions; and colossal infrastructure constructed amid earthquakes, landslides, glacial instability and extreme rainfall creates potentially catastrophic consequences.
+
+Nor should China imagine that the danger begins only when the river enters India. The Great Bend of the Yarlung Tsangpo lies within an exceptionally young, unstable and seismically active mountain system. A massive landslide into a reservoir, earthquake, tunnel collapse or extreme glacial event could devastate Tibetan communities, project workers and Chinese infrastructure as well.
+
+Indeed, there is an uncomfortable question here for Beijing itself: Who speaks for ordinary people living downstream of such projects inside Tibet? In 2024, UN human rights experts formally raised concerns over an alleged crackdown on Tibetans opposing the Kamtok/Gangtuo hydropower project on the Drichu/Jinsha River, citing issues including displacement, cultural destruction, environmental damage and restrictions on peaceful opposition. When mega-projects become strategic state priorities in an authoritarian system, affected communities possess far fewer avenues to question the risks imposed upon them.
+
+The problem extends into Southeast Asia. China today operates 12 large mainstream dams on the upper Mekong/Lancang, together capable of storing more than 50 billion cubic metres of water. The Mekong Dam Monitor has documented changes in natural river behaviour and even reservoir filling without advance notification to downstream stakeholders.
+
+Yet many of China’s smaller neighbours feel they have little option but caution — or silence. Laos has deep economic and infrastructure exposure to China; Cambodia remains heavily dependent upon Chinese investment and credit; Myanmar requires Chinese trade, investment and diplomatic space; Bangladesh has extensive commercial and defence relations with Beijing; while Nepal must continually balance geography and economic necessity. Bhutan's circumstances differ, but even it must negotiate a sensitive territorial dispute with a vastly larger China. Cambodia, for example, counts China as its largest creditor, while China remains Bangladesh’s principal source of military hardware.
+
+Individually, these countries are vulnerable. Collectively,...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/the-himalayas-can-by-no-means-become-chinas-hydraulic-frontier-1985367)
+
+---
+
+### The Nine-hour Walk: Dissent Criminalised
+*Deccan Chronicle · Opinion*
+
+A morning walk in Delhi’s Nehru Park turned into a nine-hour ordeal for former civil servant Ashish Joshi who was picked up by Delhi Police’s Special Cell, with his family kept in the dark for most of the time. The episode is not an aberration. It fits the larger pattern of how the Narendra Modi government confronts dissent.
+
+An FIR had earlier been filed against Mr Joshi on August 26 for a social media post calling for a “Nuremberg-style trial” of chief election commissioner Gyanesh Kumar. This could be considered inflammatory rhetoric, but should have been protected under the right to political speech about a public official whose conduct is being questioned by many citizens. Mr Joshi’s post was neither a security threat nor an incitement to violence, yet this post became the basis of his detention.
+
+Picking up and holding a retired civil servant with no flight risk and no history of violence for nearly nine hours without formal arrest and without informing his family is coercion. Such treatment is disproportionate to a mere speech offence.
+
+Surprisingly however, the nine-hour interrogation according to Mr Joshi, was about a different post altogether; one concerning an alleged showdown between Union Home minister Amit Shah and Home secretary Govind Mohan over the police’s handling of the student protest at Jantar Mantar. The post was subsequently geo-blocked in India at the government's request.
+
+The mismatch between the stated legal basis for his detention and the actual line of interrogation suggests the government’s real aim was to question him about a more politically sensitive disclosure while detaining him on another pretext.
+
+One can only speculate on the intent, but the message is chilling: critics will themselves be treated as the problem, rather than the substance of what they say. Leaks about internal friction over the use of police force are evidently treated as more threatening to the state than the unjustified use of force itself.
+
+The incident fits the broad pattern of the Modi government’s intolerance of dissent and dissenters. State machinery is used swiftly and disproportionately in response to an inconvenient public statement or social media post and with an intensity that is aimed at making an example of the dissenters. This is what happened with Ali Khan Mahmudabad, a professor at Ashoka University, who was arrested in May 2025 on a complaint by a Bharatiya Janata Party (BJP) youth leader over a social media post questioning the optics of Operation Sindoor briefings. He was accused of inciting rebellion, insulting religious beliefs and sedition. Had the Supreme Court not intervened urgently, Mr Mahmudabad may have been behind bars.
+
+Even in the recent Gen Z protests, mass FIRs were filed swiftly and indiscriminately at the point of protest, to be withdrawn later because of the public embarrassment generated by further protests, public pressure and the courts. Notice that the correction came from outside the executive. After leaving the FIRs on record, exposing students to legal jeopardy, and sending its own chilling message, the state had to actually enlist the intervention of the Supreme Court to withdraw the FIRs under pressure, with the Solicitor General noting the possibility that a magistrate might reject closure reports filed by the police. The Centre needed the Supreme Court’s help to retrace its steps precisely because its instinct is to file FIRs first and sort things out later.
+
+The operational pattern is consistent: Delegitimise critics first, follow with police action and political mobilisation via statements and social media trolling, and negotiate or retreat only if a movement becomes too large to suppress.
+
+Compare this with the Delhi Police's slowness in taking action against Swatantra Bharadwaj, a Hindutva influencer who bragged on camera about “cracking open the skull” of Sanjay Kumar, father of a dalit protester. He boasted of using a police-issue baton — visuals show him displaying it during the protest — and claimed that his political connections would keep him out of jail.
+
+It took two months of sustained public pressure and a day-long protest by Opposition groups before an FIR was even registered by the Delhi Police. Further pressure was required before a public police assurance of arresting him “within 72 hours” and his final arrest.
+
+Who gets an FIR filed against them under this regime is shaped both by top-down party strategy and by decentralised Hindutva supporters and local police incentives. However, the pattern consistently favours the ruling party's political interests. The inversion of urgency, with swift, disproportionate state action against perceived critics of the government, and reluctance to act against political supporters of the regime is nothing new for the BJP government.
+
+Every criticism — individual or organised — is first framed as a national security issue, a conspiracy, or anti-national, and treated as a law-and-order problem rather than...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/the-nine-hour-walk-dissent-criminalised-1985354)
+
+---
+
+### 'Amid inflation, BPL income limit of Rs 1.2 lakh needs a hike': MLA Rizwan Arshad
+*Deccan Herald · Opinion*
+
+Bengaluru: Two-time Shivajinagar MLA Rizwan Arshad has a lot on his plate as minister for food, civil supplies, consumer affairs & legal metrology.
+
+In a chat with DH’s Sujay B M, Arshad discusses his plans for reforms to prevent foodgrain pilferage, issues concerning priority household (or BPL) cards and the ongoing Special Intensive Revision (SIR). Excerpts:
+
+The Anna Bhagya guarantee scheme comes under your department. What’s the status of the proposal to provide 5 kg rice plus Indira kits, instead of 10 kg rice?
+
+As promised, we’re providing (rations) to the tune of 10 kg rice. We’ve slightly altered it to provide 7.5 kg rice and 2.5 kg ragi (in south Karnataka) and 2.5 kg jowar (in north Karnataka). The Indira kit is a very good programme, where instead of 5 kg rice, you get dal, sugar, salt, etc. I cancelled the tender since I needed to first understand how the supply chain worked. I will revisit, remodel and re-tender it.
+
+Karnataka: Indira kits to replace free rice under Anna Bhagya schemeKarnataka says it has the highest per-capita income in India. The state also has a high number of BPL cards (4.44 crore). Does this point to a stark income inequality or is the BPL figure inflated?
+
+I don’t think the number of cards is inflated because the National Food Security Act (NFSA) seeks to cover 75% rural and 50% urban population. To meet that mandate, we should issue more cards. There are ineligible people within the BPL net, whom we need to remove from the list. Also, some people should be included in the list. We have decided to temporarily stop deleting cards.
+
+Currently, a family income of Rs 1.2 lakh (per year) is the ceiling to have BPL cards. The Karnataka Administrative Reforms Commission has proposed to make this Rs 3 lakh. What’s your take on that?
+
+We’re definitely thinking in that direction. The Rs 1.2 lakh income ceiling was set around 10 years ago. With inflation and price rise, a rethink is needed. This has wider ramifications, so we need to discuss it with the CM. I feel the limit must increase, but the exact amount needs to be discussed.
+
+While weeding out ineligible beneficiaries, some genuine BPL card holders risk exclusion. Isn’t it?
+
+Of course. Before I took charge, the union government flagged 4.5 lakh cards, which were deleted. Over the last 20 days, we asked the department to re-examine those who applied again. We found that 55,000 of the deleted cards were eligible. We have re-included them.
+
+Your department has lodged 1,497 FIRs against black-marketing of food. How will you stop it?
+
+Immediately after taking charge, I made it mandatory for godowns to have CCTV cameras. None of the godowns has a CCTV camera now. All vehicles transporting food materials should have GPS. We should have a command and control centre, where we can control godowns and movement of material.
+
+How many fair price shops were found with faulty weight measurements?
+
+Rizwan QR code.jpegThe jurisdiction of the legal metrology department extends beyond fair price shops. We also look into whether petrol bunks are dispensing the right amount of fuel, how business houses are functioning. Auto meters, taxi meters all come under this department. Sugarcane farmers complained that they were suffering losses from sugar factories. Now, my team will verify the weighing mechanism there every alternate day.
+
+During the Davangere south bypoll, the Muslim community was angry over not being given the ticket. While Congress won, did the episode create a bitter feeling among Muslims?
+
+Every community is aspirational. When we have decent numbers in a constituency, we expect the ticket. But if the ticket is denied for various reasons, it’s not the end of the road. We had to stand up and ensure that Congress won. There are 11 minority MLAs from Congress in Karnataka (10 Muslims and 1 Christian) and 5 minority MLCs. People accepted our argument and 75-80% of the minorities in Davangere south voted for Congress.
+
+In the ongoing SIR, your Shivajinagar constituency has over 40% electors in ASDDO list. What’s going to happen to genuine voters in this list?
+
+SIR exercise is meant to exclude people. There’s a big trust deficit between the Election Commission (EC) and people. The EC was never such a puppet for the ruling party. Our booth-level agents (BLAs) are active on the ground to help the people. We will hit the streets to defend the voting rights of all genuine voters.
+
+[Read full article](https://www.deccanherald.com/india/karnataka/bengaluru/amid-inflation-bpl-income-limit-of-rs-12-lakh-needs-a-hike-mla-rizwan-arshad-4136541)
+
+---
+
+### Government employees have more legal protection than they think. Here’s what service law says
+*Deccan Herald · Opinion*
+
+There is a branch of law that rarely makes headlines but shapes the life of the ordinary Indian more than almost any other: service law. It governs how a person is recruited into government service, how they are treated while in it, and how they exit it – through retirement, dismissal, or death. It sounds dry. It is anything but.
+
+Consider a few of its foundational principles. The first is that the rules of the game cannot be changed once the game has begun. If a recruitment notification fixes the minimum eligibility criteria before the selection process starts, those norms must hold through to the end – they cannot be tightened or altered midway to suit a different outcome. The second is that no government employee accused of wrongdoing can simply be shown the door. The employer must issue a notice, state the charge, and give the employee a genuine opportunity to be heard before any punitive action follows. The third concerns promotion: a departmental promotion committee cannot elevate one employee while arbitrarily overlooking another who is similarly placed in every relevant respect. And the fourth holds that where an employee joins late, or is denied a promotion, through no fault of their own but because of the employer’s error or delay, they must be granted notional seniority – restored, on paper, to the position they would have held had the employer acted correctly and on time.
+
+Together, these principles stand between a citizen and an arbitrary employer. They insist that government conduct be fair, transparent, and reasonable – not because officials are inherently unreasonable, but because unchecked power tends towards exactly that.
+
+Employer can forfeit gratuity only to extent of proven loss: Supreme CourtOne corner of service law worth examining closely is compassionate appointment. Here, a dependent of a government servant who dies in service or is incapacitated and forced into premature retirement may receive a government job to help the family manage a sudden loss of income. It is, at its heart, a welfare measure: recognition that a breadwinner’s death or disability can push a family into financial free fall, and that the State, as employer, owes something more than condolences.
+
+Two recent Supreme Court judgments show how easily this welfare purpose can be defeated by bureaucratic delay, and the Court’s determination not to let that happen. In Rahul v. New India Assurance Company (judgment dated 16.07.2026), an employee sought voluntary retirement after being medically incapacitated. Under the applicable scheme, if the retirement occurred before the employee turned 55, a dependent would be entitled to compassionate appointment. The employee applied well in time. But by the time the employer got around to processing his paperwork, he had crossed 55 – and his claim for compassionate appointment of his next of kin was rejected. In Raspelli Bhagya Kishaiya v. General Manager, Western Coalfields (12.08.26), the dependent’s application for compassionate appointment was made before the prescribed age cut-off of 35 years, but administrative delay in processing pushed him past it, and the claim was denied on the same technicality.
+
+In both cases, the Supreme Court ruled in the citizen’s favour, holding that an employer’s delay cannot be allowed to work to the employee’s detriment. An employer that sits on an application cannot turn around and use the passage of time it caused as the reason to deny relief.
+
+What should worry us is that in both cases, the High Court had denied relief before the Supreme Court stepped in. That is a sobering reminder that we cannot design a system that depends on the Supreme Court to correct every injustice. For most government employees, disputes first reach the Central Administrative Tribunal, then the High Court, and only occasionally the Supreme Court. If the safeguards of service law are not properly understood and argued at that first stage, most citizens will never get the chance Rahul and Raspelli got.
+
+The same awareness matters well beyond compassionate appointments. An employee whose annual performance appraisal report has been unfairly downgraded, who has been passed over for promotion without justification, or who is marked down at an interview despite scoring well in the written examination, is often at the mercy of these procedural safeguards. Knowing that such conduct can be challenged – and how – is often the only thing standing between an ordinary government employee and a lifetime of quiet, uncompensated injustice.
+
+Service law will never be the subject of prime-time debate. But for the millions of Indians whose livelihoods depend on how fairly the State treats its own employees, it may be the most consequential branch of law.
+
+The writer is a practising lawyer with expertise in disability rights and IP law, and is co-founder of Mission Accessibility. He wears more hats than he can himself sometimes count.
+
+Write to us at: theprism@deccanherald.co.in
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH).
+
+[Read full article](https://www.deccanherald.com/opinion/government-employees-have-more-legal-protection-than-they-think-heres-what-service-law-says-4136592)
+
+---
+
+### Why Krishna didn’t always play by the rules — and why the Mahabharata needed him
+*Deccan Herald · Opinion*
+
+With Krishna Janmashtami just having gone by, Krishna is on my mind. Krishna is known and loved for many different things, from his stealing butter in Vrindavan to his exposition of the Bhagavad Gita. Apart from being an endless source of inspiration for devotional poets in the vernacular, who have imagined baby Krishna doing every act of mischief accessible to the human mind, Krishna is also a divinity who has elicited many responses that are far from overwhelmingly positive.
+
+I remember with much amusement a conversation my two grandfathers once had on Krishna. One was a fervent devotee, and his voice always got choked up in a rush of love towards god. Questioning god was anathema to him; he had once asked me, “You think scientists are so great, are they greater than god?” Of course, I had never expressed a belief in the greatness of scientists, but that was beside the point to him. The question was merely about what he regarded as a general malaise in my entire generation.
+
+The other grandfather was very much a man of the world and a sceptic – he would have had a lot of questions about Krishna’s behaviour had the god appeared before him in person. He made the mistake of interrupting my other grandfather’s devotional monologue on Krishna – “Whatever you may say, R..., this Krishna of yours was quite a rogue.”
+
+Shri Krishna ParvMy other grandfather was horrified at the blasphemy, and his voice immediately rose in anger. The fight was ultimately quelled by my grandmother, who pointed out to my grandfather that god would not approve of in-laws fighting each other. But although the fight ended, Krishna’s tricks remain questionable.
+
+What explains his many acts of cheating? Like covering up the sun when Arjuna had to kill Jayadratha, leading everyone to think the sun had set and Arjuna’s vow had been broken, only to cause the sky to clear again after, so that Arjuna could fire his arrow at Jayadratha and cut his head off? How about Krishna’s convincing Arjuna that he could fulfil a vow of killing anyone who insulted his Gandiva bow by simply insulting Yudhishtira, since insulting elders was tantamount to killing them? And what explains his constant coaching of the Pandavas on tricks to win their battles?
+
+Krishna represents a rather unique model of what has been called a ‘devious divinity’. While Rama, in the Ramayana, is the model of the good son – always listens to his parents, obeys authority, acts selflessly, fulfils his promises, and so on, which of course brings its own problems, Krishna seems to break every rule. He teaches the Pandavas at each step on which rules to twist and how to turn things around to their favour. But to me, this is the very point, and it makes Krishna’s model a more interesting one.
+
+The Mahabharata, unlike the Ramayana, recognises that the world is complicated, and that the more well-intentioned and virtuous you are, the more likely it is that you will be naïve, and therefore you will end up being cast out, trodden on, and likely never heard from again, unless you can pair your virtue with strategy, pragmatism, and look beyond single instances at the bigger picture.
+
+And Krishna is emphatically not opposed to press conferences. He explains himself repeatedly to anyone who asks, even years after the Kurukshetra war, smilingly accepts questions, and even the ultimate judgement and a curse from Gandhari. So, perhaps the point of Krishna is less about moral perfection and more about the strength of doing one’s best and being ready to face the consequences. But who can learn this when everyone, from publishers to politicians, teaches us to escape responsibility?
+
+The writer is the author of How to Love in Sanskrit and likes writing new things about very old things.
+
+Write to us at: theprism@deccanherald.co.in
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH).
+
+[Read full article](https://www.deccanherald.com/opinion/why-krishna-didnt-always-play-by-the-rules-and-why-the-mahabharata-needed-him-4136590)
+
+---
+
+### Gold comes home as nations hedge against Americana
+*The New Indian Express · Opinion*
+
+Updated on: 05 Sep 2026, 6:59 pm4 min readCopiedThe timing and implications of a decision are often more eloquent than any speech. This week, the Netherlands and Norway—two Nato allies located about 900 km apart along the North Sea—made moves that say more about how nations, even allies, now view America and the unravelling of geopolitics.
+
+The Netherlands moved 86 tonnes of gold out of New York and Ottawa to London. De Nederlandsche Bank (DNB) did not shy from its reasoning. It said, “In view of increasing geopolitical unrest, DNB is strengthening its crisis preparedness.” DNB President Olaf Sleijpen observed, “With this relocation, we have improved the tradability of our gold reserves.” A portion was sold in New York and repurchased in London. Both the method and the destination matter.
+
+North of the Netherlands, Norway’s sovereign wealth fund will be offloading around $80 billion in US Treasury bonds. The Norges Bank Investment Management cut its exposure to government bonds from 70 percent to 50 percent after assessing geopolitical and concentration risks. The NBIM stressed “broad diversification as a strategy in a changing world”.
+
+One country is moving its metal away from the US; the other is distancing from American paper. Neither is a protest. Both air the same anxiety and ask the same question using different assets. It’s about the risks of financial security imposed by unravelling geopolitics. And they are not alone.
+
+France sold 129 tonnes of gold held at the New York Fed and replaced it with gold in Europe, leaving no French central-bank gold in New York. Germany, with the world’s second largest reserves, moved 300 tonnes in recent years to hold 50 percent of its gold at home. The Reserve Bank of India doubled its gold reserves stored at home to 77 percent of its 880 tonnes.
+
+Gold is one half of the story. The other is the US Treasury. China’s holdings have fallen from $1.1 trillion pre-pandemic to $633.4 billion. China has not dumped the Treasury—it is simply deploying its surplus in gold, materials and, speculation has it, in AI-adjacent equity. Japan, the largest foreign holder of American paper, has cut its holdings from $1,239.3 billion to $1,116.7 billion, moving the surplus homewards as yen-denominated yields rise.
+
+The old assumption is weakening—that the world would recycle its dollars into American government debt indefinitely, at whatever price Washington required. Scaffolding that sentiment is fiscal profligacy—US federal debt has crossed $40 trillion, and the 30-year yield is above 5.25 percent. As one of the US Federal Reserve governors, Christopher Waller, observed, “The safety premium for Treasuries is gone.”
+
+At an individual level, these decisions are about national reserves and savings. Collectively, they symbolise disquiet and a quiet rewiring of global trust. It would be tempting to dub this as de-dollarisation, but it would be premature. The dollar accounts for roughly 58 percent of global reserves and denominates much of world trade. The operative term is de-risking or de-concentration, if you please.
+
+Over a century back, J P Morgan told the US Congress memorably that credit rests on character, not gold—the pre-1914 world’s faith that trust between men outranked metal. That faith is precisely what sanctions and asset freezes have broken, which is why reserve managers now want the metal—it is the vintage hedge they’ve returned to. In the past five years, central banks have bought over 4,500 tonnes of gold, with over 289 tonnes in the second quarter of 2026 alone.
+
+Gold trades around $4,475 an ounce. Investors wait for an entry point. Central banks are paying historic prices for an asset that pays no interest, produces no coupon and costs money to store. They are buying what yield cannot deliver: optionality. A Treasury security is a claim on an issuer. Gold is not. In times of turbulent geopolitics, the appeal of an asset with no issuer is obvious.
+
+John Maynard Keynes had trolled the gold standard as a barbarous relic. But tradition has become a tactic—and the tactic now has an econometric footprint. A 2023 IMF paper, pointedly subtitled A Barbarous Relic No More? and co-authored by Serkan Arslanalp, tested what moves the gold share of central bank reserves. Turns out that gold rises with economic, financial and geopolitical volatility. Sanctions prop up the price—the highest jumps in gold reserves are in sanction-wary States like Russia and China. Since 2000, Russia’s gold reserves went from 384 tonnes to 2,333; China’s from 395 to 2,280. Countries locked out of other systems choose gold. It carries no credit risk and can hedge against sanctions.
+
+The freezing of roughly $300 billion of Russian central bank reserves after the invasion of Ukraine was the hinge. No country has converted financial infrastructure into foreign policy on the American scale. Sanctions can freeze assets, bar transactions, cut banks out of dollar-clearing and close US markets. Janet Yellen cautioned in 2023 that the rising use of sanctions creates a desire—in Russia, China and Iran—to find an alternative. Targets and bystanders alike now seek insurance. And insurance means gold.
+
+As Alan Greenspan told the US Congress in 1999, fiat money, in extremis, is accepted by nobody. “Gold is always accepted.” Insurance could also translate into local-currency settlement, common-currency proposals, bilateral swaps, alternative payment rails. Tariffs—used by Donald J Trump to extract concessions—have expanded the need for insurance as the line between trade policy and geopolitics has dissolved. The weaponisation of sanctions manufactures the demand for the shield.
+
+Morgan told Congress that credit rests on character. For half a century, the world extended America that credit on trust. It is now buying insurance against the day it might need to stop doing that. Every tonne brought home is a premium paid. And yes, the gold is coming home.
+
+Author of The Gated Republic, Aadhaar: A Biometric History of India’s 12 Digit Revolution, and Accidental India
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Sep/05/gold-comes-home-as-nations-hedge-against-americana)
+
+---
+
 ## 5 September 2026
 
 ### Out of neglect bin: On perimenopausal policy

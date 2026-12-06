@@ -1,8 +1,211 @@
 # Editorials
 
-_Last updated: 2026-12-05 09:39 UTC_
+_Last updated: 2026-12-06 09:19 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
+
+## 6 December 2026
+
+### Elephant capture only a temporary fix; securing corridors the permanent solution: Karnataka PCCF Kumar Pushkar
+*Deccan Herald · Opinion*
+
+Amid escalating human-elephant conflict in the Hassan region, Principal Chief Conservator of Forests (Wildlife) Kumar Pushkar speaks to DH about the challenges of elephant relocation, securing corridors, and preventing damage to crops and property.
+
+Will the ongoing elephant capture operation provide a solution to human-elephant conflict in Hassan?
+
+It will be a temporary solution. Removing these elephants will help us control human-elephant conflict. There is no other immediate solution, so we have to proceed with this for the time being. For a couple of years, there will be a vacuum. Subsequently, other elephants will enter these areas, and we may have to capture them again. We will have to continue doing this until we find a permanent solution such as securing the elephant corridors and improving their forest habitat.
+
+What is the biggest challenge in securing elephant corridors?
+
+We are struggling to reclaim even notified forest land. There are issues relating to encroachment and the need for awareness about the need to restore corridors. It is a continuous process. A time will come when everyone realises that we need to secure corridors and work together. Until then, we will continue to face challenges.
+
+Where will the elephants captured in Hassan be relocated?
+
+It will depend on the behaviour of each elephant. We have two options: keeping them in captivity at an elephant camp or releasing them into a forest habitat. We will assess each case individually and decide accordingly.
+
+In most cases, we prefer to release them into a different forest landscape. More problematic elephants will be kept in camps.
+
+Trapped between estates and highways: Inside Hassan’s escalating human-elephant conflictMalnad farmers hope for amicable solution to elephant relocationThere is a history of relocated elephants returning to the Hassan landscape…
+
+In the last two to three years, elephants relocated to other forest habitats have not returned.
+
+The government constructed a railway barricade along the northern bank of the Hemavathi reservoir to separate Hassan and Kodagu and reduce conflict. A 36-km barricade has been erected and elephant movement across this stretch has declined.
+
+Wouldn’t barricades further restrict elephant movement?
+
+Driving jumbos back to forested areas not long-term solution: ExpertsConsolidating elephant movement paths is important. All kinds of barricades create hindrances to the movement of elephants, but people have to protect their lives and property.
+
+Once we have proper corridors, we can completely barricade forest areas and corridors. The government will soon come out with a corridor policy for the state, covering the movement paths of all species, including elephants.
+
+What is being done to prevent electrocution of elephants?
+
+The Forest Department and the Electricity Department are working together. Wherever we identify a problem, we report it immediately, and the electricity officials rectify it.
+
+The bigger challenge is when people illegally connect fences to electricity and this is the cause of most of the fatalities. This can be addressed only through strict enforcement of the law. We are pushing for stricter punishment and greater awareness.
+
+In Hassan, radio collars meant to track elephants go silent There have been concerns about the conditions at elephant camps.
+
+The High Court has directed the government to maintain an average of no more than 15 elephants per camp so that better care can be provided. I recently reviewed the situation. Elephants from two or three camps with higher numbers will be shifted to other camps.
+
+The major issues are at Sakrebailu, where strict training needs to be provided to elephants, mahouts and kavadis. There is also a need for a regular veterinarian. These issues have resulted in several problems at the camp.
+
+What is the status of the MoU with IISc on elephant conservation?
+
+Six months of work have been completed as part of the five-year project. IISc will examine all issues relating to elephants and their habitats, as well as human-animal conflict.
+
+The team will analyse these issues and provide scientific recommendations for the short, medium and long term. Identifying and securing corridors will be one of the long-term measures.
+
+A year ago, the Forest Department report mentioned that invasive weeds covered 60% of forests in the state. What is being done to secure elephant habitats and improve forage availability?
+
+We are already working on the removal of lantana and senna. Mechanical removal is not feasible, so the work has to be done manually.
+
+We are undertaking weed clearance on a limited scale and developing the cleared areas into grasslands. However, funding is a constraint when it comes to planting fruit-bearing and other forage species.
+
+Right now there is no problem, but as elephant numbers increase, there could be a shortage of food. We want to avoid that situation.
+
+Farmers complain about low compensation for crop loss.
+
+This is compensation and not payment of the exact value of the loss. There is currently a demand to increase compensation. The government will review the demand and take the necessary measures.
+
+What is the department’s plan for radio-collaring elephants?
+
+We will use a combination of indigenous and satellite-based radio collars.
+
+The advantage of indigenous collars is that they can be removed and repaired immediately and put back on the elephant within two to three days. Satellite collars, on the other hand, cannot be repaired in the same way once their batteries fail.
+
+We will use a combination of both, particularly for elephants that frequently come into conflict with people.
+
+[Read full article](https://www.deccanherald.com/india/karnataka/dh-interview-elephant-capture-only-a-temporary-fix-securing-corridors-the-permanent-solution-karnataka-pccf-kumar-pushkar-4243927)
+
+---
+
+### Karnataka has a state amphibian now. What about the state of our amphibians?
+*Deccan Herald · Opinion*
+
+Every year, we celebrate November 1 as Kannada Rajyotsava. Last month gave Kannadigas another reason to celebrate. The Malabar Tree Toad (Pedostibes tuberculosus) was officially notified as the state amphibian — a first for the country. Karnataka is often associated with charismatic animals such as elephants and tigers, or the iconic sandalwood tree. The recognition of the state amphibian signals a watershed moment as it’s a step towards acknowledging the myriad life forms that call our state home. Whether the notification will translate into real habitat protection and field support beyond the spotlight, however, remains to be seen.
+
+The Malabar Tree Toad, unlike other toads, lives among the treetops. Unlike most other anurans, it breeds right before the monsoon sets in. Cryptically coloured, its name is a direct comparison to an infected lung. Although it was originally described in 1876, little was known about the species until the last decade, when re-surveys pointed to its widespread presence in the Western Ghats. Its life history and arboreal abode likely eluded its detection.
+
+Karunadotsava | Beyond official tags: How Karnataka’s state symbols anchor conservationAmphibians evolved around 350 million years ago from fish-like ancestors and have proliferated across a range of ecosystems, often away from water. Globally, there are over 9,000 species of amphibians. The familiar frogs and toads are grouped as Anura, meaning tailless; snake-like caecilians under the order Gymnophiona, meaning naked serpent, and the lizard-like salamanders, under the order Caudata, meaning tailed. India has 482 species of amphibians. Anurans form the majority with 437 species, and 320 of them are found nowhere else on Earth.
+
+Despite this rich diversity and high rates of endemism, our ignorance remains deep. Textbook definitions continue to mislead us by stating that amphibians are animals that live on land and water. Caecilians live a subterranean life, burrowing into soil. Moreover, all known caecilians and several anuran species undergo direct development, where the juvenile hatches directly from an egg, bypassing a free-swimming tadpole stage altogether.
+
+I first encountered the Tree Toad in the forests of Kathlekan near Jog Falls, a decade ago. The forest patch is unique, comprising swamps of Myristica magnifica (wild nutmeg), but it is threatened by agricultural expansion. A toad sat unassumingly on a trunk, emitting a raucous call unlike any frog I have heard. We braved the hordes of leeches and returned to the same spot for the next two nights amid pouring rain to observe them.
+
+Multiple individuals of the toad congregate and vocalise to woo a female. They breed by laying eggs in water-filled tree holes and crevices, rendering them critical habitats. Knowing the call and having a search image to look for, we have encountered them on multiple occasions and often at the most random locations, including along a roadside ditch cutting through an evergreen forest.
+
+Amphibians are declining globally and are among the most threatened vertebrates on the planet. They are threatened by habitat loss, fragmentation, climate stress, pollution, poaching, and diseases, among other factors. These threats often act in synergy, magnifying the impacts and causing population declines. In our lifetime, several species have gone extinct due to the spread of the deadly fungus Batrachochytrium dendrobatidis. Many more may have already succumbed to ill-suited projects in fragile habitats.
+
+While the state amphibian was notified, broader protection for amphibians faced a major setback just weeks earlier. Our lawmakers adopted a resolution pushing back against the Kasturirangan-led panel’s Eco-Sensitive Area framework and called for a review and ground surveys. Amphibians are found in a variety of habitats outside protected areas. These range from agricultural fields to lakes and parks in cities that largely remain outside formal protection.
+
+Amphibians are as vital to the ecosystem as a tiger, elephant, or sandalwood; yet we lack monitoring frameworks to track them. They quietly eat insect pests and provide a free ecosystem service. They are often good indicators of a healthy ecosystem, given their sensitive physiological needs. From a utilitarian sense, promising results have emerged from bioprospecting. Amphibian skin secretions have anti-microbial properties, and the next disease cure may come from them. From an aesthetic point of view, the animal and its way of life possess inherent beauty.
+
+The notification of a state amphibian is therefore an opportunity to course-correct and shift our focus to the state of amphibians. It could begin by unfettering and facilitating research. It would also bode well to nurture our protection mindsets to grow beyond big furry animals. But there is hope. We can start by choosing to step out into the dark, rainy night and listen to what frogs and toads have been trying to tell us!
+
+The writer is an ecologist and believes there is profound wisdom to be found in paying attention to the overlooked and the mundane.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+Write to us at: theprism@deccanherald.co.in
+
+[Read full article](https://www.deccanherald.com/opinion/karnataka-has-a-state-amphibian-now-what-about-the-state-of-our-amphibians-4243720)
+
+---
+
+### Can Rahul reclaim the lost canopy?
+*The New Indian Express · Opinion*
+
+A leader is judged by his skill to turn adversity into opportunity. That day, humiliation had the opportunity. On the Sunday before the bill was tabled, the Congress’s first family and Mallikarjun Kharge flew to Chennai to plead for M K Stalin’s backing; then to Mumbai for Sharad Pawar’s—a rare show of humility from a leadership more used to summoning than calling on. It was too late. Within 48 hours, the Lok Sabha passed the package by 363 votes to 166. MPs of the DMK and NCP-SP; TMC, RJD and AAP crossed the floor, abandoning all ideology. The INDIA bloc read less like an alliance and more like an obituary.
+
+The episode exposed a familiar political contrast: Prime Minister Narendra Modi pulls people in. Rahul Gandhi pushes them out. Modi’s machine remembers birthdays, returns calls, confers honours on rivals and can make a regional satrap feel like a partner in nation-building, even as Amit Shah quietly plans strategies.
+
+Rahul, according to allies and colleagues, is cocooned behind layers of gatekeepers. Chief ministers complain of waiting for weeks for an appointment, and veteran allies learn the Congress’s position watching television. One senior regional leader is said to have remarked that it is easier to reach the PM than the Leader of the Opposition. In politics, recurrent perception hardens into fact. However, to be fair to Rahul,not one of the 97 Congress MPs broke ranks; a show of discipline few parties could match this week.
+
+The setback wounded a party that has been on the back foot for three decades. In 1984 the Congress won 414 seats on nearly half the national vote. By 2014, it had slumped to 44 seats and roughly 19.3 percent. Its 2024 recovery to 99 seats restored its pride but not its reach; its vote share hovers around 21 percent. It governs in four states—Karnataka, Telangana, Himachal Pradesh and Kerala—and is a junior partner in Jharkhand and Tamil Nadu. Much of its decline is self-inflicted. TMC, NCP and YSRCP were Congress progeny.
+
+The Mandal upheaval and Kanshi Ram’s Dalit awakening built regional fortresses in UP, Bihar, Andhra Pradesh, Telangana and West Bengal with voters the party had taken for granted. Backwards, Dalits, Adivasis and minorities drifted away, and sympathetic leaders went with them. In contrast, under Indira Gandhi, the Congress was less a party than a vast umbrella under which almost every Indian could take shelter.
+
+Brahmins and Dalits, Muslims and Adivasis, the landed, and the landless stood beneath the same canopy. It was a rainbow coalition before the phrase was coined, held together by a leader who was formidable but accessible, ruthless but rooted. The flag still flies in more than nine out of ten Indian villages. What has vanished is the canopy.
+
+Paradoxically, traditional Congress strategists sense an opening here. Once a regional party votes with the BJP, it ceases to be its principal opponent; every ally that sheds its anti-BJP identity vacates a constituency for a new champion. In Maharashtra, Bihar, Karnataka, West Bengal and Tamil Nadu, insiders argue, the ground vacated during the session is ground the Congress once owned. Delimitation may sharpen the opportunity. With both Lok Sabha and assemblies’ seats set to grow by half, every state will see new constituencies and a crop of new aspirants, and a party with little left to lose has the most to give away: tickets, posts and an ideological home.
+
+The BJP faces the reverse problem. Its new partners will demand their reward, and if this week’s arithmetic is repeated in the states, the ruling party may find itself managing avaricious allies demanding more seats and a larger share of the spoils. Moreover, if regionalists start splintering through inducement, absorbed by the BJP or hollowed out by defection, expect a contest between two national poles or, at most, three.
+
+For the BJP, a bipolar battlefield is a calculated gamble. It prospers by fragmenting the Opposition. In a condensed contest, the Congress would be the sole national alternative. For the rest of India, the stakes are federal. Regional parties have long been the voice of linguistic, caste and provincial aspirations. Their decline could streamline governance or could leave aspirations without an advocate.
+
+Rahul’s next moves will decide which way the pendulum swings. His party faces an old dilemma. At Pachmarhi in 1998 it resolved to go it alone; at Shimla in 2003 it reversed course, and the UPA’s decade in power followed. One camp now wants Ekla Chalo restored as the party’s creed. The other warns solitary marches merely split the anti-BJP vote. Many expect a hybrid: the party goes it alone in places allies vacated and takes partners on its own terms elsewhere. Captain Amarinder Singh’s return, ahead of the Punjab polls, has opened the door to wider homecomings.
+
+The old guard, many of them sidelined for years, have a sharper message: Rahul must practice what he preaches. A leader who walked the length of the country on the Bharat Jodo Yatra, championed a caste census and promised representation in proportion to population cannot keep a closed court in Delhi. His team, they argue, is heavy with Ivy League advisers, armed with iPads, polished data decks, and foreign-accented English, and weighted less by people who have fought panchayat polls, nursed booths and know a village by its faultlines rather than a spreadsheet. The rebuilding needs men and women rooted in the soil.
+
+Style is the other half of the problem. Rahul’s combative, prosecutorial manner thrills the faithful but rarely moves the floating voter. India knows what he opposes more clearly than what he stands for. Having moved between temple visits, the caste census and defence of the Constitution, he remains a leader in search of a settled ideological identity. He has one asset no defection can remove.
+
+The BJP treads carefully around Pawar, Stalin and Mamata Banerjee, because today’s adversary may be tomorrow’s ally. Rahul enjoys no such courtesy. As the ruling party’s favourite target, he perennially occupies the headlines. The BJP is at once his worst foe and his best friend. The doubters have a strong case.
+
+The Congress has a poor record in head-to-head contests with the BJP. Organisations cannot be built in a single election cycle and a dynast makes an uneasy standard-bearer for a social-justice revival. Yet this week offered a hidden lesson. The INDIA alliance has crumbled, but Bharat remains, and Bharat is where elections are won. Rahul’s task is no longer to forge a band of regional chieftains. It is to bring Bharat back under the Congress flag. Something new will be born from this week’s wreckage. Whether it is a two-party India, and whether the Congress is one of those two, now depends on Rahul Gandhi’s next gambit.
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/pc/2026/Dec/05/can-rahul-reclaim-the-lost-canopy)
+
+---
+
+### The trillions trouble: Wealth, power and the moral cul-de-sac
+*The New Indian Express · Opinion*
+
+The UBS Billionaire Ambitions Report 2026 counts 3,302 billionaires in the world, who together have amassed a record $19.7 trillion in their satin-lined pockets. These fortunes grew by nearly 25 percent in a single year, through entrepreneurial success, buoyant markets, AI bets and inheritance from generation to generation. More than two-thirds of the wealth is self-made.
+
+Jeff Bezos started Amazon in 1994 as a bookseller in a Seattle garage, then spent years reinvesting his profits in spite of heavy losses as he scaled up his business. Steve Jobs, shown the door at Apple in 1985, returned a decade later as the knight in shining silicon. Elon Musk seemed to have gambled away much of his fortune on Tesla and SpaceX: both teetered in 2008, until, thanks to Trump, he got the Nasa sweet deal to make rockets. Dhirubhai Ambani turned a modest trading business into the Reliance monolith.
+
+Falguni Nayar walked out of the hallowed halls of investment banking to found Nykaa when she was 50 years old. What is common to these achievers is an appetite for risk, an eye for opportunity and the mulishness to plough on when failure mocked from the margins. Creating wealth is a perilous achievement but comes with a moral twist.
+
+Using its force to shape the economic and political destiny of nations and people creates an ethical traffic jam. Henry Ford made cheap cars popular, and now everyone has a car. The twentieth-century consumer society made mass production a lucrative enterprise; need no longer pushed the need to buy; identity and aspiration did. Today, a working smartphone is replaced simply because advertising has made the next model aspirational. The speed of social media and platforms has turned attention itself into a commodity.
+
+Economist Thorstein Veblen saw this coming in 1899. Writing in The Theory of the Leisure Class, he defines conspicuous consumption as the public display of wealth to establish social superiority. The yacht, the private jet, the designer wardrobe et al denote status, not utility. This obsession is not confined to billionaires.
+
+The middle class complains about inequality while following lifestyles of the rich and famous as seen on TV and in glossies, measuring itself against their possessions. The billionaire is a quasi-mythical figure, proof of a lifestyle where wealth has no limits. We contest the system but covet its rewards; thereby, wealth acquires cultural authority beyond its monetary value. The real trouble begins when money becomes political power. The Medici knew that banking wealth could buy political influence and cultural legitimacy.
+
+Today’s biz barons control not just factories but the platforms, data infrastructure and AI systems that increasingly decide how we work, communicate and consume information. Their political reach is more visible as power becomes naked in its greed. Money may not automatically buy obedience, but it does buy access, amplify ideas, finance election candidates and tilt the terms of public debate.
+
+Thus, a democracy can keep its formal equality of votes while becoming unequal in access to power. But then there is the other ledger. Private wealth has built universities, hospitals, libraries and laboratories on a scale governments have sometimes struggled to match: Carnegie, Rockefeller, Premji. But generosity comes with a contradiction: it is the donor who decides which causes matter, not elected governments. Philosophers have been circling this idea for centuries.
+
+Locke defended property and the fruits of labour while Rousseau doubted the inequalities property creates. They do not argue to degrade the value of enterprise but ask whether the institutions that generate great fortunes create opportunity and dignity for people without the wealth. So the $19.7 trillion is both an achievement and a responsibility. It can fund scientific breakthroughs, support education and research to cure diseases that have plagued humanity for generations. It can also sway elections, shape information, lobby governments and capture technologies on which whole economies will depend.
+
+History remembers the wealthy either for the humanist legacy of their fortunes, or for the ruins of great institutions they leave behind. Commercial brilliance should not place anyone beyond scrutiny.
+
+A billionaire’s right to a fortune is not a right to determine society’s future. The real measure of an economic civilisation is not how many billionaires it produces but whether the wealth they create widens everyone else’s opportunities. The rich getting richer is not a danger. It is that they grow so used to the power of money that they may start mistaking their own interests for the interests of the world.
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/ravi-shankar/2026/Dec/05/the-trillions-trouble-wealth-power-and-the-moral-cul-de-sac)
+
+---
+
+### Fear is the key: Cash, candles and code red
+*The New Indian Express · Opinion*
+
+Updated on: 05 Dec 2026, 6:33 pm4 min readCopiedBritain has asked every household to keep three days’ worth of water, food that needs no cooking, a torch, a wind-up radio, medicines and cash. The European Union wants citizens able to fend for themselves for 72 hours. Sweden’s central bank wants SEK 1,000 per adult kept at home. The list reads like a power cut in 1975: candles in all but name. These are among the most digitised economies on earth, and Britain’s checklist names the reason without embarrassment: cyberattacks, alongside storms and floods.
+
+India has issued no such list. Every second, Indians make about 9,500 payments on UPI—on an average day, that is 824 million payments carrying ₹1.04 lakh crore. In November, the count reached 24.72 billion, worth ₹31.13 lakh crore, according to NPCI. UPI accounted for 86.7 percent of all payment transactions in the first half of 2026, and according to RBI’s payment systems report, India now accounts for nearly half the world’s real-time payments. Digital is no longer one way India pays. It is the economy’s circulatory system.
+
+Which is why this week’s alarms matter. On Wednesday, the US National Security Agency told operators of America’s national security systems to “immediately accelerate” the move to post-quantum encryption. “Adversaries are already collecting encrypted information to decrypt once the capabilities become available”. Eight technology companies, from Amazon and Apple to Anthropic and OpenAI, backed the call. Days earlier, Anthropic had disclosed that its AI models had found a theoretical way to attack the mathematics behind the very standards the world is migrating to. US agencies say the AI threat is not yet immediate or widespread. Markets did not wait for the fine print: bitcoin slid 12 percent.
+
+Nor were the alarms theoretical. On December 1, in Paris, BRED Banque Populaire took its online banking down after an AI-assisted attack the same day. Canada’s cyber centre confirmed a “serious breach” of export-control data in an AI-assisted campaign on federal networks. Woolworths in Australia locked its rewards app after a hack that may have touched nearly 1.5 crore people. India’s own breaches—two Mumbai non-bank lenders robbed of about $2 million, 3,897 SBI records on the dark web, the AI-assisted attacker CERT-In calls CRAFTY FALCON—came through the pathway banks share with fintechs and vendors.
+
+Central banks queued up. The Bank of England is working “expediently” on firms’ ability to switch cryptographic defences. The European Systemic Risk Board, chaired by Christine Lagarde, named cyber risk the biggest threat to EU financial stability. The Bank of Spain is coordinating its move to post-quantum cryptography with Portugal. Switzerland’s Finma found awareness but few migration plans. Germany’s BSI warned that quantum-era timelines may need to be “substantially shortened”.
+
+Mumbai’s turn came on Friday. RBI Governor Sanjay Malhotra, who in October called cyber risk “the most significant” for central bankers, again singled it out as the greatest worry in a system that has grown interconnected and borderless. What has been done? The RBI, he said, is aware of the risks and has alerted banks and NBFCs. Deputy Governor Swaminathan J flagged poorly protected internet-facing systems and weak oversight of third-party access.
+
+The diagnosis is right. The tempo seems sanguine—not complacent, but it is a judgement that there is time. Much of the world believes there is not. Perhaps the RBI does not want to stir panic. It has acted: an advisory on AI-accelerated threats in April, binding cybersecurity directions in July and, according to Reuters, a demand in October for proof that the rules were being implemented, not merely filed. But its money-mule directions take effect on July 1, 2027. The attackers work weekends.
+
+The quantum threat is not here yet. But it is a curve, not an event. Bank statements, tax filings and identity records encrypted today can be stolen now and read later, when the machines arrive: a stockpile awaiting a spark. The RBI’s expert committee, Q-SAFE, set up on May 25, was to submit its report in six months. The report is yet in the making. The government wants critical sectors, banking included, migrated by December 2029. That needs regulatory scaffolding, a cost estimate and money. The National Quantum Mission’s ₹6,003 crore is for research, not for replacing card chips, terminals and the hardware that guards banks’ keys.
+
+E M Forster’s 1909 dystopian sci-fi short story The Machine Stops imagined people so dependent on a global machine that, when it faltered, no one remembered how to live without it. India’s machine runs at 9,500 payments a second. A day’s outage would not be an inconvenience; it would be an economic event. In India, a handful of apps, one network operator and some 700 banks run on the same pipes.
+
+Europe is asking households to keep cash. India already holds a record ₹41.6 trillion, according to SBI Research. This economy was mauled by demonetisation in 2016, when 86 percent of its cash by value was voided overnight. It has never been tested on the reverse shock. Nobody has told a household what to do if UPI goes dark for three days. Britain has a checklist. India has a habit.
+
+As Alistair Maclean wrote, “Fear is the key”. Panic empties ATMs. Prudence sets deadlines. India still has time to change the locks but cannot afford committee calendars.
+
+Author of The Gated Republic, Aadhaar: A Biometric History of India’s 12 Digit Revolution, and Accidental India
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Dec/05/fear-is-the-key-cash-candles-and-code-red)
+
+---
 
 ## 5 December 2026
 
@@ -31,6 +234,93 @@ The uniform 50% increase in seats across States in India is presented as reassur
 This could enable the party to secure a parliamentary majority largely on the strength of its base in the north, further reinforcing its political dominance.
 
 [Read full article](https://www.thehindu.com/opinion/lead/the-political-project-behind-an-electoral-restructuring/article71778298.ece)
+
+---
+
+### Delimitation Passed; Now Ensure Neutral Boundaries
+*Deccan Chronicle · Opinion*
+
+The Delimitation Bill has been passed. I am currently not a member of any political party so I can speak without political bias. To my mind, what we witnessed in its passing was the meticulous Chanakyan planning and execution of the BJP. The groundwork began long before the legislative debate, rooted in the construction of the new Parliament building — specifically designed with a Lok Sabha capable of housing up to 888 members to accommodate a future seat expansion. However, executing the constitutional mandate proved formidable. On April 17, 2026, the government suffered a major legislative setback when its initial Constitution (131st Amendment) Bill failed to clear the mandatory two-thirds majority threshold in the Lok Sabha, securing only 298 votes against 230.
+
+Undeterred, the government opted not to formally prorogue Parliament between sessions — a calculated procedural decision designed to allow the House to be reconvened at short notice the moment the requisite numbers were ready. Over the next seven months, the BJP recalibrated its draft to freeze inter-state seat proportions until 2051, appeasing southern anxieties, while systematically winning over key regional parties and MPs who could be coopted. When the special sitting was convened, the revised Constitution (132nd Amendment) Bill, 2026 and Delimitation (Second) Bill, 2026 cleared the Lok Sabha on December 1, 2026 (363-166), and the Rajya Sabha on December 3 (177–65), bringing a multi-year blueprint to fruition.
+
+By contrast, the stark ineptitude of the Congress and the Oppositon was evident.
+
+Even as the ground was surely but surely shifting from under their feet, Oppositon leaders remained unfocused, completely lacking anticipatory planning. Their allegation, after the event, that ethically questionable means were used was predictable. But what steps did they take to strengthen their own position? Did they hold consultations well in advance with the DMK and the NCP(SP)? Were MPs likely to cross-over identified, and was any attempt made to reach out to them? The last-minute air-dash to Stalin and an ailing Sharad Pawar in hospital was too little too late. The outcome was a foregone conclusion, with the added bonus of claiming credit for passing the long-awaited Women’s Reservation Bill. The India bloc lies in a shambles today.
+
+On the merits of the bill, was delimitation required? To my mind, yes. India’s last national delimitation exercise was constituted in 2002 and implemented in 2008, based on the 2001 Census. More importantly, the total number of Lok Sabha seats allocated to each state has remained frozen since the 1971 Census — more than half a century ago. In the intervening decades, India’s population has surged from roughly 548 million to over 1.4 billion. To not represent this reality would be to distort the foundational principle of equal representation.
+
+Many leaders from the South have accepted the bill, even though there is a perception that southern states are being penalised for successfully implementing national family planning policies and more ably driving India’s economic engine. These anxieties have been partially assuaged by the bill’s provision for expanding each state’s Lok Sabha strength by 50 per cent and freezing this proportional share of seats until 2051. In fact, if the delimitation was done after the next Census, there is a good chance that, given the lopsided gulf in the population of some states in the north and that of the south, the latter may not even have got even the 50 per cent increase in seats they have now got.
+
+The real crux of the matter is how each constituency’s boundaries will be redrawn. For this the Constitution and credibility of the Delimitation Commission is pivotal. Under the proposed law, the Central government has the authority to constitute a three-member high-powered body, comprising a serving or retired Supreme Court judge as chairperson, the chief election commissioner (or a nominee) and the respective state election commissioner — whose orders cannot be questioned in any court.
+
+In a deeply polarised polity, it is not enough for such a commission to merely claim impartiality; it must be manifestly seen as transparent, independent, and above partisan manipulation. If the executive unilaterally handpicks the chairperson and other members, the entire exercise risks being tainted at birth by the suspicion of gerrymandering — the surgical redrawing of boundaries to engineer electoral majorities.
+
+To insulate the process from such a perception, the Leader of the Opposition (LoP) in the Lok Sabha should be associated with the composition of the commission, alongside the Prime Minister. Furthermore, the Chief Justice of India should have a role in screening and nominating the judicial chairperson, rather than leaving the choice to the discretion to the government. Notably, even the DMK, despite breaking ranks with the INDIA bloc — has stressed that the commission’s credibility hinges on...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/delimitation-passed-now-ensure-neutral-boundaries-2011208)
+
+---
+
+### How Gyanesh Can Blunt Opp. Attack; Tejashwi Building Ties With BJP?
+*Deccan Chronicle · Opinion*
+
+Now that the Delimitation Bills have been cleared by Parliament, conversation in the coming days will shift to the constitution of the Delimitation Commission which will be responsible for redrawing the boundaries of Assembly and Lok Sabha constituencies. According to rules, the chief election commissioner or an election commissioner nominated by him will serve on the proposed Delimitation Commission to be headed by a sitting or retired Supreme Court judge. The nub here is that the Opposition lacks confidence in chief election commissioner Gyanesh Kumar and has been demanding his resignation for the partisan manner in which he oversaw the Special Intensive Revision of voter lists to favour the ruling Bharatiya Janata Party. The Opposition is convinced that Gyanesh Kumar will continue to do the BJP’s bidding on the Delimitation Commission. However, the Opposition could be outplayed by the Modi government if it nudges Gyanesh Kumar to nominate an Election Commissioner to the Delimitation Commission instead of taking on the job himself. The composition of the 2002 Delimitation Commission provides a precedent. The CEC J.M. Lyngdoh then had nominated Election Commissioner B.B. Tandon to the Commission and when Mr Tandon was elevated as CEC, N. Gopalaswami took his place. If this example is followed, it will blunt the Opposition’s attack and give an opportunity to the Modi government to claim its fairness in the constitution of the Commission.
+
+Sonia Gandhi’s longtime political secretary, the late Ahmed Patel was sorely missed by the Congress last week when the party’s leadership watched helplessly as the Sharad Pawar-led Nationalist Congress Party, the DMK and some members of the Rashtriya Janata Dal changed their earlier stance and voted in favour of the Delimitation Bills. Congress insiders maintained there was no one in the party today like Patel who has the necessary persuasive skills to mollify angry allies. Patel, they said, would have worked behind-the-scenes and used his old connections with regional partners to ensure they did not defect to the other side. As it happens, it was left to Congress general secretary K.C. Venugopal (not in the same league as Patel) to do the needful and eventually, the Congress top brass, including Sonia Gandhi, had to travel to Chennai to dissuade DMK chief M.K. Stalin from supporting the Delimitation Bills. Sonia Gandhi also spoke to Lalu Prasad Yadav who assured her that RJD MPs will vote against the Bill. But it was a proverbial case of too little, too late as the MPs of these three parties went with the government. However, the Congress, especially Rahul and Priyanka, drew comfort from the fact that their MPs were not tempted to switch sides. The Gandhi siblings did their part here. They were in constant touch with party MPs, persuading disgruntled MPs, tracking their movement and ensuring they did not disappear mysteriously.
+
+What was the role of corporate houses in ensuring the passage of the Delimitation Bills and, thereby, securing a major win for the Modi government? The Delhi hyperactive political grapevine has drawn a connection between a meeting between a leading industrialist and Sharad Pawar and his party’s decision to support the Delimitation Bills. While the NCP (SP) publicly declared its intention to vote in favour of the bills, doubts have arisen about Rashtriya Janata Dal leader Tejashwi Yadav ‘s role after three of the four RJD MPs, including his sister, supported the government. The RJD’s changed position came as a shock since Lalu Prasad Yadav has steadfastly opposed the BJP. Here again, there are murmurs in Patna that a leading industrial house was in touch with the Yadav family. Tejashwi Yadav insists his party MPs voted against the bill but the official list shows otherwise. The question is whether Tejashwi Yadav has forsaken his father’s political ideology and is building bridges with the BJP.
+
+The Congress leadership is so busy battling the Modi government and now its INDIA bloc allies that it appears to have little time for organisational matters, especially in containing the ongoing factional battles in its state units like Uttar Pradesh and Jammu and Kashmir. In Uttar Pradesh, anger against the removal of Ajay Rai as state unit president has not abated. With Assembly elections coming up next year, it is imperative that the Congress top brass takes immediate steps to ensure that the party puts up a united fight in these crucial polls. Meanwhile, the infighting in the party’s Jammu and Kashmir unit is intensifying. The demand for the removal of the state party president Tariq Hameed Karra picked up speed after his controversial statement that the two special police officers killed in Kishtwar last month could have been shot by the Indian army and his subsequent description of dissenting leaders as “frustrated deadwood”. Expectedly, his remarks have evoked a strong and angry response from his detractors who have reiterated their demand that Karra ...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/how-gyanesh-can-blunt-opp-attack-tejashwi-building-ties-with-bjp-2011200)
+
+---
+
+### Why Less Is More When It Comes To Parliament
+*Deccan Chronicle · Opinion*
+
+It was the first of December, and Prita was looking forward to some serious debates in Parliament on the Delimitation Bill. Then she discovered that voting had been delayed, and, worse, neither the Leader of the Opposition nor the Prime Minister would speak. She and I were settling down to our regular late evening cup of tea when Prita, who was browsing through a few news sites, reacted to to something on her feed with a rare unparliamentary adjective.
+
+“What’s up?” I asked.
+
+“This,” she said furiously, handing me her tablet.
+
+It was a news item a few days old that I’d missed because I generally steer clear of the news on the principle that ignorance is bliss. “Anant Singh kicks driver,” said the headline at the top of the page. Turned out it was about a wedding. Some former MLA from Bihar had organised a grand wedding for his daughter on November 25, and invited the general public to lunch! Nearly half a million people turned up and they ran out of food; a horse race the politician had arranged had to be postponed.
+
+There was a video clip of a fat man with a curly moustache standing up in his car through the sunroof. He looked down angrily and seemed to stamp his foot at something inside the car. Unless he was aiming at a rat that had wandered into the car under the impression that the invitation included the local rodent population as well, he was kicking the driver.
+
+As I read more, I understood Prita’s anger. Anant Singh was a career criminal, judging from the cases that had been filed against him, and was out of prison on bail. His son-in-law-in-waiting, the groom at the wedding, happened to be the son of a paramilitary services officer, and photos of the wedding showed a group of policemen in uniform standing around. There were ministers, artistes, and businessmen, too, in the gathering, a real coalition of crime, politics, commerce, law enforcement, and paramilitary forces.
+
+“Wow!” I thought. “This calls for something stronger than tea.” I was heading for the most important section of the pantry for a bottle when when the doorbell rang, and when I opened the door there were Murthy and Raghavan together, holding the very bottle I wanted. “We thought we’d catch up with Parliament with you.”
+
+When I had sat them down in front of the TV with refreshments, Raghavan stared at Prita for a moment. “You look upset,” he said. “What’s the matter?”
+
+Prita passed him her tablet, which showed the same page she’d shown me. “This news report,” she said.
+
+Raghavan speed read the entire article before responding. “What’s particularly offensive?” he asked.
+
+“Let me think,” said Prita. “He’s probably a murderer, there are influential people bowing to him, but there are many other politicians like that. In his defence, he left the function open to the public. Anyone could just walk in and eat their fill. But the thing is, in kicking that driver, he has shown the public what he really thinks of the people who voted for him, the people whom he’s supposed to serve. That’s what’s got me really angry.”
+
+Before us, on TV, Parliament had moved on from the debate. The Speaker was calling for voice votes on amendments to the bill, and over the next hour it became clear that the Delimitation Bill was likely to get the two-thirds majority it required to move on to the Rajya Sabha. Our attention drifted back to the jailbird-politician.
+
+“Why do you think Singh did this wedding?” asked Raghavan.
+
+“Simple,” replied Murthy. “He’s shown the government how much damage he can do if the judge gives him a long jail sentence. He’s got this gun-toting goon with him, whom he met in prison, adding menace to the show. He’s got himself a hundred thousand votes in the next Assembly elections. Other politicians offer voters food and booze before the elections. Singh offers it at elections and family weddings. He’s made the wedding an unforgettable spectacle: elephants, helicopters, and a horse race. It’ll work in Bihar. So he’s saved some campaign funds in the long run.”
+
+“That’s worth spending Rs 50 crores for?” asked Prita.
+
+“I don’t know,” said Murthy. “But I do know that this guy’s a small-timer.”
+
+“What!” said Prita. “Rs 50 crores is small-time?”
+
+“Yes!” said Murthy. “The big-time guys do it differently. There was the Reddy family wedding in Bangalore in 2916. Media estimates of the expenditure ran at Rs 500 crore. That was a big one, and commoners were excluded. They knew there was something special going on but were forbidden to go anywhere near it.
+
+“And there was the present Karnataka chief minister’s daughter’s wedding during the pandemic. A relatively small affair, a guest list of less than a thousand, and three different occasions at least. The big ones make alliances through family weddings. They don’t bother with the common voter.”
+
+On TV, the Speaker was announcing the results of the vote. The Delimitation Bill was through by 363 votes to 166. “It looks like Parliament is going to swell to over...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/why-less-is-more-when-it-comes-to-parliament-2011193)
 
 ---
 
@@ -21932,248 +22222,6 @@ To succumb to the politics of exclusion is to insult the legacy of Tagore, to si
 Smita Gupta is a Delhi-based journalist. X: @g_smita. (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/we-must-fiercely-reject-vhps-divisive-mandates-4137592)
-
----
-
-## 6 September 2026
-
-### DC Edit | A Wasted Opportunity To Connect With Gen Z
-*Deccan Chronicle · Editorial*
-
-Prime Minister Narendra Modi’s engagements of late have displayed a pattern in which he makes a conscious effort to charm Generation Z which has hit the streets against the policies and actions of the government he leads, and win them over. However, he appears to fall short in every attempt to complete the arduous task. His engagement with the students in a Delhi college was yet another missed opportunity.
-
-Mr Modi was on the campus 13 years after he last visited. Between his last visit and the latest, a lot of water has flowed down the Yamuna and many things happened in the lives of millions of Indians, including Mr Modi’s. The former Gujarat chief minister won three back-to-back elections to the Lok Sabha, the first on the strength of his promise that good days are ahead for all Indians, and became Prime Minister on all three occasions. He was leading the BJP which claimed to be a party with difference and enjoyed an absolute majority in the lower house on the first two occasions, giving him immense leeway for walking the talk.
-
-However, 13 years later, Mr Modi went back to the campus trumpeting about the GDP growth story which the government insists stupendous, but is taken with loads of salt by a section of economists. If that was the case, and the government is right, his detractors ask, then why doesn’t it create jobs? Their question reverberates with the Generation Z, for it touches their lives.
-
-Mr Modi made no efforts to defend the GDP growth story except offering the standard line that the Opposition always indulges in negativity. When he insists that India is creating employment opportunities despite wars and disruptions, demonstrating the country's strength, he must attach convincing data; a snipe at “those responsible for pushing the economy into the fragile five (cannot digest it)” alone hardly works.
-
-Even the BJP’s detractors would admit that the governments under Mr Modi caused mega-infrastructure projects to materialise, preparing the platform for the youth to take off. Mr Modi could have presented them with a package which will appear as the government’s share of the bargain and asked them to present theirs. He could have laid out what he would be able to do for them, and then asked them to work hard for making them materialise. Instead, he asked them to dream big and work hard, something all motivation speakers with zero investment and resources do. Thus, he wasted his energy, and opportunity, citing those who have been in the Opposition for the last 12 years.
-
-Mr Modi may be wanting to portray himself as the OG (shorthand for ‘original gangster’), but it appears that he will have to do a lot of homework to make the Gen Z convinced that he has the credentials to be one. This irreverent generation puts substance over style, and it is tough to enter their good books with the same planning, strategy and tools using which he won over their parents. Innovation is not something that the young generation alone requires.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-a-wasted-opportunity-to-connect-with-gen-z-1985360)
-
----
-
-### DC Edit | Hope In Nepal-Tibet Rubble
-*Deccan Chronicle · Editorial*
-
-Humanity can be said to alive and kicking considering how hard rescuers are trying to get to the last possible man or woman standing in the tunnels or lying buried in the mud after the Bhote Koshi river carried floodwaters downstream on Aug. 26, washing away dreams of young people while taking lives indiscriminately and sweeping away homes, roads and bridges.
-
-Keeping aside thoughts of their comforts and their lives for the moment, rescuers have been doing a herculean job trying to give anyone still alive after 12 days of the biggest ever tragedy to have struck Nepal-Tibet, the toll of which is still being counted, with the toll past 1,300 in terms of body counts but 5,500 people still missing. The toll on the Tibet side in China, appears lesser, at 21, but there are at least 500 missing.
-
-The tales of young survivors who were away at school while the rest of their families were swept away would bring tears to the eyes. The plight of around 4,500 people who have been rendered homeless after the ice-rock avalanche crashed to the Himalayan valley with a bang and exhibited the raw power of nature in a 40-foot tsunami of mud, rock and debris, which swamped the Chinese immigration centre in the Gyriong Port, renders this a heartbreaking episode of contemporary history.
-
-Amid the story of death and destruction, what stands out is that more than 13,000 people have been rescued and no one has given up yet on finding more survivors, however bleak the scenario looks. According to experts and Nepal officials, there is reason to believe that at least 100 people may still be alive in 12 hydropower tunnels.
-
-What kind of cataclysm is this that carries away people on a pilgrimage, or a trekking holiday, or simply at home in the relative cool of the Himalayas and just hoping to see how their life goes to the end of another quotidian day.
-
-Many of the kin of those dead or missing may not find closure for weeks, or months, or even years as the haunting story of a possibly human existence-induced calamity lingers.
-
-The cost of reconstruction on the Nepal side, estimated at around $2.5 billion plus 50 million in rescue efforts pales in comparison to the human suffering. Will the tragedy help humans understand how their interventions are leading to climate change and consequent global warming is the question. And we don’t know yet what suffering the ‘Super El Nino’ will bring in its wake soon.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-hope-in-nepal-tibet-rubble-1985381)
-
----
-
-### The Himalayas Can By No Means Become China’s Hydraulic Frontier
-*Deccan Chronicle · Opinion*
-
-The catastrophic flood along the Nepal-Tibet frontier on August 26, 2026, should become a turning point in Asian water diplomacy. The disaster struck the Bhote Koshi-Trishuli system and assessments point towards a glacier collapse and enormous ice-rock avalanche. By August 27, reportedly at least 359 people died across Nepal and China, with nearly 1,000 people missing. The flood and debris travelled far downstream, destroying settlements, border infrastructure and hydropower facilities. Its message is stark: The Himalayas are becoming increasingly unstable precisely when enormous engineering projects are being inserted into some of their most fragile terrain.
-
-India has already received an equally sobering warning. In October 2023, a Glacial Lake Outburst Flood (GLOF) from South Lhonak Lake in Sikkim surged into the Teesta. ISRO satellite imagery showed that approximately 105 hectares of the lake drained away. The Government subsequently reported that the Teesta rose by 50-60 feet and breached the 1,200-MW Teesta-III project at Chungthang, swept away bridges, roads, Indian Army garrisons and caused devastation far downstream. Later assessments placed the death toll at 179.
-
-These are not isolated accidents. The Hindu Kush Himalaya is undergoing profound climatic change. The Kathmandu based, eight-nation International Centre for Integrated Mountain Development (ICIMOD) found that glaciers disappeared 65 per cent faster during 2011–2020 than during the preceding decade; its 2026 assessment states that regional ice-loss rates have doubled since 2000. Floods, landslides, glacial-lake outbursts and destabilised mountain slopes must therefore increasingly be regarded as structural risks rather than exceptional events.
-
-It is against this background that China has embarked upon perhaps the most audacious hydropower project ever attempted — the mega-project on the lower Yarlung Tsangpo in Tibet, the river that enters India as the Siang and eventually becomes the Brahmaputra before flowing into Bangladesh. Construction formally began in July 2025. Beijing says the project will comprise five cascade hydropower stations, costing US$168 billion and will generate 60 GW, nearly three times that of the Three Gorges project.
-
-China undoubtedly has the right to generate renewable energy. But no upstream country should possess an unfettered right to transform a great transboundary river without meaningful downstream consultation. The strongest case against the project need not rely on exaggerated claims that China will simply “turn off” the Brahmaputra. The real dangers are serious enough: reservoirs can alter seasonal flows and sediment movement; filling and emergency releases can affect downstream conditions; and colossal infrastructure constructed amid earthquakes, landslides, glacial instability and extreme rainfall creates potentially catastrophic consequences.
-
-Nor should China imagine that the danger begins only when the river enters India. The Great Bend of the Yarlung Tsangpo lies within an exceptionally young, unstable and seismically active mountain system. A massive landslide into a reservoir, earthquake, tunnel collapse or extreme glacial event could devastate Tibetan communities, project workers and Chinese infrastructure as well.
-
-Indeed, there is an uncomfortable question here for Beijing itself: Who speaks for ordinary people living downstream of such projects inside Tibet? In 2024, UN human rights experts formally raised concerns over an alleged crackdown on Tibetans opposing the Kamtok/Gangtuo hydropower project on the Drichu/Jinsha River, citing issues including displacement, cultural destruction, environmental damage and restrictions on peaceful opposition. When mega-projects become strategic state priorities in an authoritarian system, affected communities possess far fewer avenues to question the risks imposed upon them.
-
-The problem extends into Southeast Asia. China today operates 12 large mainstream dams on the upper Mekong/Lancang, together capable of storing more than 50 billion cubic metres of water. The Mekong Dam Monitor has documented changes in natural river behaviour and even reservoir filling without advance notification to downstream stakeholders.
-
-Yet many of China’s smaller neighbours feel they have little option but caution — or silence. Laos has deep economic and infrastructure exposure to China; Cambodia remains heavily dependent upon Chinese investment and credit; Myanmar requires Chinese trade, investment and diplomatic space; Bangladesh has extensive commercial and defence relations with Beijing; while Nepal must continually balance geography and economic necessity. Bhutan's circumstances differ, but even it must negotiate a sensitive territorial dispute with a vastly larger China. Cambodia, for example, counts China as its largest creditor, while China remains Bangladesh’s principal source of military hardware.
-
-Individually, these countries are vulnerable. Collectively,...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/the-himalayas-can-by-no-means-become-chinas-hydraulic-frontier-1985367)
-
----
-
-### The Nine-hour Walk: Dissent Criminalised
-*Deccan Chronicle · Opinion*
-
-A morning walk in Delhi’s Nehru Park turned into a nine-hour ordeal for former civil servant Ashish Joshi who was picked up by Delhi Police’s Special Cell, with his family kept in the dark for most of the time. The episode is not an aberration. It fits the larger pattern of how the Narendra Modi government confronts dissent.
-
-An FIR had earlier been filed against Mr Joshi on August 26 for a social media post calling for a “Nuremberg-style trial” of chief election commissioner Gyanesh Kumar. This could be considered inflammatory rhetoric, but should have been protected under the right to political speech about a public official whose conduct is being questioned by many citizens. Mr Joshi’s post was neither a security threat nor an incitement to violence, yet this post became the basis of his detention.
-
-Picking up and holding a retired civil servant with no flight risk and no history of violence for nearly nine hours without formal arrest and without informing his family is coercion. Such treatment is disproportionate to a mere speech offence.
-
-Surprisingly however, the nine-hour interrogation according to Mr Joshi, was about a different post altogether; one concerning an alleged showdown between Union Home minister Amit Shah and Home secretary Govind Mohan over the police’s handling of the student protest at Jantar Mantar. The post was subsequently geo-blocked in India at the government's request.
-
-The mismatch between the stated legal basis for his detention and the actual line of interrogation suggests the government’s real aim was to question him about a more politically sensitive disclosure while detaining him on another pretext.
-
-One can only speculate on the intent, but the message is chilling: critics will themselves be treated as the problem, rather than the substance of what they say. Leaks about internal friction over the use of police force are evidently treated as more threatening to the state than the unjustified use of force itself.
-
-The incident fits the broad pattern of the Modi government’s intolerance of dissent and dissenters. State machinery is used swiftly and disproportionately in response to an inconvenient public statement or social media post and with an intensity that is aimed at making an example of the dissenters. This is what happened with Ali Khan Mahmudabad, a professor at Ashoka University, who was arrested in May 2025 on a complaint by a Bharatiya Janata Party (BJP) youth leader over a social media post questioning the optics of Operation Sindoor briefings. He was accused of inciting rebellion, insulting religious beliefs and sedition. Had the Supreme Court not intervened urgently, Mr Mahmudabad may have been behind bars.
-
-Even in the recent Gen Z protests, mass FIRs were filed swiftly and indiscriminately at the point of protest, to be withdrawn later because of the public embarrassment generated by further protests, public pressure and the courts. Notice that the correction came from outside the executive. After leaving the FIRs on record, exposing students to legal jeopardy, and sending its own chilling message, the state had to actually enlist the intervention of the Supreme Court to withdraw the FIRs under pressure, with the Solicitor General noting the possibility that a magistrate might reject closure reports filed by the police. The Centre needed the Supreme Court’s help to retrace its steps precisely because its instinct is to file FIRs first and sort things out later.
-
-The operational pattern is consistent: Delegitimise critics first, follow with police action and political mobilisation via statements and social media trolling, and negotiate or retreat only if a movement becomes too large to suppress.
-
-Compare this with the Delhi Police's slowness in taking action against Swatantra Bharadwaj, a Hindutva influencer who bragged on camera about “cracking open the skull” of Sanjay Kumar, father of a dalit protester. He boasted of using a police-issue baton — visuals show him displaying it during the protest — and claimed that his political connections would keep him out of jail.
-
-It took two months of sustained public pressure and a day-long protest by Opposition groups before an FIR was even registered by the Delhi Police. Further pressure was required before a public police assurance of arresting him “within 72 hours” and his final arrest.
-
-Who gets an FIR filed against them under this regime is shaped both by top-down party strategy and by decentralised Hindutva supporters and local police incentives. However, the pattern consistently favours the ruling party's political interests. The inversion of urgency, with swift, disproportionate state action against perceived critics of the government, and reluctance to act against political supporters of the regime is nothing new for the BJP government.
-
-Every criticism — individual or organised — is first framed as a national security issue, a conspiracy, or anti-national, and treated as a law-and-order problem rather than...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/the-nine-hour-walk-dissent-criminalised-1985354)
-
----
-
-### 'Amid inflation, BPL income limit of Rs 1.2 lakh needs a hike': MLA Rizwan Arshad
-*Deccan Herald · Opinion*
-
-Bengaluru: Two-time Shivajinagar MLA Rizwan Arshad has a lot on his plate as minister for food, civil supplies, consumer affairs & legal metrology.
-
-In a chat with DH’s Sujay B M, Arshad discusses his plans for reforms to prevent foodgrain pilferage, issues concerning priority household (or BPL) cards and the ongoing Special Intensive Revision (SIR). Excerpts:
-
-The Anna Bhagya guarantee scheme comes under your department. What’s the status of the proposal to provide 5 kg rice plus Indira kits, instead of 10 kg rice?
-
-As promised, we’re providing (rations) to the tune of 10 kg rice. We’ve slightly altered it to provide 7.5 kg rice and 2.5 kg ragi (in south Karnataka) and 2.5 kg jowar (in north Karnataka). The Indira kit is a very good programme, where instead of 5 kg rice, you get dal, sugar, salt, etc. I cancelled the tender since I needed to first understand how the supply chain worked. I will revisit, remodel and re-tender it.
-
-Karnataka: Indira kits to replace free rice under Anna Bhagya schemeKarnataka says it has the highest per-capita income in India. The state also has a high number of BPL cards (4.44 crore). Does this point to a stark income inequality or is the BPL figure inflated?
-
-I don’t think the number of cards is inflated because the National Food Security Act (NFSA) seeks to cover 75% rural and 50% urban population. To meet that mandate, we should issue more cards. There are ineligible people within the BPL net, whom we need to remove from the list. Also, some people should be included in the list. We have decided to temporarily stop deleting cards.
-
-Currently, a family income of Rs 1.2 lakh (per year) is the ceiling to have BPL cards. The Karnataka Administrative Reforms Commission has proposed to make this Rs 3 lakh. What’s your take on that?
-
-We’re definitely thinking in that direction. The Rs 1.2 lakh income ceiling was set around 10 years ago. With inflation and price rise, a rethink is needed. This has wider ramifications, so we need to discuss it with the CM. I feel the limit must increase, but the exact amount needs to be discussed.
-
-While weeding out ineligible beneficiaries, some genuine BPL card holders risk exclusion. Isn’t it?
-
-Of course. Before I took charge, the union government flagged 4.5 lakh cards, which were deleted. Over the last 20 days, we asked the department to re-examine those who applied again. We found that 55,000 of the deleted cards were eligible. We have re-included them.
-
-Your department has lodged 1,497 FIRs against black-marketing of food. How will you stop it?
-
-Immediately after taking charge, I made it mandatory for godowns to have CCTV cameras. None of the godowns has a CCTV camera now. All vehicles transporting food materials should have GPS. We should have a command and control centre, where we can control godowns and movement of material.
-
-How many fair price shops were found with faulty weight measurements?
-
-Rizwan QR code.jpegThe jurisdiction of the legal metrology department extends beyond fair price shops. We also look into whether petrol bunks are dispensing the right amount of fuel, how business houses are functioning. Auto meters, taxi meters all come under this department. Sugarcane farmers complained that they were suffering losses from sugar factories. Now, my team will verify the weighing mechanism there every alternate day.
-
-During the Davangere south bypoll, the Muslim community was angry over not being given the ticket. While Congress won, did the episode create a bitter feeling among Muslims?
-
-Every community is aspirational. When we have decent numbers in a constituency, we expect the ticket. But if the ticket is denied for various reasons, it’s not the end of the road. We had to stand up and ensure that Congress won. There are 11 minority MLAs from Congress in Karnataka (10 Muslims and 1 Christian) and 5 minority MLCs. People accepted our argument and 75-80% of the minorities in Davangere south voted for Congress.
-
-In the ongoing SIR, your Shivajinagar constituency has over 40% electors in ASDDO list. What’s going to happen to genuine voters in this list?
-
-SIR exercise is meant to exclude people. There’s a big trust deficit between the Election Commission (EC) and people. The EC was never such a puppet for the ruling party. Our booth-level agents (BLAs) are active on the ground to help the people. We will hit the streets to defend the voting rights of all genuine voters.
-
-[Read full article](https://www.deccanherald.com/india/karnataka/bengaluru/amid-inflation-bpl-income-limit-of-rs-12-lakh-needs-a-hike-mla-rizwan-arshad-4136541)
-
----
-
-### Government employees have more legal protection than they think. Here’s what service law says
-*Deccan Herald · Opinion*
-
-There is a branch of law that rarely makes headlines but shapes the life of the ordinary Indian more than almost any other: service law. It governs how a person is recruited into government service, how they are treated while in it, and how they exit it – through retirement, dismissal, or death. It sounds dry. It is anything but.
-
-Consider a few of its foundational principles. The first is that the rules of the game cannot be changed once the game has begun. If a recruitment notification fixes the minimum eligibility criteria before the selection process starts, those norms must hold through to the end – they cannot be tightened or altered midway to suit a different outcome. The second is that no government employee accused of wrongdoing can simply be shown the door. The employer must issue a notice, state the charge, and give the employee a genuine opportunity to be heard before any punitive action follows. The third concerns promotion: a departmental promotion committee cannot elevate one employee while arbitrarily overlooking another who is similarly placed in every relevant respect. And the fourth holds that where an employee joins late, or is denied a promotion, through no fault of their own but because of the employer’s error or delay, they must be granted notional seniority – restored, on paper, to the position they would have held had the employer acted correctly and on time.
-
-Together, these principles stand between a citizen and an arbitrary employer. They insist that government conduct be fair, transparent, and reasonable – not because officials are inherently unreasonable, but because unchecked power tends towards exactly that.
-
-Employer can forfeit gratuity only to extent of proven loss: Supreme CourtOne corner of service law worth examining closely is compassionate appointment. Here, a dependent of a government servant who dies in service or is incapacitated and forced into premature retirement may receive a government job to help the family manage a sudden loss of income. It is, at its heart, a welfare measure: recognition that a breadwinner’s death or disability can push a family into financial free fall, and that the State, as employer, owes something more than condolences.
-
-Two recent Supreme Court judgments show how easily this welfare purpose can be defeated by bureaucratic delay, and the Court’s determination not to let that happen. In Rahul v. New India Assurance Company (judgment dated 16.07.2026), an employee sought voluntary retirement after being medically incapacitated. Under the applicable scheme, if the retirement occurred before the employee turned 55, a dependent would be entitled to compassionate appointment. The employee applied well in time. But by the time the employer got around to processing his paperwork, he had crossed 55 – and his claim for compassionate appointment of his next of kin was rejected. In Raspelli Bhagya Kishaiya v. General Manager, Western Coalfields (12.08.26), the dependent’s application for compassionate appointment was made before the prescribed age cut-off of 35 years, but administrative delay in processing pushed him past it, and the claim was denied on the same technicality.
-
-In both cases, the Supreme Court ruled in the citizen’s favour, holding that an employer’s delay cannot be allowed to work to the employee’s detriment. An employer that sits on an application cannot turn around and use the passage of time it caused as the reason to deny relief.
-
-What should worry us is that in both cases, the High Court had denied relief before the Supreme Court stepped in. That is a sobering reminder that we cannot design a system that depends on the Supreme Court to correct every injustice. For most government employees, disputes first reach the Central Administrative Tribunal, then the High Court, and only occasionally the Supreme Court. If the safeguards of service law are not properly understood and argued at that first stage, most citizens will never get the chance Rahul and Raspelli got.
-
-The same awareness matters well beyond compassionate appointments. An employee whose annual performance appraisal report has been unfairly downgraded, who has been passed over for promotion without justification, or who is marked down at an interview despite scoring well in the written examination, is often at the mercy of these procedural safeguards. Knowing that such conduct can be challenged – and how – is often the only thing standing between an ordinary government employee and a lifetime of quiet, uncompensated injustice.
-
-Service law will never be the subject of prime-time debate. But for the millions of Indians whose livelihoods depend on how fairly the State treats its own employees, it may be the most consequential branch of law.
-
-The writer is a practising lawyer with expertise in disability rights and IP law, and is co-founder of Mission Accessibility. He wears more hats than he can himself sometimes count.
-
-Write to us at: theprism@deccanherald.co.in
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH).
-
-[Read full article](https://www.deccanherald.com/opinion/government-employees-have-more-legal-protection-than-they-think-heres-what-service-law-says-4136592)
-
----
-
-### Why Krishna didn’t always play by the rules — and why the Mahabharata needed him
-*Deccan Herald · Opinion*
-
-With Krishna Janmashtami just having gone by, Krishna is on my mind. Krishna is known and loved for many different things, from his stealing butter in Vrindavan to his exposition of the Bhagavad Gita. Apart from being an endless source of inspiration for devotional poets in the vernacular, who have imagined baby Krishna doing every act of mischief accessible to the human mind, Krishna is also a divinity who has elicited many responses that are far from overwhelmingly positive.
-
-I remember with much amusement a conversation my two grandfathers once had on Krishna. One was a fervent devotee, and his voice always got choked up in a rush of love towards god. Questioning god was anathema to him; he had once asked me, “You think scientists are so great, are they greater than god?” Of course, I had never expressed a belief in the greatness of scientists, but that was beside the point to him. The question was merely about what he regarded as a general malaise in my entire generation.
-
-The other grandfather was very much a man of the world and a sceptic – he would have had a lot of questions about Krishna’s behaviour had the god appeared before him in person. He made the mistake of interrupting my other grandfather’s devotional monologue on Krishna – “Whatever you may say, R..., this Krishna of yours was quite a rogue.”
-
-Shri Krishna ParvMy other grandfather was horrified at the blasphemy, and his voice immediately rose in anger. The fight was ultimately quelled by my grandmother, who pointed out to my grandfather that god would not approve of in-laws fighting each other. But although the fight ended, Krishna’s tricks remain questionable.
-
-What explains his many acts of cheating? Like covering up the sun when Arjuna had to kill Jayadratha, leading everyone to think the sun had set and Arjuna’s vow had been broken, only to cause the sky to clear again after, so that Arjuna could fire his arrow at Jayadratha and cut his head off? How about Krishna’s convincing Arjuna that he could fulfil a vow of killing anyone who insulted his Gandiva bow by simply insulting Yudhishtira, since insulting elders was tantamount to killing them? And what explains his constant coaching of the Pandavas on tricks to win their battles?
-
-Krishna represents a rather unique model of what has been called a ‘devious divinity’. While Rama, in the Ramayana, is the model of the good son – always listens to his parents, obeys authority, acts selflessly, fulfils his promises, and so on, which of course brings its own problems, Krishna seems to break every rule. He teaches the Pandavas at each step on which rules to twist and how to turn things around to their favour. But to me, this is the very point, and it makes Krishna’s model a more interesting one.
-
-The Mahabharata, unlike the Ramayana, recognises that the world is complicated, and that the more well-intentioned and virtuous you are, the more likely it is that you will be naïve, and therefore you will end up being cast out, trodden on, and likely never heard from again, unless you can pair your virtue with strategy, pragmatism, and look beyond single instances at the bigger picture.
-
-And Krishna is emphatically not opposed to press conferences. He explains himself repeatedly to anyone who asks, even years after the Kurukshetra war, smilingly accepts questions, and even the ultimate judgement and a curse from Gandhari. So, perhaps the point of Krishna is less about moral perfection and more about the strength of doing one’s best and being ready to face the consequences. But who can learn this when everyone, from publishers to politicians, teaches us to escape responsibility?
-
-The writer is the author of How to Love in Sanskrit and likes writing new things about very old things.
-
-Write to us at: theprism@deccanherald.co.in
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH).
-
-[Read full article](https://www.deccanherald.com/opinion/why-krishna-didnt-always-play-by-the-rules-and-why-the-mahabharata-needed-him-4136590)
-
----
-
-### Gold comes home as nations hedge against Americana
-*The New Indian Express · Opinion*
-
-Updated on: 05 Sep 2026, 6:59 pm4 min readCopiedThe timing and implications of a decision are often more eloquent than any speech. This week, the Netherlands and Norway—two Nato allies located about 900 km apart along the North Sea—made moves that say more about how nations, even allies, now view America and the unravelling of geopolitics.
-
-The Netherlands moved 86 tonnes of gold out of New York and Ottawa to London. De Nederlandsche Bank (DNB) did not shy from its reasoning. It said, “In view of increasing geopolitical unrest, DNB is strengthening its crisis preparedness.” DNB President Olaf Sleijpen observed, “With this relocation, we have improved the tradability of our gold reserves.” A portion was sold in New York and repurchased in London. Both the method and the destination matter.
-
-North of the Netherlands, Norway’s sovereign wealth fund will be offloading around $80 billion in US Treasury bonds. The Norges Bank Investment Management cut its exposure to government bonds from 70 percent to 50 percent after assessing geopolitical and concentration risks. The NBIM stressed “broad diversification as a strategy in a changing world”.
-
-One country is moving its metal away from the US; the other is distancing from American paper. Neither is a protest. Both air the same anxiety and ask the same question using different assets. It’s about the risks of financial security imposed by unravelling geopolitics. And they are not alone.
-
-France sold 129 tonnes of gold held at the New York Fed and replaced it with gold in Europe, leaving no French central-bank gold in New York. Germany, with the world’s second largest reserves, moved 300 tonnes in recent years to hold 50 percent of its gold at home. The Reserve Bank of India doubled its gold reserves stored at home to 77 percent of its 880 tonnes.
-
-Gold is one half of the story. The other is the US Treasury. China’s holdings have fallen from $1.1 trillion pre-pandemic to $633.4 billion. China has not dumped the Treasury—it is simply deploying its surplus in gold, materials and, speculation has it, in AI-adjacent equity. Japan, the largest foreign holder of American paper, has cut its holdings from $1,239.3 billion to $1,116.7 billion, moving the surplus homewards as yen-denominated yields rise.
-
-The old assumption is weakening—that the world would recycle its dollars into American government debt indefinitely, at whatever price Washington required. Scaffolding that sentiment is fiscal profligacy—US federal debt has crossed $40 trillion, and the 30-year yield is above 5.25 percent. As one of the US Federal Reserve governors, Christopher Waller, observed, “The safety premium for Treasuries is gone.”
-
-At an individual level, these decisions are about national reserves and savings. Collectively, they symbolise disquiet and a quiet rewiring of global trust. It would be tempting to dub this as de-dollarisation, but it would be premature. The dollar accounts for roughly 58 percent of global reserves and denominates much of world trade. The operative term is de-risking or de-concentration, if you please.
-
-Over a century back, J P Morgan told the US Congress memorably that credit rests on character, not gold—the pre-1914 world’s faith that trust between men outranked metal. That faith is precisely what sanctions and asset freezes have broken, which is why reserve managers now want the metal—it is the vintage hedge they’ve returned to. In the past five years, central banks have bought over 4,500 tonnes of gold, with over 289 tonnes in the second quarter of 2026 alone.
-
-Gold trades around $4,475 an ounce. Investors wait for an entry point. Central banks are paying historic prices for an asset that pays no interest, produces no coupon and costs money to store. They are buying what yield cannot deliver: optionality. A Treasury security is a claim on an issuer. Gold is not. In times of turbulent geopolitics, the appeal of an asset with no issuer is obvious.
-
-John Maynard Keynes had trolled the gold standard as a barbarous relic. But tradition has become a tactic—and the tactic now has an econometric footprint. A 2023 IMF paper, pointedly subtitled A Barbarous Relic No More? and co-authored by Serkan Arslanalp, tested what moves the gold share of central bank reserves. Turns out that gold rises with economic, financial and geopolitical volatility. Sanctions prop up the price—the highest jumps in gold reserves are in sanction-wary States like Russia and China. Since 2000, Russia’s gold reserves went from 384 tonnes to 2,333; China’s from 395 to 2,280. Countries locked out of other systems choose gold. It carries no credit risk and can hedge against sanctions.
-
-The freezing of roughly $300 billion of Russian central bank reserves after the invasion of Ukraine was the hinge. No country has converted financial infrastructure into foreign policy on the American scale. Sanctions can freeze assets, bar transactions, cut banks out of dollar-clearing and close US markets. Janet Yellen cautioned in 2023 that the rising use of sanctions creates a desire—in Russia, China and Iran—to find an alternative. Targets and bystanders alike now seek insurance. And insurance means gold.
-
-As Alan Greenspan told the US Congress in 1999, fiat money, in extremis, is accepted by nobody. “Gold is always accepted.” Insurance could also translate into local-currency settlement, common-currency proposals, bilateral swaps, alternative payment rails. Tariffs—used by Donald J Trump to extract concessions—have expanded the need for insurance as the line between trade policy and geopolitics has dissolved. The weaponisation of sanctions manufactures the demand for the shield.
-
-Morgan told Congress that credit rests on character. For half a century, the world extended America that credit on trust. It is now buying insurance against the day it might need to stop doing that. Every tonne brought home is a premium paid. And yes, the gold is coming home.
-
-Author of The Gated Republic, Aadhaar: A Biometric History of India’s 12 Digit Revolution, and Accidental India
-
-[Read full article](https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Sep/05/gold-comes-home-as-nations-hedge-against-americana)
 
 ---
 
