@@ -1,3 +1,461 @@
+## 6 December 2026
+
+### She is like my sister: Rahul Gandhi reassures YS Sharmila's mother at wedding
+*Abdul Basheer · general*
+
+Emotional scenes unfolded at the wedding reception of Andhra Pradesh Congress president YS Sharmila's daughter in Hyderabad, as Congress leader Rahul Gandhi shared a heartwarming moment with her family. The Leader of the Opposition (LoP) in the Lok Sabha assured Sharmila's mother, YS Vijayamma, that he would stand by her daughter and treat her like his own sister.
+
+The touching exchange took place when Rahul Gandhi, who attended the reception on Saturday along with Congress president Mallikarjun Kharge and Telangana Chief Minister A Revanth Reddy, called his mother, Sonia Gandhi, and facilitated a telephone conversation between the two.
+
+During the conversation, Vijayamma told Sonia Gandhi that her daughter Sharmila was now her responsibility. She also asked Rahul to look after Sharmila like an elder brother.
+
+Rahul assured Vijayamma that he would treat Sharmila like his own sister and stand by her, according to a message shared by the Andhra Pradesh Congress chief on Sunday.
+
+The interaction also brought back memories of the longstanding relationship between the Gandhi family and the family of former Andhra Pradesh Chief Minister YS Rajasekhara Reddy.
+
+A prominent Congress leader in Andhra Pradesh, YSR served as the state's Chief Minister from 2004 to 2009. He was also elected to the state Assembly multiple times and served as a Member of Parliament. However, his tenure was cut short by his death in September 2009, when a helicopter carrying him crashed in the Nallamala forest region.
+
+Following his death, his son, YS Jagan Mohan Reddy, drifted away from the Congress leadership over differences with the party high command. He subsequently joined the YSR Congress Party, which he took over in 2011, and went on to establish a separate political identity in Andhra Pradesh.
+
+In a heartfelt message shared on Sunday, Sharmila expressed gratitude to Rahul Gandhi for attending the reception of her daughter Anjili and Raghuram Reddy and for the affection he showed her family.
+
+"One of the most emotional moments of the evening was when Rahul ji personally called Smt. Sonia Gandhi ji and facilitated a conversation between her and my mother. It was a deeply touching gesture that brought back cherished memories of the affection, mutual respect and enduring relationship my beloved father, Dr YS Rajasekhara Reddy, shared with Sonia Gandhi ji and the Gandhi family," she wrote.
+
+Sharmila said Rahul's presence was not merely that of a distinguished guest but of someone who made her family feel they were celebrating the occasion with a member of their own.
+
+"There are moments in life when words fall short of expressing what the heart feels. The affection Rahul ji has consistently shown towards me, the reassurance he has given my mother, and the warmth with which he has embraced our family are things I will forever cherish," she said.
+
+"Thank you, Rahul ji, for standing by me with the affection of a brother, for making my mother feel reassured, and for making our daughter's special day even more memorable," she added.
+
+### RAHUL, KHARGE, REVANTH REDDY ATTEND SHARMILA'S DAUGHTER'S RECEPTION
+
+Rahul Gandhi, Leader of the Opposition in the Lok Sabha, attended the wedding reception of Anjili Reddy and Raghuram Reddy in Hyderabad on Saturday. Congress president Mallikarjun Kharge and several senior party leaders were also present.
+
+Telangana Chief Minister A Revanth Reddy received Rahul Gandhi at the Rajiv Gandhi International Airport before accompanying him to the reception.
+
+AICC general secretary K C Venugopal, Telangana Congress president and MLC B Mahesh Kumar Goud, AICC in-charge B M Sandeep, several ministers and other party leaders also attended the celebrations.
+
+Sharmila, who heads the Andhra Pradesh Congress Committee, thanked the senior Congress leadership for blessing the newly married couple and making the occasion memorable for her family.
+
+\- Ends
+
+Tune In
+
+---
+
+### Congress CWC to meet on December 10 amid INDIA bloc rift over delimitation bills
+*SECTIONS Congress CWC · general*
+
+According to Congress MP Kodikunnil Suresh, the Congress Working Committee (CWC) will convene in Delhi on December 10 to address the delimitation issue and the prevailing political climate.
+
+**CWC to discuss delimitation, INDIA bloc differences**
+
+The meeting follows the Rajya Sabha's passage of three key pieces of legislation on Thursday — the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, the Delimitation (Second) Bill, 2026, and the Union Territories Laws (Amendment) Second Bill, 2026.
+
+  
+
+The approval came after intense debates in the Upper House, two days after the Lok Sabha had cleared the bills. Overall, the legislative package passed both Houses following four days of contentious special session proceedings.
+
+Speaking to ANI, Suresh outlined the agenda for the upcoming party meeting.
+
+"The Congress Working Committee (CWC) meeting has been called in Delhi on December 10. All issues, including delimitation, voting, and the stand taken by parties, DMK and NCP (SP), that voted in favour of the bill, will be discussed. Congress Working Committee meeting will be held in Delhi during which the decision will be taken regarding the stand of those parties," he said.
+
+**Congress MP targets BJP over Nitin Nabin's Ayodhya visit**
+
+Suresh also criticised BJP National President Nitin Nabin's trip to Ayodhya, which coincided with the 34th anniversary of the Babri Masjid demolition on December 6.
+
+"December 6 is the black day marking the demolition of the Babri Masjid. The BJP wants political mileage and also communal clashes... That's why they have done it," Suresh said.
+
+The Congress MP also alleged that the central government was undermining the Constitution and failing to honour Dr BR Ambedkar.
+
+"Today is the 70th anniversary of the architect of the Indian Constitution, B.R. Ambedkar... but the Government of India wants to destroy this constitution, and the BJP-RSS is thinking that this constitution is the problem for their Hindu agenda... They are disrespecting Dr B.R. Ambedkar," he said.
+
+**Suresh questions Winter Session schedule**
+
+Regarding the schedule for the upcoming Parliament Winter Session, Suresh said he had written to Union Parliamentary Affairs Minister Kiren Rijiju, questioning its timing and duration.
+
+Suresh objected to the proposed December 21-30 schedule, which he said would allow only seven days of proceedings. He also cited Christmas and New Year celebrations and the presence of Christian MPs and officials in Parliament.
+
+"I wrote a letter to Minister Kiren Rijiju because they have announced the 21st to 30th Parliamentary Winter Session for seven days. Why the urgency of the winter session on these days? Why don't they put it in the 1st week? Christmas and New Year celebrations have already started..." he said.
+
+He added that he was not seeking cancellation of the session but wanted it extended into the first week of January.
+
+**Rahul Gandhi questions INDIA bloc allies over bills**
+
+Suresh's statements follow remarks made on Thursday by Rahul Gandhi, who expressed frustration over INDIA bloc allies backing the three bills in Parliament.
+
+Gandhi described the support and cross-voting by certain opposition partners as a "completely disgraceful act" and sought clarifications from leaders, including NCP(SP) MP Supriya Sule and RJD MP Misa Bharti.
+
+Differences within the opposition alliance extended beyond the vote on the Delimitation (Second) Bill, 2026. While the DMK and NCP(SP) openly backed the legislative package despite appeals from the Congress leadership, reports also pointed to cross-voting by lawmakers from the RJD, AAP and Trinamool Congress.
+
+---
+
+### Why is Bitcoin falling? How long will the crash last, how low can it go and should you invest now? | Mint
+*Sanchari Ghosh · economy*
+
+Bitcoin and other cryptocurrencies have come under pressure following warnings from US officials that advances in artificial intelligence (AI) and quantum computing could eventually undermine the mathematical systems that keep digital assets secure. The concerns have raised questions about Bitcoin's long-term security, its reliability as a store of value and whether its underlying technology can withstand emerging threats.
+
+The National Security Agency (NSA) recently said that AI models developed by OpenAI and Anthropic had identified weaknesses in some of the cryptographic systems used to secure data online. Although the warning was not specifically directed at Bitcoin, the cryptocurrency market reacted sharply.
+
+Bitcoin fell 8.1% to $48,260 in Friday afternoon trading, marking its first drop below $50,000 in three years. This represented a significant decline from above $59,000 on Wednesday afternoon and roughly $97,000 earlier this year.
+
+## Why are investors worried about Bitcoin?
+
+Much of the internet's security depends on cryptographic systems that protect information ranging from online banking transactions to confidential government communications. Bitcoin relies on one such system, known as elliptic curve cryptography.
+
+The system uses complex mathematical problems to ensure that transactions can be verified and digital assets remain secure. Bitcoin owners use digital keys, essentially extremely large secret numbers, to authorise transactions. Existing conventional computers cannot practically determine these private keys from publicly available information.
+
+However, computer scientists have long warned that sufficiently powerful quantum computers could eventually solve mathematical problems that currently protect these systems.
+
+The recent advances in AI have added another dimension to these concerns, with researchers discovering potential weaknesses in cryptographic systems sooner than previously anticipated.
+
+The NSA has urged an accelerated transition towards newer cryptographic standards designed to withstand attacks from quantum computers. However, federal officials have also clarified that the recent discoveries do not pose an immediate and widespread threat to existing cryptographic systems.
+
+For Bitcoin investors, the concern is what could happen if its cryptographic protections were eventually compromised. Hackers could potentially gain access to other people's bitcoins and transfer them without permission. Unlike conventional banking systems,
+
+## What does the current correction mean for Bitcoin?
+
+Sidharth Sogani Jain, Founder, CEO and Fund Manager at Blue Aster Capital and CREBACO Global, believes the current correction needs to be seen in the context of Bitcoin's earlier market cycles and the changing composition of its investor base.
+
+"Bitcoin's current correction is not unprecedented. Historically, it has witnessed at least six or seven major corrections, with declines of nearly 90%," he said.
+
+However, he pointed out that the market has changed significantly and adds, "What makes the current phase different is the scale and composition of the market. Bitcoin is now backed by larger institutional investors, mutual funds and ETFs, which has changed the way market movements unfold."
+
+Despite the weak sentiment, Sogani sees some positive structural developments emerging from the downturn.
+
+"First, we are witnessing an increasing convergence between traditional financial markets and the cryptocurrency ecosystem," he said.
+
+He pointed to crypto exchanges expanding their offerings to include global stock markets, US equities, commodities and gold. Platforms such as Binance and Bybit are exploring these opportunities, while traditional financial platforms are increasingly opening up to crypto assets, including Bitcoin ETFs.
+
+## Can Bitcoin overcome the quantum computing threat?
+
+The bigger question for investors is whether Bitcoin's underlying technology can adapt to the risks posed by AI and quantum computing.
+
+Sogani believes the concerns need to be viewed in the right context.
+
+"While these technologies could pose challenges to existing cryptographic systems in the future, Bitcoin's underlying blockchain has continued to function reliably for nearly 17 years," he said.
+
+He added that the recent sell-off has affected Bitcoin's financial value and investor sentiment but has not fundamentally disrupted the functioning of its network.
+
+Looking ahead, the cryptocurrency ecosystem will need to address the quantum-computing threat proactively. Sogani outlined two possible approaches: implementing a hard fork to transition to a more secure version of the network or upgrading its underlying cryptographic infrastructure to withstand quantum-based attacks.
+
+Bitcoin's developer community is already exploring potential improvements, including post-quantum cryptographic solutions.
+
+Sogani also highlighted Bitcoin's mining difficulty mechanism, which adjusts according to the total computational power participating in the network, as an important feature of its design.
+
+"What is important to understand is that Bitcoin's fundamentals have not changed simply because market sentiment has weakened. Its underlying technology is adaptable, unlike traditional monetary systems whose foundational structures are considerably more difficult to modify," he said.
+
+## Should you invest in Bitcoin now?
+
+Despite the recent correction and concerns surrounding emerging technologies, Sogani remains bullish on Bitcoin's long-term prospects.
+
+“The current correction is essentially a market sell-off, and Bitcoin has navigated several such cycles in the past. While short-term volatility and uncertainty around emerging technologies may continue, I believe the ecosystem has the ability to adapt and strengthen its technological foundations.”
+
+Based on its historical recovery patterns, Sogani says Bitcoin has the potential to revisit its all-time high within the next six to eight months. For investors, the current phase calls for a clear understanding of the distinction between short-term market sentiment and the long-term fundamentals of the technology.
+
+### About the Author
+
+Sanchari Ghosh
+
+Sanchari Ghosh is an Assistant Editor at Mint with over 12 years of experience in journalism, specialising in personal finance, DLT & DeFi, geopolitics and foreign policy, with a particular emphasis on how these areas intersect. <br> She writes extensively about how money works in everyday life—helping readers navigate personal finance decisions. <br> As AI reshapes investing behaviour, capital is increasingly flowing into decentralized ecosystems, redefining how assets are managed, traded, and valued. She focuses on explaining how money flows within frameworks like Distributed Ledger Technology (DLT), DeFi protocols, and crypto markets—while also exploring what the future of money could look like in a trustless, programmable financial world. <br> She also focuses on immigration-
+
+---
+
+### "Axe Should've Fallen On Abhishek Sharma": Ex India Star On Sanju Samson's T20I Snub
+*Unknown · sports*
+
+Given Vaibhav Sooryavanshi's back-to-back breakthrough performances, the selectors faced a dilemma over how to accommodate the 15-year-old in the playing XI, as Abhishek Sharma and Sanju Samson had already established themselves as the preferred opening pair.
+
+[Read full article](https://sports.ndtv.com/india-vs-sri-lanka-2026-27/axe-shouldve-fallen-on-abhishek-sharma-ex-india-star-on-sanju-samsons-t20i-snub-12424477)
+
+---
+
+### How a Bengaluru professional turned a layoff into a ₹35 LPA job offer in just 45 days; shares 5 strategies that can work
+*Trending Desk · general*
+
+Losing a job can create uncertainty about the future, particularly when finding new employment becomes difficult. However, a Bengaluru-based professional managed to turn the setback into a career breakthrough by securing a new position within just 45 days. His new role offers an annual salary of ₹35 lakh per annum (LPA), up from the ₹28 LPA he earned at his previous job.
+
+## Bengaluru professional reveals how he found a new job without cold emails
+
+What makes his job search stand out is that he did not send a single cold email to secure the new opportunity. Instead, Attri focused on building meaningful professional connections and identifying companies that were actively looking to hire.
+
+In a LinkedIn post, he shared his experience and explained the steps he followed to navigate the job market after being laid off. His approach focused on networking strategically and connecting with potential employers rather than sending unsolicited messages to companies.
+
+  
+
+## 5 ways to find a new job after getting laid off
+
+Sharing advice for professionals dealing with job loss, Attri outlined five strategies that can help them identify new career opportunities and improve their chances of getting hired.
+
+## Leverage your professional network for referrals
+
+Attri suggested reaching out to people within one's professional network when looking for a new job. He pointed out that referrals can be more effective than unsolicited outreach, claiming that "Referrals generally have a 3x higher response rate than cold email."
+
+  
+
+## Build your personal brand on LinkedIn
+
+He also recommended using LinkedIn to establish a strong professional presence. Job seekers should highlight their skills, work experience and achievements to help potential employers understand their capabilities.
+
+  
+
+## Meet industry leaders and CXOs in person
+
+Attri advised job seekers to connect with senior industry professionals and meet company CXOs in person wherever possible. He said, "I will recommend that you meet physically with the CXOs whom you know in the market because that is going to help you in getting your next job."
+
+  
+
+## Connect with recruiters through direct outreach
+
+Another strategy he highlighted was approaching recruiters with a clear understanding of the roles and companies they are targeting. Rather than sending generic messages, job seekers should communicate their experience, skills and career requirements.
+
+## Focus on recently funded companies
+
+Attri also suggested targeting startups and businesses that have recently raised funding. Such companies may be expanding their teams and looking for fresh talent to support their growth. “Target those companies that have received funding very recently because these kinds of companies are looking for new talent that they can hire.”
+
+**Disclaimer:** _This article is based on a user-generated post on LinkedIn. ET.com has not independently verified the claims made in the post and does not vouch for their accuracy. The views expressed are those of the individual and do not necessarily reflect the views of ET.com. **Reader discretion is advised.**_
+
+---
+
+### Indian vlogger suspects Ukrainian man of shaming India, gets a reality check
+*India Today Trending Desk · general*
+
+## An Indian travel vlogger's suspicion of a Ukrainian man photographing garbage at a Goa beach turned into admiration when he discovered that the tourist was actually cleaning it.
+
+A vlogger spotted an Ukrainian man clicking pictures at a Goa beach. (Photos: vlogs\_by\_nikk/Instagram)
+
+New Delhi,Dec 6, 2026 12:55 IST
+
+An Indian travel vlogger who initially suspected a Ukrainian tourist of photographing garbage to portray India in a poor light was in for a surprise when he discovered that the man was actually cleaning a beach in Goa.
+
+The encounter at Keri Beach in North Goa, captured on video, has caught the attention of social media users, with many appreciating the foreign national's efforts to keep the beach clean.
+
+Travel vlogger Nitin Singh recalled the incident in a video shared on Instagram. He said he was exploring Keri Beach when he noticed a man approaching from behind and taking pictures of the rubbish scattered across the shore.
+
+With no one else around, Singh grew curious about the man's intentions. His first thought was that the tourist might be documenting the garbage to tarnish India's image.
+
+“I thought that perhaps he was doing this to tarnish India's image,” Singh said.
+
+Wanting to know more, Singh decided to approach the man and ask what he was doing. Despite the language barrier, their brief conversation soon cleared up his confusion.
+
+When Singh asked him what he was doing, the man simply replied, “Cleaning.”
+
+Introducing himself as a travel creator, Singh then asked why he was cleaning the beach. The man, who identified himself as Sasha in the video, explained that he was collecting rubbish and documenting the condition of the beach before and after the clean-up.
+
+When Singh asked him about his motivation, Sasha offered a brief but telling response: “It's very important.”
+
+Sharing his reaction to the encounter, Singh said, “_Main North Goa ke Keri Beach mein hoon aur yahan meri mulaqat ek Ukrainian bhai se hui hai. Inse baat karke pata chala ki inka kehna hai_, 'Nitin, I am just cleaning the beach' (I am at Keri Beach in North Goa, and I have met a Ukrainian gentleman here. After speaking to him, I learnt that he was simply cleaning the beach).”
+
+Singh appeared impressed by Sasha's initiative and did not hold back while addressing the larger issue of littering.
+
+“_Logon ko thodi si toh sharam aani chahiye ki ek bahar ka banda aake tumhara desh saaf kar raha hai_ (People should feel at least a little ashamed that a foreigner has come here to clean their country),” he said, urging Indians to take greater responsibility for keeping public spaces clean.
+
+**Watch the video here:**
+
+The clip also shows the two men collecting rubbish scattered across the beach and bringing it together in one spot.
+
+The video has since drawn appreciative reactions online, with users praising Sasha for taking the initiative and Singh for joining him. What began with suspicion eventually became a reminder that keeping public spaces clean is everyone's responsibility.
+
+\- Ends
+
+---
+
+### An Australian wildlife carer who took a wombat across a state border for veterinary treatment without a permit faces a possible fine of more than A$20,000 as authorities seize a wombat over welfare concerns
+*TOI World Desk · world*
+
+Australian wildlife carer faces action for taking a wombat across the state border
+
+An Australian wildlife carer is facing the possibility of losing her licence and paying a fine of more than A$20,000 after taking a wombat across a state border for veterinary treatment without a permit.
+
+The case has taken a fresh turn after authorities searched her shelter in Victoria and removed one of the animals over concerns about its welfare.Jade Whittingham, who runs Wombat Wisdom Wildlife Care in East Gippsland, is being investigated by Victoria's Conservation Regulator, according to ABC news. The initial investigation concerned her decision to take a wombat from Victoria to neighbouring New South Wales without permission.
+
+She has said she did not know that a separate permit was required for the journey.The latest action against her involves a search of her animal shelter by officers from Victoria's Department of Energy, Agriculture and Resources (DEAR) and police. The team arrived with a search warrant and removed a wombat for examination by a specialist veterinarian. Authorities have also indicated that they may return to collect another animal.
+
+Whittingham was in Melbourne when the search took place. She said she was informed about the operation and the removal of the wombat after officers had reached her property. The development has left her worried about the animals and what will happen to them.The wildlife carer has rejected the suggestion that her animals needed to be removed for health checks. She maintains that they were healthy and that she had always acted in their interests.
+
+## Authorities investigate animal care
+
+The latest search has brought the conditions at Whittingham's shelter under scrutiny. According to the ABC, the Conservation Regulator removed a wombat after identifying significant concerns about its welfare.A spokesperson for the regulator said the enquiry had originally centred on alleged breaches of the conditions governing Whittingham's wildlife rehabilitation authorisation. These included rules about transporting animals across state borders.However, the investigation later raised questions about the treatment and care given to the wildlife under her responsibility.The regulator said its concerns had increased as investigators examined the circumstances surrounding the animals at the shelter.The wombat taken from the property has been sent to a specialist veterinarian. The assessment will help authorities examine its condition and decide whether further action is necessary.Officials also took other items from the property during the operation. The ABC reported that any additional action against Whittingham could depend on the findings of the veterinary examination.Whittingham, meanwhile, has described the search as unexpected. In a video posted on social media, she said officers had started digging into the animals' burrows to remove them.She said she had been told that one wombat was taken during the operation and that officials intended to return for another.The carer said she was struggling to deal with the uncertainty over the animals' future. She was particularly concerned that she had not been told whether the removed wombat would be placed with another carer or put down.
+
+## Permit required for interstate movement
+
+The original investigation relates to a separate incident in which Whittingham took a wombat from Victoria to New South Wales for veterinary treatment.She said she was unaware that moving the animal across the state border required official permission.
+
+According to her, the department later informed her that the journey could be treated as illegal importing and exporting of wildlife.Victoria's Wildlife Act requires people to obtain a permit before bringing wildlife into the state from elsewhere in Australia or taking it out of Victoria.The requirement applies to the movement of wildlife between states, and permit holders must follow the conditions attached to their authorisations.
+
+Wildlife carers who fail to meet these conditions can face action from the authorities.The Conservation Regulator is responsible for checking whether wildlife carers comply with these requirements and investigating suspected violations.
+
+Whittingham could lose her authorisation to care for wildlife because of the alleged breach. The potential financial penalty is more than A$20,000.
+
+## Investigation could lead to further action
+
+The regulator has several options when it finds that a wildlife carer has failed to meet the required conditions.
+
+These can include educating the person about the rules, issuing a warning or cancelling their licence.In this case, authorities are examining both the alleged unauthorised movement of the wombat and the separate welfare concerns raised during their investigation.The veterinary examination is an important part of the latest enquiry. Its findings could influence the next steps taken by the regulator.Whittingham has said she does not know what will happen to the animals removed from her shelter. She has also maintained that the wombats in her care were healthy.The investigation is continuing, with authorities yet to announce their final findings or any further action against the wildlife carer.
+
+---
+
+### Delimitation row: Kirti Azad files defamation case against Mahua Moitra over 'traitor' remark
+*Ayush Pandey · general*
+
+NEW DELHI: Trinamool Congress (TMC) MP Kirti Azad has filed a defamation case against Mahua Moitra for allegedly calling him a "traitor" over his decision to vote in favour of the women's reservation-linked delimitation bills in the Lok Sabha.The legal move comes amid a widening rift between Azad and sections of the TMC leadership after he went against the party's stand during the parliamentary vote.Party chief and former West Bengal chief minister
+
+Mamata Banerjee
+
+had earlier said that the party would discuss his conduct and take "firm action" against him.Azad had defended his decision, maintaining that his vote was guided by his commitment to women's empowerment and did not amount to defying Banerjee.Speaking to reporters in his Bardhaman-Durgapur constituency on Saturday, he said, "I have not betrayed anyone. I cannot betray Didi. I respect her, have respected her and will continue to do so," PTI reported.He also rejected speculation that he was in touch with the Nationalist Citizens Party of India (NCPI), which is aligned with a group of rebel TMC MPs and has backed the government's bills."I have not spoken to anyone. My only conversation is with the people," he said.
+
+Defending his vote, Azad argued that supporting women's reservation was consistent with the TMC's manifesto. He also said the delimitation committee provided an opportunity to raise concerns over the exercise."I did not oppose my party. I voted only in support of women. You are trying to cause a fight where there is none," he said.
+
+The controversy has exposed divisions within the TMC's parliamentary ranks following the party's defeat in the West Bengal Assembly elections and the emergence of a breakaway group of MPs.Azad's decision to vote in favour of the bills came despite speaking to Banerjee shortly before the division in the Lok Sabha. Of the eight MPs who remained aligned with Banerjee, only four voted against the legislation. Azad voted in favour, while two MPs stayed away, citing illness. Another MP had been suspended from the House.The row also intensified after Azad was seen accompanying West Bengal Chief Minister Suvendu Adhikari during his visit to the family of slain Raniganj police station officer-in-charge Partha Ghosh in Durgapur on Saturday. Ghosh died amid violence during a protest over an open-cast mine earlier in the week.Azad said he had accompanied Adhikari because the bereaved family belonged to his constituency."There was no political discussion. This is my constituency, and this family is also my family," he said.
+
+---
+
+### China opens new front in space warfare with missile interception test
+*SECTIONS China opens new front · general*
+
+China used a space-based weapon to intercept a missile launched from the surface in October, marking what a top US military officer described as Beijing’s first use of such a munition, The New York Times reported on Sunday.
+
+Admiral Samuel J. Paparo Jr., head of the US Pacific Command, said that China had used the weapon to intercept the missile and attempted to conceal the test through a surface launch, the report said.
+
+“I was surprised by the brazenness of it. It was an attempt to obscure it. But the veil on space-based weapons has been removed,” he said at the Reagan National Defense Forum in California.
+
+  
+
+The test, which was first reported by Reuters, took place in low-Earth orbit, according to current and former intelligence officials cited by the NYT.
+
+They said the weapons could threaten surface-launched ballistic missiles and potentially be used against satellites.
+
+The development could signal a new phase in the militarisation of space, challenging the strategic advantage the US has long held through its network of communication and surveillance satellites.
+
+The officials, said in the report, that the test should prompt Washington to increase investment in protecting its space infrastructure and developing space-based interceptors.
+
+US Air Force Secretary Troy E. Meink said Washington had also conducted tests of space-based weapons, but declined to provide details. He said it could become “irresponsible” for the US not to develop capabilities to defend itself in space.
+
+Satellite imagery company Vantor had used its satellites to photograph Shiyan-33, the Chinese satellite that fired the interceptor, the report said.
+
+The test could also bolster support for the Trump administration’s Golden Dome missile defence system, which is designed to intercept missiles launched from land and space.
+
+The Congressional Budget Office has estimated that the project could cost more than $500 billion.
+
+However, some experts urged caution over the claims. Astrophysicist Jonathan McDowell said the US needed to provide more evidence, describing the reported development as a significant claim. He also noted that US intelligence agencies had previously exaggerated rival powers’ space capabilities.
+
+---
+
+### 'Muh me Ram, bagal me churi': Mayawati takes swipe at Akhilesh over Ayodhya visit
+*Aadrita Halder · general*
+
+Mayawati takes swipe at Akhilesh over Ayodhya visit
+
+NEW DELHI: Bahujan Samaj Party (BSP) chief Mayawati on Sunday criticised Samajwadi Party (SP) president Akhilesh Yadav over his planned visit to the Ram Temple in
+
+Ayodhya
+
+on December 12, calling it a "theatrical act" aimed at attracting upper-caste voters ahead of the 2027 Uttar Pradesh Assembly elections.Addressing a state-level Mahaparinirvan Diwas programme in Lucknow to mark the death anniversary of Dr BR Ambedkar, Mayawati questioned the SP's ideological shift, particularly its emphasis on the PDA (Pichhda, Dalit, Alpsankhyak) plank."For some time now, there has been a major campaign claiming that they \[Samajwadi Party\] look after the 'PDA'... Now, in an attempt to attract the 'upper castes', specifically the Brahmin community, the SP chief has planned a visit to the Ram Mandir in Ayodhya on December 12th to offer prayers.
+
+But this realisation has come far too late," Mayawati said.She also accused the SP of having a poor record in its dealings with upper-caste communities, particularly Brahmins, and questioned the party's recent outreach to them."Their past conduct toward the 'upper castes', especially the Brahmin community, has been far from appropriate. Their attitude can be best described by the idiom: 'Muh me Ram, Bagal me churi.'
+
+This visit on December 12th is nothing more than a theatrical act, a ploy to win over the 'upper castes'," she added.Mayawati also alleged that irregularities involving Electronic Voting Machines (EVMs) had contributed to the BSP's declining electoral performance and called for a return to paper ballots."Party members are well aware that as long as elections, both in Uttar Pradesh and across the entire country, were conducted using paper ballots, our party's standing continued to rise.
+
+However, for some time now, due to dishonesty and rigging involving EVMs (Electronic Voting Machines), our party's standing has declined significantly. Consequently, we are no longer able to achieve favourable results in elections.
+
+To bring about a change, we must return to conducting elections using paper ballots," she said.
+
+Her remarks come ahead of the 2027 Uttar Pradesh Assembly elections. The BSP currently has no representative in the state Assembly following the death of its lone MLA, Uma Shankar Singh, in August this year.The BSP has not announced an alliance for the upcoming polls. The party has, however, formed coalition governments with different parties over the years and has previously allied with the Congress, BJP and SP.Meanwhile, the BSP is facing a challenge to its traditional support base from the Azad Samaj Party (Kanshi Ram), led by Chandrashekhar Azad, and the AIMIM, led by Asaduddin Owaisi. The two parties have joined hands under the banner of the Samajik Parivartan Morcha and have vowed to contest all 403 Assembly seats in Uttar Pradesh.
+
+---
+
+### New checks to ensure vaccines maintain consistent quality across batches
+*Anuja Jaiswal · general*
+
+NEW DELHI: A vaccine may pass quality checks, but can manufacturers ensure that every successive batch maintains the same quality? To strengthen this assurance, the government has introduced new guidelines requiring vaccine manufacturers to demonstrate consistency across at least three consecutive production batches through independent testing.The guidelines, issued by the Central Drugs Standard Control Organisation (CDSCO) on December 2, require manufacturers and importers of human vaccines to submit samples from three consecutive large-scale production batches to the Central Drugs Laboratory (CDL), Kasauli, for consistency evaluation.The objective is to ensure that vaccines manufactured in the country or imported for use in India consistently meet prescribed standards of quality, safety and effectiveness.The guidelines, framed in line with World Health Organisation recommendations and international standards, aim to strengthen independent oversight of vaccine manufacturing and ensure that the quality of vaccines remains consistent during production.Under the new framework, the national laboratory will independently examine the samples to establish whether a manufacturer can repeatedly produce vaccines of the same approved quality.
+
+The assessment will cover parameters such as potency, purity, sterility and other quality requirements. Manufacturers will also have to submit detailed records of production, testing and stability, along with data demonstrating consistency between batches.
+
+The guidelines also prescribe additional scrutiny for certain imported vaccines. Vaccines manufactured at sites that are not regulated by a Stringent Regulatory Authority or a WHO Listed Authority, or are not recognised by CDSCO, will not receive marketing authorisation until at least three consecutive batches have been independently tested and released by the national laboratory.The new framework also requires manufacturers to undergo fresh consistency evaluation if they make significant changes that could affect vaccine quality or safety. These include shifting manufacturing facilities, changing production processes, altering formulations or making major changes to equipment.However, the guidelines clarify that manufacturers will not have to repeatedly submit batches for consistency evaluation once approval has been granted, provided the approved manufacturing process remains unchanged. Routine independent testing required before the release of commercial batches will continue.The authorities may also seek additional batches if manufacturing deviations, quality concerns or test results outside prescribed limits indicate the need for further evaluation.
+
+---
+
+### Rohit Pawar Snubbed? Maha Vikas Aghadi Press Meet Exclusion Sparks Row | Maharashtra | News18
+*News · general*
+
+A fresh political controversy has put the internal dynamics of Maharashtra's Maha Vikas Aghadi (MVA) alliance under scrutiny. NCP (SP) MLA Rohit Pawar has expressed displeasure after claiming that his party was not invited to the Opposition's customary joint press conference ahead of the Maharashtra...
+
+[Read full article](https://www.news18.com/videos/breaking-news/rohit-pawar-snubbed-maha-vikas-aghadi-press-meet-exclusion-sparks-row-maharashtra-news18-10454963.html)
+
+---
+
+### A 10-year-old Canadian girl helped her autistic younger brother through school bus journeys for three years; an education centre stopped her from riding with him, prompting their grandmother to take legal action
+*TOI World Desk · world*
+
+A Nova Scotia grandmother is taking the Halifax Regional Centre for Education to court after its transportation team refused to let her granddaughter keep riding the accessible school bus as her autistic brother's support person.
+
+Alicia Piggott, the children's legal guardian, has also filed a human rights complaint over the decision. Seven-year-old Elliott Burneau and his sister Gracie, 10, had travelled together to their Lower Sackville elementary school for three years. A date for the judicial review hearing has been set aside for March 2027, though the human rights complaint remains at an early stage.
+
+## Accessible school bus sibling request in Nova Scotia, Canada denied in August, then rejected on appeal
+
+According to CBC News, the family found out in August that their "sibling rider request" had been denied, and Piggott said she was shocked and angry.
+
+She appealed twice and submitted a letter of support from a clinical therapist and autism specialist who has worked with Elliott at the IWK children's hospital in Halifax.In a letter dated 28 August, the therapist wrote that letting Gracie ride would give Elliott the support he needs, offer his caregivers peace of mind and make it more likely that he arrives at school regulated and ready to learn. In October, Piggott put her case to the Halifax centre's student transportation review committee, which upheld the original decision.
+
+## Autistic Nova Scotia boy has trouble with bus transitions, his grandmother and paediatrician say
+
+Elliott is in Grade 2. He is on the autism spectrum and has been diagnosed with four other anxiety-
+
+Gracie Burneau, 10, has ridden the accessible school bus alongside her brother Elliott, 7, as his support person for three years. The arrangement was denied this year, prompting their grandmother to seek a judicial review in the Nova Scotia Supreme Court. (Submitted by Alicia Piggott)
+
+## Why the review committee says Elliott can ride the school bus without Gracie
+
+In a letter dated 13 October, the committee chair said the panel recognised the family's ongoing challenges and understood why they feel Gracie's presence helps Elliott. But based on information reviewed with Student Services, the committee had received no reports of dysregulation or other adverse effects while he travels on the bus without her.
+
+The letter added that trained monitors are in place to support his needs, and that Gracie remains eligible for her standard school bus route.The committee also noted that Gracie will attend a different school next year and said it is important to prepare for that transition. Piggott insists Elliott has never ridden the bus without his sister. She says the change should not have happened so abruptly, and that she and Elliott's specialists had drawn up a plan to help him gradually grow comfortable on the bus alone.Lindsey Bunin, a spokesperson for the centre, told CBC News in an email statement that she could not speak to any specific student's circumstances. She said a sibling is approved to ride the accessible bus only if several conditions are met. The accommodation must be approved through student services, space must be available, and the sibling must not negatively affect the transportation of other students.Bunin said the centre takes its responsibility to provide safe, accessible transportation very seriously and recognises that these arrangements can be particularly important for students with complex needs and their families.
+
+Recommendations from medical professionals and specialists are considered by the transportation team, she said, alongside the operational and safety requirements involved.
+
+## Nova Scotia minister says families with school bus complaints should go to regional centres
+
+Asked about the case after a provincial cabinet meeting, Education Minister Brendan Maguire said regional centres for education are responsible for student transportation decisions. He said the province continues to provide the resources the centres need, and that parents with an issue should take it to their regional centre.
+
+That, he said, appears to be what the family is doing, and he called it the right approach.Since the accommodation was removed, Piggott drives Elliott and Gracie to and from school every day. Each time she leaves the house, she has to hire a home-care nurse to look after her husband, who has terminal cancer. Piggott said that for all her family has put into the world, they could not get something as simple as Gracie riding with Elliott to help him through a difficult time.
+
+## Nova Scotia grandmother says the accessible school bus fight is about more than one family
+
+Piggott said the dispute is far bigger than a seat on a bus. "It's much more than a child getting on a bus," she said, adding that in her view the centre has violated Elliott's disability rights. The human rights complaint has not yet been sent to a board of inquiry.She said Elliott is certainly not a one-off, and that many children have their own unique disabilities and are on the spectrum. If families do not challenge the Department of Education and keep backing down, she said, children will continue to be failed.
+
+---
+
+### ‘Ambedkar Will Spread Into…’: Congress's Manickam Tagore Slams CBFC’s ‘Overreach’ Amid Makkal Kaavalan Row
+*Manjiri Joshi · movie, entertainment*
+
+"Is it their ulterior motive to ensure that future generations remain unaware of who Ambedkar was," asks Manickam Tagore on X
+
+[Read full article](https://www.news18.com/india/ambedkar-will-spread-into-congresss-manickam-tagore-slams-cbfcs-overreach-amid-makkal-kaavalan-row-ws-klr-10454913.html)
+
+---
+
+### Organic chamomile export to Germany fetches over 70 pc higher price for Chhattisgarh produce
+*ANI · business*
+
+Chhattisgarh’s organic agricultural exports are set to gain a new international market, with the first consignment of 910 kg of organic-certified chamomile dried flowers being exported to Germany. | Photo Credit: G\_KARTHIKEYAN
+
+Chhattisgarh's organic agricultural exports are set to gain a new international market, with the first consignment of 910 kg of organic-certified chamomile dried flowers being exported to Germany, offering an estimated price realisation more than 70 per cent higher than conventional flowers in the domestic market.
+
+The consignment was facilitated by the Agricultural and Processed Food Products Export Development Authority (APEDA) and flagged off from Raipur on December 4, 2026. It is destined for Hamburg, Germany. The development is expected to open new opportunities for organic agricultural producers and exporters in Chhattisgarh, while highlighting the potential of international markets to improve returns from certified agricultural products.
+
+The export is being undertaken by Sunflag Agrotech, an APEDA-registered exporter and National Programme for Organic Production (NPOP)-certified processor and producer based in Raipur.
+
+According to the Ministry of Commerce and Industry, the export offers an estimated over 70 per cent higher price realisation compared with conventional chamomile flowers sold in the domestic market, underlining the commercial potential of organic certification and export-oriented agricultural production. The consignment was virtually flagged off by APEDA, which highlighted its initiatives to promote organic exports, provide support to exporters and improve access to international markets.
+
+The exporter also shared its experience of participating in BIOFACH 2026 with APEDA's support, stating that the international trade fair provided business exposure and market linkages that contributed to the export opportunity to Germany. The development highlights the role of international trade platforms in connecting Indian agricultural exporters with overseas buyers and creating opportunities for products from emerging agricultural regions.
+
+APEDA continues to promote India's agricultural and processed food exports through market access facilitation, exporter engagement, capacity-building initiatives and participation in international trade fairs. Going forward, expanding access to international buyers and strengthening organic certification and processing capabilities could help Chhattisgarh's agricultural sector tap higher-value export markets.
+
+The first chamomile consignment marks a step towards diversifying India's organic export basket while creating opportunities for farmers, processors and exporters to benefit from growing international market access.
+
+Published on December 6, 2026
+
+
+---
+
 ## 5 December 2026
 
 ### Parliament Winter Session Row: Opposition Slams December 21–30 Schedule | Congress | News18
