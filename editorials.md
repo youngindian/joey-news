@@ -1,10 +1,216 @@
 # Editorials
 
-_Last updated: 2026-12-06 09:19 UTC_
+_Last updated: 2026-12-07 10:23 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
 
+## 7 December 2026
+
+### Triple threat: On growth and a trifecta of challenges
+*The Hindu · Editorial*
+
+The decision by the Reserve Bank of India (RBI)’s Monetary Policy Committee (MPC) to raise interest rates by 50 basis points (bps) in its December review, coming on top of a 25 bps hike in October, was not a surprise. The question was only whether it would be 25 bps or 50 bps. Indeed, the only reason the decision was not unanimous was because one member had argued for a 25 bps hike. The cumulative 75 bps hike over the last three months is a signal that inflation is becoming a far bigger worry than growth is. The growth numbers released so far have bolstered this confidence. With GDP growing at 7.8% in Q1 and 7.9% in Q2, despite significant headwinds such as trade disruptions, skyrocketing energy prices, and a deficient monsoon, the MPC members probably felt that the economy is resilient enough to accommodate a hawkish central bank. The data on bank credit show that loans to industry and personal loans have been growing in strong double-digits. The point of the interest rate hikes is to dampen demand for credit to some extent. The MPC’s expertise will lie in making sure that the interest rate hikes do not dampen it too much. The Prime Minister is already upset with the private sector for not raising wages. If even personal loans become too expensive, consumption could slow significantly. The economy is resilient, but that might be one straw too many. Finance Minister Nirmala Sitharaman, however, appears sanguine. On Saturday, she told reporters that she does not believe that growth will be hit by the higher interest rates. The RBI, too, has revised upwards its growth estimate for the year to 7.5% from 7.1%.
+
+Coming to inflation, the situation is certainly more worrying. The RBI has hiked its inflation outlook for the coming quarters by quite a margin, now predicting that the entire second half of this financial year will see inflation exceeding its upper comfort bound of 6%. The central bank has been more accurate in its inflation predictions than in its growth estimates, so consumers can bank on accelerating prices in the quarters ahead. While the interest rates might not pose much of a challenge to consumption growth, inflation almost certainly will. And, driven by supply-side issues such as energy prices and El Niño-hit food shortages, inflation is unlikely to respond to demand-side measures such as higher interest rates. However, this trifecta of low wage growth, high and stubborn inflation, and higher interest rates poses a serious challenge to growth. Ms. Sitharaman has already said that the government will go ahead with its capital expenditure. But Budget 2027 will need to also focus heavily on consumers, since many factors seem heavily stacked against them at the moment.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/triple-threat-on-growth-and-a-trifecta-of-challenges/article71783810.ece)
+
+---
+
+### ICJ genocide verdict puts refugee policy under scrutiny
+*The Hindu · Opinion*
+
+Last month, on November 19, 2026, the International Court of Justice (ICJ) did something it had never done in its 80-year history. It found, by a majority of nine judges to six, in The Gambia vs Myanmar, that a state had committed genocide. The ruling related to the “clearance operations” that Myanmar’s military had conducted in the northern Rakhine State in 2017, when more than seven lakh Rohingya were driven across the border into Bangladesh.
+
+The World Court did not stop there. It also held that Myanmar had failed to punish those responsible for these deeds. As a result, it directed the state to investigate and prosecute persons reasonably suspected of genocidal acts, and to make restitution, including by allowing a “safe, voluntary and dignified return” of those displaced.
+
+The case commenced in November 2019, when The Gambia brought proceedings against Myanmar under Article IX of the Genocide Convention. The Gambia had no direct stake in Rakhine. It argued simply that the Convention’s obligations are owed by every state party to each other, or, in international law terms, that these were obligations erga omnes partes. After provisional measures in January 2020, and a ruling on jurisdiction in July 2022, the ICJ heard on merits in January 2026, with 11 states intervening.
+
+In a case like this, the difficulty invariably lies in establishing intent. A mere fact of mass killing by itself does not establish genocide. It requires the killing to be accompanied by an intention to destroy a group, in whole or in part. In the absence of a written order calling for such destruction, intent must be reasonably inferred from conduct, and it must be the only reasonable inference from facts.
+
+Myanmar argued that its operations were a response to insurgent attacks, but the court was not persuaded. On an examination of the evidence, it found that the security forces had killed at least 10,000 civilians, committed widespread gang rape, inflicted extreme violence on children and attacked the Rohingya even as they fled. That Myanmar had not seized every opportunity to destroy the group, the court said, did not undo the inference. There was only one explanation that could account for all the evidence on the file: an intention to destroy a substantial part of the Rohingya of northern Rakhine.
+
+[Read full article](https://www.thehindu.com/opinion/lead/icj-genocide-verdict-puts-refugee-policy-under-scrutiny/article71784461.ece)
+
+---
+
+### Fighting inflation, banking on growth
+*Deccan Herald · Editorial*
+
+Though a rate hike was expected at the Reserve Bank of India’s (RBI) Monetary Policy Committee (MPC) meeting on December 4, not everyone had expected a 50-basis-point hike, which brought the repo rate to six per cent.
+
+The decision was supported by five of the six MPC members, with only one member proposing a lower rate. The MPC’s policy stance continued to be one of calibrated tightening.
+
+This is the second consecutive rate hike by the bank, following a 25-basis-point hike in October — the first in more than three years. While the 50-basis-point jump is the steepest since September 2022, the decision was driven by rising inflation.
+
+RBI MPC Meeting: Repo rate hiked by 50 bps to 6% amid inflation; Key takeaways Headline inflation breached the upper limit of the RBI’s 2-6 per cent tolerance band in October, and the central bank expects price pressures to stay near or above its high threshold over the next three quarters. It has projected the Consumer Price Index (CPI) at 6.3 per cent in Q3 of FY2027, 6.1 per cent in Q4, and 5.8 per cent in Q1 of FY2028.
+
+Much of the increase in headline inflation is driven by food prices. But core inflation has also moved up from 4.3 per cent in September to 4.5 per cent in October. Beyond food prices, inflation has become generalised, and more than half of the consumer price basket has now registered inflation above four per cent. RBI Governor Sanjay Malhotra has said that “inflationary pressures are becoming more entrenched and broad-based,” prompting the central bank to act under its price-stability mandate.
+
+High economic growth has given the RBI room to frontload monetary tightening. The growth trend is likely to continue, and the RBI says that “high capacity utilisation, robust credit flows and healthy balance sheets of financial institutions and corporates augur well for the revival in private capex.” It has pegged the economy to grow at 7.5 per cent in Q3 and 7.1 per cent in Q4, taking growth for FY2027 to 7.5 per cent.
+
+However, higher interest rates could weigh on interest-sensitive sectors such as real estate, while individual borrowers and small industries are bound to feel the pinch of higher borrowing costs. While the RBI’s decision to hike the rate was unavoidable, there is the question of whether the rates will be tightened further.
+
+The MPC has said that the “quantum and duration of the tightening cycle is unknown at this juncture and will depend on incoming data.” It will have to assess the impact of investment and consumption before considering another hike.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/fighting-inflation-banking-on-growth-4244500)
+
+---
+
+### From filling posts to restoring standards
+*Deccan Herald · Editorial*
+
+The Karnataka government's decision to recruit 1,000 lecturers for State-run universities is welcome, but it also exposes the depth of a crisis in higher education. According to Higher Education Minister Basavaraj Rayareddy, nearly 85 per cent of teaching posts in government universities lie vacant. This staggering shortfall reflects years of neglect and comes at a direct cost to students.
+
+Vacancies have accumulated for years, weakening institutions, and eroding academic standards. The Karnataka Examinations Authority (KEA) has been tasked with recruiting lecturers, while the government has also promised to address the shortage of principals. So far, only 222 of the 440 vacant principal posts have been filled. The scale of these vacancies underscores the extent of the neglect. Institutions cannot function effectively without academic and administrative leadership.
+
+Over 50% of civic worker posts vacant in Dakshina KannadaA lack of resources is not the problem. State universities together hold around Rs 3,200 crore in bank deposits. The real failure lies in the inability or unwillingness to use these resources to strengthen teaching and learning. The consequences are evident across campuses. How can graduates of public universities compete on equal terms with their peers from private institutions when departments operate without permanent faculty and students depend heavily on temporary arrangements? The widespread reliance on guest lecturers has become a symptom of this deeper malaise.
+
+While such appointments may offer a short-term solution, they cannot substitute for a stable and qualified teaching cadre. Insecure tenure, uneven pay, and uncertain career prospects undermine continuity in teaching, curriculum development, and research. The recent discovery that 249 guest lecturers in government first-grade colleges allegedly secured appointments using fake or invalid PhD certificates exposes the risks of this approach and raises troubling questions about educational quality.
+
+Rayareddy need not look far for inspiration. Primary and Secondary Education Minister Madhu Bangarappa has pursued a comprehensive reform agenda built around timely teacher appointments, regular recruitment, sustained support for struggling students, and a broader vision for improving learning outcomes. The government has also announced eight education guarantees aimed at making Karnataka's education system among the best in India.
+
+Higher education needs the same sense of urgency, planning, and commitment to quality. Public universities remain one of the most important avenues of social mobility. They cannot fulfil that role if students are denied access to qualified teachers. Recruiting 1,000 lecturers is an important beginning. The larger challenge is to rebuild confidence in the public university system, restore academic standards, and ensure that vacancies never again become the norm.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/from-filling-posts-to-restoring-standards-4244501)
+
+---
+
+### RJD’s delimitation gamble and Bihar’s changing political landscape
+*Deccan Herald · Opinion*
+
+It is clear by now that after the denials, alibis, and prevarication, Lalu Prasad and his family were coaxed by the Bharatiya Janata Party (BJP) to vote in favour of the delimitation Bill in the Lok Sabha where his party, the Rashtriya Janata Dal (RJD) has four MPs. Only one from this quartet, Sudhakar Singh, voted against the Bill in keeping with the line taken by the I.N.D.I.A. bloc (of which the RJD remains a constituent) and against the RJD’s direction made apparent in a vaguely worded whip.
+
+The blessings of the RJD’s patriarch have accentuated the fissures in his family, three of whose members never concealed their ambitions as the ‘rightful legatees’ of a political property. The RJD’s holdings were birthed and nurtured in the post-Mandal era by the politics of Other Backward Classes (OBC) empowerment, guaranteeing social, economic, and political parity to Muslims and unequivocal opposition to Hindutva and the BJP.
+
+The pro-BJP/government stance taken by two members of the ambitious trio, Tejashwi Yadav, the Opposition leader in the Bihar legislature and Lok Sabha MP Misha Devi, marks the end of a long era of Mandal politics in the crucible of socialism. The Janata Dal (United) and the other socialist offshoots have all been absorbed by the BJP. The RJD has come close to following this trajectory.
+
+RJD at political crossroads: Lalu Prasad Yadav's social coalition beginning to unravel?There is a gene in the socialist DNA that ultimately makes the offsprings anti-Congress, despite them mutually sharing some political certitudes. Anti-Congressism is a shared feature, and if likes of the RJD and Uttar Pradesh’s Samajwadi Party consorted with the Congress periodically, it was out of pragmatism. Ram Manohar Lohia, Jaya Prakash Narayan, Raj Narain, George Fernandes, and, later, Nitish Kumar turned their antipathy towards the Congress into an article of faith even on the peril of being labelled ‘communal’.
+
+But Lalu Prasad’s switch dealt the strongest blow to the anti-BJP political bloc because nobody could question his commitment to secular ideology. An erstwhile I.N.D.I.A. bloc constituent like the DMK has done business with the BJP in the past as has TMC chief Mamata Banerjee. But not Lalu Prasad. He has a dubious record of containing corruption, personified by the ‘chara ghotala’ or fodder scam that still hangs over his head and managing law and order for which his regimes were known as ‘jungle raj’.
+
+Long spells of incarceration arising from Lalu Prasad’s convictions in the fodder scam and disproportionate assets cases have taken a toll on his deteriorating health. His legatees, principally Tejashwi Yadav and Misha Devi, who were expected to uphold his endowment have let him down. In the twilight of his life, Lalu Prasad is too weak to fight his family and the cases that keep piling. His wife, Rabri Devi, never evolved into a politician, although in 1997 he anointed her as his successor after an arrest warrant was issued against him when he was chief minister.
+
+Lalu Prasad Yadav writes to LS Speaker seeking clarification over voting by MPs on delimitation Bill: ReportOnly Rohini Acharya, another daughter, took a different stance from her siblings and alleged that the move to bail out the government in the Lower House had Tejashwi Yadav’s nod. She did not refute reports which maintained that Lalu Prasad was also culpable. Singapore-based Rohini Acharya is in Patna to pursue her political ambitions. However, sensing her threat to the family, efforts are on to repatriate her to her marital home.
+
+Bihar’s premier political family was never out of the landscape through good and bad times. Now it appears that its end is within sight, leaving the Opposition space wide open for other players. Not that there’s a crowd waiting to claim its piece of the pie. The Congress is a has-been. It has been out of power since the late Eighties and unlike the BJP, never struggled to put itself back in the reckoning. Out of sync with the Mandir-Mandal politics, the Congress’ best bet was hanging on to Lalu Prasad to retain its salience by winning a few seats.
+
+Given the JD(U)’s near marginalisation and the leadership issue caused by Nitish Kumar’s exit as the chief minister, it can only hope to be doled out a few crumbs by the BJP from time to time to keep its place. That place might itself shrink if the RJD has a covert tie-up with the BJP, which cannot be ruled out in the current churn.
+
+An incipient actor, Prashant Kishor, who heads the Jan Suraaj Party (formed in 2024), is being looked at seriously. He debuted in the legislature after winning a by-poll from Bankipur, which was an erstwhile BJP borough. One win never brings a bonanza. But Kishor, a former political strategist who has advised every party on electioneering including BJP, has taken the lead to upstage the RJD and pulverise its leadership to claim the Opposition space.
+
+(Radhika Ramaseshan is a New Delhi-based political analyst.)
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/rjds-delimitation-gamble-and-bihars-changing-political-landscape-4244751)
+
+---
+
 ## 6 December 2026
+
+### Covenant of water: On India, Bangladesh and the Ganga Water Treaty
+*The Hindu · Editorial*
+
+India’s relations with Bangladesh face a new test as the three-decade-old Ganga Water Treaty (GWT) appears set to lapse on December 12. Sealed in 1996, the GWT has survived several shocks in the bilateral relationship but neither side seems enthusiastic now. After the fall of the Sheikh Hasina government on August 5, 2024, bilateral ties have taken a hit. No talks were held on renewing the GWT during the interim government, but negotiations were expected to begin after an elected government led by Prime Minister Tarique Rahman took office in February 2026. India reached out to Mr. Rahman twice – for a bilateral visit and a multilateral outreach during the New Delhi BRICS summit in September, but consultations broke down after Ms. Hasina announced her plans to return to Dhaka on August 5, the anniversary of the uprising, and to celebrate the December victory anniversary of the 1971 war against Pakistan. The lapsing of the GWT will free India from Ganga-related commitments to Bangladesh, which now enjoys a predictable water-sharing model because of the treaty. However, Dhaka will not be able to predict the volume of water that India would release in the next lean season of January-April, which will coincide with the sowing season in Bangladesh, thereby increasing its economic vulnerability.
+
+In recent weeks, Ms. Hasina has reiterated her August 5 announcement that she would return on any day between December 16 and 31, or earlier, and repeatedly sought the restoration of her revoked Bangladeshi passport from the Tarique Rahman government. This has been accompanied by escalating violence in Bangladesh between her supporters and law enforcement forces. The ruling Bangladesh Nationalist Party has announced a month-long schedule of rallies and public events, raising chances of a domestic conflict. Given the political heat in Dhaka, leading members of the government have accused New Delhi of “hegemony”. Mr. Rahman has accused Ms. Hasina of working to please “her masters across the border” and Home Minister Salahuddin Ahmed has blamed “a neighbouring country” for trying to “interfere” in internal affairs. India has rejected these remarks while reiterating that it seeks a “forward-looking” relationship. Despite the growing stress, there are encouraging signs. On Thursday, Bangladesh’s State Minister for Foreign Affairs Humayun Kabir sought dialogue with India on the GWT. Dhaka also sent a high-level delegation for the three-day-long Joint Boundary Conference. Notwithstanding the shrill rhetoric in public rallies, the quiet meetings in New Delhi and Dhaka show that India and Bangladesh, as important partners in region, must sit down and discuss difficult issues and normalise political relations at the earliest.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/covenant-of-water-on-india-bangladesh-and-the-ganga-water-treaty/article71783825.ece)
+
+---
+
+### DC Edit | High Cost Of Iran-US Stalemate
+*Deccan Chronicle · Editorial*
+
+The ‘no war, no peace’ situation in and around Iran has suited no one. The US, having suffered losses of up to 40 aircraft already after military action began on Feb. 28, lost an F-16 jet last week, probably to friendly fire while flying close to the coast of Oman.
+
+The battle for control of the strategic Strait of Hormuz, which has become a defining feature of the war, is continuing to hurt US air power. The US President Donald Trump, who used to keep a quixotically rising count of aircraft downed in the India-Pakistan skirmish of May 2025, may have been served a reminder now of the cost of war on anyone who wages one.
+
+The one positive sign emerging now is that Iran has been talking to the UK’s NSA to speak to the US and break the deadlocked peace negotiations with the mediation efforts of several countries like the UAE, Qatar, Oman and Pakistan making no progress.
+
+While it was believed that Ayatollah Mojtaba was shooting down any proposal at the talks for concessions to be made by Iran towards a settlement, it is possible that he may now be backing the approach to a more powerful mediator like the UK which Iran believes might be able to pressure America rather than just being lectured to.
+
+The US naval blockade that has been running for months has affected the Iranian people severely as they face uncontrolled inflation, including in fuel prices, currency depreciation and a general shortage of money and goods.
+
+Iran may be convinced that it held off the US and, in fact, inflicted a humiliating defeat on the it by attacking US bases in the region in nations that are American allies, besides sporadic attacks on Syria and Iraq while its proxy in the Houthi rebels of Yemen are needling Saudi Arabia with attacks on oil facilities and civilian infrastructure.
+
+The least that Mr Trump can do is to find a way to talk directly to Iran and try and settle the war that can be considered ended only when the Hormuz waterway is blockade-free and an unhindered international passage again. And that would mean the rest of the world breathing easy as oil flows freely once again through the strait. It is up to Mr Trump and Ayatollah Mojtaba now lest the war continues to hurt the people of the two nations and the world.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-high-cost-of-iran-us-stalemate-2011452)
+
+---
+
+### DC Edit | How Serious Can A Short Parliament Session Be?
+*Deccan Chronicle · Editorial*
+
+The Union government’s decision to call the Winter Session of Parliament for one of the shortest durations, close on the heels of the passage of the historic bill to enhance the number of seats in the Lok Sabha and the state Assemblies by 50 per cent, has triggered the question of the importance the Modi dispensation attaches to the legislative processes in the country.
+
+The Winter Session will start on Dec. 21 and will end in 10 days during which the Houses will sit for seven days. The government is expected to conduct essential legislative business such as the passage of the first batch of supplementary demands for grants during this session. It will aim at “constructive debate, discussion and decisions on issues of national importance”, according to Union parliamentary affairs minister Kiren Rijiju.
+
+The Opposition, on the other hand, has raised its strong objection to the short duration of the session saying it would leave little room for scrutiny and meaningful debate. The Modi government has been “systematically dismantling parliamentary democracy”, according to the Congress.
+
+May the Opposition allegation be as it is, the fact remains that the decision to call the session came a day after the Monsoon Session was formally prorogued after keeping it alive without a closure for about four months. This helped the government reconvene it for the passage of the bills related to delimitation. There is merit in the allegation that the government is giving the parliamentary practices that have thrived for six to seven decades a quiet burial and is creating new ones. There is no harm in doing so if it strengthens the process of democracy but unfortunately that is not the case. The government imposes its will on the houses using the majority it has got in them.
+
+Data on the number of days and the quality of law-making process during the tenures of the three editions of the Narendra Modi governments leaves much to be desired. According to reports, the 18 the Lok Sabha in the last two-and-half years sat for just 154 days. The 17th Lok Sabha sat for 274 days across 15 sessions between June 2019 and February 2024; this is against 331 days between June 2014 and February 2019 of the 16th Lok Sabha. The House sat for 356 days across its term from 2009 to 2014 during the ten of the 15th Lok Sabha when Dr Manmohan Singh was the Prime Minister. And compare this with the data on the first and second Lok Sabhas, when the Houses sat for 677 days and 581 days, respectively, then one can understand the gradual drop in the time the members spend legislating.
+
+It must also be remembered that this government has made it a practice to get crucial pieces of legislation passed without the deliberations they call for. The bills on delimitation is the latest example as they were put to vote in a single day in the Lok Sabha and on the second day in the Rajya Sabha. The increase in the number of seats in the legislatures along with the introduction of women’s quota are landmarks in legislative history, according to the Prime Minister. He must, then, also explain what is the purpose of the larger Houses and more women there if they do not sit and discuss the country’s issues and legislate in a way that does democracy proud.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-how-serious-can-a-short-parliament-session-be-2011435)
+
+---
+
+### India’s WTO Paradox: Why Not Shape Rules From Within?
+*Deccan Chronicle · Opinion*
+
+India’s contemporary economic and foreign policy is marked by a striking strategic paradox. Across four major pillars — domestic regulatory modernisation, bilateral trade diplomacy, advocacy for global institutionalism and geopolitical minilateralism — New Delhi actively champions economic integration and flexible coalition-building. Yet within the World Trade Organisation (WTO), India has consistently acted as a vocal skeptic, obstructing the very plurilateral rule-making mechanisms that mirror its broader ambitions. Examining these four dimensions reveals both the contradictions in India’s posture and the deeper logic of “strategic autonomy” driving it. At least in part, it also reflects longstanding domestic scepticism toward the WTO in India.
+
+First, India’s resistance to WTO Joint Statement Initiatives (JSIs) — such as those on Investment Facilitation for Development (IFD) and E-Commerce — clashes with its domestic reform agenda. Over the past decade, New Delhi has streamlined its business environment and built world-class digital public infrastructure to attract foreign investment and anchor India in global value chains. Ironically, the WTO’s Investment Facilitation pact seeks to standardise the exact transparent, predictable administrative procedures India is already implementing at home with vigour and rigour. Blocking such agreements creates the impression of opposing rules that reflect its own domestic trajectory.
+
+Second, this skepticism toward WTO plurilaterals contrasts with India’s enthusiastic pursuit of bilateral Free Trade Agreements (FTAs). Having signed comprehensive deals with the United Arab Emirates, Australia, and the European Free Trade Association (EFTA), the United Kingdom and concluding negotiations with the European Union, New Delhi clearly values preferential market access and modern regulatory chapters covering digital trade and investment. Opposing “coalitions of the willing” inside the WTO while signing deep bilateral pacts outside it highlights an inconsistency in how India approaches non-multilateral liberalisation.
+
+Third, India’s defence of the WTO’s consensus-based decision-making risks undermining the very multilateralism it seeks to preserve. While consensus lends legitimacy, securing agreement among 166 members has increasingly paralysed the organisation's ability to address modern trade challenges. Amid geopolitical fragmentation and competing economic blocs, plurilateral pathways, with adequate safeguards, offer a pragmatic way to keep rule-making anchored within the WTO. An exclusive insistence on consensus risks letting procedural perfection become the enemy of institutional effectiveness, eroding the multilateral system's relevance.
+
+Fourth, the contradiction is sharpest when comparing India’s trade posture with its broader foreign policy. To navigate great-power rivalry between the United States and China, New Delhi has embraced agile mini-lateral groupings — including the QUAD, I2U2, BRICS, and the Indo-Pacific Economic Framework (IPEF) — to bypass institutional deadlocks and deliver practical cooperation. Strangely, when like-minded WTO members use the exact same plurilateral logic to advance trade governance, India has historically decried it as a threat to sovereign equality and multilateral integrity.
+
+To understand this apparent schizophrenia, one must look at New Delhi’s fear of asymmetric legal commitments. Whereas in bilateral FTAs or diplomatic minilaterals India retains full control over terms or avoids binding penalties, at the WTO it worries that plurilaterals will erode Special and Differential Treatment (S&DT) and constrain domestic policy space in digital governance and industrial policy.
+
+Yet this defensive posture misreads the strategic reality of modern rule-making. Far from being instruments of superpower hegemony, many WTO plurilaterals are driven by middle powers and the Global South — over 120 countries back the IFD, and scores of developing nations actively shape e-commerce and services talks. By establishing shared baseline rules across a broad coalition, these initiatives actually anchor the open trading system, making it harder for major powers to fracture the global economy into competing spheres of influence. India’s approach also overlooks the strategic value of keeping regulatory agreements analytically distinct from market-access negotiations within the WTO architecture.
+
+Moreover, opposing these talks from the outside has not stopped participants from advancing via interim arrangements or bilateral templates, turning these frameworks into de facto global norms regardless of their formal WTO status. Because joining JSI negotiations carries no obligation to sign the final deal, India would do better to enter the room, build coalitions with fellow developing nations and shape emerging rules from within rather than ceding the field.
+
+Recognising that outright obstruction increasingly isolates New Delhi even among Global South...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/indias-wto-paradox-why-not-shape-rules-from-within-2011423)
+
+---
+
+### Male-run Parties Preach Women’s Empowerment
+*Deccan Chronicle · Opinion*
+
+Mamata Banerjee is the only self-made woman head of a political party in India today. For all its rhetoric about ‘naari shakti’, the Bharatiya Janata Party has no popularly elected woman leader in its leadership ranks. All BJP chief ministers, save one in Delhi, are men. In the Union Cabinet there is only one Nirmala Sitharaman of the Rajya Sabha holding a politically powerful portfolio. All other major portfolios are in male hands. There were three powerful women in the BJP — Uma Bharati, Vasundhara Raje Scindia and Sushma Swaraj. All three were sidelined by Prime Minister Narendra Modi. The Rashtriya Swayamsevak Sangh, from which organisation the BJP draws its leadership and most members, is a male-only organisation. Not a single woman leader.
+
+How then does Prime Minister Modi claim that his government has empowered women? The legislative bill for reservation of Lok Sabha seats for women has always had the support of other political parties, including the Congress. So, the Prime Minister’s staged attempt to surround himself with women members of Parliament and present a picture of being the one who has empowered women should be taken with a pinch of salt.
+
+The real political empowerment of women happened when women’s representation in local bodies, especially panchayats, was assured through the 73rd Constitution Amendment Act of 1992. In practice, however, few powerful women politicians have emerged from those grassroots given male dominance in their respective parties. It is surprising that in the recent debate on women’s empowerment few made any reference to the 73rd Amendment that aimed to empower women politically at the grassroots level. Maybe because that amendment was carried out during Prime Minister P.V. Narasimha Rao’s tenure and the Congress tends to forget his contribution.
+
+It is ironical that in the debate in Parliament it was Supriya Sule and Kanimozhi who stood up as representatives of women supporting the delimitation bill in the name of women’s empowerment. Both are members of deeply patriarchal families and political parties. They in fact symbolise the sad reality of women in politics, namely that most of them are wives, daughters or daughters-in-law of male political leaders. In fact, with the singular exception of the Trinamul Congress, founded and led by Mamata Banerjee and with stellar self-made politicians like Mahua Moitra, none of the other ‘regional’ political parties has a woman in the top leadership of the party.
+
+Then there are the Communist parties. The CPI had a few powerful women in its leadership ranks, like Geeta Mukherjee and Roza Deshpande, but none made it to the top and few to the party’s national executive. The CPI(M)’s record is worse. Brinda Karat was the first woman to become a politburo member, but neither in West Bengal nor in Kerala were women political leaders allowed to hold the reins of power. Kerala’s record has been particularly bad. The CPI(M)’s male leadership sidelined both K.R. Gowri and K. Shailaja. Gowri amma was chief minister material and so is Ms Shailaja.
+
+As for the Congress Party, while Sonia Gandhi wrested the leadership from a male predecessor in the name of her family, she, too, handed over the party to her male heir when it is so clear that Priyanka Gandhi has greater charisma and popular appeal. Technically, one could consider Indira Gandhi a dynast but she very quickly took control of her male-dominated party and emerged as the most powerful woman politician in India.
+
+In short, with the exception of Mamata Banerjee the normal political process within political parties has not allowed a woman to rise to the top in recent past. There was a time when women politicians like Sucheta Kripalani, Nandini Satpathy, Jayalalita, Sheila Diskhit, Anandiben Patel, Uma Bharti, and a couple of others rose to become chief ministers. Today there isn’t one-woman chief minister anywhere with the singular exception of Delhi’s Rekha Gupta, whose powers remain limited.
+
+The freedom struggle brought women to the fore in public life, partly because their men were in jail, and produced stalwart women leaders like Durgabai Deshmukh, Sarojini Naidu, Aruna Asaf Ali, Lakshmi Sahgal. However, only two women, Annie Besant and Sarojini Naidu, became party presidents before 1947 and two, Indira Gandhi and Sonia Gandhi, after 1947.
+
+The media often examines the glass ceiling that women face in the corporate sector. The story is worse in politics. So, a question arises. If women have not been able to assert their presence and rise to the top within political parties, will a one-third reservation in the legislature and parliament enable self-made women politicians to take charge of their own parties and become heads of government at the state and the national level?
+
+The experience of the 73rd amendment suggests that in some pockets across the country self-made women political activists have been able to make a mark. However, the exceptions prove the rule. In most...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/male-run-parties-preach-womens-empowerment-2011443)
+
+---
 
 ### Elephant capture only a temporary fix; securing corridors the permanent solution: Karnataka PCCF Kumar Pushkar
 *Deccan Herald · Opinion*
@@ -21972,256 +22178,6 @@ Leslie Xavier is a senior sports journalist and a national wrestler.
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/doping-and-systemic-lapse-defeat-indias-asian-games-wrestling-prospects-4138797)
-
----
-
-## 7 September 2026
-
-### Bogged down: On the U.S.-Iran conflict escalation
-*The Hindu · Editorial*
-
-Iran’s attacks on American warships outside the Strait of Hormuz and U.S. retaliatory strikes on three Iranian oil tankers in the Gulf waters mark another phase of escalation in the six-month-long war between the two countries. After the collapse of the June 17 Islamabad Memorandum of Understanding (MoU), which sought to resolve the conflict through talks, both sides have carried out tit-for-tat attacks. Last month, U.S. President Donald Trump appeared to shift the focus of his Iran policy from military strikes to economic warfare, announcing new sanctions and tightening the U.S. Navy’s blockade of Iran’s ports. The U.S. also managed to get some oil tankers through the Strait of Hormuz through a southern route along the Omani coast. But Iran, which still maintains its chokehold over the waterway, continued to target vessels taking the southern route. Unable to find a way out, the U.S. returned to strikes, triggering Iranian attacks on American bases in Kuwait, Bahrain and Jordan. The latest escalation is significant because it is the first time in months that Iran has attacked U.S. military vessels, apparently seeking to break the blockade. By targeting Iranian tankers in retaliation, the U.S. has also crossed a red line. The Islamic Revolutionary Guard Corps announced that it had struck six vessels in the Gulf — three tankers and three U.S.-linked ships — in retaliation for the American attacks on oil tankers, and vowed to expand their strikes against U.S. ships.
-
-The central focus of the war today, which the U.S. and Israel launched on February 28 in the name of destroying Iran’s nuclear programme and bringing about regime change in Tehran, is the Strait of Hormuz. That Tehran forced the U.S. to fight over a problem it created rather than pursue Washington’s original objective is, in itself, a strategic victory for Iran. The frequent clashes and counter-clashes underscore two points. First, the U.S. does not have a clear theory of victory. Neither its military effort nor its economic warfare has forced Iran to change its position. The Strait remains unsafe, while the toll on the global economy is mounting. What the Trump administration appears to be doing is ‘mowing the lawn’, taken straight out of the Israeli playbook, with the aim of blunting Iran’s attack capabilities. But each time, Iran retaliates, pursuing its own ‘debasification’ strategy, pushing U.S. military presence away from its immediate periphery. Second, Iran, despite its economic woes, has emerged more assertive. The more the U.S. seeks to trap Iran in an economic gridlock, the less risk-averse Tehran appears to be. As both sides seek escalation dominance, the war risks spiralling out of control. America is visibly under pressure. Mr. Trump has to accept the cold fact that he has lost this war and return to reviving the MoU before it is too late.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/bogged-down-on-the-us-iran-conflict-escalation/article71435336.ece)
-
----
-
-### Steady gaze: On the launch of the ISRO’s EOS-05 satellite
-*The Hindu · Editorial*
-
-The successful launch of the Indian Space Research Organisation’s (ISRO) EOS-05 satellite is India’s first earth-imaging satellite bound for a geosynchronous orbit, meaning that it is locked-in to the earth’s rotation and can be tuned to continuously observe the same location. The rocket placed it in a transfer orbit early on Friday; onboard thrusters are expected to raise it to its final perch at some 36,000 kilometres above the earth’s surface over the coming weeks. From there it can track fast-changing events such as floods, cyclones and forest fires, and monitor crops, forests, water bodies and land use. Unlike a conventional camera, its sensors examine how the earth’s surface reflects different wavelengths of light, helping distinguish vegetation, water and other land cover. Because it is perched farther away than conventional low-orbit imaging satellites, its strength is not ultra-fine detail but the ability to return to the same broad areas very frequently. India has long had eyes in geostationary orbit, but they have been weather satellites, namely the INSAT-3D series. Its dedicated earth-imaging satellites have operated in low, polar or sun-synchronous orbits. Flying a few hundred kilometres up, they capture much finer detail, but move constantly around the planet, imaging a different strip of territory on successive passes and taking days to return.
-
-EOS-05’s timing could hardly be better. Given the devastation by the Bhote Koshi deluge in Nepal, which has claimed 1,344 lives, such satellites can play some role in understanding changes in landforms and how they may act as precursors to glacier-breaks and avalanches. Or, as winter approaches in north India, in establishing whether stubble fires over Punjab have genuinely declined or burning has simply shifted in time to slip past the polar satellites. ISRO has described the EOS-05 as a “strategic” satellite, a term that stretches from security to weather. All of this is premised on the data reaching a wide enough set of analysts who can turn the images into forecasts and actionable insight. There is cheer, too, that ISRO’s first successful launch of 2026 — and another vote of confidence in the cryogenic stage that failed the agency in 2021 — comes after setbacks. But that does not soften the temperamental nature of launches. Two consecutive failures of the PSLV, the agency’s workhorse since the 1990s, in May last year and again this January, both traced to the third stage, suggest that dependability is not infallibility. The usefulness of its payloads, and the cadence of its launches, should be ISRO’s calling card, rather than any single launch as the hallmark of institutional credibility.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/steady-gaze-on-the-launch-of-the-isros-eos-05-satellite/article71435323.ece)
-
----
-
-### Judicial integrity — a case the Court cannot ignore
-*The Hindu · Opinion*
-
-Serious allegations against the Acting Chief Justice of the Rajasthan High Court, Justice Sanjeev Prakash Sharma, have come to light following reports of letters written by Supreme Court of India judge Justice Sandeep Mehta to the Chief Justice of India (CJI), in which he has sought Justice Sharma’s immediate transfer. Justice Mehta, who previously served as a judge of the Rajasthan High Court and is regarded for his uprightness, discipline, and integrity, wrote three such letters on August 2, 10, and 17. The contents of these letters are now partly in the public domain.
-
-COMMENT | End the culture of secrecy in judicial appointments
-
-Letters that raise serious questionsThe letters reportedly refer to complaints about the manner in which Justice Sharma has been functioning. They also highlight alleged instances of victimisation of judges, maladministration, improper “shifting of cases” to his Bench, and nepotism in appointments to the Permanent Lok Adalat. Justice Sharma has allegedly been intimidating some of his colleagues with the threat of retributive measures, including transfers, based on his claimed proximity to the CJI. It is reported that Justice Mehta’s letters refer to specific instances of alleged favouritism towards a chosen few among the lawyers and the misuse of power in his capacity as the “master of the roster”. Justice Mehta’s last letter reportedly expresses concern over the CJI’s alleged inaction, particularly as Justice Sharma is due to retire on September 26. So far, there has been no official denial of the reports concerning the contents of the letters. Justice Sharma, of course, has publicly denied the accusations as baseless.
-
-A High Court functioning without a regular Chief Justice and functioning under an Acting Chief Justice for a considerably long period — in the instant case, for about 11 months — is not a good institutional gesture. The fact that Justice Sharma was earlier transferred to the Patna High Court in 2022, and that his request for repatriation to the Rajasthan High Court was rejected by the Collegium in 2023, which instead proposed his transfer to the Punjab and Haryana High Court, is also not a commendable antecedent. Justice Mehta, according to reports, is said to have wondered how such a judge came to be retransferred to the Rajasthan High Court in 2025 and subsequently allowed to function as the Acting Chief Justice, with wide-ranging administrative and judicial powers.
-
-Of late, there have been two crucial developments. First, lawyers at the Rajasthan High Court staged a sit-in protest on the High Court premises, following which Justice Sharma had to opt out from hearing cases. Second, on August 31, the Supreme Court Collegium recommended the appointment of Justice Sanjay Agrawal as the new Chief Justice of the Rajasthan High Court. Accordingly Justice Agrawal is now appointed.
-
-Allegations of corruption against sitting judges in India are neither uncommon nor unprecedented. Yet, certain unique features of the present reports are worth noting. A sitting judge of the Supreme Court reportedly alerted the CJI to the conduct of an Acting Chief Justice of a High Court, supported by verifiable material.
-
-Yet, for several weeks, no cogent steps were reportedly initiated by the CJI in this regard. The CJI reportedly said that the allegations could not be treated as findings and that they “must be dealt with strictly through the established institutional mechanism”. In view of Justice Sharma’s impending retirement, early action by the CJI to Justice Mehta’s letter could perhaps have averted some of the disturbing events that subsequently followed.
-
-Transparency International, in its reports, has underlined the growing trust deficit in the Indian judiciary. According to its 2002 report, based on a household survey, the judiciary was identified as the second-most corrupt institution in certain South Asian countries, including India. The report is indeed shocking. Yet, the present situation in India is far more complex and multi-dimensional. There are many fine judges in India’s judiciary whose integrity and public image should not be tarnished because of aberrations elsewhere, whether on or off the Bench.
-
-COMMENT | Holding the Court accountable amid democratic strain
-
-Institutional responsibility, structural issuesThe repeated episodes of judicial corruption in India reflect certain fundamental issues concerning the functioning of its higher judiciary.
-
-First, the total lack of criteria, coupled with the unavoidable collaboration between the Collegium and the Executive at the Centre under the present system, makes judicial appointments highly partisan, opaque, and often arbitrary. This mechanism and its processes are incapable of identifying the cleanest and most meritorious candidates. The issue of corruption in the judiciary, like many other institutional concerns, is inseparable from the existing method of selecting candidates for judicial office. A system of inviting applications, as is prevalent in Canada, or an independent body for judicial selection, as in the United Kingdom, remains unthinkable in India.
-
-Second, the lack of an effective mechanism to deal with corruption in the higher judiciary in India has had the effect of perpetuating the menace. The Judges (Inquiry) Act, 1968, is inadequate to tackle the issue and has, for all practical purposes, become defunct. The Supreme Court, in K. Veeraswami vs Union of India (1991), held that, for registering a First Information Report against a judge of the higher judiciary, the permission of the CJI is a necessary precondition. As lawyer Prashant Bhushan rightly observed, “the police does not dare approach the Chief Justice for permission to investigate, unless they already have clinching evidence, which they cannot get, unless they investigate” (“Judicial Accountability or Illusion?”, Economic and Political Weekly, November 25, 2006). Although the United Progressive Alliance government facilitated the passage of the Judicial Standards and Accountability Bill in the Lok Sabha in 2012, the Bill lapsed with the dissolution of the 15th Lok Sabha in 2014. The subsequent legislative effort to revive the Bill, with some changes, also remained a non-starter. The impeachment of erring judges, as suggested by Articles 124(4) and 217(1)(b) of the Constitution, has proved to be a failure. Likewise, the in-house mechanism adopted by the Supreme Court in 1999 has not proved to be fault-free or even effective.
-
-COMMENT | A case for judicial introspection
-
-Earlier crises, different responsesBut these considerations could not have been reasons for the CJI not to act promptly upon the concerns allegedly expressed by Justice Mehta. On the contrary, the lack of a permanent systemic solution to the issues raised should have been an additional reason for the CJI to take remedial measures expeditiously and diligently, and to do whatever was possible within his authority. The situation called for judicial statesmanship. In 1990, when an inquiry was underway against Justice V. Ramaswami for alleged misconduct, he was advised by then CJI Sabyasachi Mukharji, to take leave and keep away from judicial work.
-
-Thereafter, when the impeachment motion against Justice Ramaswami failed in Parliament due to the Congress party’s strategic abstention, the judge attempted to resume judicial work, with about nine months of his tenure remaining.
-
-However, then CJI Venkatachaliah refused to allocate any cases to him for hearing, notes Justice K. Chandru in his book, Who Will Judge the Judges? (2026). Even last year, when partly burnt currency notes were reportedly found in the outhouse of Justice Yashwant Varma at his Delhi residence, then CJI Sanjiv Khanna, quickly transferred him to the Allahabad High Court, where he was not allocated any judicial work, practically. In the reported decision in XXX vs Union of India (2025), the Supreme Court emphasised the responsibility of the CJI in matters relating to judicial integrity and allegations of corrupt practices.
-
-Justice Sharma allegedly claimed that the CJI is proximate to him. This was a factor that led to undesirable and avoidable speculations. Given the nature of the allegations and their immediate verifiability, it was imperative that the CJI acted promptly and convincingly, so that further damage to the system and the institution could have been reduced, if not prevented altogether.
-
-Kaleeswaram Raj is a lawyer at the Supreme Court of India
-
-[Read full article](https://www.thehindu.com/opinion/lead/judicial-integrity-a-case-the-court-cannot-ignore/article71435971.ece)
-
----
-
-### DC Edit | Delhi Horror: Court Must Step In
-*Deccan Chronicle · Editorial*
-
-The collapse of a five-storey building in Delhi, in which seven persons, mostly students, have died, is a testament to corruption and inefficiency in the city administration, which allowed people to flout safe construction rules to earn a few thousand rupees more.
-
-The 50-foot-tall building was constructed on a 55-square-yard plot without an adequate foundation to keep the structure stable. Yet, local officials ignored the violations, permitting students to live in precarious conditions.
-
-This is not the only building to have violated the fundamental rules of structural engineering. A seven-storey structure under construction on a 50-square-yard plot collapsed in August. Every year, hundreds of people die in poorly constructed structures built by compromising safety standards to lower construction costs.
-
-According to Delhi chief minister Rekha Gupta, the accumulation of water, combined with ongoing repair work in the basement, led to the collapse of the building. The water reportedly seeped into the foundation of the 30-year-old building, beneath which the soil was already weak.
-
-The Delhi police arrested owner, Hariram Gupta, who flew to Bhiwadi in Rajasthan after the building collapsed. Officials of the Delhi municipal administration and utilities should not escape culpability for failing to bring the violation to the notice of the town planning department for action.
-
-Though the Delhi government sacked five civic officials, such unfortunate incidents will not stop as long as politicians who head governments ignore the wanton breaking of rules and compromise of safety requirements.
-
-The Delhi high court has issued notices to the Municipal Corporation of Delhi and Delhi University over the incident, which is a welcome development. However, instead of focusing on this particular incident, the court should formulate rules to ensure that action is taken against officials for allowing such construction and failing to bring such violations to the notice of the town planning department for further action.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-delhi-horror-court-must-step-in-1985628)
-
----
-
-### DC Edit | Meetings Show India-China Ties Entering Positive Turf
-*Deccan Chronicle · Editorial*
-
-The first Corps Commander-level meeting of the Indian and Chinese armies in the Eastern sector on Sunday held a particular significance because it was held in Arunachal Pradesh. But the meeting is not to be seen in isolation so much as being another exchange in a series of engagements through which attempts are being made to normalise relations after a low was hit in the standoff at the LAC in 2020 after the Galwan clashes had left casualties on both sides.
-
-Coming as the meeting did not only amid conflicting territorial claims but also at a time of building tension with a strong military presence of both sides across the LAC in an Indian state on whose status China has chosen to keep harping about an old territorial claim, it carries a signal that China was prepared to yield some ground to India’s viewpoint that the boundary question has to settle first.
-
-Post-Galwan, several Corps Commander meetings were held, invariably in the Ladakh sector. The move to include two more sectors came up in NSA’s meeting with Chinese foreign minister Wang Yi in China last month and the meeting at the Vacha-Damai border point was a direct consequence of that. Considering how India has been insisting that peace on the LAC will remain a core component on how it chooses to further ties with China, the location in Arunachal Pradesh as well as the timing can be seen as a confidence-boosting measure.
-
-It augurs well for ties to get a further boost in continuing dialogue as China’s President Xi Jinping is expected to attend the BRICS summit in New Delhi that begins later this week.
-
-There had, of course, been wider breakthroughs which had come soon after Prime Minister Narendra Modi and President Xi had met in the previous SCO summit in Tianjin, China, in 2025 after which visa services were resumed, so too direct flights as well as permission for the Kailash Mansarovar Yatra.
-
-The brief Modi-Xi interaction in Bishkek is bound to have given further impetus to the dialogue processes that might help in not letting the border tensions boil over into another event that neither leader might like to encounter when the time is such the world situation fraught.
-
-Given the fact that a global geopolitical churn is being witnessed since the return of Mr Donald Trump to the White House, the BRICS summit takes on added significance, especially at a time when China is aiming at a bigger role in affairs of the Global South while India has been at it for a while now in gaining recognition as a leading voice of that grouping. Furthermore, Mr Xi’s visit would carry an even greater import as he is scheduled to be at the BRICS before his summit with Mr Trump in Washington.
-
-While China, India and, to an extent, Russia see the present situation as an incentive to forge an alternative world order, who makes the sharpest moves in New Delhi will be a matter of interest. India may, however, place a greater emphasis on playing the summit host even as it aims to further its ties with China after the great reset of 2024.
-
-Face-to-face meetings between Mr Modi and Mr Xi have only led to more positive developments after their first bilateral meetings in Ahmedabad and Mamallapuram near Chennai had not produced the desired results of peace on the border before developing other aspects of the relationship.
-
-The signs before the anticipated meeting of India and China leaders at the BRICS summit have been rendered a little more optimistic after the representatives of the armies interacted in Arunachal Pradesh.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-meetings-show-india-china-ties-entering-positive-turf-1985619)
-
----
-
-### A Ganesh Chaturthi without PoP pollution
-*Deccan Herald · Editorial*
-
-With Ganesh Chaturthi around the corner, the emphasis on ecofriendly celebrations is timely. The Karnataka government’s push against Plaster of Paris (PoP) and chemically coloured idols deserves public support, not merely as a regulatory requirement but as an environmental responsibility. The high court has directed the state government and local authorities to strictly enforce the existing ban on the manufacture, sale, and immersion of PoP idols. PoP does not dissolve easily in water and contributes to siltation and oxygen depletion, while chemical paints may contain toxic heavy metals that contaminate water bodies and harm aquatic life. Enforcement must be combined with awareness and proactive facilitation to ensure that religious sentiment does not conflict with environmental protection. A festival associated with Ganesha, traditionally believed to have originated from clay, offers a fitting occasion to demonstrate that faith and ecological responsibility can coexist.
-
-Ganesh Chaturthi also occupies a deeper place in India’s history. In 1893, Bal Gangadhar Tilak transformed what had largely been a private household observance into a public festival, using it to bring people together at a time when the British restricted political assembly. It became a symbol of solidarity across caste and community. Unfortunately, the character of the festival has since changed. The traditional instruments and folk performances that once accompanied immersion processions are increasingly giving way to towering speakers, DJ systems, and remixed music, as local committees compete over sound and spectacle. Such systems, producing 100-120 decibels, can cause hearing damage and distress to vulnerable residents. The Supreme Court has ruled that loudspeakers are not an integral part of any religious practice, and has laid down strict guidelines for their use.
-
-Special teams begin checks, seize PoP idols across KarnatakaOf greater concern is the disorder that sometimes accompanies these processions. Route disputes, provocative music and slogans, local rivalries and rumours amplified on social media can turn celebration into confrontation. The violence in Nagamangala in September 2024 and the stone-pelting during an immersion procession in Maddur in 2025 are reminders that festivity can quickly curdle into a law-and-order crisis. The festival should unite, not divide. To that end, the organisers must firmly adhere to the routes, sound limits and timings set by the police, rather than treat every restriction as an infringement of religious freedom. There is nothing devotional about music that disturbs entire neighbourhoods or conduct that provokes another community. Ganesha is revered as Vighna Vinashaka, the remover of obstacles. The truest tribute to him would be to ensure that the festival does not itself become an obstacle to peace, public order, environmental health, and the everyday lives of others.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/a-ganesh-chaturthi-without-pop-pollution-4137316)
-
----
-
-### Payout farce exposes NCLT’s flawed process
-*Deccan Herald · Editorial*
-
-The decision of a special bench of the National Company Law Tribunal (NCLT), headed by its president Justice (Retd) Anupinder Singh Grewal, to stay an order approving a Rs 6.25 crore payout plan against claims of over Rs 22,006.57 crore against Essel group founder Subhash Chandra has only exposed the tribunal’s poor functioning. Public outrage forced the special bench to put the plan in abeyance, and the bench itself was constituted only after the controversy erupted. But for this afterthought, a huge financial claim would have been settled with a repayment of just 0.03% — that’s a haircut of 99.97%. It was rightly described as a mundan. The creditors included some big names from the banking and finance sector. Some of them have appealed the NCLT’s decision. An FIR has also been filed against Subhash Chandra for fraud and breach of trust.
-
-Subhash Chandra has argued that he did not personally borrow money and was only a guarantor for the loans raised by three group companies. Isn’t a guarantor liable for the actions of those companies? The case must be seen against the backdrop of bans harassing thousands of ordinary borrowers and guarantors, many of whom have faced property confiscation or even been driven to suicide under repayment pressure. The NCLT arrived at Rs 6.5 crore by deducting Rs 25 crore — the reported worth of Subhash Chandra’s house — from his declared assets of Rs 31.79 crore. He had to have a roof over his head, no? Yet questions persist about his net worth, which has at different times been declared as Rs 45,888 crore, Rs 40,562 crore, Rs 39.8 crore, and Rs 31.79 crore.
-
-CBI FIR against Subhash Chandra for 'inflation' of net worth to secure nearly Rs 1,000 crore in loansThe repayment plan was approved by a voting support of 80.81%, but 61.78% of that share came from associates or parties related to Subhash Chandra. The NCLT has now said the procedure was wrong. India has seen predatory practices where billions have been siphoned off through haircuts, write-offs, and waivers favouring the wealthiest and most resourceful persons and corporates. Subhash Chandra’s case may still become one such case, because the last word is yet to be said. Vijay Mallya had reason to congratulate Subhash Chandra. He said Rs 14,100 crore was recovered from him against a judgment debt of Rs 6,203 crore. He must be wondering why someone who paid Rs 6.5 crore against a debt of Rs 22,000 crore thrives in India while he is in exile in England.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/payout-farce-exposes-nclts-flawed-process-4137315)
-
----
-
-### 'India must look beyond unicorns to measure startup success': Akhilesh Tuteja
-*Deccan Herald · Opinion*
-
-Bengaluru: India's startup ecosystem is moving beyond consumer-facing products and conventional software, solving complex challenges across agriculture, energy, smart manufacturing, space and other sectors. At the same time, investor attention is shifting towards AI, semiconductors, infrastructure and industry-specific applications, with increased scrutiny of profitability and business sustainability.
-
-KPMG's Venture Pulse reports show that India's VC exit value in Q4 2025 reached its second-highest level on record. KPMG India Partner and National Leader, Clients and Markets, Akhilesh Tuteja, in an interview with DH’s Tejaswini S, discusses where India's startup ecosystem is heading. Edited excerpts:
-
-How has India’s startup ecosystem evolved over the years?
-
-There is a broad diffusion of innovation happening in the country. Innovation is happening in all directions. People's learning agility has dramatically improved, enabling startup founders to learn from experience rather than only in their family office-backed businesses. DeepTech, which is technology built on advancements in scientific discoveries, gets more attention because it is newer and more visible, but there is equally significant innovation happening at the grassroots level using conventional technologies.
-
-Where is investor attention moving?
-
-From a sectoral perspective, agriculture remains a major focus area in India, followed by energy technology and smart manufacturing, making factories autonomous and efficient. Space is also seeing significant interest, while FinTech continues to have relevance because of its role in social inclusion and affordability. On the technology side, AI remains a major area of interest, particularly vision AI. There is also growing interest in quantum technologies, involving the use of particles at the quantum level to develop powerful computers and innovations in semiconductors and sensor-based technologies. Across Asia, KPMG's latest Venture Pulse report recorded growth of $31.8 billion in Q1 2026, up from $26.2 billion in Q4 2025, driven by AI, semiconductors and infrastructure. The next phase of VC growth in AI is expected to be across AI-first businesses, AI applications, infrastructure and industry-specific solutions.
-
-AI is everywhere. But are we using it where it doesn’t belong?Why are investors moving into these areas?
-
-There are two important reasons. First, the potential market is significantly larger in areas such as AgriTech and energy technology. Even with considerable competition, investors are attracted because the market opportunity is substantial. The second is the opportunity to be the first to solve a problem. If a startup solves a problem before others can, it can create significant value. The latter is a relatively riskier bet, but the upside is very high, while the former is less risky.
-
-How have investor expectations changed?
-
-There are more people willing to experiment than earlier. At the same time, investors are becoming more selective about the businesses they back. There is greater scrutiny of profitability, burn rates and the sustainability of business models, as evidenced by trends in recent KPMG Venture Pulse reports, particularly in e-commerce and quick commerce. Corporate investors also have different expectations from traditional VCs, as they may consider strategic benefits alongside financial returns. A car manufacturer, for example, may invest in technologies related to fuel efficiency, connected vehicles or autonomous driving because access to such innovation can be more important than an immediate financial exit.
-
-With almost every startup calling itself an AI firm, what separates an AI startup from an AI-enabled business?
-
-There is AI everywhere. The question is whether AI is being used to solve the core problem or simply to enable a solution. Content generation, for example, has become a general-purpose application of AI and does not necessarily make a company an AI-first business. On the other hand, consider autonomous systems in space. Making a satellite operate in space is one thing, but developing a vehicle that can move around and collect space debris autonomously is a much harder problem. That is where AI becomes the core of the value-creation, rather than simply a supporting feature.
-
-What are India's biggest gaps in building a global innovation ecosystem?
-
-The bigger gaps are around R&D capital and the ability to protect intellectual property. Traditionally, R&D funding has relied heavily on government policies, incentives and university grants. Globally, private companies are investing heavily in fundamental R&D, and India does not yet have an equivalent ecosystem at the same scale. However, applied research, which aims to solve immediate challenges in the real world, is underway in areas such as agriculture, MedTech and healthcare, yet there is still a gap compared with countries such as China.
-
-How should India measure its startup success?
-
-The number of unicorns is not necessarily the best metric because it measures valuation rather than impact or relevance. For India, the number of entrepreneurs, people impacted and jobs created could be more meaningful indicators. Livelihood also matters: whether a job needs to be done by a human and whether it pays enough. Ultimately, we should look at measures such as per-capita income and the unemployment rate. Not every company needs to become a unicorn. Innovation can happen within a smaller ecosystem and still solve important problems for the country.
-
-[Read full article](https://www.deccanherald.com/business/india-must-look-beyond-unicorns-to-measure-startup-success-akhilesh-tuteja-4137287)
-
----
-
-### Airlines in India have no incentive to do their job right
-*Deccan Herald · Opinion*
-
-Last month, an Air India A320 flying from Phuket to Delhi lost about 300 feet of altitude during cruise. About 20 passengers and four cabin crew members were injured. In the minutes that followed, with people still hurt in the aisles, cabin crew were on the public address system asking passengers not to record what had happened.
-
-Think about that for a moment. Not the request itself, which might have been panicked instinct, but the fact that in a cabin of injured and shaken people, the announcement that got made was about cameras. Whoever gave that instruction had decided that footage circulating online was the pressing concern. People were bleeding, and the priority was the optics.
-
-The Internet had already made up its mind: the airline was negligent, the fleet neglected, the service culture rotten. The pilot-in-command, it emerged, had tested positive for cannabis and told investigators he slept for 35 minutes during the flight, while the aircraft's fault display recorded nine warning messages inside a single minute. The co-pilot took control and landed the aircraft safely in Delhi. Almost nothing the public believed about that flight was correct, and yet the alarm was not misplaced. That gap, between reaching roughly the right level of concern and reaching it through entirely the wrong reasoning, describes the condition of the market rather than the failings of the audience.
-
-Air India's A320 plane suffered glitches, turbulence during Phuket-Delhi flight: ReportAviation passengers in India have remarkably little ability to punish an airline for treating them badly. We know this because in December 2025 IndiGo cancelled roughly 4,500 flights across 10 days, stranded some 10 lakh passengers, drew show-cause notices from the regulator, had fares capped by government order, and watched the DGCA suspend its crew rest rules to restore capacity. Within months, IndiGo's market position was substantially what it had been before. Nothing stuck.
-
-None of this was a failure of information. The regulator published its findings, the chief executive apologised, and the collapse ran on every front page for a fortnight. The airline had known since 2023 that revised duty and rest norms were coming, and sold a winter schedule it could not legally crew anyway. Everyone knew what had happened, and it did not matter, because IndiGo carries more than 60% of domestic traffic, Air India most of the rest, and on a great many routes the practical choice is one carrier or a train.
-
-This is what usually gets missed in discussions of information asymmetry in Indian aviation. The asymmetry is real, since no passenger can observe rostering practice or fatigue culture before booking, but captivity is the larger problem, opacity compounds it, and the commercial consequence follows.
-
-Brand equity is goodwill a firm draws on when things go wrong, expensive to build, and invisible in ordinary conditions, which is why firms build it only when they expect the investment to be called upon. An airline whose passengers cannot go elsewhere has little reason to expect that call, so it invests in what passengers can see, fare and schedule, and treats the rest as overhead. Safety is not purely a consumer signal, of course, since regulators, insurers and the cost of an accident impose their own discipline. The damage happens below the threshold where those disciplines bite: the crew buffers never built, the fatigue reports nobody acts on, the schedule sold before anyone checks it can be legally crewed.
-
-IndiGo's lean-staffing model was praised as operational efficiency for a decade, and rightly understood that way until the week it was not. Air India spent decades being tolerated rather than chosen: a brand in the cultural sense, but for most of its history a default in the commercial one, and defaults do not need goodwill.
-
-The Tata acquisition was a serious attempt to change that. Then came Ahmedabad in June 2025, where 241 of the 242 people aboard AI 171 died, along with 19 on the ground, in a crash still unresolved. Add the Phuket incident, and a brand 14 months into building a reserve of public trust is being asked to draw on one that does not yet exist.
-
-IndiGo flight hits pole while parking at Srinagar airportWhat might help, is unglamorous. The DGCA collects the operational data that separates a well-run carrier from a lucky one, and publishes almost none of it. Crew ratios, fatigue reports filed, flights sold in a season that could not be crewed: none of this is commercially sensitive. The obvious objection is that a regulator willing to suspend its own rest rules under pressure will not be shamed by its own statistics, which is fair. But publication changes who is watching, and the press and corporate travel desks are harder to wave through than a show-cause notice.
-
-Indian aviation is short of neither regulation nor demand. What it lacks is any mechanism by which an airline that does the job properly ends up commercially better off than one that does not. Until that changes, the incidents will keep coming, the public will keep reaching for the wrong explanations, and airlines will keep worrying about the recording rather than about what the recording shows.
-
-Hardik Sen is Programme Officer at XIM University, Bhubaneswar.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/airlines-in-india-have-no-incentive-to-do-their-job-right-4137566)
-
----
-
-### We must fiercely reject VHP’s divisive mandates
-*Deccan Herald · Opinion*
-
-The festivities surrounding Durga Puja have always been an inclusive celebration in West Bengal. They mark an annual occasion that is Bengali, rather than Hindu, cultural rather than religious, drawing people of all faiths to it.
-
-But this year, after the Bharatiya Janata Party (BJP) ended Mamata Banerjee’s 15-year rule in West Bengal, a shadow has fallen over this all-embracing festival. The Vishwa Hindu Parishad (VHP) has announced a ban on Muslims participating in the organisation of Durga Puja and called for restrictions on non-vegetarian food during the festivities.
-
-This exclusionary impulse is alien to the spirit of the region. To attempt to compartmentalise Durga Puja into a rigid, vegetarian, single-faith enclave is to fundamentally misunderstand West Bengal’s identity. The land’s modern consciousness was forged by a tradition of radical pluralism, championed most famously by its two greatest literary titans: Rabindranath Tagore and Kazi Nazrul Islam.
-
-Tagore envisioned a world "where the mind is without fear, and the head is held high," a world not "broken up into fragments by narrow domestic walls." His philosophy centred on the ‘Religion of Man’, an understanding that spiritual truth is realised through human love and connection, transcending institutional dogma.
-
-Kazi Nazrul Islam, the rebel poet, embodied a fierce, lived syncretism. A Muslim, Nazrul composed some of the most moving Shyama Sangeet (devotional songs to the Goddess Kali) and Bhajans in Bengali, while simultaneously writing orthodox Islamic ghazals.
-
-In his poem Samyabadi (The Egalitarian), Nazrul proclaimed that the human heart is the ultimate temple and mosque, where all religions meet. It is this poetic lineage that has historically shielded West Bengal from losing its soul entirely to sectarian politics. The collective consciousness of the region understands that festivals belong to the community, not just a creed.
-
-VHP bars participation of Muslims in garba, dandiya events in Maharashtra; sets rules for organisersIndeed, Muslims play an active, indispensable role in organising and fundraising for Durga Puja across West Bengal. They serve as key members and presidents of neighbourhood puja committees. Even the divine form of the goddess owes its existence to this harmony; in clay-modelling hubs like Kumartuli, many Muslim artisans have spent generations meticulously sculpting the very idols that Hindus worship.
-
-In turn, this deep-seated reciprocity defines the region's entire calendar. In the working-class neighbourhoods of the city, Hindus actively participate in preparations for Muharram, helping their Muslim neighbours build tazias and organise peaceful processions. When December arrives, Hindus and Muslims line up outside historic churches to hear the midnight Christmas Eve Mass, seeking peace under the same roof. Eid is an occasion for visiting Muslim friends to share sewai; Christmas lights up Park Street for every community; and the solemn processions of Muharram draw respectful onlookers from all walks of life.
-
-This seamless intermingling is even more remarkable when one considers that West Bengal survived the painful, blood-soaked dissection of Partition. The people of West Bengal looked into the abyss of communal madness and consciously chose to rebuild a society based on a shared linguistic, cultural, and humanistic pride. They chose to remember Tagore and Nazrul rather than the architects of division.
-
-The VHP’s current demands — of identity checks at pandals or imposing food restrictions under the guise of purity — are a direct attack on this historical resilience. Dictating dietary choices during Durga Puja is particularly absurd in West Bengal, where offering fish to the goddess is an ancient, scripturally backed tradition in many households and community pujas. Imposing a pan-Indian, vegetarian uniformity onto a deeply distinct regional tradition is an act of cultural erasure.
-
-'Don't poison youth with impure mindset': VHP slams Rahul for 'Manusmriti' remarksMore dangerously, these bans are designed to divide society and poison people's minds. When you tell a community that they are no longer welcome in a festival they have helped organise, fund, and celebrate for generations, you inject a slow-acting venom into everyday relationships.
-
-If these communal divisions take root, we risk undoing decades of social cohesion. The strength of a society lies not in its ability to enforce conformity, but in its capacity to celebrate diversity. Durga Puja has thrived for centuries precisely because it opens its arms to all, acting as a mirror to West Bengal’s syncretic soul.
-
-However, with YouTubers and Instagrammers criticising the VHP for trying to impose restrictive dietary and artistic rules on Durga Puja, the Right-wing organisation has now sought to do some damage control. Denying reports on its attempts to impose vegetarianism during this period, it, however, maintains that it wants all rituals to be ‘satwik’, the puja themes to be ‘suitable’ and the puja grounds to be clean, each of which is coded. It has also not denied that it wants Muslims to be excluded from the festivities.
-
-To succumb to the politics of exclusion is to insult the legacy of Tagore, to silence the songs of Nazrul, and to disrespect the wisdom of everyday citizens who chose peace over Partition's scars. We must fiercely reject these divisive mandates, ensuring the pandals remain open to all, and the festival remains what it has always been: a triumph of light over darkness, unity over division, and humanity over hatred.
-
-Smita Gupta is a Delhi-based journalist. X: @g_smita. (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/we-must-fiercely-reject-vhps-divisive-mandates-4137592)
 
 ---
 
