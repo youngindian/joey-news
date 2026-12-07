@@ -1,3 +1,798 @@
+## 7 December 2026
+
+### China's Tianwen-2 Probe Collects First Samples From Asteroid Kamo'oalewa [WATCH]
+*Mashable News Staff · technology*
+
+China's Tianwen\-2 probe has collected its first samples from near-Earth asteroid 2016 HO3. Per the China National Space Administration (CNSA), the probe made a touchdown on Saturday, December 5, at 9:29 am IST. The asteroid, also called Kamo'oalewa, is a quasi-satellite or quasi-moon, of Earth. While it orbits the Sun, Kamo'oalewa also loops alongside our planet. The Tianwen-2 mission makes China the third country to sample an asteroid, after Japan and the United States. Footage from an onboard camera confirmed the material was gathered.
+
+## Tainwen-2 Excavation
+
+Per CNSA, the spacecraft used autonomous navigation to match the asteroid's rotation rate and orientation, then hovered 30 meters above the sampling site. It descended vertically and touched the surface. A sampling device that uses brushes and high-velocity gas, called an "excitation sampler" by CGTN, collected the material before the probe lifted off.
+
+> — Ian (@deepbluedot) December 5, 2026
+
+> Watch an asteroid tumble - oddly mesmerizing.  
+> This 25m/90 ft rock loosely orbits Earth. China has a probe orbiting/landing on it right now, and will bring back samples.  
+> We live in a fascinating, dangerous neighbourhood. https://t.co/NqGQBnuM9H video: CNSA pic.twitter.com/KSqwzp2rc9
+> 
+> — Chris Hadfield (@Cmdr\_Hadfield) December 6, 2026
+
+## Asteroid Kamo'oalewa: Discovery & Origin
+
+The quasi-moon was discovered by Pan-STARRS in Hawaii in April 2016. It is the same observatory that first spotted the interstellar interloper 3I ATLAS. Meanwhile, the Chinese probe Tianwen-2's snapped image suggests that Kamo'oalewais is only around 20 meters across. Its origin, whether it is a chunk of the Moon or a plain asteroid, is still argued over. Mikael Granvik of the University of Helsinki told SpaceNews the new evidence points to an asteroidal origin.
+
+> 2016HO₃ pic.twitter.com/rQQ8P4xrth
+> 
+> — SegerYU (@SegerYU) December 5, 2026
+
+## Tiamwen-2 Mission
+
+Tianwen-2 launched on May 29, 2025, on a Long March 3B from Xichang and has travelled over 1 billion km. It first spotted the asteroid on June 6, 2026, and closed to 20 km by early July. No spacecraft had studied 2016 HO3 up close before. The return journey of Tianwen-2 is in April 2027, with samples due on Earth by the end of 2027. The probe then heads for comet 311P, with ETA due in 2035.
+
+**See Als**o: Japan's Hayabusa2 Snaps Torifune The Snowman Asteroid To Demo 'Planetary Defence'
+
+Cover: Chinese Space Agency
+
+---
+
+### AI at home: You can create your own local ChatGPT, here is a guide to do it
+*Javed Anwer · general*
+
+## The most common way for all of us to use AI is through a subscription of something like ChatGPT, Claude, and Gemini. But what if you want to run your own local AI on your home computer or laptop? In 2026 it is certainly possible.
+
+In 2026, both hardware and software has improved to a level where running local AI is viable and practical.
+
+New Delhi,Dec 7, 2026 13:53 IST
+
+If you actively use AI in your life, chances are that you do it through a subscription or through a free – but limited – account you have created with ChatGPT, Claude, and Gemini. Or you possibly use it through apps like Instagram, X aka Twitter where Grok rules royally, and so on and so forth. Some of you, who work in big companies, might also be using AI through the tools your company has provided. I mean you get the idea.
+
+But what if you want to use AI locally, that is on your personal laptop or a home computer without paying OpenAI, Google, or Anthropic? Or without creating any account at this website or that. What if you want to use AI in a manner where you don’t even need to be connected to the internet to use it? In 2026, we are finally at a point where local AI in a viable and practical manner is a possibility. You can run your own AI bot on your local home computer.
+
+Sure, it is not as powerful and intelligent as what you get from the current frontier AI models from OpenAI and Anthropic. But this local AI is as good as the best models from late 2024 and early 2025. And it is free and unlimited.
+
+So, how do you go about it? Let me explain with a quick guide.
+
+### What will you need
+
+If you want to run your own local AI model at home, you do need a few items. Chiefly:
+
+1- A relatively new and powerful computer. AI needs a lot of computing power to run, and more importantly a ton of RAM in that computer. But the good thing is that in 2026, such machines are fairly easy to find even if they are not always very pocket-friendly.
+
+To start with, you will need a laptop or a home computer with at least 16GB video RAM. Or 16GB unified RAM, in case of the Apple Mac computers. This will let you run the basic — but still fairly powerful — AI models locally. Although, if you can afford, the better machines would be the ones with more RAM — say 24GB to 32GB minimum. Or a computer with something like Nvidia RTX Spark.
+
+What is the price of such a computer? The Mac mini with 16GB RAM nowadays can be bought for around Rs 90,000 — lower if there are discounts. The iMac with similar RAM costs close to Rs 1,50,000. A laptop with RTX Spark, or Mac with 32GB or higher RAM, are more expensive with their prices starting above Rs 2 lakh.
+
+We will get into the economics of running local AI models in a bit.
+
+2- You will need a program that lets you manage and access local AI models. For regular users, the most popular — and easy to use — nowadays is LM Studio.
+
+3- A local open-source AI model like Google Gemma 4 12B. Or Qwen 3.8 27B.
+
+To run AI locally you need a program like LM Studio.
+
+### How to setup local AI: Example with Mac mini 16GB and Gemma 12B
+
+In 2026, running an AI model locally has become quite easy thanks to fast hardware that is now available, and thanks to the efforts of the Chinese AI companies that have pushed the entire tech industry to get serious about open source AI models.
+
+Given the improvements, recently I wanted to try what is possible in terms of local AI with consumer hardware — the kind of machines that people can go out and buy in the local electronics store. To run my experiment I choose the base variant of the Apple Mac mini M6. This is the bare minimum machine I would consider for the local AI. It has 16GB unified RAM, the M6 chipset that has been specifically tuned for local AI, and a fairly robust software. It is also, at a price of lower than Rs 1 lakh, one of the cheapest options for local AI.
+
+Given its 16GB unified RAM, I am somewhat limited in terms of the AI model I can run on it. You see, out of 16GB some 2-3GB is reserved by the operating system. So the available amount of RAM that I can utilize for the AI is somewhere around 12GB. But let’s not worry about it and get into the nuances because they can be handled automatically by LM Studio.
+
+LM Studio is your first step on the journey to local AI. It is a program, like Chrome, which you download on your computer and install it.
+
+For my experiment, I used LM Studio Bionic — the new version which can also use the local AI as an agent. That is to say that you can use local AI not just as a chatbot but also as a tool that can do certain tasks autonomously on your computer.
+
+After installing LM Studio Bionic, you will need to go into Settings and then Local Models. Inside you will see a list of all the models available for your computer. LM Studio automatically creates a list that is suitable for your computer.
+
+For a 16GB Mac, currently the best local AI model is Google Gemma 4 12B. It is a very small model — just 12 billion parameters — but if you want to go above it — for example to something like Qwen 3.8 27B, which is phenomenal, you need a computer with around 32GB RAM.
+
+Anyway, I chose the Gemma 4 12B for the Mac mini 16GB and downloaded it via LM Studio. Once downloaded, I selected it and started my work with the local AI.
+
+### What can you do with this local AI?
+
+You can do a lot. The local and open-source AI models may not be as powerful as Claude Mythos and ChatGPT Sol, but in 2026 they are as good as many powerful models from the early 2025. The Gemma 4 12B, despite its small size, is a very capable AI model that can in 2026 match or surpass in many tasks small, limited, and free versions of ChatGPT and Claude.
+
+The Mac Mini M6 is one of the most affordable ways to run local AI models.
+
+After installing Gemma 4 12B locally, I have been pushing it with various tasks. It is a reasoning model, which means it shows its chain of thoughts, and is all the more smarter for it. For regular chit-chat on various topics, Gemma works as good as the basic versions of the latest Google Gemini and ChatGPT. On the Mac, even the speed at which it generates tokens is fast enough. You don’t have to wait more than a few seconds to get your answers, although when the context length — say if you upload a PDF to it — is extremely long, the initial response can take a minute or two.
+
+Gemma 4 12B running locally is also more than capable of basic coding tasks, or writing some quick scripts. In other words, it works fairly well for some vibe coding. For example, I asked it to create a basic website through which I can keep track of the movies and TV series I watch. A sort of digital notepad with structured input fields where I can put in details. And it created that, although unlike ChatGPT Pro or Plus, which will do it in minutes, Gemma 4 12B took around 15 minutes to do it.
+
+More significantly, Gemma running locally is great at doing basic writing. Ask it to write an email reply, and it does that exceedingly well. Ask it to summarise a sales report, or a scientific paper in PDF format, and then write a response, it does so extremely well. Ask it to create text for flyers and posters, it does that extremely well.
+
+### Local AI vs ChatGPT subscription for regular people
+
+The big question: what is the economics of running AI locally? And is it worth the price?
+
+I feel it depends. But the good news is that local AI in 2026 is finally at a stage where it is not just easy to install but is also quite useful. How useful depends on what all you can install and what all you are looking for.
+
+In terms of cost, I think the sweet spot is something like the Qwen 3.8 27B. This model will need a fairly powerful machine, something like Mac mini with 32GB RAM. This would have a starting price of around Rs 1.5 lakh — although the full setup would be close to Rs 2 lakh minimum. This is not a bad price to have access to something like Qwen 3.8 27B all the time without usage limits.
+
+The reasons to run AI locally are several. It is more private. No data leaves your computer. This may make running local AI a good option for doctors, lawyers, journalists and all those who are doing work that is confidential in nature.
+
+Similarly, local AI also means you can access AI without running into usage limits, which often hinder people who are using free or basic tiers of ChatGPT, Gemini and Claude. You also get to use AI for experimenting with your ideas and thoughts without running into judgement calls from the likes of Claude.
+
+At the same time, running a local AI model could be a great way for giving your children the ability to experiment with AI. The chats never leave the computer, the usage meter is never running, and the tokens do not incur unwarranted expense. You can tinker, play with AI, understand it and use it without running into artificial limits.
+
+But at the same time, there are drawbacks as well. The biggest is that local AI, and more so if you are running it on a basic computer with just 16GB RAM, is not as smart or capable as the latest AI models that you can get through a $200 (Rs 2000) a month subscription. Even with the Pro plan, your yearly expense to something like Claude and ChatGPT would be some Rs 25,000. That is around 13 per cent of what you will spend on a Rs 2 lakh computer.
+
+Unless you already have a powerful computer, or you absolutely want local AI for reasons specified above, running local AI doesn’t make sense from the cost point of view. But the good thing is that in 2026 we have a choice. The intelligence that we get from local AI has gone up big time and the cost has come down significantly. It is not yet at a stage where it makes monthly subscriptions to ChatGPT and Claude irrelevant. But it is also no longer entirely a hobby project. It is something a lot of people can choose and benefit from.
+
+\- Ends
+
+---
+
+### Tata vs Tata: FM Sitharaman tells group to settle differences behind closed doors
+*Marya Shakil · general*
+
+Finance Minister Nirmala Sitharaman has reiterated that the differences within the Tata Group should be resolved internally, saying the dispute should not spill into the public domain.
+
+In an interview with India Today's Marya Shakil, Sitharaman said her position on the matter had remained consistent and that the parties involved should find a resolution among themselves.
+
+"I repeat that I've been saying this and my position has always been consistent on this matter."
+
+"When I say private, it should be among themselves."
+
+"It can't be spilling over to the public domain and therefore there should be a resolution among themselves rather than, you know, spilling it all out," she said.
+
+Her remarks come at a time when the differences between Tata Sons and its largest shareholder, Tata Trusts, have intensified over the proposed listing of the holding company.
+
+### TATA SONS LISTING DISPUTE INTENSIFIES
+
+The latest developments have brought the listing question back into focus. On November 30, the Tata Sons board approved moving ahead with a listing plan, despite opposition from Noel Tata, chairman of Tata Trusts.
+
+Noel Tata has argued against taking Tata Sons public and proposed restructuring the holding company to allow it to remain privately held. The board rejected his proposal and backed the listing route. The decision was passed after Tata Sons chairman N Chandrasekaran exercised his casting vote, according to reports.
+
+The board's decision was followed by another significant development. Tata Sons has formed a task force led by Group Chief Financial Officer Saurabh Agrawal and Chief Strategy Officer Ankur Verma to prepare the groundwork for a potential stock market listing, reported Bloomberg.
+
+The team is expected to work on internal documentation and prepare a listing implementation roadmap for the Reserve Bank of India (RBI). Tata Sons has to submit the roadmap by December 11. Reports have indicated that the company is preparing for a possible listing between June and August 2027, although the timeline is not final.
+
+The RBI's listing requirement stems from its classification of Tata Sons as a systemically important upper-layer non-banking financial company. The classification carries a mandatory listing requirement.
+
+### LEGAL AND SHAREHOLDER HURDLES REMAIN
+
+Despite the board's decision and the formation of the task force, the path to a public listing is not clear yet.
+
+Tata Trusts, which owns around 66% of Tata Sons, has challenged aspects of the board's decisions in court. The Bombay High Court did not stop the November 30 board meeting from proceeding, but said decisions taken at the meeting would remain subject to the outcome of the case.
+
+Shareholder approval and the continuing legal dispute remain important hurdles. A board-approved plan and a roadmap submitted to the RBI do not, by themselves, mean that the IPO is certain.
+
+Sitharaman's latest remarks come amid these developments, with the Finance Minister once again urging the stakeholders to resolve their differences among themselves.
+
+\- Ends
+
+---
+
+### Bihar Alliance Crisis: Congress Questions RJD After MPs' Delimitation Vote | INDIA Bloc | News18
+*News · general*
+
+A political rift is putting the Congress–Rashtriya Janata Dal (RJD) alliance in Bihar under fresh scrutiny, following the controversy over three RJD MPs reportedly voting in favour of the delimitation-linked legislation despite the party's opposition to the Bills. The MPs named in reports include Mi...
+
+[Read full article](https://www.news18.com/videos/breaking-news/bihar-alliance-crisis-congress-questions-rjd-after-mps-delimitation-vote-india-bloc-news18-10456036.html)
+
+---
+
+### India, Canada set to finalise ambitious trade deal during Modi-Carney talks this week
+*SECTIONS India · general*
+
+New Delhi/Ottawa: India and Canada are set to announce the finalisation of an ambitious trade deal this week following talks between Prime Minister Narendra Modi and his Canadian counterpart Mark Carney, which will mark a new beginning in their partnership beyond the ongoing reset in ties after a nearly year-and-a-half downturn sparked by a diplomatic row, multiple sources said on Monday.
+
+In the first bilateral trip to Canada by an Indian prime minister since 2015, Modi will visit the country on December 11 and 12 as the second stop of a four-nation tour that also takes him to the Czech Republic, the United States for the G20 summit in Miami, and Belgium for wide-ranging talks with European Union leaders.
+
+  
+
+In their talks on December 12 in the Canadian capital Ottawa, the two prime ministers are also likely to deliberate extensively on ways to boost the two-way engagement in areas of LNG (liquefied natural gas), crude oil, refined petroleum products, green hydrogen and critical minerals besides strengthening defence and security ties, the sources said.
+
+It is learnt that the Indian side is expected to flag concerns over continuing activities of the pro-Khalistani elements on Canadian soil, but the issue is unlikely to create roadblocks for overall development of the bilateral relations. However, all eyes are on finalising the Comprehensive Economic Partnership Agreement or CEPA.
+
+Both sides are looking at announcing the conclusion of negotiations on the CEPA that will open up a huge opportunity for bolstering trade and investment ties, including taking the volume of annual bilateral trade to USD 70 billion by 2030, the sources said.
+
+"Canada and India are building a new partnership for a new era -- one reflecting the scale of our economic ambitions and the ties between our peoples," Canadian Prime Minister Carney said on Friday.
+
+During the talks, the Indian and the Canadian sides are also expected to deliberate extensively on boosting cooperation for a free, open and inclusive Indo-Pacific. There have been global concerns over China's increasing military muscle-flexing in the resource-rich region.
+
+Vina Nadjibulla, a foreign and strategic affairs expert and CEO of the Ottawa-based leading think tank the Centre for Strategic Statecraft (CSS), said the CEPA is much more than about reducing tariffs and expanding the trade and economic engagement.
+
+"The trade deal is more than reducing tariffs. For both Canada and India, it is an opportunity to diversify economic relationships, strengthen supply chain resilience and create a more predictable environment for trade and investment," she told PTI.
+
+"Importantly, CEPA can also become the foundation for a much broader economic and strategic partnership, as we have seen in India's relationships with countries such as Australia and the United Kingdom, where trade agreements have been accompanied by deeper cooperation on technology, investment and strategic sectors," she noted.
+
+The two sides are looking to announce the CEPA amid increasingly frosty economic ties that New Delhi and Ottawa have with the Trump administration.
+
+The annual bilateral trade between India and Canada in goods and services stood at roughly USD 30 billion in 2025. Both sides are of the view that there is a huge opportunity to further expand the trade and investment relations.
+
+The sources cited above said both sides may also make certain announcements to enhance energy cooperation, including in the LNG sector.
+
+Canada aims to scale up LNG output to 50 million tonnes annually by 2030 and 100 million tonnes by 2040, while India is the world's fourth-largest LNG importer.
+
+Beyond spot purchases, the Indian side may look at options such as long-term offtake contracts, equity stakes in Canadian export terminals, or joint investments to make Canadian LNG price-competitive for the Indian market, the sources said.
+
+The two sides may also explore the commercial viability of Canadian crude and refined products for the Indian market as part of a broader framework for hydrocarbon security, they added.
+
+The Indian side is keen on Canadian pension funds increasing their investment in India, the sources said, adding they have already deployed roughly USD 50 billion into Indian infrastructure, real estate, and clean energy sectors.
+
+The two sides are also looking at deepening defence and security ties, including the possibility of joint development of military hardware, it is learnt.
+
+In the face of its tense trade ties with the Trump administration, Canada is looking at building a stronger, independent, and more resilient economy.
+
+In the last few months, India and Canada have taken several steps to normalise the relations.
+
+India-Canada relations hit rock bottom following then prime minister Justin Trudeau's allegations in 2023 of a potential Indian link to the killing of Hardeep Singh Nijjar. India dismissed Trudeau's accusation as "absurd."
+
+In October 2024, India recalled its high commissioner and five other diplomats after Ottawa attempted to link them to the Nijjar case. India also expelled an equal number of Canadian diplomats.
+
+However, Liberal Party leader Carney's victory in the parliamentary election in April last year helped in beginning the process to reset relations.
+
+Subsequently, both sides have already posted their high commissioners in each other's capitals.
+
+Last June, Modi travelled to Kananaskis, Canada, to attend the G7 summit.
+
+Modi and Carney held extensive talks on the margins of the summit with a focus on rebuilding the ties.
+
+The relations have witnessed a major upswing since Carney's visit to India in March.
+
+---
+
+### From Assam To Maharashtra: NDA States Fast-Track Delimitation, Women's Quota Push
+*Pragati Ratti · general*
+
+The Assam Assembly has passed the resolution ratifying Constitution (132nd Amendment) Bill, 2026, becoming one of the states to formally approve the proposed constitutional changes
+
+[Read full article](https://www.news18.com/india/from-assam-to-maharashtra-nda-states-fast-track-delimitation-womens-quota-push-ws-lt-10455977.html)
+
+---
+
+### Won't surrender helplessly: Bangladesh Jamaat-e-Islami chief Shafiqur Rahman targets India
+*India Today World Desk · general*
+
+As tensions continue to rise within Bangladesh ahead of former PM and Awami League matriarch Sheikh Hasina's **expected return from exile in India**, as well as the impending **expiration of the 30-year Ganga Water Sharing Treat,** Bangladesh Jamaat-e-Islami's supremo and the country's Leader of Opposition in the Parliament, Shafiqur Rahman, has cautioned India against interfering in Bangladesh's internal affairs, saying Dhaka would not surrender if New Delhi sought to flex its military strength, reported the Dhaka-based outlet, Prothom Alo.
+
+Addressing a rally in Dhaka's Mirpur on Sunday (December 6), Shafiqur urged India to respect Bangladesh's sovereignty and behave like a "good neighbour".
+
+"We do not want to interfere in your country's affairs. You should not interfere in ours either. If you are friends, behave like friends; if you are neighbours, act like good neighbours. We will treat you in the same way. But if you come looking for a show of strength, we will not surrender helplessly to anyone," the Jamaat chief was quoted by Prothom Alo as saying.
+
+Addressing India, the Jamaat chief also said it should focus on its own affairs and stop the "oppression and persecution" of its own citizens.
+
+"Fifty-five years after independence, we still hear that our distinguished, friendly country supposedly wants to occupy our land", Rahman stated. This comes following statements made by leaders in India, like West Bengal Cabinet Minister for Transport and Labour, Arjun Singh, who, back on November 25, had said that, "By December 16, **we will take over Bangladesh**. The way Hindus have been killed in Bangladesh, we will definitely avenge that," reported ANI.
+
+Shafiqur further warned that Bangladesh would not tolerate any attempt to occupy even an inch of its territory.
+
+"Every inch of this country's soil is not merely land; every speck of its dust is a trust entrusted to us. So, the moment any predator casts its gaze on, sets its eyes on or lays its claws upon even a speck of dust of our beloved country, it will be crushed. We will not tolerate this. Do not provoke us. We do not want to see which country is big and which is small," he said.
+
+Statements made by individual politicians in India do not reflect the views of the entire country and New Delhi has categorically rejected allegations of any involvement in Dhaka's internal affairs.
+
+### WILL CHOKE THE CHICKEN'S NECK: GROWING ANTI-INDIA RETHORIC IN BANGLADESH
+
+Shafiqur Rahman's warning to India comes as Bangladesh politicians from several parties **continue to fan anti-India rhetoric in the country**.
+
+For instance, on Saturday (December 5), Nahid Islam, chief of the National Citizen Party (NCP), which is part of the Jamaat-led 11-party alliance, said Bangladesh would be unable to maintain diplomatic ties with India unless there was progress on the Ganga water-sharing treaty, the Dhaka-based The Daily Star reported.
+
+"If we do not get river water, Indian goods will not enter Bangladesh," he said, adding that Indian citizens would not be allowed to work in Bangladesh and India would be denied transit facilities.
+
+Nahid also said India must ensure stability in Bangladesh if it wanted to safeguard its own sovereignty, territorial integrity and stability.
+
+"We have nothing to lose. If India thinks it will attack us from three sides, we have two options. Either we all go into the Bay of Bengal or we choke the chicken's neck," he said.
+
+The country's Prime Minister, Tarique Rahman, on December 1, in an indirect swipe at India, **accused unnamed "hegemonic forces"** of conspiring to destabilise his government and country by using "local agents" to foment violence.
+
+Similarly, back on November 29, in the **midst of a nationwide lockdown by the Awami League**, the ruling BNP's acting General Secretary (in effect the party's second in command), Ruhul Kabir Rizvi had accused India of interfering in Bangladesh's internal affairs and allegedly instigating unrest from behind the scenes through what he described as "Chanakya Neeti".
+
+These are rhetorical statements made by the Bangladeshi leadership, with no evidence to substantiate allegations of India's involvement.
+
+All this comes amid rising political tensions in Bangladesh ahead of **former prime minister Sheikh Hasina's expected return**. The Awami League chief has been living in exile in India since fleeing Bangladesh in August 2024 following a nationwide uprising against her government. Hasina has said she intends to return to Bangladesh by December 31.
+
+Another source of friction is the impending expiry of the 1996 Ganga Water Sharing Treaty between India and Bangladesh, which is due to lapse on December 12 this year. The treaty's future has emerged as a contentious issue in bilateral relations, with Dhaka's opposition leaders increasingly linking water-sharing arrangements to the broader question of ties with New Delhi.
+
+\- Ends
+
+---
+
+### 'Will visit Ayodhya when Lord Ram calls me': Samajwadi Party's Akhilesh Yadav
+*PTI · general*
+
+Lucknow: Samajwadi Party president Akhilesh Yadav on Monday said he would visit Ayodhya to offer his gratitude to Lord Ram whenever the God calls him.
+
+Yadav was asked about his proposed visit to Ayodhya on December 12 during the 'PDA Ka Powerplay' session at the Aaj Tak Agenda event in Delhi.
+
+He was also asked about the significance of the date, just a week from December 6 when the Babri Masjid, where the temple now stands, was demolished in 1992.
+
+  
+
+"Will I not even be allowed to go and thank Lord Ram? If Lord Ram and his people have blessed the Samajwadi Party with victory, then, at least in our Sanatan tradition and the traditions of this land, we should go and express our gratitude," Yadav said at the session.
+
+SP's Awadhesh Prasad won the Faizabad seat, that includes Ayodhya, in the 2024 Lok Sabha polls.
+
+"When the Lord calls, I will go. Those who follow Sanatan Dharma and Hinduism know that one goes for darshan when the Lord calls. There is no fixed date. I will go when he calls me," Yadav asserted, without confirming whether he would for certain visit the temple on December 12 as announced by a party leader.
+
+The former Uttar Pradesh chief minister also questioned the BJP's objections to his religious practices.
+
+"If I am a religious person and pray at home before stepping out, what objection can the BJP have? And if I do not put up pictures of it, what objection can it have?" he said.
+
+BJP chief Nitin Nabin and UP Chief Minister Yogi Adityanath visited the Ram Temple on Sunday.
+
+---
+
+### Assam, Bihar become first states to ratify delimitation bill
+*Aastha Jha · regional, india*
+
+Bihar, Assam ratify delimitation Bill
+
+NEW DELHI: Assam and Bihar on Monday became the first states to ratify the Constitution (132nd Amendment) Bill, linked to the proposed delimitation and women's reservation laws, with Madhya Pradesh following suit later in the day.
+
+All three states are ruled by the BJP-led NDA, and their assemblies cleared the resolution through voice votes."Historic! Today the Assam legislative assembly has ratified the Constitution (132nd Amendment) Bill, 2026, marking a significant milestone in India’s democratic journey and paving the way for greater representation of women in our legislative institutions," Assam CM Himanta Biswa Sarma said in a post on X.
+
+In Bihar, Speaker Prem Kumar declared the legislation passed by voice vote amid protests from opposition parties. They demanded a division of votes but relented as the Speaker proceeded to wind up the proceedings. The ruling NDA enjoys a majority in the House.CM Samrat Choudhary also informed about the ratification of the bill shortly after Biswa's post.
+
+The Constitution (132nd Amendment) Bill and two companion legislations were introduced in Parliament to facilitate the proposed expansion of the Lok Sabha and state assemblies and implement 33% reservation for women. The delimitation exercise is linked to the allocation and redrawing of constituencies.The legislation requires ratification by at least half of the state legislatures.
+
+---
+
+### Girl sings Murugan hymn for PM Modi
+*Unknown · general*
+
+Girl sings Murugan hymn for PM Modi
+
+[Read full article](https://www.indiatoday.in/newsmo/short-videos/girl-sings-murugan-hymn-for-pm-modi-3055773-2026-12-07)
+
+---
+
+### Home loan interest rates rise after RBI repo rate hike: HDFC Bank, PNB, Canara Bank and 3 other banks revise lending rates - The Economic Times
+*Sneha Kulkarni · general*
+
+HDFC Bank, Indian Overseas Bank (IOB), Punjab National Bank (PNB) and Canara Bank have revised their lending rates following the Reserve Bank of India's (RBI) decision to increase the policy repo rate by 50 basis points from 5.50% to 6% on December 4, 2026.
+
+The changes have been announced across various lending rate benchmarks such as the External Benchmark Linked Lending Rate (EBLR), Repo Linked Lending Rate (RLLR), Marginal Cost of Funds-based Lending Rate (MCLR) and the Base Rate and Benchmark Prime Lending Rate (BPLR).
+
+## HDFC Bank latest lending rates
+
+HDFC Bank has revised its base rate to 8.75% with effect from December 7, 2026.
+
+HDFC Bank has also revised its MCLR rate for select tenors effective December 7, 2026. The new rates vary from 7.85% to 8.75%.
+
+The overnight and the one-month MCLR stand at 7.85% and the three-month MCLR at 8.05%. The six-month MCLR is 8.35%.
+
+The MCLR for longer tenures are 8.50% (1 year), 8.60% (2 years) and 8.75% (3 years).
+
+The bank has revised its BPLR to 17.25%, effective from December 7, 2026
+
+## Indian Overseas Bank latest lending rates
+
+Indian Overseas Bank has raised its Repo Linked Lending Rate (RLLR) to 8.85% from 8.35% with effect from December 5, 2026.
+
+The bank has taken this decision following an increase in the repo rate by the RBI. It is an increase of 50 basis points over the previous rate.
+
+## Punjab National Bank (PNB) latest lending rates
+
+Punjab National Bank has revised its Repo Linked Lending Rate (RLLR) to 8.85% effective December 5, 2026.
+
+Its RLLR has been revised to 8.85 % (inclusive of the bank's strategic premium of 0.35%) from 8.35%. The new rate will come into effect from December 5, 2026.
+
+"The Bank has revised the rate of Repo Linked Lending Rate (RLLR) on account of increase in Repo of RBI dated December 4, 2026, from 8.35% (effective from December 5, 2026, alongwith a BSP of 0.35%) to 8.85% (alongwith a BSP of 0.35%)," the bank said in a filing to the exchange.
+
+## Canara Bank latest lending rates
+
+Canara Bank has revised its External Benchmark Linked Lending Rate (EBLR) from 8.25% to 8.75%, effective December 5, 2026. The bank's markup component has remained unchanged at 2.75%. Consequently, its EBLR has increased by 50 basis points to 8.75%.
+
+## Bank of India lending rates
+
+Bank of India (BOI) has revised its Repo Based Lending Rate (RBLR) from 8.35% to 8.85% with effect from December 4, 2026.
+
+However, the markup part rate has remained unchanged at 2.85% for Bank of India. With this revision, the effective RBLR is 8.85%.
+
+"The bank's Repo Based Lending Rate (RBLR) revised to 8.85% effective immediately, i.e., December 4, 2026," said Bank of India in a regulatory filing on December 4, 2026.
+
+## Union Bank of India lending rates
+
+Union Bank of India has revised its External Benchmark Linked Lending Rate (EBLR) from 8.25% to 8.75%, effective December 5, 2026. However, the bank has kept its markup unchanged at 2.75%.
+
+## What impact will the change in lending rate have on borrowers?
+
+Changes in lending rate benchmarks may affect borrowers with loans linked to the above-mentioned benchmarks as their equated monthly instalment (EMI) for home loan will get costlier..
+
+If the loan is repo-linked, then a rise in the EBLR or the RRLR will result in an increase in the interest rate when the rate increase is passed on to such borrowers
+
+Home loan borrowers need to check their loan agreements and the corresponding benchmark to know the impact of the revised lending rates on their home loans and other borrowings.
+
+---
+
+### Priyanka Chaturvedi Breaks Ranks, Explains Support For Women's Quota | Shiv Sena (UBT) | News18
+*News · general*
+
+In an exclusive conversation with CNN-News18, Shiv Sena (UBT) leader Priyanka Chaturvedi explains why she supported the Women's Reservation Bill, arguing that women's political representation cannot be kept waiting any longer. She says her position is rooted in the need to create more opportunities ...
+
+[Read full article](https://www.news18.com/videos/breaking-news/priyanka-chaturvedi-breaks-ranks-explains-support-for-women-s-quota-shiv-sena-ubt-news18-10456007.html)
+
+---
+
+### India's INOX delivers largest factory-built fuel tank for Elon Musk's Starship
+*India Today Science Desk · general*
+
+An Indian engineering company has achieved a major milestone in the global space industry, with Gujarat-based INOXCVA delivering the world's largest factory-built horizontal cryogenic propellant tank for Elon Musk's SpaceX Starship programme.
+
+Manufactured at the company's facility in Kandla, Gujarat, the massive vacuum-insulated tank measures approximately 43 metres (140 feet) in length, weighs over 400 metric tonnes and has a storage capacity of around 1,500 cubic metres.
+
+The tank is designed for SpaceX's ground infrastructure and will store ultra-cold liquid rocket propellants required for Starship launches. These include liquid oxygen (LOX) and liquid methane, which power the next-generation launch vehicle.
+
+The delivery is part of a larger order worth over Rs 1,000 crore, under which INOXCVA, according to sources, manufacturing 16 cryogenic propellant tanks and 16 subcoolers for SpaceX.
+
+The delivery is part of a larger order worth over Rs 1,000 crore. (Photo: X)
+
+The order includes 12 liquid oxygen tanks and four liquid methane tanks.
+
+The first two giant tanks have been shipped from Kandla Port in Gujarat to Florida in the United States, marking an important step in India's growing contribution to the global commercial space supply chain.
+
+### WHY ARE THESE TANKS IMPORTANT?
+
+Starship, developed by SpaceX, is designed to become a fully reusable launch and transportation system capable of carrying people and cargo to Earth orbit, the Moon and eventually Mars.
+
+Its propulsion system uses liquid oxygen and liquid methane, which must be stored at extremely low temperatures. Specialised cryogenic tanks are therefore essential to maintain the propellants in liquid form and ensure a steady supply during launch operations.
+
+The tank is designed for SpaceX's ground infrastructure and will store ultra-cold liquid rocket propellants.
+
+INOXCVA's manufacturing capability highlights India's growing role in supplying advanced engineering systems for international space programmes.
+
+The company has been building cryogenic propellant tanks for Isro and India's private space startups, underlining its involvement in the country's emerging commercial launch ecosystem.
+
+The development marks another example of Indian manufacturing capabilities finding applications in some of the world's most ambitious space programmes.
+
+\- Ends
+
+---
+
+### Haryana court gets bomb threat email, search ops underway
+*Kamaljit Kaur Sandhu · general*
+
+## The message warned of a bomb blast at the Panchkula district court complex, following which police teams were rushed to the spot.
+
+An extensive searcj operation was launched following the threat email.
+
+New Delhi,Dec 7, 2026 13:41 IST
+
+Last UpdatedDec 7, 2026 13:41 IST
+
+Published by
+
+mayukh
+
+Dec 7, 2026 13:41 IST
+
+A bomb threat email targeting the district court complex in Haryana's Panchkula, triggered an extensive search operation across its premises.
+
+The message warned of a bomb blast at the court complex, following which police teams were rushed to the spot.
+
+The teams immediately launched an intensive checking operation, scanning various sections of the court premises to rule out any potential threat.
+
+Security agencies were treating the threat seriously and investigating the matter.
+
+\- Ends
+
+---
+
+### Who Is Sourav Joshi? YouTuber Faces Backlash After Brother Pushes Grandfather In Swimming Pool
+*Aashna Nadkarni · technology*
+
+YouTuber Sourav Joshi took to his official social media handles to issue an apology to his followers. The apology video comes shortly after a clip from one of his recent vlogs went viral and faced severe backlash from the internet users. For those who don’t know, in the video, his younger brother, Kunali, was seen pushing their 80-year-old grandfather in the swimming pool. Joshi expressed that the criticism over the viral vlog has left him deeply disturbed.
+
+### **Sourav Joshi Apologises Amid Heavy Criticism**
+
+Sourav Joshi shared a video on his official YouTube channel, titled, “Sorry guys. Ab mujhse nahi hoga,” in which he addressed the criticism surrounding the recent viral clip from his vlog. Apologising with folded hands, he admitted that the video had hurt several viewers. However, he also added that the criticism has left him disturbed, to the point where he is considering whether he should continue uploading vlogs on a daily basis.
+
+He said in the video, “Main to itna pareshan ho gaya hoon na. Itna bura lagta hai, main bolta nahi hoon, aaj pehli baar bol raha.” Addressing his followers, he asked them if he should take a break. He added, “Comment kar ke batana aap ki mujhe daalna chahiye vlog daily, ya phir kabhi kabhi. Kuch achha banega mujhe lagega sahi hai to hi daalunga, daily nahi daalunga, ye soch raha hoon main.”
+
+Reacting to the hateful comments he received, he said., “Insaan hoon yaar, galti to hogi na. Daily main aapko apni life dikha raha hoon. Aap nahi karte ho kya apni life mein galti? Aaj tak apne poori vlogging career mein kabhi nahi hua, jaisa aaj feel ho raha hai mujhe.”
+
+Shedding light on the situation at home, Sourav shared that his family wasn’t upset about the incident. Describing Kunali’s actions as childish, he suggested that such things can happen. Even his wife, Avantika Bhatt, was heard apologising in the background. He sought forgiveness by holding his ears and folding his hands.
+
+### **What Happened In The Viral Video?**
+
+In the video, Sourav’s younger brother Kunali is seen pushing their 80-year-old grandfather into the indoor pool, who was unaware of what was about to happen. The latter loses his balance and falls forward, seemingly hitting his head first. He doesn’t appear to have sustained any visible injuries.
+
+Further in the video, Sourav is seen scolding Kunali for the incident. Even the YouTuber’s wife Avantika is seen reprimanding him. She is heard saying, “Aise maat karo yaar...Pehle hi mana kara tha tumko aise mat karo kar ke. Mera bhi ghutna fod diya tumne.”
+
+### **Internet Reacts**
+
+As soon as the clip went viral, internet users took to their social media handles to criticise Sourav for harming his grandfather just for the sake of content. One said, “Views ke liye apne grandfather ke saath kya kar raha hai Sourav Joshi.” Another said, “How can someone be so insensitive?”
+
+> Sourav Joshi will sacrifice everyone just for content https://t.co/GEcuHVNaOl
+> 
+> — Abdullah (@abdul\_tweets03) December 6, 2026
+
+> Where is the humanity? Pushing own grandfather in water just for the content? Non -sense , uhuman , 0 upbringing this sourav joshi have totally low moral value for this man.. https://t.co/2I1OPSM5IZ
+> 
+> — S H A N K S (@AYUSHH\_AYUU) December 6, 2026
+
+> @FabulasGuy @uttarakhandcops This is serious. This Sourav Joshi pushed his grandfather into water for content. What if something had happened? Request to plz warn this guy.
+> 
+> — Neethu (@neethuneetha) December 6, 2026
+
+> YouTuber Sourav Joshi made his younger brother Kunali push their 80-year-old grandfather into water tub. Wtf! How can someone be so insensitive? All this just for content and views 😳 This proves that money can’t buy manners or even basic decency. https://t.co/NrjiEJlctn
+> 
+> — Lakshay Mehta (@lakshaymehta08) December 6, 2026
+
+> This is Shameful This kind of behaviour by Sourav Joshi cannot be accepted. Most of his viewers are genZ and kids. Is this the learning he is giving to them ? https://t.co/NtNFd9UpkB
+> 
+> — बर्फी (@MalaiBarfi\_) December 6, 2026
+
+### **Who Is Sourav Joshi?**
+
+Sourav Joshi is a YouTuber, who gained recognition, over the years, through his channel Sourav Joshi Vlogs. He became a fan-favourite for sharing everyday moments with his family who reside in Haldwani, Uttarakhand. His younger brothers Piyush, known for making gaming content, and Kunali, often make appearances in his vlogs. He has built a following of over 40 million subscribers across YouTube and Instagram.
+
+---
+
+### New NFO: Nippon MF launches Nippon India Life Cycle Fund—Check schemes, offer period, minimum investment, other details | Mint
+*Jocelyn Fernandes · economy*
+
+## New NFO alert! Nippon India Mutual Fund launched Nippon India Life Cycle Fund, an open-ended target-date offering that automatically adjusts its asset mix as an investor's goal approaches. Check schemes offer period, minimum investment and other details. 
+
+Nippon India Mutual Fund launched Nippon India Life Cycle Fund, an open-ended target-date offering that automatically adjusts its asset mix as an investor's goal approaches.
+
+**New NFO alert:** Nippon India Mutual Fund has today launched the Nippon India Life Cycle Fund, an open-ended target-date offering that automatically adjusts its asset mix as an investor's goal approaches. The offer opens today, on 7 December and will close on 21 December 2026.
+
+“The product targets two common problems in goal-based investing: market corrections that hit just before money is needed, and investors buying high and selling low. Managing this manually means repeated decisions on when and how fast to move from equity to safer assets,” according to the statement.
+
+It added that because the rebalancing happens inside a single scheme, investors also avoid the frequent capital gains tax events that arise when they redeem and switch between separate equity and debt funds themselves.
+
+## Nippon India Life Cycle Fund: Key highlights
+
+-   Schemes available: According to the official release, the fund comes with two schemes — the Nippon India Life Cycle Fund 2036, with a 10-year horizon, and the Nippon India Life Cycle Fund 2051, with a 25-year horizon.
+-   Benchmark: Nifty 500 TRI – 60%, NIFTY Composite Debt Index – 35%, Domestic Prices of Gold – 3% and Domestic Prices of Silver – 2%.
+-   Fund Manager: Ritesh Rathod (Equity), Pranay Sinha (Debt) and Saif Rahiman Mukadam (Commodities).
+-   Minimum Investment: ₹500 during the NFO and on a continuous basis, and in multiples of Re 1 thereafter.
+-   Exit Load: 3% on exit within one year of investment; 2% within the first two years; 1% within the first three years; nil thereafter.
+
+-   How it works? Investors pick the scheme whose maturity matches a goal such as a child's education, a home purchase or retirement, and the fund manages the allocation from there.
+-   Allocation: Each scheme invests across equities, debt and commodities. As the target year nears, a built-in glide path steadily reduces equity exposure and raises the allocation to debt instruments rated AA and above, to protect accumulated gains, it added.
+
+As a scheme nears maturity it becomes progressively more conservative and may be merged into the nearest-maturity Life Cycle Fund, subject to the investor's positive consent.
+
+— Nippon India Life Cycle Fund 2036: Asset Allocation
+
+Year to Maturity
+
+Years
+
+Investment in Equity and Equity 
+
+Investment in Debt and Debt 
+
+Investment in Gold/Silver ETFs\*/ETCDs/InvITs (%)
+
+5-10 Years
+
+2026-2031
+
+50-65
+
+5-25
+
+0-10
+
+3-5 Years
+
+2031-2033
+
+35-50
+
+25-50
+
+0-10
+
+1-3 Years
+
+2033-2035
+
+20-35
+
+25-65\*\*
+
+0-10
+
+<1 Years
+
+2035-2036
+
+5-20
+
+25-65\*\*
+
+0-10
+
+— Nippon India Life Cycle Fund 2051: Asset Allocation
+
+Year to Maturity
+
+Years
+
+Investment in Equity and Equity 
+
+Investment in Debt and Debt 
+
+Investment in Gold/Silver ETFs\*/ETCDs/InvITs (%)
+
+15-25 Years
+
+2026-2036
+
+65-95
+
+5-25
+
+0-10
+
+10-15 Years
+
+2036-2041
+
+65-80
+
+5-25
+
+0-10
+
+5-10 Years
+
+2041-2046
+
+50-65
+
+5-25
+
+0-10
+
+3-5 Years
+
+2046-2048
+
+35-50
+
+25-50
+
+0-10
+
+1-3 Years
+
+2048-2050
+
+20-35
+
+25-65\*\*
+
+0-10
+
+<1 Years
+
+2050-2051
+
+5-20
+
+25-65\*\*
+
+0-10
+
+-   Offer period: The NFO opens on December 7 and closes on December 21, 2026.
+-   Lock-in: The schemes carry no mandatory lock-in. Investors can redeem or switch between Life Cycle Funds at any time, subject to exit loads and tax rules.
+-   Who should invest? The fund is aimed at investors with a defined financial goal and time horizon who want automatic rebalancing and a portfolio diversified across asset classes and market capitalisation in a single fund.
+
+“For investors, the appeal is simplicity: one fund, one goal year, and no need to time the move from equity to safety. The test will be whether Indian savers, long used to picking funds by asset class, take to choosing them by goal date instead,” it said.
+
+_**Disclaimer:** This story is for educational purposes only. The views and recommendations made above are those of individual analysts or broking companies, and not of Mint. We advise investors to check with certified experts before making any investment decisions._
+
+### About the Author
+
+Jocelyn Fernandes
+
+Jocelyn Fernandes is a journalist and editor with nearly 13 years of experience covering the business, corporate, economy and markets beats in news.<br> As chief content producer for around three years at Livemint (Hindustan Times), Jocelyn publishes breaking stories, explainers, features and live blogs on a range of business and economy topics, including the Budget, corporate developments, stock markets, income tax, money and personal finance, cryptocurrency, government policy, impact of US tariffs, international developments and more.<br> Jocelyn's writing philosophy is focused on delivering news in an accurate and accessible format for readers. She thus focuses her news coverage on explainers and FAQs in order to breakdown business, corporate, economic, and policy topics that are of importance to everyday readers.<br> She holds a Bachelors in Mass Media (BMM) and Post Graduate Diploma (PGD) in Journalism and Communication and has previously written for online business and markets news site Moneycontrol (Network18), Business-to-business (B2B) trade publications — the industry magazines Power Today and Solar Today (ASAPP Media), and the national news agency United News of India (UNI).<br> Outside of work, Jocelyn keeps up-to-date with local and international news, enjoys reading fiction books, novels and short stories, and enjoys movies, travelling and art. <br> She can be found on X and LinkedIn, and reached by email: <a href="jocelyn.fernandes@htdigital.in">jocelyn.fernandes@htdigital.in</a> <br> X/ Twitter handle: <a href="https://x.com/scribeJocelyn">@scribeJocelyn</a> <br> LinkedIn: <a href="https://in.linkedin.com/in/jocelyn-fernandes-journalist">LinkedIn</a>
+
+---
+
+### Why is India importing record amounts of cotton despite rising global prices?
+*India Today Business Desk · general*
+
+India is set to import a record amount of cotton this year as poor rainfall and El Nino-
+
+The country’s cotton imports are expected to rise sharply in the 2026/27 marketing year, which began on October 1, as domestic supplies struggle to keep pace with consumption. The growing demand for imported cotton could also support global prices and benefit exporters in countries such as the US, Brazil, Australia and several African nations, reported Reuters.
+
+### COTTON PRODUCTION FALLS TO A TWO-DECADE LOW
+
+India's cotton production is expected to fall 11.2% to 24.87 million bales this year, its lowest level since 2005/06, according to estimates by the textiles ministry's committee on cotton production and consumption.
+
+The decline has been largely driven by poor rainfall, which affected crop yields. The lack of adequate water during the crop's maturity stage has further worsened the situation.
+
+Atul Ganatra, chairman of cotton trader Shri Radha Lakshmi Group, said India had no choice but to increase imports this year as domestic production was well below consumption. He said the crop did not receive enough water during its maturity stage, severely affecting yields.
+
+With domestic production falling short of requirements, cotton mills are increasingly turning to overseas markets to secure supplies.
+
+India's cotton imports are expected to rise 32% from a year earlier to a record 9.5 million tonnes in the current marketing year, according to estimates by the textiles ministry panel.
+
+### WHY IS COTTON DEMAND RISING IN INDIA?
+
+While domestic production has taken a hit, demand for cotton is moving in the opposite direction. Strong overseas orders for Indian textiles and apparel are prompting mills to increase their cotton purchases.
+
+Global fashion retailers, including Zara and H&M, are shifting orders from Bangladesh to other Asian manufacturing centres, particularly India. Labour unrest in Bangladesh and rising production costs have affected its competitiveness, creating opportunities for Indian manufacturers.
+
+This shift in orders is adding to the demand for cotton in India.
+
+According to Ganatra, the country's cotton consumption could rise 6% from a year ago to a record 36.6 million bales in the current year.
+
+The combination of lower domestic production and higher consumption is widening the gap between supply and demand, making imports increasingly important for textile mills.
+
+### WHY ARE INDIAN TEXTILE MILLS LOOKING OVERSEAS FOR COTTON?
+
+Indian mills have been actively placing import orders to secure raw material, particularly when domestic cotton prices were higher than overseas supplies.
+
+However, the recent rise in global cotton prices has changed the price equation. Imported cotton has now become more expensive than domestic supplies, Ganatra said.
+
+India had also taken steps to improve the availability of cotton by removing the 11% customs duty on imports for seven months, from June 1 to December 31.
+
+Despite this move, supplies have remained below normal levels during the peak cotton arrival season, making it difficult for textile mills to obtain enough raw material.
+
+A New Delhi-based dealer with a global trade house said the shortage could force India to extend the duty-free import window beyond December 31.
+
+With domestic output falling and textile demand rising, India is likely to depend more heavily on imported cotton to bridge the supply gap.
+
+\- Ends
+
+---
+
+### OnePlus Pad Go 2r launching in India on December 9, coming with 2.4K display, 11,000mAh battery
+*Kazi Nasir · general*
+
+OnePlus has announced its latest tablet, the OnePlus Pad Go 2r, extending its Go series lineup. Ahead of its official launch, the brand revealed key details about the new tablet. It is shipping with a large 2.4K display, an 11,000mAh battery and a Smart Stylus included in the box. The company has also confirmed that the tablet will be available in two colour options, while its price will be revealed on launch day – December 9, here in India.
+
+### OnePlus Pad Go 2r specs and features
+
+Starting with the display, the OnePlus Pad Go 2r features a 12.61-inch 2.4K screen. It comes with a 3:2 aspect ratio, which offers a book-like viewing experience and more room for reading, taking notes and working on documents. The display also supports a 90Hz refresh rate and up to 700 nits of HBM brightness. It has TV Rheinland Low Blue Light and Flicker Free certifications for comfortable viewing.
+
+Under the hood, the tablet is powered by the MediaTek Helio G200 Ultra processor, paired with 6GB of RAM and 128GB of internal storage. Users can also expand the storage. The company has not shared detailed performance figures, but the hardware is designed to handle everyday tasks such as browsing, online classes, reading and switching between apps.
+
+As for the cameras, OnePlus has not revealed the camera specifications of the Pad Go 2r yet. The company has also not shared details about the number of sensors or their resolution.
+
+The tablet packs an 11,000mAh battery, which OnePlus says offers 18 per cent more capacity compared with the OnePlus Pad Lite (9,340mAh cell). It is claimed to deliver up to 14.1 hours of YouTube video streaming and 17.4 hours of online learning using Gemini. The battery supports 45W fast charging, along with 27W reverse charging to power compatible devices.
+
+One of the key highlights is the Smart Stylus, which comes bundled with the tablet. It supports 4,096 levels of pressure sensitivity and low-latency writing. Users can use it to write notes, annotate documents and sketch.
+
+For entertainment, the OnePlus Pad Go 2r comes with a quad-speaker setup. On the software front, it runs Android 17-based ColorOS 17 and supports LTE connectivity. It measures 6.52mm in thickness and weighs under 600g.
+
+### OnePlus Pad Go 2r price and availability
+
+OnePlus has confirmed that the Pad Go 2r will launch in India on December 9, 2026. It will be available in two colour options: Shadow Gray and Frost Silver.
+
+The tablet will go on open sale starting December 16. However, the company has not announced its India price, launch offers or availability details yet. These details are expected to be revealed during the launch event.
+
+\- Ends
+
+---
+
+### US-based Steelcase expands India presence with 11,000-sq-ft Delhi showroom - The Economic Times
+*Faizan Haidar · general*
+
+### Synopsis
+
+Steelcase has launched its largest WorkLife showroom in India, located in Delhi's Atrium Place. This 11,000+ sq. ft. space is designed for business leaders and the design community. It showcases new workplace solutions and research on collaboration trends in the evolving work environment. The showroom aims to facilitate industry discussions and workshops focused on workplace strategy. Steelcase's commitment to India reflects the increasing investment in workplace design and functionality.
+
+ET Spotlight
+
+Steelcase has launched its largest WorkLife showroom in India, located in Delhi's Atrium Place
+
+New Delhi: Steelcase, a global workspace design firm has opened WorkLife Delhi, its largest WorkLife showroom in India. The 11,000+ sq. ft. space at Atrium Place gives business leaders, real estate decision-makers and the design community a place to see how the workplace needs to change as work itself changes.
+
+A recent Steelcase research found that 83% of AI users in India say AI has increased their interaction with colleagues. Teams are collaborating more, and more of that collaboration is hybrid, yet many offices are still laid out for individual desk work.
+
+Inspired by the courtyard of a traditional Indian haveli, the showroom is organised around a central gathering space that connects settings for focused work, hybrid meetings, team projects, learning and social connection.
+
+Visitors will also get a first look at Reva, a new multi-use chair designed for the spaces where ideas are exchanged, decisions are made and relationships are built, ahead of its full India launch.
+
+The opening reflects the long-term Steelcase commitment to India, where office leasing reached a record 82.6 million sq. ft. in 2025, according to CBRE. The showroom sits within Atrium Place, a Grade A development pre-certified to achieve USGBC LEED Platinum and WELL Platinum standards.
+
+“Organisations in India are investing in their workplaces at a scale few markets can match, and they want that investment to make a measurable difference to their people and their business,” said Tirthankar Basu, Managing Director, Steelcase India & SAARC.
+
+Steelcase WorkLife Delhi will host customer engagements, design workshops, workplace strategy sessions and industry discussions, bringing together leaders from government, business, design, real estate and academia to help shape the next generation of workplaces in India.
+
+(You can now subscribe to our Economic Times WhatsApp channel )
+
+
+---
+
 ## 6 December 2026
 
 ### She is like my sister: Rahul Gandhi reassures YS Sharmila's mother at wedding
