@@ -1,8 +1,230 @@
 # Editorials
 
-_Last updated: 2026-12-07 10:23 UTC_
+_Last updated: 2026-12-08 12:15 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
+
+## 8 December 2026
+
+### Avoidable tragedy: on Odisha’s hooch tragedy
+*The Hindu · Editorial*
+
+With over 350 people hospitalised and 42 dead in Odisha’s hooch tragedy, since December 4, the lens is on the repeated failures of the State in putting an end to such deaths. Initially, deaths were reported from Ada village in Simulia and neighbouring Ishwarpur panchayat after people complained of uneasiness and stomach pain on returning home from the market on Wednesday. Some of them died at home, while others were rushed to hospital and lost the battle there. The police have said that the tragedy unfolded after people consumed liquor at a den in Simulia. A number of people have been arrested for being involved in distilling the hooch and selling it. Odisha Chief Minister Mohan Charan Majhi has ordered a judicial inquiry into the incident. Beyond these knee-jerk reactions, it is very clear that the State failed to prevent this tragedy, armed though it had been with knowledge from several such incidents in the past. The last was in 2024, in Chikiti, where five persons died after consuming cheap hooch. In Odisha alone, five judicial commissions have been constituted to inquire into hooch tragedies. After the 2006 Ganjam hooch deaths, the P.K. Patra Commission pointed out lacunae in the existing system and proposed more intelligence on bootleggers, more monitoring, raids, multi-agency squads and spreading awareness on the harms of consuming hooch. Clearly, these recommendations remained on the paper they were printed on, and the lessons were not absorbed; if they had been, the present tragedy and loss of lives could have well been avoided.
+
+Locally brewed hooch can turn killer when methanol (methyl alcohol), a toxic industrial chemical, is mixed in, mistaken for, or deliberately passed off as, ethanol or drinkable alcohol. The liver converts methanol into formaldehyde (which is corrosive and can cause ulceration in the stomach) and formic acid, which causes damage to the optic nerve, leading to blindness, a common complication. Since hooch is made with zero safety checks or proper temperature control, it is impossible to tell whether a batch has turned toxic or poisonous. The mode of distribution is also widespread — entire villages consume the hooch when it is brewed. A common resource to ‘unwind’ for people in rural areas and the working class, hooch is inexpensive too. There is only one way to stop these deaths — ensure that no hooch is brewed or sold, and that access to toxic chemicals is limited to industrial operations alone. Action cannot be restricted to arresting a few local brewers; it must span the entire gamut of operations — revenue, police, politics, economy — in order to ensure no one dies from consuming hooch.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/avoidable-tragedy-on-odishas-hooch-tragedy/article71787420.ece)
+
+---
+
+### New openings: on the Ladakh vote
+*The Hindu · Editorial*
+
+Ladakh witnessed three-tier elections to panchayats, municipalities and hill councils in quick succession between November 21 and December 4. It was carved out as a Union Territory (UT) without a legislature in 2019 from the erstwhile State of Jammu and Kashmir. In these multi-tier elections, the Congress saw a significant uptick in its tally, winning 50 constituencies out of 100 in hill council elections held across the region’s eight districts compared to the Bharatiya Janata Party (BJP) tally of 20. In the municipal elections of Kargil and Leh towns, the Congress won 24 seats out of 38, while the BJP secured only four. The results have put the Congress in the saddle after emerging as the single largest party; it is all set to head five to six hill councils and run the Leh and Kargil municipal councils, with the support of Independents, if that verdict is not overturned by political manipulation. The BJP will head only the Zanskar hill council. Now that the Congress has a greater say in Ladakh politics, it should act as a force multiplier for stakeholders, rise above party politics and ensure that a sense of justice prevails. Ladakh’s verdict is a message to the Centre about its approach to the region, which was largely defined by an iron hand.
+
+Ladakh has become a political hot potato for the BJP-led central government. It is evident from the fact that the region has had four Lieutenant Governors in seven years, with the BJP naming the trusted Vinai Kumar Saxena to handle the situation in March this year. But not much has changed since then. Ladakh remains in the throes of protest politics, on a scale unprecedented in its history. Political parties, religious institutions and civil society groups — represented by two key conglomerates, the Leh Apex Body and the Kargil Democratic Alliance (KDA) — have been agitating for Statehood and Sixth Schedule status for Ladakh since 2020. This stems from fears that identity, culture, land and the environment are under threat. The Centre went into a management mode and offered promises without a road map. In May this year, the Centre, for the first time, offered a concrete proposal in the shape of a “customised sui generis model under new provisions of Article 371 with an overarching elected body”. But in October, the Centre began dragging its feet, offering a watered-down 32-page draft proposal through the sub-committee of the Ministry of Home Affairs. The Centre must give up its confrontational mode and restart a sincere effort to engage all stakeholders in Ladakh, a sensitive border region. The election results allow the possibility of turning these efforts into a matter of political consensus involving the Congress, the BJP and all other political actors in the UT.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/new-openings-on-the-ladakh-vote/article71787491.ece)
+
+---
+
+### Every Keralite a partner in shaping Keralam’s future
+*The Hindu · Opinion*
+
+Every August, snake boats race on Punnamada lake near Alappuzha. A chundan vallam can be more than 100 feet long, with about 100 oarsmen, helmsmen at the stern and singers to keep time. The 121-foot Veeyapuram Chundan is jointly owned by the people of three villages. An association of Keralites abroad helped get it built. In 2025, the Village Boat Club, Kainakary, rowed it to victory. By the time the boats enter the waters, the owners, the people who helped finance the boat and the club that trained the crew have laid the groundwork that makes the race possible.
+
+Keralam’s Approach Paper for the Fifteenth Five-Year Plan (2027-32) takes this idea of partnership Statewide. It calls it the Partnership Economy, a way to build the Puthuyuga Keralam that has been promised by Chief Minister V.D. Satheesan’s government. The framework recognises that the government cannot finance or deliver development on its own. Local governments, businesses, cooperatives, women’s collectives, civil society organisations, universities, investors and the diaspora can all help shape and build the State’s economy.
+
+Keralam is a densely populated strip of land between the Western Ghats and the Arabian Sea. With little spare land, it cannot follow the path of other States. For generations, public spending and local self-governance invested in developing schools, health care and ensuring social security, and Keralam became the greatest incubator of human capital in India, though many went elsewhere to work.
+
+Today, youth unemployment stands at 18.2%, rising to 29.8% among young women. Can they find work here that makes staying in Keralam a real choice? The Plan aims to halve unemployment, with an Employment and Economic Opportunity Mission to coordinate the effort. It also proposes a Yuva Keralam Mission to ensure youth participation in governance and public innovation, learning from the successes of the Kudumbashree programme. Opening up private universities offers opportunities for those who want to stay in the State, while welcoming students from the rest of India and the world to Keralam.
+
+But financial constraints are stark. The government’s white paper shows that salaries, pensions and interest payments alone formed 77.6% of revenue receipts in 2024-25. The State’s outstanding liability is ₹5 lakh crore in the 2025-26 Budget Estimates. The approach paper recognises this reality, and sets a target of 7% annual real growth and an economy of about ₹28 lakh crore by 2031-32. Achieving this requires better tax compliance and curbing wasteful expenditure. But the bulk of investment will have to come from outside the government.
+
+[Read full article](https://www.thehindu.com/opinion/lead/every-keralite-a-partner-in-shaping-keralams-future/article71788255.ece)
+
+---
+
+### Growth engines for a rising economy
+*Deccan Herald · Editorial*
+
+Karnataka has emerged as the country’s No.1 in per capita income among major states and No. 2 in GST collections, an achievement that underlines its growing economic strength.
+
+According to the Reserve Bank of India (RBI)’s Handbook of Statistics on Indian States, 2025-26, Karnataka’s per capita income rose 12.2% from the previous year to Rs 4,33,326, nearly twice the national average.
+
+The next four states are Telangana, Tamil Nadu, Gujarat, and Maharashtra. The state’s tax performance is equally impressive. Karnataka remains second only to Maharashtra in GST collections.
+
+In November 2026, it collected Rs 16,027 crore, registering a robust 25% year-on-year increase, ahead of the national GST growth rate of around 22%.
+
+These figures reflect an economy driven by a rapidly expanding services sector. In 2025-26, services grew 14.1% at current prices, compared with 10.5% in agriculture and 10.3% in industry. Bengaluru Urban alone contributed 40.4% of the state’s GSDP in 2024-25.
+
+India’s economy is growing, but are jobs growing with it?The impressive numbers, however, mask considerable regional disparities. In 2024-25, Bengaluru Urban’s per capita income was Rs 8,55,960, almost six times Kalaburagi’s Rs 1,44,449. Only five of Karnataka’s 31 districts exceeded the state average; the other four were Dakshina Kannada, Udupi, Chikkamagaluru, and Shivamogga.
+
+On the surface, this appears alarming, but it needs context. Kalaburagi, the poorest district, still records a higher per capita income than several low-income states. Karnataka’s internal disparity is magnified by Bengaluru’s extraordinary prosperity rather than by the poverty of its poorest districts. Yet this should not obscure the reality that North Karnataka continues to lag in roads, reliable power, healthcare, education, and employment opportunities.
+
+Therefore, the task is not to restrain Bengaluru but to build additional growth engines. Karnataka’s success cannot rest indefinitely on the services sector alone. The Industrial Policy 2025-30 targets Rs 7.5 lakh crore in investment, 12% annual manufacturing growth, and 20 lakh jobs. Achieving these goals will require serviced industrial land, dependable power, efficient freight networks, and capable urban local bodies. Agriculture, too, needs renewed attention.
+
+While about 42% of the workforce depends on agriculture for livelihood, the sector contributes only 10.77% to the GSDP. Raising farm incomes requires more than better irrigation. The government must encourage food processing units, cold chains, warehousing, and small industries that add value to locally grown crops, ensuring that more of the economic gains remain with farmers. The challenge is to ensure that prosperity spreads beyond Bengaluru, across sectors, creating a broader and more resilient growth story.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/growth-engines-for-a-rising-economy-4245754)
+
+---
+
+### The politics of a temple visit
+*Deccan Herald · Editorial*
+
+Prime Minister Narendra Modi’s visit to Thiruparankundram in Tamil Nadu on Sunday was ill-timed and sent an inappropriate message. His choice of the day for the visit — the anniversary of the demolition of the Babri Masjid — to a place his partymen described as the Ayodhya of South India indicates an endorsement of that equivalence.
+
+That the visit drew political mileage from a dispute involving faith, with Hindu religious groups at its centre, adds grim context to the parallel.
+
+The Tamil Nadu government’s failure to implement a Supreme Court judgment regarding the lighting of the Karthigai lamp on the hill’s Deepathoon had aggravated the controversy at Thiruparankundram. The Court has not yet pronounced its judgment on the right of the Hindu side to light the lamp, but permitted it to be lit this year.
+
+Tamil Nadu Chief Minister Vijay to visit Tiruvannamalai templeWhile hardliner Hindu groups have tried to create a controversy, the Prime Minister was seen as backing their position, though the matter is yet to be settled by the Court. He posed the question whether people must go to the courts to keep their traditions alive. That can be interpreted as questioning the need for a juridical settlement on the matter. The Prime Minister dressing up as a Hindu devotee and participating in religious rituals is no longer a novel sight.
+
+He has the right to practise his faith, but when he is seen as trying to promote his politics through his visits to Hindu shrines, it does not align with the spirit of the Constitution. Thiruparankundram is not only a Hindu pilgrimage centre. It has Jain historical and archaeological sites and a Sufi shrine, which has drawn Muslim pilgrims for generations.
+
+The hill has been a symbol of coexistence among different religions, and it would have been appropriate for the Prime Minister to acknowledge that collective spirit. That would also have been the right tribute to Lord Murugan, who has deep roots in the Tamil popular and cultural imagination. Instead, Murugan’s religious identity is being emphasised for political mobilisation.
+
+The Prime Minister criticised the Congress party for opposing the lighting of the deepam. But he did not target C Joseph Vijay’s Tamilaga Vettri Kazhagam (TVK) government, which initially failed to comply with the judicial order or M K Stalin’s Dravida Munnetra Kazhagam (DMK) government, which failed to comply with the order last year.
+
+The question that arises is whether partisan politics should guide the Prime Minister’s words and actions, rather than a sense of the country’s composite culture.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/the-politics-of-a-temple-visit-4245753)
+
+---
+
+### Alliance strain, poll gains, and cadre morale — a mixed bag and tough calls for Congress
+*Deccan Herald · Opinion*
+
+On December 10, when its highest decision-making body meets in Delhi, the Congress is expected to take some critical decisions regarding the future of its ties with some of the I.N.D.I.A. bloc constituents that voted for the delimitation Bill in the Lok Sabha.
+
+The Congress Working Committee (CWC) is meeting not only in the backdrop of the passage of the 132nd Constitutional Amendment Bill in Parliament, but also after its stupendous performance in the Ladakh Autonomous Hill Development Council (LAHDC) elections that saw the Bharatiya Janata Party (BJP) pushed to the third spot after Independents.
+
+The LAHDC poll outcome came as the proverbial icing on the cake for the Congress after it had registered a big win in the local bodies’ elections in Rajasthan last month.
+
+Branding old allies as traitors
+
+On top of the CWC agenda will be the fate of the party’s ties with the Rashtriya Janata Dal (RJD) and the Nationalist Congress Party (Sharad Pawar), the two parties that shared good ties with the Congress for decades till they voted for the delimitation Bill on December 1.
+
+BJP loses ground in Ladakh as demands for statehood, safeguards remain unresolvedLeader of the Opposition Rahul Gandhi and his party colleagues have since branded the RJD and NCP(SP) leaders as traitors, and if the escalating war of words is any indication, the Congress appears all set to snap its ties with them.
+
+The CWC’s likely move to call it quits with its allies will bring back memories of 1999, when in May that year the top body expelled Sharad Pawar, Tariq Anwar, and P A Sangma for raising the issue of Sonia Gandhi’s foreign origin. The three later went on to form the NCP, which a few months later joined hands with the Congress to form a coalition government in Maharashtra. The two parties have remained together since then. The only way the alliance can survive is if Pawar and Lalu Prasad intervene and talk to the Congress leadership. Of that, there is little hope.
+
+A wounded DMK hits back
+
+For their part, the NCP(SP) and the RJD have squarely held the Congress responsible for the passage of the Bill, insisting that had the grand old party not called off its alliance with the Dravida Munnetra Kazhagam (DMK), the ruling National Democratic Alliance (NDA) would have found it hard to even table it.
+
+In May, soon after the Assembly polls in Tamil Nadu, the Congress dumped its 23-year-old ally, the DMK, and formed a coalition government with actor-turned-politician C Joseph Vijay’s Tamilaga Vettri Kazhagam (TVK).
+
+Congress leaders, however, argue that it struck an alliance with the TVK to ensure the formation of a secular government in Tamil Nadu, as otherwise the DMK was hobnobbing with the All India Anna Dravida Munnetra Kazhagam (AIADMK), and also the BJP, to form an NDA regime in the state.
+
+Aggressive seat-sharing pitch in Uttar Pradesh
+
+The Congress is visibly upbeat that none of its Lok Sabha members defected during the vote on the delimitation Bill. The favourable outcomes of the LAHDC polls and the Rajasthan local bodies’ elections has further boosted the morale of Congress leaders and workers across the country. With this, there is a renewed sense of hope among the Congress cadre that it can defeat the BJP-led NDA.
+
+Alliance in Uttar Pradesh polls an electoral compulsion for Congress, Samajwadi Party Citing these as examples, the Congress leadership is likely to seek a better deal in the seat-sharing talks with the Samajwadi Party (SP) in Uttar Pradesh. The party has submitted a list of 181 out of the total 403 seats to the SP, which is unwilling to concede.
+
+Based on the outcome of the 2024 Lok Sabha polls, the Congress leadership has made it clear that it will not accept anything less than 100 seats from the SP.
+
+Out of the 80 Lok Sabha seats, the SP had won 37 and the Congress six in 2024. Congress leaders claim that this was possible because of Rahul Gandhi’s ‘Save Constitution’ campaign, which worked to the I.N.D.I.A. bloc’s advantage. They assert that he continues to be popular not only in Uttar Pradesh but across India, and if the bloc wants to defeat the BJP in the state, the Congress has to be given a fair share of seats.
+
+The onus is on the SP leadership to accommodate the Congress, which has in the meantime kept its Plan B ready: to contest the UP polls alone, as was done in 2022.
+
+Apart from UP, Assembly elections will also be held in Punjab, Uttarakhand, Goa, and Manipur in February-March. A fragmented Congress in Punjab just got a booster dose in the form of the return of former chief minister Captain Amarinder Singh to the party fold. It is to be seen if that is enough to unseat the ruling Aam Aadmi Party (AAP).
+
+The passage of the delimitation Bill was a body blow to the Congress, but there are glimmers of hope from Ladakh, Rajasthan, and Punjab. Until the upcoming Assembly polls, the Congress leadership needs to keep the morale of its cadre high. This is why the decisions it takes on December 10 need to be closely observed.
+
+(Aurangzeb Naqshbandi is a senior journalist who has been covering the Congress for more than 15 years.)
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/alliance-strain-poll-gains-and-cadre-morale-a-mixed-bag-and-tough-calls-for-congress-4246159)
+
+---
+
+### Before you invest abroad, ask why
+*Deccan Herald · Opinion*
+
+Retail participation in Indian equity markets has grown sharply over the past decade, supported by policy measures, greater financial awareness, and easy-to-use digital platforms. Overseas investing is now following a similar path. What was once largely limited to institutions and wealthy individuals is increasingly available to ordinary investors, through routes that have mostly emerged in the last few years.
+
+The routes themselves have changed. Domestic mutual funds that invested abroad, such as Motilal Oswal's Nasdaq 100 fund of funds, were once the simplest option. However, the industry reached the Reserve Bank of India's overseas investment limit of about $7 billion, and most of these funds have stopped accepting fresh money. Their exchange-traded versions still trade, but often at a steep premium to their actual value. In effect, an investor pays ₹120 for something worth ₹100.
+
+Three alternatives have taken their place. Retail funds in GIFT City, India's international financial centre, invest in US dollars and accept amounts from $500 in some index funds, with tax deducted at the fund level. Overseas brokerage platforms allow investors to buy shares of companies such as Apple or Nvidia directly. Global model portfolios, built using exchange-traded funds (ETFs), add professional guidance on allocation and rebalancing. All three fall under the Liberalised Remittance Scheme (LRS), which caps remittances at $250,000 per person each year, and involve currency conversion costs.
+
+Why global capital is turning cautious on IndiaEasier access, however, brings new risks. Choosing individual foreign stocks requires an understanding of valuations, business fundamentals, unfamiliar regulations, currency movements, and tax rules, including dividend withholding tax and US estate tax. Even a basic S&P 500 ETF is available in many variants. For most retail investors, therefore, the real question is not whether they can invest overseas, but whether they should, and under what circumstances.
+
+In our advisory sessions, the most common trigger for going global is recent performance. When the Nasdaq returned nearly 20% in a year (before the recent correction) and the rupee weakened by 2-3%, many investors felt they had missed gains of 23-24% by staying in India. This is recency bias: the assumption that whatever has done well recently will continue to do so. We saw the same behaviour with small and midcap stocks in 2024, before a 30% fall, and earlier with real estate between 2008 and 2013.
+
+Recent returns are a poor guide to timing. Our analysis of long-term data shows that returns from US and Indian equities over five, 10, and 20 years, measured in the same currency, have been broadly similar. Valuations also call for caution. The Nasdaq 100 has traded at about 40 times earnings in the past and the S&P 500 at about 30 times, well above its 10-year median of 23-24 times. The US market capitalisation is close to 220% of GDP. Meanwhile, the four largest US technology companies have spent as much on capital expenditure in 2023-2025 as in the previous 22 years combined, and it is not yet clear whether this AI-related spending will earn adequate returns.
+
+Equity markets have been sideways for 18 months: Is it good time to invest?Rupee depreciation is also widely misunderstood. It largely reflects the gap in interest rates: India's 10-year government bond yields about 6.3%, against about 4.3% in the US. A depreciation of around 2% a year is, therefore, to be expected, and it should not be treated as an additional source of return.
+
+Overseas investing is not suitable for everyone. It makes the most sense for investors with goals in foreign currency, such as a child's education abroad, and for those who plan to live and spend abroad. Employees who receive stock units or options from a multinational employer form a separate group. Many hold 60-80% of their net worth, sometimes more, in a single stock, so a fall in the share price can hurt both their income and their savings. For them, the priority is to reduce this concentration and diversify.
+
+For investors whose goals lie in India, global equities should serve as a diversification tool, not a replacement for Indian equities. The choice of route should depend on the amount involved. Smaller sums of ₹1-5 lakh can go into a GIFT City index fund. Larger allocations of ₹25 lakh to ₹1 crore may benefit from a professionally managed model portfolio. Individual stocks are best left to investors who understand them well and can tolerate sharp swings, since even the world's largest companies can move 5-10% in a single day.
+
+Access to global markets is a welcome development for Indian investors. However, ease of access is not, by itself, a reason to invest. Investors should begin with their financial goals, decide an allocation that fits them, choose a suitable route and review it periodically, rather than reacting to last year's returns in any market.
+
+Parimal Ade is Founder, and Gaurav Jain is Co-Founder of Investyadnya.in.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/before-you-invest-abroad-ask-why-4246183)
+
+---
+
+### India-Canada CEPA must move beyond tariffs
+*Deccan Herald · Opinion*
+
+Imagine an EV component developed with Canadian technology, manufactured by an Indian joint-venture and sold across global markets. The Canadian company gets a production base in a large market, while its Indian partner gets technology, expertise, and new customers.
+
+Both acquire something a simple export deal cannot offer: a stake in the same product.
+
+That is the ambition India and Canada should bring to the proposed Comprehensive Economic Partnership Agreement (CEPA). The two countries must move from selling to each other towards investing and building together. The CEPA should make it easier to invest, manufacture, and innovate across both markets.
+
+Trade to manufacturing partnerships
+
+The economic relationship has a substantial base. Two-way trade in goods and services reached ~CAD 30.3 billion (Rs 1.98 lakh-crore) in 2025. In 2024, Canadian multinational affiliates employed 68,941 people in India, while Indian affiliates employed 37,902 people in Canada. The two governments are targeting annual bilateral trade of CAD 70 billion by 2030.
+
+These figures show that the relationship already extends beyond exports and imports. Businesses from both countries operate in each other's markets and create jobs. The next step is to deepen these links through joint production and stronger supply chains.
+
+Canadian ideas, Indian scale
+
+Canada's eLeapPower and India's Napino Auto & Electronics are establishing a joint venture to manufacture integrated power electronics in India. Canada's ASAsoft and Aditya Birla Insulators are partnering to commercialise Canadian-developed composite insulator technology using Indian manufacturing capabilities, with international markets in view.
+
+These collaborations show how Canadian innovation combined with Indian production capabilities can serve both domestic and international markets. The October 2026 Team Canada Trade Mission announced 34 commercial agreements, partnerships and foreign investment outcomes worth close to CAD 300 million(~INR 1,950 crore). They span aerospace, clean technology, energy transition, ICT, infrastructure, life sciences, education, and tourism. The priority is to turn these announcements into operating businesses, supplier networks, and sustained investment.
+
+Energy and critical minerals
+
+Energy and critical minerals offer scope to extend cooperation beyond manufacturing. Cameco's long-term uranium supply agreement with India's Department of Atomic Energy is valued at ~CAD 2.6 billion. It covers nearly 22 million pounds of uranium ore concentrate over nine years, with deliveries expected from 2027. This is a separate bilateral initiative, not a part of the CEPA.
+
+The two countries have also signed a separate memorandum of understanding on critical minerals, covering investment, project identification, and co-operation in exploration, mining, beneficiation, and processing. The opportunity is to build capabilities across these value chains rather than limit cooperation to raw material supply.
+
+Canadian pension funds and asset managers reported ~CAD 108 billion in total exposure to India in 2025, including portfolio holdings, direct investments, and other vehicles. Canadian direct investment in India reached CAD 11.4 billion last year.
+
+This capital can support infrastructure, renewable energy, and projects requiring patient financing. Investors need predictable regulation and confidence in investment protection. India's readiness to begin negotiations on a bilateral investment treaty with Canada is a positive step.
+
+Making market access work both ways
+
+The opportunity must extend beyond Canadian investment in India. Indian pharmaceutical, engineering, machinery, and electronics companies can expand in Canada through exports, distribution partnerships, and investment. For Canada, closer engagement with India supports trade diversification, and more resilient supply chains.
+
+Realising this potential will require addressing regulatory differences. Canadian stakeholders have raised concerns during CEPA consultations about India's tariffs and non-tariff barriers, including sanitary and phytosanitary measures, technical barriers, and regulatory predictability. These issues require transparent procedures and timely approvals, while allowing India to protect legitimate agricultural priorities and farmers' interests.
+
+Business partnerships also depend on skilled people and research networks. The AICTE–Mitacs programme will support 300 Indian students annually for three years, beginning in 2027, through fully funded 12-week research internships at Canadian institutions. Such exchanges can strengthen research links and develop talent for industries operating across both markets.
+
+Commercial test for CEPA
+
+The seventh round of CEPA negotiations is underway in Ottawa ahead of Prime Minister Narendra Modi's visit to Canada on December 11-12, as both governments work towards concluding the CEPA by the end of this year.
+
+The real test will be whether Canadian companies see India as a place to manufacture and develop businesses, rather than simply sell products, and whether Indian companies find comparable opportunities in Canada. A trade agreement can open markets. Its greater value lies in giving businesses a reason to establish a lasting presence in them.
+
+Anuj Gupta is India Managing Director, BowerGroupAsia.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/india-canada-cepa-must-move-beyond-tariffs-4246455)
+
+---
 
 ## 7 December 2026
 
@@ -31,6 +253,79 @@ In a case like this, the difficulty invariably lies in establishing intent. A me
 Myanmar argued that its operations were a response to insurgent attacks, but the court was not persuaded. On an examination of the evidence, it found that the security forces had killed at least 10,000 civilians, committed widespread gang rape, inflicted extreme violence on children and attacked the Rohingya even as they fled. That Myanmar had not seized every opportunity to destroy the group, the court said, did not undo the inference. There was only one explanation that could account for all the evidence on the file: an intention to destroy a substantial part of the Rohingya of northern Rakhine.
 
 [Read full article](https://www.thehindu.com/opinion/lead/icj-genocide-verdict-puts-refugee-policy-under-scrutiny/article71784461.ece)
+
+---
+
+### DC Edit | Ladakh’s Poll Verdict Is A Warning From The Frontier
+*Deccan Chronicle · Editorial*
+
+The verdict delivered by the people of Ladakh in the elections to the Autonomous Hill Development Council and municipal bodies is unequivocal. It transcends a routine local electoral mandate; it is a consequential public judgment with far-reaching political resonance. It is not merely a defeat for the Bharatiya Janata Party. It is a rejection of the political narrative that accompanied the abrogation of Article 370 and the conversion of Ladakh into a Union Territory in 2019.
+
+For years, the BJP projected the bifurcation of Jammu and Kashmir as a transformative moment for Ladakh. Union Territory status was presented as the fulfilment of a historic aspiration and a gateway to empowerment, development and greater political participation. The election results now tell a different story.
+
+The Congress has emerged as the dominant political force across the region, while the BJP has suffered a humiliating setback even in Leh, once considered its ideological and political stronghold. The defeat of former MP Jamyang Tsering Namgyal, one of the most prominent faces of the BJP’s Ladakh project, has only reinforced the symbolism of the verdict.
+
+What makes the result particularly significant is that it comes after years of growing resentment over the Centre’s handling of Ladakh. Far from feeling empowered, a large section of the population believes that the region has been politically diminished after becoming a Union Territory. The demand for constitutional safeguards, protection of land and jobs, Sixth Schedule status and genuine democratic representation has remained largely unaddressed. Repeated assurances have yielded little beyond prolonged negotiations and postponed decisions.
+
+The breakdown of talks between Ladakh’s representative organisations and the Centre has further deepened public distrust. People who once welcomed the promise of direct engagement with New Delhi now increasingly view the relationship through the prism of unfulfilled commitments. These elections have become the vehicle through which that frustration has found political expression.
+
+Equally revealing was the massive voter turnout despite calls for a boycott by influential political, social and civil society groups. The people refused to stay away from the democratic process. Instead, they seized it. They turned the ballot box into an instrument of protest. Voters understood that abstention would produce silence. Participation allowed them to send a message.
+
+And the message is unmistakable. The people of Ladakh are not prepared to be reduced to spectators in decisions affecting their future. They do not accept a model in which power is concentrated in unelected institutions while elected bodies remain weak. They do not accept being lectured on empowerment while their demands for political safeguards remain unresolved. Above all, they do not accept promises that are repeatedly made but rarely honoured.
+
+This verdict should concern the Centre far more than a routine electoral setback. Ladakh is not an ordinary region. It is a strategically critical frontier bordering both China and Pakistan. Political alienation in such a sensitive territory cannot be dismissed as transient electoral anger. A widening gap between the people and those who govern them carries consequences that go far beyond party fortunes.
+
+What would be an even graver mistake is to treat the outcome as a numbers game and attempt to overturn the spirit of the mandate through post-poll engineering, defections or the manipulation of nominated members. Such manoeuvres may secure temporary control, but they would deepen the very resentment that this election has exposed.
+
+Ladakh’s voters have spoken with remarkable clarity. They have delivered a democratic rebuke to arrogance, centralisation and broken promises. The Centre would be wise to heed that warning before disillusionment hardens into something far more difficult to reverse.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-ladakhs-poll-verdict-is-a-warning-from-the-frontier-2011723)
+
+---
+
+### The Accidental Escalation: How Ayodhya Rewrote BJP’s Destiny
+*Deccan Chronicle · Opinion*
+
+As December 6 comes around, it is instructive to look at the background to the rise of our largest party. In May 1986, L.K. Advani became BJP president. Under Advani, the BJP would transform from being a cadre-based party into a mass-based one. This happened after Advani hitched the BJP to a movement launched by the Vishwa Hindu Parishad in 1984. The movement was headed by a body called the Ramjanmabhoomi Muktiyajna Samiti (Ramjanmabhoomi Liberation Committee).
+
+The Jana Sangh’s performance electorally before Advani became its leader for a second time — he was president of the Jana Sangh once — had always been mediocre. RSS men who were in politics like Bhairon Singh Shekhawat in Rajasthan, Shanta Kumar in Himachal Pradesh and Kailash Joshi in Madhya Pradesh had become chief ministers after the Emergency but this was as part of the Janata Party coalition.
+
+The Jana Sangh/BJP had never won a single state on its own from 1951 to 1990, a few years after Advani became its leader. We noted that in the last general election before it merged into the Janata Party, the Jana Sangh under Vajpayee, contesting in an alliance with a couple of other parties, won 22 seats. In the four preceding general elections it had won only three, four, 14 and 35 seats and never had a national vote share of more than nine per cent.
+
+The party had plateaued and in 1984 it got seven per cent of the vote and only two Lok Sabha seats. When Advani took charge of the party in 1986, he had never been a participant in electoral politics. His entry into politics came after time spent as a journalist in the RSS magazine, where he wrote film reviews. As a politician, Advani had always been a nominated member, whether in the Delhi Council or in the Rajya Sabha. He had no experience of political mass mobilisation and, going by his autobiography (My Country, My Life, published in 2008), does not appear to know how it worked.
+
+In February 1989, at the Kumbh Mela in Allahabad, the VHP said it would lay the foundation stone for the temple in November. This would involve the making of bricks across the country with Ram’s name embossed on them and their being carried in processions through towns and villages to Ayodhya in November. Till this time, Advani writes in his autobiography, a few members of the BJP like Vijaya Raje Scindia and Vinay Katiyar had participated in the Ayodhya movement in their individual capacity. It was not an issue in mainstream politics. In June, at the BJP’s national executive meeting in Himachal Pradesh, Advani threw the party behind the issue. The BJP resolution demanded that the site “should be handed over to the Hindus” and “the mosque built at some other suitable place”. The whole thing was now coloured with religious sentiment.
+
+Elections came a few months later, in November 1989. The BJP’s manifesto now made its first reference to Ayodhya: “By not allowing the rebuilding of the Ram Janma Mandir in Ayodhya, on the lines of Somnath Mandir built by the government of India in 1948, it has allowed tensions to rise, and gravely strained social harmony.”
+
+It was a violation of the BJP’s own constitution, which on its first page and opening articles pledged it would bear true faith and allegiance to the principle of secularism.
+
+A few days before voting, the VHP brought all its processions from across India to Ayodhya and laid the foundation stone next to the mosque. Powered by its divisive, anti-Muslim demand, Advani’s BJP won 85 seats, four times as many as the Jana Sangh in the last election it contested alone and more than 40 times as many as Vajpayee had delivered in his reformed and renamed party.
+
+Advani had become the most successful political leader from the RSS and had found the recipe for electoral success. He began to invest more in the issue that had brought the dividend. The Congress lost its majority in the election, and a coalition led by V.P. Singh took power with support from Advani, though for only a short period. Three months after the election, in February 1990, the VHP resumed its mobilisation against the mosque and said it would continue the process of what it called kar seva from October.
+
+The political escalation, according to Advani, happened by accident. Advani writes in his autobiography that in June he was to visit London, and just before he left, he was interviewed by the editor of the RSS journal Panchajanya who asked him what would happen if the government failed to resolve the Ayodhya matter. Advani told him that the BJP supported the decision to begin kar seva on October 30, and if it was stopped there would be a mass movement led by the BJP.
+
+“Frankly, I had forgotten about this interview,” Advani writes, when his wife telephoned him and asked, “What have you said? The papers here have reported it with blaring headlines: ‘On Ayodhya, Advani threatens the biggest mass movement in the history of independent India.’” Advani adds: “The die had been cast.” Indeed it had been and here we are.
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/the-accidental-escalation-how-ayodhya-rewrote-bjps-destiny-2011714)
+
+---
+
+### US Trade Report Exposes Plight Of Indian Workers
+*Deccan Chronicle · Opinion*
+
+The India-United States Bilateral Trade Agreement negotiations over the last two years, ever since the return of Donald Trump to the White House in January 2025, have been a teasing tale of highs and lows, with India cheering when there was a prospect of comparatively lower American tariffs on Indian exports and worrying when the Office of the United States Trade Representative issues a fact-sheet of how India violates the principles of a market economy which impact American manufacturing and workers! And through this whole period, Union commerce minister Piyush Goyal has maintained an optimistic and cheerful note, asserting every time that India will get a good deal. Mr Goyal has meticulously avoided the details, and he has a good alibi that the talks would be jeopardised if anything sensitive was disclosed.
+
+The Americans on their side have from time to time expressed their grievances, and the latest was the one titled “Section 301 Report India’s Acts, Policies, and Practices Relating to Structural Excess Capacity and Production in Manufacturing” released on November 25. It reads like a Marxist indictment when it says that India’s “acts, policies and practices” in manufacturing “undermine the welfare of its workers and the public” and it goes on to say that this negatively impacts American workers. It uses neo-Marxian logic when it says, “India diverts economic resources to expanding manufacturing capacity and production, and directly or indirectly, suppresses domestic demand and consumption. This means that workers are able to consume less than their fair share of the value that they create. India also fails to ensure adequate wages and labour conditions to its workers.”Of course, it has to be remembered that the US has similar complaints and grievances with many other countries like China, Singapore, Thailand, Indonesia and groups like the European Union. There is a temptation to dismiss it as the big American sulk. It might be, however, useful to look at the American charges that the government support for manufacturing in direct and indirect ways distorts the competitive norms of a market economy. The loud critics of India’s socialist era of excessive government interference and protection do not seem to notice that the same state paternalism continues in the so-called reforms era.
+
+Even without reference to the American lament against India’s economic policies, it can be seen that the Narendra Modi government has been carrying forward the policy legacy of the previous governments of providing support for manufacturing and that India despite its much-vaunted economic reforms is not a free market economy in the proper sense of the term. There are too many government-determined guard-rails, and critics can say with much justification that the entrepreneurs are afraid to take risks, and so are the venture capitalists and angel investors. The so-called start-up boom has died unmourned. But not all American complaints are justified. One of the most trivial ones was the complaint that India’s overall trade deficit was $309 billion, while it had a $57.3 billion surplus with the United States in 2025. There is the other unreasonable complaint that India imports from non-market economy (NME) countries like China at cheap rates, especially active pharmaceutical ingredients (APIs), and it is a matter of concern for the United States because India is the largest supplier of generic drugs (47 per cent) and generic solid oral drugs (61 per cent). When the United States is one of the largest importers of Chinese products, it should not be complaining about India doing the same.
+
+But there was the interesting and repeated complaint about “structural excess capacity” by which is meant that India produces more than the market demand, both domestically and globally. An example that is cited in the report is that of India’s excessive solar power capacity domestically, that it has generated 154 gigawatts (GW) while its domestic demand was 53 GW, and that its excessive investment, which rose from $84 million in 2018 to $10 billion in 2025. There is a grain of truth in the complaint because the excessive investment could have been directed elsewhere where investment is in short supply. It can be argued that India is building capacity anticipating future demand. But it is a debatable issue. Building excess capacity seems to stem from blinkered planning or from unthinking investment decisions.
+
+India’s commerce ministry representatives will bargain hard with their United States counterparts before the bilateral trade agreement is finalised, and there is sure to be a bit of a climbdown for gaining the so-called comparative advantage over competitors, that if the American tariffs will be 17 per cent for Indian exports, then it will be 18 per cent over other Southeast Asian trade partners like Indonesia and Thailand. Is it a real advantage or just a rationalisation is a question that needs to be raised; India sure would like to...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/us-trade-report-exposes-plight-of-indian-workers-2011710)
 
 ---
 
@@ -21916,268 +22211,6 @@ Ankit Mishra is an ICSSR Fellow at the Govind Ballabh Pant Social Science Instit
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/india-still-cannot-count-its-displaced-population-4140111)
-
----
-
-## 8 September 2026
-
-### Ground control: On ISRO, policy and and its focus
-*The Hindu · Editorial*
-
-The irony was evident: on the day the Indian Space Research Organisation (ISRO) had its greatest success of the year — the launch of its first geosynchronous imaging satellite (EOS-05) on a temperamental GSLV — its employee organisations demanded clarity on its long-term plans. But this grievance was long in the making. Since the Indian Space Policy of April 2023, the message has been clear that ISRO would, one day in the unspecified future, stop making commercial satellites and launch rockets. Clearly inspired by NASA, it expects to focus on ambitious exploratory missions and, literally, moonshots. Why would a space agency ramping up space missions upset a section of employees? This is not the paradox it presents. The letter, co-signed by nine employee associations, and addressed to the chairman, seeks clarity on staff-strength, recruitment and the outsourcing of core functions. ISRO says that it will “not be privatised or reduced”; IN-SPACe, set up to facilitate private participation, says the agency will “not be diminished”, only that the industry’s role must grow. Both are silent on the core concern — potential job losses. This brings up an underlying tension that ISRO must deal with: does its vision of India’s space sector align with its founding principles, of not being enamoured of space races and being laser-focused on space technology as a tool for social development? Or is the image of power, where India is one of a handful of space-faring countries with a mushrooming of ‘space startups’, now the bedrock of that vision?
-
-With a budget 16 times the Department of Space’s — $24.4 billion against ₹13,705 crore — NASA too has scaled back since the 1960s: from 0.7% of American GDP in 1966 to 0.1% now, and from 36,000 civil servants at Apollo’s peak to about 14,000 today. Unlike NASA, which in its early years designed and made every nut and bolt, ISRO has always had a manufacturing relationship with the private sector (Walchandnagar, L&T). What is different is that the buzz is not about established companies building on experience but new entrants with fleeting foreign capital, most interested in satellite data as a service. No sector can hope to be static; survival can mean significant changes to how it operates. There is yet no serious reckoning with the might of China’s space programme. If India’s space sector in 2035 is to be known as a source of export earnings, a nucleus of value-added services that brings in jobs and absorbs skilled labour, then hard choices taken today may be worth it. But jumping onto a bandwagon of space — as fuel for the science fiction fantasy of billionaires and colonial notions of conquest, to align with some misplaced notion of an ‘exclusive’ club — is foolhardy. ISRO must have a transparent policy that spells this out.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/ground-control-on-isro-policy-and-and-its-focus/article71439288.ece)
-
----
-
-### Natural partners: On India-Belgium ties
-*The Hindu · Editorial*
-
-In terms of size and engagement, Belgium is not one of India’s most important partners. However, the visit of the Belgian Prime Minister to Delhi is part of a larger puzzle of India’s ties with European countries. These have now gained salience with focus areas for India: in economic relations, defence relations and strategic ties. At the top of the agenda in talks between Prime Ministers Bart De Wever and Narendra Modi was bilateral trade opportunities once the India-European Union Free Trade Agreement (FTA) is signed — which is expected in December. India-Belgium trade is about $13 billion, a third of which is from over a century of collaboration in the diamond industry. Antwerp is a global hub for diamond trading, while Mumbai and Surat provide the biggest cutting and polishing services. However, once the EU FTA is signed, they hope to benefit from collaboration in other areas including renewable energy and food processing; the Prime Ministers agreed to set a target of doubling bilateral trade in the next five years. Despite being surrounded by friendly European allies, Belgium has a robust high-tech defence industry — small arms, drone and counter-drone technology, ammunition and naval defence — and is keen to make inroads in the Indian market, with India seeking to diversify its procurement beyond global powers. The two sides agreed on an MoU for co-development of military hardware, and signed a letter of intent on defence cooperation. India will appoint a resident defence attaché to Brussels, complementing Belgium’s move.
-
-Statements by the two leaders, however, indicated that the visit went beyond the bilateral to a more geopolitical framing of strategic ties, both bilateral as well as between India and Europe. At a business event, Mr. De Wever said that Europe is now realising the truth of India’s “warnings” on strategic autonomy from global powers and over dependence in trade and industrial production, in particular referring to China. After the talks, Mr. Modi said that democratic values, a market economy, and people-to-people ties make India and Belgium “natural partners”, a theme he has promoted this past year, as he has stepped up visits to Europe and received a number of European leaders in Delhi, in the run-up to his Brussels visit later this year for the FTA. It is also significant that Mr. De Wever’s visit comes in the same week that New Delhi is preparing to welcome Russian President Vladimir Putin for the BRICS summit in Delhi. The engagement with Belgium demonstrates a new maturity for both European countries and India. This shows sensitivity to their respective positions on the Russia-Ukraine conflict, indicating that ties outweigh Europe’s enmity and India’s deep friendship with Moscow.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/natural-partners-on-india-belgium-ties/article71439366.ece)
-
----
-
-### India’s opportunity to put BRICS back together
-*The Hindu · Opinion*
-
-BRICS has strayed quite far from where it started. To be held this weekend (September 12-13, 2026) the 18th BRICS Summit, in New Delhi, gives India a huge opportunity to bring coherence back to the expanded group and give it direction if it is to be an effective body in shaping global events.
-
-BRICS was formed to give a greater voice to Brazil, Russia, India, China and South Africa, the emerging economies, in global governance and institutions, particularly financial and economic institutions, and to aim for a more equitable multilateral order. India was initially an enthusiastic participant, seeing the group as a vehicle for genuine reform of multilateral institutions. The first summit hosted by India (the fourth BRICS summit), in 2012, focused on the theme “Global Stability, Security and Prosperity,” tacitly reflecting a much broader geopolitical canvas. The Indian presidency helped lead to the establishment of the BRICS Bank, the New Development Bank. Other Indian initiatives followed, including the integration of a counter-terrorism architecture into BRICS’ work.
-
-The emergence of the China challengeHowever, China had other plans. At the time, even if it was not anti-West, China saw BRICS as a counterpoise to western domination — a view that India also initially shared in the context of reform. More importantly, China needed a group such as BRICS, consisting of emerging economies, to amplify its global ambitions, given that BRICS countries accounted for nearly 20% of world GDP in 2010. Further, China wanted to use BRICS mechanisms such as BRICS-Plus and BRICS Outreach to reach out to the Global South and consolidate their profile as a second pole in a future bipolar world.
-
-Suddenly, India not only had a reform agenda on its hands but also had to act as a counterweight to China’s larger designs on BRICS. India, Brazil and South Africa soon realised that Chinese support for the reform of multilateral institutions was selective. For example, China resisted supporting the three countries’ bid for permanent seats on the United Nations Security Council. Consequently, India started focusing more on BRICS consolidation and intra-BRICS matters to resist Chinese grandstanding. In fact, this year’s theme for India’s chairship has four pillars — Resilience, Innovation, Cooperation and Sustainability — and draws on Prime Minister Narendra Modi’s vision of “Humanity First” and a “people-centric” approach to BRICS cooperation.
-
-In addition, there was a real danger that the principle of consensus, which had kept BRICS a cohesive group, would be bypassed and that BRICS would go the way of the Shanghai Cooperation Organisation (SCO), where the majority can bulldoze their views through. India and Brazil resisted these efforts. The 2019 BRICS Summit in Brasilia was held without any other invited guest countries — just the five original members. But in 2020, under the Russian presidency, probably the first non-consensus chair’s statement on COVID-19 was issued, bypassing the sacred principle of consensus. If non-consensus documents are increasingly resorted to, as we saw at the BRICS Foreign Ministers’ meeting in May 2026 in New Delhi due to the inability of the new members to agree, then BRICS will cease to be effective.
-
-Membership expansion tests BRICS cohesionBut then, it was difficult to resist the Chinese juggernaut. China pushed for the expansion of the New Development Bank and then for the expansion of BRICS itself. India resisted, as did Brazil. But that was not to be, and BRICS now has 11 members, following the addition of Egypt, Ethiopia, Iran, Saudi Arabia, the United Arab Emirates and Indonesia, as well as 10 partner countries.
-
-India’s sagacity has now been vindicated, as the new members of BRICS have started fighting among themselves. While the original five have their differences, some of them serious, they know how to address them with maturity for the greater good of the group. The new members do not have any such compunctions and are subverting BRICS through their bilateral conflicts. BRICS should not go the way of the South Asian Association for Regional Cooperation (SAARC), with bilateral disputes paralysing the group.
-
-In addition, the tussle over the direction BRICS should take has begun. India has tried to keep BRICS as a “non-West” group, as opposed to the increasing pressure from some members to turn BRICS into an anti-West group. An anti-West slant is becoming increasingly difficult to avoid, with China competing with the United States for global leadership, Russia at war with Ukraine with the full backing of Europe, and Iran being bombarded by the U.S. and Israel. It becomes even harder to maintain the “non-West” line when Brazil and India have been subjected to punitive tariffs by U.S. President Donald Trump, and the U.S. Congress is considering legislation that would give the President the power to levy punitive tariffs on countries importing Russian oil. The question being asked is: how can India stop BRICS from becoming anti-West at a time when the Quad (Australia, India, Japan, the U.S.) is being emasculated by the U.S., India-U.S. relations are under great pressure, Pakistan is being courted by the U.S. at India’s expense, and global institutions are being made dysfunctional by the West? The more erratic the U.S. is vis-à-vis BRICS, the greater the chances of BRICS going in the wrong direction. Fortunately, India’s effort to prevent an anti-western drift is shared by many other BRICS members, since they too have much to gain by engaging with multiple actors from different camps in their national interest. They want change, but not geopolitical realignment with China and Russia. This is the direction of BRICS’s future.
-
-But there is a much larger question. Both the U.S. and China are enunciating parallel visions of the world and playing by their own rules, rather than internationally negotiated ones. Both are, in effect, challenging existing international norms and global institutions and setting up parallel structures and standards in emerging areas such as Artificial Intelligence, digital and Internet governance, data ownership, state control, 5G/6G and telecom, satellite navigation, and electric vehicles. Neither is looking for reform of existing institutions. China has just set up a new World AI Cooperation Organisation in Shanghai, in addition to other parallel initiatives such as the Asian Infrastructure Investment Bank, the Belt and Road Initiative and the Digital Silk Road, which challenge the Bretton Woods institutions and their governance and financing models. They see BRICS as one of the vehicles through which to pursue their broader goals. For example, the push for de-dollarisation through the establishment of a parallel BRICS currency is receiving a lukewarm response, since many members are uncomfortable with a renminbi-dominated currency and would prefer merely interlinking payment systems, central bank digital currencies and national-currency transactions. Nevertheless, after the success of its pilot project, China is formally launching its ambitious mBridge, an alternative financial payment system. The last thing India wants is an alternative Bretton Woods system dominated by China.s
-
-India can course correct BRICSThe 2026 Summit in Delhi provides an opportunity for course correction, and India has worked hard to persuade the new members to overcome their political differences. In a world in flux, India has to revive the original raison d’être of BRICS and shape the expanded grouping into a vehicle for reform and stability, while stopping others from hijacking it.
-
-At the 2018 BRICS Summit in South Africa, Mr. Modi first articulated his vision of “reformed multilateralism” at the leaders’ retreat. By 2019, this vision had found its way into the BRICS Summit document in Brasilia, with India, Brazil and South Africa pushing for it. The time has come to revive this agenda and make BRICS a strong voice for the “non-West” middle powers — and, by extension, for the Global South.
-
-In Davos, the Canadian Prime Minister spoke about broadly West-centric middle powers coming together. A Global South middle power is very different. And if there is a credible organisation of Global South middle powers, it is BRICS. It has its problems. To begin with, China is hardly a middle power and has disproportionate influence within BRICS. India and China need to find greater synergy on emerging global issues, even as their bilateral differences are being contained. Further, some middle powers that ought to be there are not represented in BRICS. However imperfect its composition may be, it is clear that BRICS has great geopolitical and geo-economic potential.
-
-At a time when the profile of BRICS is only increasing, with many countries wanting to join it, India should proactively embrace the BRICS reform agenda to serve its larger interest of multi-alignment. If India does not, others will take BRICS in a different direction.
-
-T.S. Tirumurti is Chair, Steering Committee, Deccan Centre for International Relations, former Permanent Representative of India to the United Nations, New York, and former Sherpa of BRICS
-
-[Read full article](https://www.thehindu.com/opinion/lead/indias-opportunity-to-put-brics-back-together/article71439875.ece)
-
----
-
-### DC Edit | Defence Push Right On Time
-*Deccan Chronicle · Editorial*
-
-The Defence Acquisition Council’s approval of procurement proposals worth Rs 1.10 lakh crore from the Army, Navy and Air Force is a timely move to strengthen India’s military preparedness amid rapidly changing geopolitical and security conditions in the region. The proposals address critical requirements of three services ranging from battlefield mobility and surveillance to electronic warfare and aviation capabilities.
-
-As modern conflicts are no longer restricted to conventional weapons, the armed forces must be equipped to identify and operate in areas contaminated by hazardous agents. Therefore, the proposed acquisition of chemical, biological, radiological and nuclear reconnaissance vehicles is significant for the Army. High mobility vehicles, mechanical mine layers, trawl tanks and the Sarvatra Bridge System will improve the Army’s ability to move troops and equipment rapidly across difficult terrain.
-
-Similarly, the procurement of Advanced Light Helicopters (ALH) will strengthen operational flexibility for the Army and Air Force. Helicopters play an indispensable role in reconnaissance, casualty evacuation, troop transport and logistical support, the acquisition of ALHs will be of crucial importance.
-
-The proposal to design, develop and procure indigenous marine gas turbines will be crucial for the Navy. The gas turbines are important for warship propulsion, for which India is currently dependent on foreign suppliers. Developing this strategic capability locally could reduce vulnerability to supply disruptions, sanctions and shifting diplomatic alignments. Missiles and ground-based multi-purpose jammers for the Air Force recognise the growing importance of electronic warfare and stand-off combat.
-
-As all the proposals are expected to be procured from Indian industry, the Rs 1.1 lakh crore acquisition could strengthen domestic manufacturing, create skilled employment and deepen the country’s defence-industrial base. However, the government must ensure that the acquisition must be completed in time without an excuse, and without cost escalation or operational compromise as such delays can leave dangerous capability gaps.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-defence-push-right-on-time-1985902)
-
----
-
-### BJP Shows Flickers Of Life Beyond Modi-Shah Grip
-*Deccan Chronicle · Opinion*
-
-It is usually the case that when a party is in power, its party offices are empty and silent. The focus is on the government. It has been so with the Congress when it was in power, and it has been so with the Bharatiya Janata Party (BJP) since 2014.
-
-The party remained on the margins even as Mr Narendra Modi, as head of the National Democratic Alliance (NDA) government, remained the face of the party. And the belief took root in the party that Mr Modi is the BJP’s mascot, in whose name the party won elections. Of course, when the BJP lost state elections, for example in Bihar and Delhi in 2015, the party took the hit and not Mr Modi.
-
-Now, for the first time in over a decade, the party office has become visibly active. The new party president, Mr Nitin Nabin, who had announced a team of office-bearers, including vice-presidents, general secretaries, secretaries as well as the president of the party's youth wing, the Bharatiya Janata Yuva Morcha (BJYM), seems to have set up his own team as captain.
-
-Mr Nabin must have taken many of the decisions on the advice of the Rashtriya Swayamsevak Sangh (RSS), which is the invisible hand in BJP affairs akin to economist Adam Smith’s “invisible hand of the market”, along with suggestions and recommendations of Mr Modi and Mr Shah, who must have functioned like the selection committee. But once the team is announced, Mr Nabin is making it sure that it is his team and he would be calling the shots as it were.
-
-His first act was to convene a meeting of select invitees, including ministers in the government, to brainstorm over the youth outreach in the wake of the phenomenal success of the Cockroach Janta Party (CJP). It was an interesting mix of invitees including Hemang Joshi, president of the BJYM, and the outgoing BJYM president, Mr Tejaswi Surya, both 35, general secretaries Smriti Irani, 50, Vinod Tawde, 62, Anurag Thakur, 51, minister for information technology, electronics, communications, railways, information and broadcasting Ashwini Vaishnaw, 56, minister for health Mansukh Mandaviya, 54. This is not exactly the Gen Next of the BJP shaped by Mr Modi and Mr Shah, but it is part of the team that will take over the baton from the top duo. Though the speculation as to who after Mr Modi is focused on Uttar Pradesh chief minister Yogi Aditya-nath, 54, and Mr Shah, 61, the party needs a new phalanx as it were. The mix of leaders whose ages span from mid-30s to early-60s that Mr Nabin, 46, is leading marks the transition.
-
-For the first time in a decade, there was chatter of many voices in the meeting as to how to respond to the Gen Z challenge, including suggestions that the label Gen Z should be abandoned, and they must not be treated as a single, homogenous group, and that the younger lot should not be given too much attention to the exclusion of people of other age segments. It is refreshingly different to hear the many twitters of the members in place of the unanimous echo of Mr Modi’s pronouncements which became the undeclared diktat for the party members. At the end of the meeting, Mr Nabin said that there would be more sessions on the issue.
-
-There is of course the one-dimensional Modi directive that a member of the party should reach out to a university/college a day. It may not be strictly followed even as his directive of his first term when he wanted a minister of his government to be at the party office and meet with the party members to maintain the live contact between government and party. And in the brainstorming session there was no reference to the ‘reach out to a university/college a day’ mission. The mission mode approach bears the stamp of the Modi signature. It seems that Mr Nabin and his team are trying to grapple with the issue by first trying to identify what it is.
-
-The CJP tide has receded for the moment with the fledgling organisation calling off the September 5 protest march as the Supreme Court had quashed all the FIRs against all the protests, not just in Delhi, but in the states as well. This does not mean that the CJP is sitting back and it is easing pressure on the governments at the Centre and in the states. It is spreading out to examine the state of government-run schools in Rajasthan, which happens to be a BJP-ruled state. The party then has to remain on its feet.
-
-The moot question is whether the BJP is slowly stepping out of the shadow of Mr Modi, who had placed himself as the big leader since 2014. And if that were to happen, then Mr Nabin and his colleagues will have to find their own voice. Of course, it would be unrealistic to expect the new team to abandon the anti-minority, anti-Nehru venom that has fetched the party its electoral dividend. But if the returns on these stale topics are seen to be falling, then Team Nabin would have to look for something different. As of now, Mr Nabin is showing signs of being his own man in the circumscribed space of party programmes, he could remain active in the limited sphere. There is...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/bjp-shows-flickers-of-life-beyond-modi-shah-grip-1985650)
-
----
-
-### SCO At 25: A Mirror Of Eurasian Chasms
-*Deccan Chronicle · Opinion*
-
-The 25th anniversary summit of the Shanghai Cooperation Organisation (SCO) was held in Bishkek, Kyrgyzstan, on August 31 and September 1. Instead of reflecting a celebration, it manifested a mirror of the strategic cleavages within Eurasia.
-
-Twenty-five years ago, the Shanghai Five was a local arrangement aimed at stabilising post-Soviet frontiers and dealing with the main anxiety around regional extremism. It has since enlarged into a weightier strategic institution, now gathering around 40 percent of the global population in its fold.
-
-However, as leaders of its 10 members arrived in Bishkek to attend the summit and the opening of the biannual Nomad Games, the SCO expressed a basic anxiety that lies at its core: can such a body be an effective umbrella for rivalries among its members and yet be a stable balancer to the liberal, Westernised global order?
-
-For China and Russia, the summit was an important event to manifest unity and to be seen as leading a multipolar alternative global system. Moscow used the SCO to show that Western sanctions and attempts to isolate it have not really succeeded across the Global South and Eurasia, as was also evident in the case of the Russia-Asean summit.
-
-China, however, manifests economic capacity and uses its BRI to be the unrivalled contributor to infrastructure development in Central Asia. Its commitments are coalescing around important trade corridors such as the China-Kyrgyzstan-Uzbekistan railway. China continues to promote trade settlement in local currencies to circumvent the US dollar and make China the primary economic locomotive for the region.
-
-Both China and Russia intend to institutionalise economic arrangements through an SCO development bank, with a parallel SCO development fund. These could make important differences in the region beyond what China has achieved through the BRI.
-
-At Bishkek, these were discussed as important mechanisms to fund regional infrastructure and support members from the impact of Western sanctions, which is important for Russia and Iran in particular.
-
-Progress remains slow because of internal differences. China seeks another version of the Asian Infrastructure Investment Bank, where there would be weighted capital allocations to the members. This would be in China’s favour, given the size of its economy. Russia and India, for instance, prefer a body where voting rights are equally distributed, as is the governance, so that China does not become the dominant force in these institutions.
-
-Due to this, a political consensus around the necessity of a development financial institution has grown, but the idea of the bank is still under discussion and cannot be seen as a functional alternative to global lenders at present.
-
-With regard to security, the summit emphasised the importance of the Regional Anti-Terrorist Structure (RATS), based in Tashkent, which has long provided the SCO with a strong basis. RATS is supposed to deal with the SCO’s main anxieties of terrorism, separatism and extremism. Given the low level of achievement of the SCO, RATS remains its most functional institution.
-
-To its credit, intelligence sharing, growing unified watch lists and common exercise frameworks, which could deal with extremist networks across Central Asia, have been working to some extent. The efficiency and impact of RATS, however, are constrained by regional rivalries and the inability to have common basic definitions and accept counterterrorism measures without pointing out national political repression by members. This remains a challenge to its work.
-
-Cleavages among member states have prevented seamless intelligence integration, which would make RATS more useful. However, to blame India and Pakistan, who have only become members relatively recently, is to overlook the fact that these problems persisted in the years before their membership and affected RATS’s efficacy as well.
-
-These national priorities and strategic rivalries were taken advantage of in India’s participation. India showed that it would not be simply co-opted into an anti-Western bias, meticulously maintaining its strategic autonomy.
-
-At Bishkek, India asserted its national priorities on security. Prime Minister Modi clearly criticised state-sponsored terrorism, double standards in dealing with cross-border violence, and cautioned against such activity.
-
-On connectivity, India supported regional infrastructure but said it must respect national sovereignty and territorial integrity, referring to the CPEC under the BRI running through Pakistan-occupied Jammu and Kashmir. Mr Modi’s emphasis on digital public infrastructure (DPI), cultural diplomacy and trade stability showed that India intended to be a stabilising, autonomous bridge rather than a passive participant in a China-led enterprise with Russian support.
-
-The Central Asian republics, four of five of whom are members, since Turkmenistan is permanently neutral, were dealing with the summit pragmatically, understanding the ...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/sco-at-25-a-mirror-of-eurasian-chasms-1985922)
-
----
-
-### This 9/11, Let’s Reflect On The US Hand In  W. Asia Chaos
-*Deccan Chronicle · Opinion*
-
-The 25th anniversary of the September 11 attacks will soon be upon us. Americans will mourn, taking time off to complain about high petrol prices inflicted on them from another war. Examining US media, it becomes clear that the primary driver of restraint on its military power abroad is not the morality of its voting population. Certainly, it is not the ethics of those who govern it. The most important consideration and perhaps the only consideration when their aircraft carriers sail to distant lands to bomb and kill others is that Americans not be affected negatively.
-
-The capture of Venezuela’s oil, where invasion is accompanied by plunder, is the ideal; the nuisance of inflation emanating from actions against Iranians is not.
-
-This month the US announced that an American company would be given a 100-year concession over 17 oilfields in Venezuela, amounting to 65 billion barrels of crude. Mr Donald Trump, who to his credit is the most honest of American Presidents, said that the US would ‘run’ the country. The BBC headline read: “Remarkable US oil deal puzzles analysts — and angers many Venezuelans.” Few Americans were angered, of course.
-
-A neat middle ground of imperialism is Iraq. Saddam Hussain (Saddam’s unusual name shares a root with the word for trauma Indians are familiar with: sadma) was hanged 20 years ago. His nation was attacked after Americans were sold a lie: that there was a nuclear programme being developed to threaten them. They have absolutely no problem with the exact same lie being used again to murder Iranians; their chief concern is that Iran not interfere with their lives.
-
-As one headline put it: ‘Diesel Is the Blood of the Economy: US Prices Just Hit an All-Time High of $5.848 a Gallon.’ Presumably there was no irony in using the word blood. Certainly, there was no shame.
-
-Why is Iraq a neat middle ground? The invasion was bloody when it happened, but even today Americans exercise total domination over that country without military power. America controls Iraq’s oil revenues, which must be deposited in the Iraqi bank account at the New York Federal Reserve. This has been the case since 2003, meaning for 23 years. Crude oil is Iraq’s most important revenue source, making up around 90 per cent of the state budget. On January 11, 2020, the Wall Street Journal published a story under the headline: “US Warns Iraq It Risks Losing Access to Key Bank Account if Troops Told to Leave.” No explanation is needed to understand it, but it should be added that the Iraqis backed down and did not in fact ask America to pull out its military from Iraq.
-
-Does this affect Americans or their politics? Not in the least. Not any more than Americans will reflect on the deaths of the five lakh people killed in Iraq and Afghanistan. A Brown University study estimates that in all nine lakh people were killed in direct war violence and 45 lakhs indirectly in America's post-9/11 war zones. Just under four crore people have been displaced by the wars in Afghanistan, Pakistan, Iraq, Syria, Libya, Yemen, Somalia and the Philippines.
-
-If there is a reference to those times in political debate, it is usually to the money squandered in doing this. As the university study puts it: “The cost of the post-9/11 wars in Iraq, Afghanistan, Pakistan, Syria, and elsewhere totals about $8 trillion. This does not include future interest costs on borrowing for the wars.”
-
-Those American politicians who do raise the issue of wars, like the young mayor of New York, are attacked for not being imperialistic enough. As I write this, he is being bullied into not attending the 9/11 ceremony in New York later this month. The reasons being cited by his opponents are vague but the understanding is that it is because he is Muslim. This bullying is accompanied, as such things usually are, with the slur that it is in fact he who is the bigot. American missiles killed schoolgirls in Iran, a fact acknowledged by America’s own media, but it is an act of political suicide to admonish its military for its actions.
-
-Of course, there will be nothing in the memorial service about any of that either. It will be insular and there will be only one victim: America. What it is doing to others is a separate matter and cannot interfere with the remembrance of 9/11 and its victims. Indians think of Iran as being in the Middle East but till 1947 we shared a border with Iran. What is happening there is happening in our neighbourhood.
-
-One year ago, on September 9, 2025, Mr Trump renamed the Department of Defense as the Department of War. Again, he showed honesty. America’s military does not exist to defend itself; it exists in the first instance to wage war on others. On the 25th anniversary of that world-changing morning in New York, it is also for the rest of us to reflect. Not only on those who were killed but also on why the event happened and what led to it and what came after it.
-
-In the absence of internal pressure, the US does not correct itself. It ...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/this-911-lets-reflect-on-the-us-hand-in-w-asia-chaos-1985657)
-
----
-
-### Make seva of citizens accountable
-*Deccan Herald · Editorial*
-
-The Karnataka government’s decision to establish a dedicated Praja Seva Department signals an important shift in the way grievance redress is approached.
-
-Chief Minister D K Shivakumar deserves credit for recognising that resolving public complaints cannot remain confined to government offices or depend on citizens travelling to Bengaluru. Good governance begins when governments go to the people. Praja Seva seeks to institutionalise this principle.
-
-By bringing the Sakala Mission, the public grievances division, and administrative reforms under one department, it aims to create a single, permanent structure for addressing grievances.
-
-The Praja Seva Abhiyana, launched last week, involves grievance meetings at the taluk and hobli levels, with designated Saturday sessions, weekly reviews, and escalation mechanisms to ensure petitions do not get lost in files. Technology-enabled tracking will add a layer of accountability.
-
-Praja Seva Andolana in Puttur receives 163 applicationsThe idea itself is not new. Ramakrishna Hegde popularised direct public interaction through Janata Darshans in the 1980s, while subsequent governments carried forward the tradition.
-
-H D Kumaraswamy’s Grama Vastavya extended the concept by taking the chief minister to villages. These experiments demonstrated the value of listening to citizens, but also the limitations of personality-driven and episodic grievance mechanisms.
-
-Praja Seva marks an evolution from the Janaspandana programme associated with the B S Bommai government, which began as a digital grievance-redress platform. While it improved access to the administration, its event-driven nature still required citizens to travel and did not guarantee systematic follow-up. Praja Seva’s emphasis on decentralisation and institutional continuity is therefore significant.
-
-To succeed, Praja Seva must learn from past shortcomings. Timelines should be bound by the Karnataka Sakala Services Act, with penalties or adverse performance entries for unjustified delays.
-
-Crucially, the new set-up must have authority over line departments, whose officers otherwise report only to their superiors or ministries. Without such powers, it risks becoming a mere monitoring layer. Adequate staffing and funds must accompany the new structure, including sufficient discretion for local officials to resolve minor problems without referring every matter upwards.
-
-Technology should reinforce, not replace, accessibility. Physical petitions must be digitally registered and trackable, with citizens receiving acknowledgements. An open dashboard should publish district-wise resolution rates, delays, and satisfaction levels, enabling public and social audits. Finally, grievances should be treated as administrative intelligence, not merely individual complaints.
-
-Recurring petitions can reveal systemic failures and should trigger procedural or policy changes. Praja Seva’s real test is whether it can embed a permanent culture of accountable administration.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/make-seva-of-citizens-accountable-4138486)
-
----
-
-### Warming peaks: Near and inevitable
-*Deccan Herald · Editorial*
-
-In the United Nations Environment Programme (UNEP)’s latest report on climate change, there is another escalation of an increasingly familiar threat.
-
-The report, titled Limiting Overshoot and released last week, says global temperature rise can no longer be contained within the threshold of 1.5° Celsius above pre-industrial levels, laid down by the Paris Agreement. Even the most favourable projections see the warming to reach 1.8° C in the coming years.
-
-Other climate models have projected worse scenarios. The Paris red line has been breached multiple times in the past five years. Even if all nations implement their stated climate policies, the 1.8°C mark will be touched. If they continue with their current policies, warming could peak at 2.6°C above pre-industrial levels by 2100.
-
-Nepal flood death toll rises to 1,243; PM Balendra Shah flags climate change linkUN Secretary-General António Guterres has asked the world to make the overshoot above 1.5° C “as small and short as possible”. The report notes that climate adaptation has limits, and lost climate conditions cannot be recaptured. Every additional fraction of a degree and the time spent above the threshold make it increasingly difficult to fight an increase in the temperature.
-
-The report says offsetting the heating effect of even a tenth of a degree is much more difficult than preventing that rise. This reiterates the urgency of implementing mitigation strategies with greater focus. No climate plan adopted, promised or envisaged until now can clear the accumulated carbon in the atmosphere in the foreseeable future. Limiting Overshoot also calls for efforts that address threats beyond carbon dioxide.
-
-The UN has identified cutting methane emissions as a quick and cost-effective measure to slow warming in the near term and called for targeted priority actions. While the Global Methane Pledge has provided a head start, its implementation has yet to gather the required pace. India is not a member of the programme.
-
-Climate change is manifesting in diverse forms in different parts of the world. Unprecedented heat waves are sweeping through Europe and America, the polar ice is melting, and the seas are rising. Floods, cyclones, and other disasters are frequent in Asia.
-
-A flash flood in the Bhotekoshi River in Nepal, reportedly caused by a glacial collapse in the higher Himalayas, killed more than a thousand people. Many more are missing. The UNEP report is the latest warning that the time for action is slipping away. It is about events inexorably moving to a tragedy, predicted and chronicled.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/warming-peaks-near-and-inevitable-4138485)
-
----
-
-### Doping and systemic lapse defeat India’s Asian Games wrestling prospects
-*Deccan Herald · Opinion*
-
-In a shocking turn of events, two wrestlers who were headed to Japan to represent India at the Asian Games have been banned. The immediate reaction would be that the suspensions prove the efficacy of the National Anti-Doping Agency (NADA)’s testing protocols. However, will the efficiency and cohesiveness with which NADA and the national federations work to not just catch offenders, but to prevent and eradicate the menace, stand up to stronger scrutiny? In this case, the lack of cohesion between NADA and the Wrestling Federation of India (WFI) seems to have cost India representation at the Asian Games.
-
-The news of the ban on wrestlers Mukul Dahiya and Deepanshu came out on August 21, well after the entries for the Games were sent by the WFI to the Indian Olympic Association, which, in turn, forwarded them to the Aichi-Nagoya Games organisers. While the NADA list was reportedly updated on August 4, it seems the WFI came to know about it later in the month. This lapse in communication has led to India being unable to field wrestlers in two potentially medal-winning categories (it is not possible to replace an athlete for doping violations once the list is submitted, while changes are allowed in cases such as injuries).
-
-Who is to blame for this miss? NADA? Of course, it should have a mechanism to inform the respective federation once an athlete is banned. In addition, since samples were collected in late May, NADA should have ensured that the results came out much before the entry deadline for the event in July. The federation is not without fault either. The WFI should have had a mechanism to monitor the test results of its international athletes through constant follow-ups. The WFI has proven to be more than capable of such intense scrutiny, considering how it hounded Vinesh Phogat during the national trials. That, probably, is reserved for wrestlers who show dissent.
-
-The lapse is not singular. Asian Games-bound long-distance runner Abhishek Pal was earlier suspended. The episodes, the release of test results and imposition of bans just weeks before the Games (September 19-October 4), indicate the administrative lethargy that has plagued Indian sport for ages. How this has hampered sport in the country is quite an epic to document, but this latest incident presents a more direct impact on the country’s medal tally in Japan.
-
-There are more layers to the problem, though. The ban has led to greater scrutiny of Indian athletes, with tests being conducted by the World Anti-Doping Agency (WADA) at the national camps in Bhubaneswar and Bengaluru. These developments are a damning indictment of how lost the national federations are at ensuring such violations do not happen in the first place.
-
-When it comes to anti-doping measures, the national federations are ad hoc at best, and reluctant at worst. Most adhere to the testing protocols set by NADA, but have yet to establish any form of programmes or initiatives to ensure athletes remain free of performance-enhancing drugs and the use of banned substances, right from the grassroots. The case of the two wrestlers and the WFI’s reaction to it further illustrates this sad status quo.
-
-Dahiya, who would have fought in the 86kg freestyle category, and 130kg Greco-Roman wrestler Deepanshu were caught for two different infringements. Dahiya was provisionally suspended after a sample collected in May returned positive for the stimulant Mephentermine. Deepanshu, meanwhile, has reportedly been handed an eight-year ban. His latest positive test for Stanozolol was treated as a second anti-doping offence since he had previously served a three-year ban for the same substance and returned last year — a reckless repeat offender.
-
-There has been a string of other doping offenses too, including the ban of two of this year’s Under-23 national champions for use of prohibited substances and a notice to 2024 U-23 world champion Chirag Chhikara for not adhering to NADA’s whereabouts clause. The WFI’s reaction to these has been problematic on its own accord.
-
-News reports quoted an unnamed WFI official squarely blaming the issue on the wrestlers’ “lack of education”. The statement is also problematic because both Dahiya and Deepanshu are no novices. Dahiya is an Asian Championships silver medallist, who also represented India at the World Championships last year. The wrestlers must be held accountable, and so should the federation.
-
-The WFI’s reaction to Dahiya’s ban was indicative of this lack of accountability. "Mukul, in his explanation, says that he took an injection on the advice of his friend wrestler,” an unnamed official was quoted as saying. He then added a nonchalant disclaimer, shunning accountability. “Now is this acceptable? The wrestlers will have to take responsibility for what they consume and put in their bodies."
-
-In the aftermath, the WFI put its face-saving mechanism into hyperdrive, coming with a ‘stern advisory’ for its wrestlers. The advisory puts the onus of avoiding dope violations squarely on the wrestlers; while across the world, similar scenarios would have led to governing bodies stepping in with measures and long-term programmes to remove the menace altogether through awareness drives and foolproof monitoring mechanisms, among other things. The WFI’s limited vision and commitment are apparent in what can be described as a hogwash reaction.
-
-Doping in Indian sport needs to be addressed holistically, especially since it is rampant in domestic competitions, including school and university championships, where testing is limited. Testing and bans are just one element in it. They are, after all, the last measure — when things have gone beyond salvage for the athlete and the country.
-
-A more productive approach would be to acknowledge the menace. The national federations and their affiliated bodies right from the sub-district level upwards should then step in. A good start would be to initiate programmes to educate the athletes on not just the career repercussions but also the larger health implications of doping, facilitating a cultural shift towards clean and healthy competition.
-
-Sport, after all, is not just about medal tallies; it is about fostering and building a healthy society.
-
-Leslie Xavier is a senior sports journalist and a national wrestler.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/doping-and-systemic-lapse-defeat-indias-asian-games-wrestling-prospects-4138797)
 
 ---
 
