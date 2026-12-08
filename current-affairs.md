@@ -1,3 +1,499 @@
+## 8 December 2026
+
+### Akhilesh Yadav, Dimple Visit Ram Temple In Ayodhya, Offer Prayers
+*Aanchal Sinha · general*
+
+The visit holds political significance as Ayodhya remains an important centre of Uttar Pradesh's political discourse ahead of the assembly elections.
+
+[Read full article](https://www.news18.com/india/akhilesh-yadav-dimple-visit-ram-temple-in-ayodhya-offer-prayers-10457872.html)
+
+---
+
+### BJP-led Delhi clears new liquor policy 4 years after AAP government's controversial rules were axed
+*India Today News Desk · general*
+
+NewsIndiaDelhiDelhi clears new liquor policy, 4 years after AAP govt's controversial rollback
+
+## BJP-led Delhi clears new liquor policy 4 years after AAP government's controversial rules were axed
+
+Delhi liquor shop. (Photo: PTI/File)
+
+New Delhi,Dec 8, 2026 16:24 IST
+
+Last UpdatedDec 8, 2026 16:24 IST
+
+Published by
+
+Sonali Verma
+
+Dec 8, 2026 16:20 IST
+
+BJP-led Delhi clears new liquor policy 4 years after AAP government's controversial rules were axed
+
+_This is a developing story. It will be updated._
+
+\- Ends
+
+---
+
+### Pakistan senator Sherry Rehman invokes delimitation, tries to link India to Reko Diq attack
+*India Today World Desk · general*
+
+What has delimitation in India got to do with the attack by Baloch rebels at Reko Diq? Absolutely nothing. But the delimitation exercise found a mention in Pakistan's Parliament, and that too, when a senator was making a speech on the attack in Balochistan. Pakistan People's Party (PPP) Senator Sherry Rehman has accused India of seeking to weaken Pakistan through proxy warfare, linking the Indian government's delimitation exercise to what she described as its majoritarian agenda, while alleging that New Delhi was linked to the recent **attack on the Reko Diq mining project** in Balochistan.
+
+For context, five Pakistani civilians and three foreign workers, and a Pakistani army soldier were killed after Baloch rebels stormed Pakistan's largest copper-gold mine, Reko Diq, in the restive Balochistan province.
+
+**India has rejected allegations linking it to the attack**, with government sources calling it Pakistan's "baseless propaganda".
+
+Speaking during a debate in the Senate on Monday (December 7), Rehman said the attack was part of a long-term conspiracy involving India and its alleged proxies. She also accused the BJP-led government of using delimitation to marginalise minorities and consolidate political power.
+
+"The way they are carrying out delimitation in their own country, pushing minorities to the margins, and seeking to bring about a majoritarian government of the BJP, with a two-thirds majority," she said, according to a transcript of her speech.
+
+Rehman made the remarks while condemning the **December 4 attack on the Reko Diq copper and gold mining project** in Balochistan's Chagai district. She alleged that India was attempting to destabilise Pakistan through militant proxies and attacks on its security and economic interests.
+
+"The time has come for us to get India included in international listings — in the terrorist listings at the United Nations. I hope we will not back down from this," she said, urging Islamabad to pursue the designation of groups it alleges are Indian proxies.
+
+She also called for an "effective military campaign" against terrorist groups and their alleged sponsors, and said Pakistan should take its evidence of Indian involvement to the United Nations.
+
+Rehman further accused India of shifting to proxy warfare after failing to achieve its objectives through direct military confrontation with Pakistan. Referring to what she described as a strategy of weakening Pakistan through "a thousand cuts", she said the country would respond collectively to attempts to undermine it.
+
+In fact, Pakistan, which knows it cannot match India in conventional warfare, has been resorting to what it calls a policy of "a thousand cuts" of proxy warfare.
+
+General Zia-ul-Haq and Pakistan's military establishment, working through the notorious spy agency ISI, operationalised the "bleed India with a thousand cuts" strategy after the humiliation in the 1971 War. Pakistan's military and its deep state have been fomenting trouble by exporting terror, especially in Jammu and Kashmir, and Punjab, for decades.
+
+### WHAT IS THE DELIMITATION EXERCISE REFERRED TO BY SHERRY REHMAN?
+
+Senator Sherry Rehman's reference was to India's proposed delimitation framework, which seeks to redraw parliamentary and Assembly constituencies and expand the strength of legislatures. The delimitation exercise is intended to get more MPs to represent a relatively smaller electorate, which will help them frame policies better.
+
+The delimitation exercise will take place across the country under a Delimitation Commission, comprising a serving or retired Supreme Court judge, the Chief Election Commissioner or an election commissioner nominated by him, and the State Election Officer. Specific orders can also be challenged in a court of law.
+
+The three linked pieces of legislation — the Constitution (132nd Amendment) Bill, 2026, the Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026 — were passed by both the Lok Sabha and Rajya Sabha on December 1 and 3 respectively.
+
+The Constitutional Amendment has since **been ratified by five state legislatures** in Andhra Pradesh, Assam, Bihar, Madhya Pradesh and Manipur as of Tuesday (December 8).
+
+The framework provides for a 50% increase in the number of Lok Sabha seats allocated to each state and Union Territory, as well as a 50% increase in the strength of every state and Union Territory Assembly. It also proposes raising the maximum strength of the Lok Sabha from 550 to 850 members. It is also seeking to bring a one-third reservation for women in the Lok Sabha and state and Union Territory Assemblies.
+
+Therefore, Sherry Rehman's allegations regarding delimitation and minorities are baseless. Moreover, Pakistan itself has a terrible record at promoting minority rights, where people from Hindu and Christian communities are lynched over false blasphemy allegations and their properties attacked.
+
+### PAKISTAN'S ALLEGATIONS AGAINST INDIA ARE BASELESS PROPAGANDA
+
+This is not the first time Pakistan and its leaders have accused India of involvement in the Reko Diq attack.
+
+Pakistan Interior Minister Mohsin Naqvi had alleged that India's intelligence agency directly backed the assault, citing what he described as a conversation intercepted during the attack. Pakistani officials also claimed that the attack was planned in Afghanistan.
+
+There is, however, no evidence at all that links India to the deadly attack.
+
+New Delhi has, for its part, dismissed the allegation, and branded the Pakistani claims **as part and parcel of Islamabad's usual "baseless propaganda."**
+
+The attack took place on December 4, when armed militants stormed the Reko Diq project site and took workers, including foreign nationals, hostage. The Balochistan Liberation Front (BLF) claimed responsibility for the assault. Pakistani authorities said security forces subsequently rescued workers and killed the attackers.
+
+Senator Sherry Rehman, who moved a joint resolution in the Senate condemning the attack, also warned that violence in Balochistan could damage Pakistan's efforts to attract foreign investment. She said the security of the province was inseparable from that of Pakistan and called for greater participation of local Baloch people in development projects.
+
+\- Ends
+
+---
+
+### Aluminium futures: uncertainty lingers
+*BL Research Bureau · business*
+
+Aluminium futures has been trading flat for nearly two weeks. While the broader trend remains bearish, there are support levels ahead that can limit the losses.
+
+The December futures (₹301/kg) has been charting a sideways trend between ₹299 and ₹307 for about two weeks now. It continues to trade below the important level of ₹310 where the 21-day moving average lies.
+
+That said, the price band between ₹292 and ₹300 is a notable support, on the back of which the bears have lost some momentum.
+
+In case the bears gather enough momentum to drag aluminium futures below the base at ₹292, it can open the door for a fresh downswing. This can lead to a fall to ₹270-275 support band. Note that a long-term trendline support lies within this region.
+
+However, if aluminium futures gains traction and rallies past ₹310, it can extend the uptick to ₹317. Only a clear breakout of this level can turn the outlook positive, potentially lifting the contract to ₹330.
+
+As it stands, there is some uncertainty as the downward momentum has slowed but the contract remains below key price points. 
+
+## Trade strategy
+
+Last week, we suggested buying aluminium (Dec) futures at ₹300 with a stop-loss at ₹290 for a target of ₹317. Since the bulls has not gained ground, uncertainty persists. Also, the key resistance remains valid. So, we suggest exiting this trade now at ₹301.
+
+Fresh positions can be planned based on the breakout of the ₹292-310 price band. 
+
+Published on December 8, 2026
+
+---
+
+### A 63-year-old Indiana woman picked up a cucumber at Walmart and suffered broken bones when she fell; the retailer won an initial court ruling, but its own employee records helped revive her lawsuit four years later
+*TOI World Desk · science*
+
+Representative Image (AI-generated)
+
+A routine grocery trip ended in serious injuries for a 63-year-old Indiana woman after she fell while picking up a cucumber from a Walmart produce display. Although she could not later explain exactly what caused her fall, records completed by the retailer's own employees and an emergency medical report provided evidence that her foot may have become caught beneath the display.In a memorandum decision dated December 7, 2026, issued by the Indiana Court of Appeals and available on Justia, the court overturned an earlier ruling in Walmart's favour, allowing the woman's negligence lawsuit to proceed. The judges found that records prepared by the retailer's employees and an emergency medical report raised questions about what caused the accident and whether shoppers could reasonably recognise the risk posed by the base of the produce display.
+
+## Woman fell while picking up a cucumber at Walmart
+
+The incident happened on March 14, 2022, at a Walmart Supercenter in LaPorte, Indiana. Maria Davila-Garcia, who was then 63, was shopping in the produce section when she stopped in front of a display, took a cucumber and turned towards her shopping cart. She fell as she turned.According to the emergency medical services report, Davila-Garcia said that her foot had caught underneath the produce bin, causing her to fall onto her right shoulder and left knee.
+
+She initially experienced pain and limited movement in her shoulder, along with pain and a contusion on her knee. She later discovered that she had suffered broken bones.A Walmart employee, Blade Williams, came to help her and called for an ambulance. In his written witness statement, Williams described the incident as a woman tripping on the display of onions and peppers.The store manager, Jackie Wolfe, also completed an internal video request form.
+
+She recorded the incident as a trip or a foot getting caught and described the customer as having tripped on the foot of the produce table.
+
+## Walmart secured an initial ruling in its favour
+
+Davila-Garcia and her husband, Cecilio Garcia, filed a lawsuit against Walmart on January 16, 2024. They alleged negligence, respondeat superior and loss of consortium, seeking damages for her injuries and their impact on their marital relationship.During a deposition in December 2024, Davila-Garcia said she had no idea what caused her fall.
+
+Walmart relied on this testimony when seeking summary judgment, arguing that she could not establish what had caused the accident. It also maintained that the produce display was visible and did not create an unreasonable risk of harm.The couple opposed the request by submitting several pieces of evidence, including the EMS report, employee statements, photographs of the produce displays and Walmart's own discovery responses.On February 11, 2026, the LaPorte Superior Court granted summary judgment in Walmart's favour, finding no genuine issue of material fact. The couple challenged that decision before the Indiana Court of Appeals.
+
+## Appeals court finds Walmart's records raise questions
+
+The appeals court focused on the difference between Davila-Garcia's later uncertainty and the accounts recorded immediately after the accident. It noted that the EMS report, the manager's form and Williams' statement all pointed towards the base of the produce display as a possible cause of the fall.
+
+Walmart's own discovery responses also stated that it became aware of the accident when Williams witnessed Davila-Garcia trip and fall.The judges observed that the evidence went beyond the mere fact that someone had fallen. Although Davila-Garcia could not identify the precise cause during her deposition, a jury could consider the earlier accounts and decide whether her foot had caught beneath the display. Any inconsistencies between her statements could also involve questions of credibility, which should not be resolved through summary judgment.The court separately considered whether the produce display presented an open and obvious danger. Walmart argued that the display was large, visible and surrounded by sufficient walking space. However, the judges said that showing the entire bin was visible did not establish that shoppers would recognise the specific risk posed by its base.
+
+The couple had presented evidence that the display's black support blocks created a gap between the bin and the floor, while pricing placards hung from its sides.
+
+The appeals court found that questions remained about whether a reasonable shopper would recognise the risk of catching a foot beneath the structure.The court therefore reversed the summary judgment ruling and remanded the case for further proceedings. The decision does not establish that Walmart was negligent or guarantee compensation for the couple. Instead, it allows their claims to continue so that the disputed issues can be considered further.
+
+---
+
+### Rupee rises 18 paise to 92.54 against US dollar
+*PTI · business*
+
+The rupee appreciated by 18 paise to close at 92.54 (provisional) against the US dollar on Tuesday, aided by a stable greenback overseas and crude oil prices trading near $90 a barrel.
+
+US Treasury yields and the US dollar traded almost flat, which analysts said aided emerging market currencies such as the rupee ahead of the US Fed policy decision to be announced on Wednesday.
+
+Weak local stock markets and capital outflows from the equities capped the rupee's movement, they added.
+
+In the interbank foreign exchange market, the rupee opened higher at 92.57 to the dollar, up from Monday's close of 92.72.
+
+The local currency moved between 92.68 and 92.46 during the session. Later, the rupee settled at 92.54 (provisional) against the US dollar, up by 18 paise over the last close.
+
+Meanwhile, the dollar index, which gauges the greenback's strength against a basket of six currencies, was 104.82, up by 0.14 per cent.
+
+"The Dollar Index remained relatively stable near 104.80, while continued foreign inflows provided underlying support to the domestic currency.
+
+"Going ahead, the rupee is likely to maintain a positive bias, with FII activity and dollar movement remaining key drivers. The expected trading range is 92.00–92.55," Jateen Trivedi, VP Research Analyst - Commodity and Currency, LKP Securities.
+
+Crude oil prices moved in a range, with the benchmark Brent crude trading near USD 90-a-barrel level during the day. The global oil benchmark was trading 0.13 per cent up at USD 90.01 per barrel.
+
+Stock markets settled lower with the benchmark Sensex declining by 71.19 points or 0.08 per cent to 84,406.94. The broader Nifty slipped 14.15 points or 0.05 per cent to 25,935.35.
+
+Foreign institutional investors (FIIs) sold equities worth ₹683.64 crore on Monday, according to exchange data.
+
+Published on December 8, 2026
+
+---
+
+### A nine-year-old dog disappeared during a hike in New York’s Adirondack Mountains; a drone operator spotted him travelling with a coyote and her pups before he was reunited with his owner 22 days later
+*TOI World Desk · science*
+
+A missing dog who spent more than three weeks roaming the wilderness of New York’s Adirondack Mountains has been reunited with his owner after an extraordinary search involving park rangers, hikers, local residents and drone operators.
+
+The nine-year-old dog, Tucker, was even spotted travelling alongside a female coyote and her three pups during his time away. The rescue was reported by AccuWeather and Spectrum News, which followed the search and the community effort that eventually brought him home. Tucker, a Border Collie-Labrador mix, went missing on October 11, 2026, while hiking with his owner, Samantha Talbot, in the Adirondacks. The pair had set out early in the morning for a planned 20-mile trek to climb two high peaks, Skylight and Gray.
+
+However, they became separated just a few miles into the journey. Talbot had briefly let Tucker off his leash near a waterway. In the darkness, she did not immediately realise that he had failed to follow her when she continued along the trail. His black coat also made him particularly difficult to spot in the early morning light. When she realised he was missing, Talbot retraced their route repeatedly, hoping to find him.
+
+She eventually alerted the High Peaks Information Center, prompting search efforts by local rangers and other members of the hiking community.
+
+## A search that brought an entire community together
+
+Finding Tucker proved difficult. Although hikers reported several sightings, the dog was wary of unfamiliar people and repeatedly avoided attempts to approach him. His impaired hearing also made it harder for him to respond to sounds in the wilderness. Talbot, who lives in McGraw, New York, continued travelling back to the search area and sharing missing-dog notices on social media.
+
+She also began marking reported sightings on hiking maps, using the information to understand his movements and anticipate where he might appear next.
+
+Rangers, hunters, hikers and residents joined the effort. Searchers even carried hot dogs, one of Tucker’s favourite foods, hoping to lure him towards them.As the search continued, an unusual development emerged. A drone operator and other witnesses spotted Tucker moving through the woods alongside a female coyote and her three pups, near the Lake Colden and Newcomb areas.
+
+The sightings became one of the most remarkable details of the search. According to reports shared by Spectrum News, the coyote was also seen carrying some of the belongings Talbot had left in the area, including items carrying Tucker’s scent.
+
+Whether the animals had formed any lasting association remains unknown, but the sightings offered further clues about where the missing dog had been travelling.Meanwhile, volunteers established feeding stations fitted with cameras to monitor activity along nearby roads.
+
+Residents circulated photographs and updated sightings, helping keep the search active even when Tucker went several days without being spotted.
+
+## Hot dogs finally lead Tucker to safety
+
+The breakthrough came in Newcomb, where local resident Linda Piper spotted a dog on her porch around Halloween weekend. Tucker was seen returning to the property, although he ran away whenever someone approached him. Piper, along with her friend Tammy Larabee and other community members, eventually decided to set up a humane trap with Talbot’s approval.
+
+They used hot dogs to create a trail leading towards the crate, hoping Tucker would follow the familiar smell.Their plan worked.On November 2, exactly 22 days after his disappearance, Tucker entered the trap unharmed. Talbot received the news that evening and immediately began driving towards Newcomb to bring him home. The reunion marked the end of a search that had stretched across several communities and involved countless people who had never met either the dog or his owner.
+
+Although Tucker had lost considerable weight during his time in the wilderness, he was found without any major injuries.
+
+He had around a dozen ticks removed after his return but was otherwise in good health. He had also managed to keep his collar and bandana throughout the ordeal.
+
+## Tucker is expected to return to the mountains
+
+Despite the frightening experience, Tucker’s hiking adventures are not over. Talbot and her dog had already made considerable progress towards completing the Adirondack 46ers challenge, which involves climbing all 46 mountain peaks in the region that rise above 4,000 feet.
+
+Before disappearing, Tucker had accompanied Talbot on 11 of the peaks, while she had completed 20.The owner has credited the overwhelming response from strangers and local residents for making the reunion possible. The experience also gave her an opportunity to show her children how people from different communities can come together to help someone in need. After spending more than three weeks navigating the wilderness, Tucker is now back with his family, with his next mountain adventure still on the horizon.
+
+---
+
+### Scientists studying wolves in coastal Canada encountered an unusually old male with white tufts of fur; an examination of his teeth revealed he was at least 11 years old, raising new questions about how wolves age
+*TOI Science Desk · science*
+
+A male wolf named Guy Fieri lived for at least 11 years (Representational photo)
+
+A wolf that lived for at least 11 years in coastal British Columbia, Canada, has given scientists an opportunity to study ageing in a species where old individuals are rarely documented.
+
+The male, nicknamed Guy Fieri, had distinctive white fur on his head and neck. Researchers confirmed his age after examining his teeth following his death in 2023, The Guardian reported.Guy Fieri was known to researchers monitoring wolves around Bella Bella, a coastal village in British Columbia. They had noticed that he appeared older than other animals in the area. His fur had turned grey, his nose had lost its shine and his movements had become stiff.
+
+However, these physical changes could not establish his exact age.The opportunity to examine him came after he was found in a severely weakened condition near the village in August 2023. He appeared confused, was extremely thin and was moving close to people during daylight hours. A villager shot him, after which researchers recovered his remains. A report by Mongabay said the examination established that he was at least 11 years old.
+
+This was significant because wolves face several threats in the wild, including hunting, trapping, poisoning, starvation and attacks from other wolves. Many do not survive beyond their early years, particularly outside protected areas.
+
+## Teeth examination revealed the wolf's age
+
+Grey fur and changes in movement may suggest that an animal is old, but they cannot establish how many years it has lived.Researchers used a technique that involves examining cementum, the tissue that forms around the roots of teeth.
+
+It develops annual growth layers, known as cementum rings, which can be counted to estimate an animal's age. The process is similar to studying the rings inside a tree trunk.The examination showed that Guy Fieri was at least 11 years old when he died. However, researchers have reason to believe that he may have lived longer. Studies using this ageing method have sometimes underestimated wolves' ages by up to three years.
+
+This means Guy Fieri could potentially have been as old as 14.Kyle Artelle, the lead author of the research, said wolves show several ageing signs similar to those seen in domestic dogs. These include greying around the muzzle and increasing difficulty in movement.The finding also puts the animal's lifespan in perspective. The oldest recorded wild wolf in North America was a male known as Wolf B7, which lived for 13.8 years.
+
+He was captured in Canada and released in Idaho in 1995.
+
+## Why wolves around Bella Bella may live longer
+
+Researchers had observed that Guy Fieri was not the only wolf in the Bella Bella region that appeared unusually old. Their monitoring work had revealed several animals with signs of ageing, raising the possibility that this population could offer insights into wolf longevity.One important difference is the relationship between the wolves and the local Indigenous community.
+
+In many parts of British Columbia, wolves are treated as nuisance predators and are hunted. Around Bella Bella, however, the animals are not hunted by the Haíɫzaqv community.The region also has a range of prey species, including salmon, herring, deer and beavers. These provide food for the wolves and may help them survive for longer.William Housty, director of the Haíɫzaqv integrated resource management department, said the community had shared its territory with wolves for generations.
+
+He believes this relationship has helped the animals survive. "Our people have lived among the wolves for hundreds of generations," Housty told The Guardian.He also pointed to the connection between the animals and the community, saying their continued presence showed that the surrounding natural environment remained healthy.
+
+## Could older wolves influence their packs?
+
+Scientists have traditionally assessed wildlife populations through factors such as their total numbers, reproduction and risk of extinction.
+
+The presence of long-lived individuals could add another aspect to these assessments.Artelle and his colleagues want to understand whether older wolves contribute to the survival and functioning of their packs. Even when animals stop reproducing, they may continue to influence the groups they belong to.Research involving other social animals offers some examples. Older female orcas are believed to play an important role in the wellbeing of their pods.
+
+In some elephant populations, older animals retain knowledge of important watering locations that can benefit the group.Scientists are now considering whether older wolves may also pass on knowledge or influence the behaviour of younger members. However, more research is needed to establish how significant their presence is.
+
+The team is exploring ways to identify other elderly wolves in the coastal population.
+
+One approach involves comparing hair samples with those collected from older wolves elsewhere in North America. Researchers also plan to examine photographs gathered over the years to identify physical features that could help estimate an animal's age.The findings could have implications for wildlife conservation. If older individuals contribute to the survival of their groups, protecting a population may require scientists to consider more than just its overall numbers.The researchers hope the wolves around Bella Bella will help answer questions about ageing and social behaviour that may have been overlooked in populations where few animals survive to old age.
+
+---
+
+### SP Chief Akhilesh Yadav’s Ayodhya Visit Sparks Row, Seers Protest Outside Hanumangarhi | News18
+*News · general*
+
+Samajwadi Party chief Akhilesh Yadav’s visit to Ayodhya has triggered a political controversy, with protests by a section of seers and sharp reactions from political leaders and community voices. Accompanied by his wife Dimple Yadav, Akhilesh visited Hanumangarhi and offered prayers, with his visit ...
+
+[Read full article](https://www.news18.com/videos/breaking-news/sp-chief-akhilesh-yadav-s-ayodhya-visit-sparks-row-seers-protest-outside-hanumangarhi-news18-10457890.html)
+
+---
+
+### Sensex slips 71 points, Nifty edges higher as investors book profits
+*Sonu Vivek · general*
+
+Stock markets ended on a mixed note on Tuesday, with the Sensex slipping marginally while the Nifty managed to close in the green. The benchmarks had opened lower and recovered during the session, but profit booking at higher levels and caution ahead of the US Federal Reserve's policy decision kept gains in check.
+
+The BSE Sensex settled 71.19 points, or 0.08%, lower at 84,406.94. The NSE Nifty 50, however, ended 14.15 points, or 0.05%, higher at 25,935.35.
+
+The Sensex had opened at 84,438.34, against its previous close of 84,478.13, while the Nifty started the session at 25,885.15, compared with its previous close of 25,921.20.
+
+### TITAN, HCL TECH LEAD SENSEX GAINERS
+
+Titan was the top Sensex gainer, rising 3.66%. HCL Technologies advanced 2.66%, while Tata Steel gained 2.07%. Bajaj Finance and Asian Paints also ended higher, rising 2%, 1.78% and 1.41%, respectively.
+
+Hindustan Unilever, IndiGo, Infosys, Mahindra & Mahindra, ICICI Bank and TCS were among the other stocks that closed in the green.
+
+On the other hand, BEL was the biggest loser on the Sensex, falling 2.75%. Axis Bank declined 1.82%, while Bharti Airtel dropped 1.50%. Trent, Adani Ports, Kotak Mahindra Bank, Tech Mahindra and Power Grid were among the other major laggards.
+
+### REALTY, CONSUMER DURABLES LEAD SECTORAL GAINS
+
+Sectorally, realty and consumer durables stocks led the gains. The Nifty Consumer Durables index rose 2.18%, while the Nifty Realty index advanced 2%.
+
+The Nifty Chemicals index gained 1.76%, followed by the auto index, which rose 1.02%. IT stocks also saw buying interest, with the Nifty IT index closing 0.62% higher.
+
+Media stocks were the biggest sectoral laggards, with the Nifty Media index falling 1.04%. PSU Bank and private bank indices declined 0.34% and 0.24%, respectively. Pharma slipped 0.10%.
+
+The broader market also ended largely higher. The Nifty Midcap 50 gained 0.90%, while the Nifty Midcap 100 advanced 0.82%. The Nifty 500 rose 0.21%, and the Nifty Smallcap 100 added 0.18%.
+
+India VIX, which measures expected market volatility, fell 3.59% to 14.42.
+
+Vinod Nair, Head of Research at Geojit Investments Limited, said domestic equities pared their intraday gains as investors booked profits at higher levels and remained cautious ahead of the US Federal Reserve's policy decision.
+
+However, he said easing crude oil prices below $90, renewed foreign investor interest and improving earnings prospects provided support to the broader market.
+
+"Lower energy costs and a strengthening rupee also helped ease inflationary pressures and corporate margin concerns," Nair said.
+
+He added that autos, realty and financials attracted buying interest, alongside improving participation in mid- and small-cap stocks. However, uncertainty over further US monetary tightening and its impact on global bond yields and capital flows continued to restrain gains.
+
+Nair also said moderating enthusiasm for global AI investments could potentially redirect long-term foreign capital towards Indian equities.
+
+In the commodity market, Brent crude futures were trading at $89.90 per barrel, up 0.01%, while US West Texas Intermediate (WTI) crude rose 0.16% to $81.72 per barrel.
+
+_**(Disclaimer: The views, opinions, recommendations, and suggestions expressed by experts/brokerages in this article are their own and do not reflect the views of the India Today Group. It is advisable to consult a qualified broker or financial advisor before making any actual investment or trading choices.)**_
+
+\- Ends
+
+---
+
+### Chaos during Akhilesh Yadav's Ayodhya visit: Convoy attacked, cars damaged in stone-pelting
+*Aseem Sharma · general*
+
+Akhilesh Yadav's Ayodhya visit turned tense after stones were pelted at his convoy, leaving several vehicles damaged. Check out the viral clip and how Samajwadi Party workers reacted.
+
+Stones pelted at Akhilesh Yadav's Ayodhya convoy. (Pic Credits: Instagram/samajwadiparty\_official | Screengrab from PTI video)
+
+The incident took place after the former Uttar Pradesh Chief Minister arrived in Ayodhya on Tuesday with his wife and MP Dimple Yadav to offer prayers at Hanumangarhi and the iconic Ram Mandir.
+
+## **Stones pelted, vehicles damaged during Akhilesh Yadav's visit**
+
+According to a video shared by news agency PTI, stones and bricks were thrown at vehicles of Akhilesh-Dimple's convoy. The vandalism followed black-flag protests and sloganeering against Akhilesh. For those unversed, this is Akhilesh's first-ever visit to Ayodhya since the consecration ceremony of Ram Lalla in 2024.
+
+> VIDEO | Ayodhya: Stones pelted, vehicles damaged near site SP chief Akhilesh Yadav was scheduled to visit. https://t.co/JjMrDYvLBL
+> 
+> — Press Trust of India (@PTI\_News) December 8, 2026
+
+Akhilesh also shared a clip on his X handle, terming it a 'criminal activity' and said, ''A truly religious person is never violent. Those with a criminal mindset will engage only in criminal activity. By smashing the vehicles of our Pawan Pandey, the BJP’s declared candidate from Ayodhya, the BJP’s goons with criminal records have shown how the frustration of defeat is driving the BJP and its destructive allies to desperation. Those who obstruct the path of people who have come to seek the darshan of Lord Ram will suffer the curse of Lord Ram,'' he wrote.
+
+> सच्चा धार्मिक कभी हिंसक नहीं होता है। अपराधी की सोचवाले आपराधिक गतिविधि ही करेंगे। अयोध्या से पीडीए के घोषित प्रत्याशी हमारे पवन पांडे की गाड़ियों को तोड़कर भाजपा के हिस्ट्रीशीटर गुर्गों ने दर्शा दिया है कि हार की हताशा किस तरह भाजपा और उसके विध्वंसकारी संगी-साथियों को हताश कर रही है। प्रभुराम का दर्शन करने आये लोगों के मार्ग में विघ्न उत्पन्न करनेवाले प्रभुराम के अभिशाप को भुगतेंगे। अति निंदनीय!
+> 
+> — Akhilesh Yadav (@yadavakhilesh) December 8, 2026
+
+..
+
+---
+
+### Man leaps off supernova in daring stunt, lands near iron rods
+*Unknown · general*
+
+Man leaps off supernova in daring stunt lands near iron rods
+
+[Read full article](https://www.indiatoday.in/newsmo/short-videos/man-leaps-off-supernova-in-daring-stunt-lands-near-iron-rods-3056830-2026-12-08)
+
+---
+
+### AI models need to be tailored to deliver value: Tech Mahindra CEO Joshi
+*Business Standard · business*
+
+Tech Mahindra CEO Mohit Joshi says productivity gains alone will not create lasting differentiation as AI adoption widens, stressing the need for customised models
+
+[Read full article](https://www.business-standard.com/companies/news/ai-models-need-to-be-tailored-to-deliver-value-tech-mahindra-ceo-joshi-126120800822_1.html)
+
+---
+
+### India’s electric two-wheeler retail sales rise 79% in November 2026, TVS leads
+*Saumya Shubham Jha · general*
+
+India’s electric two-wheeler retail sales grew 79.21% year-on-year in November 2026, reaching 2,23,858 units, according to data released by the Federation of Automobile Dealers Associations (FADA). However, sales declined marginally by 0.09% compared to October 2026, when 2,24,064 electric two-wheelers were retailed.
+
+The electric two-wheeler segment accounted for 6.6% of the overall two-wheeler market in November, down from 9.7% in October but higher than the 4.7% recorded in November 2025.
+
+TVS Motor Company retained its position as the country’s largest electric two-wheeler retailer, with 58,741 units sold in November 2026. This represented an 81.88% increase over the 32,297 units retailed in November 2025, although sales declined 2.89% month-on-month from October’s 60,490 units.
+
+Bajaj Auto secured the second position with 52,429 units, registering 95.48% year-on-year growth and a 6.72% increase over October. Ather Energy ranked third with 32,818 units, up 47.96% year-on-year and 3.09% month-on-month.
+
+Hero MotoCorp retailed 28,042 electric two-wheelers, marking a 117.94% year-on-year increase, despite a 6.29% monthly decline. Greaves Electric Mobility recorded 12,680 units, growing 115.17% year-on-year and 16.98% over the previous month.
+
+Ola Electric was among the manufacturers to report a decline, with retail sales falling 1.28% year-on-year to 8,775 units. Its month-on-month sales dropped 27.47% from 12,098 units in October. Meanwhile, River Mobility recorded 6,917 units, up 235.61% year-on-year, while BGauss Auto retailed 6,170 units, registering 109.08% growth.
+
+Simple Energy recorded the highest year-on-year growth among the listed manufacturers, with sales rising 205.76% to 2,388 units. Its month-on-month sales also increased by 58.36%, from 1,508 units in October.
+
+The November figures indicate sustained annual growth in India's electric two-wheeler market, even as the segment witnessed a slight sequential decline in retail volumes. The data was compiled by FADA Research on December 4, 2026, covering 1,469 of the country's 1,470 regional transport offices (RTOs).
+
+****Subscribe to Auto Today Magazine****
+
+\- Ends
+
+---
+
+### Nature's 10 For 2026: Ten People Who Shaped Science; Know Their Breakthroughs And Achievements
+*Mashable News Staff · technology*
+
+## 
+
+From the Nepali geologist who investigated deadly glacial landslides to a mathematician who turned down OpenAI, here are the ten scientists in nature's 10 for 2026
+
+By Mashable News Staff
+
+08 December 2026
+
+## Michael Osterholm
+
+## 
+
+Michael Osterholm of the University of Minnesota brought scientists together to carry out vaccine reviews after Health Secretary Robert F. Kennedy Jr. dissolved a US advisory body under Trump’s undue influence.
+
+## Mohan Bahadur Chand
+
+## 
+
+Mohan Bahadur Chand was at a conference in Chengdu on 26 August when news of the disaster near the Nepal-China border reached him. The Kathmandu University glaciologist and his colleagues studied satellite images and flood sensor data and had an analysis out within days.
+
+## Yanping Huang
+
+## 
+
+Physicist Yanping Huang helped confirm the glueball after a 17-year search.
+
+## Marie-Roseline Darnycka-Bélizaire
+
+## 
+
+Marie-Roseline Darnycka-Bélizaire led the WHO's Ebola response in DR Congo.
+
+## Brian Wolpin
+
+## 
+
+Oncologist Brian Wolpin led trials of daraxunib, where median survival in pancreatic cancer rose from 6.7 to 13.2 months.
+
+## Sholto David
+
+## 
+
+Biologist Sholto David has flagged at least 500 papers over suspected wrong antibodies.   
+The British scientist started checking research papers for errors as a hobby in 2021.
+
+## Kelsey Young
+
+## 
+
+NASA geologist Kelsey Young led lunar science for Artemis II.   
+When Artemis II astronauts called from the Moon in April, NASA geologist Kelsey Young answered from mission control in Houston. She had helped train the four-member crew, which flew 406,771 km from Earth, farther than any humans before.
+
+## Mohammed Khallaf
+
+## 
+
+Neuroscientist Mohammed Khallaf found a chemical called isopropyl myristate that helps naked mole-rat queens stop other females from breeding.
+
+## Samantha Burgess
+
+## 
+
+As Europe baked this summer, climatologist Samantha Burgess of the Copernicus Climate Change Service led the mission to provide crucial guidance, disseminating information on extreme weather and climate changes including El Niño. 
+
+## Tristan Buckmaster
+
+## 
+
+Mathematician Tristan Buckmaster turned down an OpenAI offer that required him to drop his collaborator.  The two later published their own result on a modified Navier-Stokes problem and publicly criticised the company's research practices.
+
+## NASA's Roman Telescope Drops Images Of Carina Nebula Complex Covering 19,000 Square Light Years \[In Pics\]
+
+## 
+
+Timeline cleanse 💫
+
+---
+
+### From Poll Promise To Cabinet Nod: Karnataka Congress Moves To Repeal BJP's Anti-Conversion Law
+*Apoorva Misra · general*
+
+Karnataka Protection of Right to Freedom of Religion Act made it mandatory for anyone intending to convert to another religion to submit a declaration to the District Magistrate
+
+[Read full article](https://www.news18.com/india/from-poll-promise-to-cabinet-nod-karnataka-congress-moves-to-repeal-bjps-anti-conversion-law-ws-kl-10457837.html)
+
+---
+
+### Dodging Traps, Roaming Around: Chennai's Man-Eating Tiger Continues To Evade Capture For 4th Day
+*Manisha Roy · general*
+
+The search intensified on Tuesday after videos showed T37 running along a busy road near Vandalur, jumping over a road divider before disappearing into the adjoining forest.
+
+[Read full article](https://www.news18.com/india/chennai-vandalur-zoo-man-eating-t37-tiger-continues-to-evade-capture-dodging-traps-roaming-around-10457847.html)
+
+
+---
+
 ## 7 December 2026
 
 ### China's Tianwen-2 Probe Collects First Samples From Asteroid Kamo'oalewa [WATCH]
