@@ -1,3 +1,543 @@
+## 9 December 2026
+
+### Archaeologists spent 18 months excavating around the historic Alamo Church in Texas and recovered more than 500,000 artifacts; with much of the material still being processed, the total could reach 750,000
+*TOI Science Desk · politics*
+
+(Image courtesy: thealamo.org/ Website)
+
+“I have answered the demand with a cannon shot, & our flag still waves proudly from the walls — I shall never surrender or retreat,” wrote William Barret Travis in a letter addressed to the people of Texas and all Americans in the world, dated February 24, 1836.
+
+In words that reflected his unwavering faith in the cause of his country, an expression of this faith was not limited to his fellow men in the battle or his people at large, but also found its way into the very evidence of the battle itself, with landmarks and objects that continue to surface.In Texas, an archaeological excavation around one such historic landmark has brought hundreds of thousands of objects to the surface.According to an October 29, 2026, announcement by the Alamo Trust's Pressroom , archaeologists have recovered an estimated 500,000 to 750,000 artefacts during an 18-month excavation project around the perimeter of the historic Alamo Church in San Antonio, Texas. The archaeological work, which began in March 2025 and concluded in November 2026, was first undertaken ahead of preservation work that had been planned for the landmark.
+
+### **A historic site with stories beneath the surface**
+
+The Alamo Church is one of the two surviving structures from the Battle of the Alamo, a significant event in the Texas Revolution.
+
+The 13-day siege and battle in 1836 left an enduring place in the history of Texas, and the church has continued to stand as a reminder of the events that unfolded there.The discovery includes four solid-shot cannonballs believed to date back to the 1836 Siege and Battle of the Alamo, along with other recovered items such as trigger guards, lock plates, nails, a small key, a bone button, a musket ball, and fragments of glass and ceramics.
+
+Domestic objects, including forks, spoons, bottles and a tea kettle, were also among the finds, offering an insight that extends beyond the scenes of battle and into the everyday lives of the people from that time.The Alamo Trust's Director of Archaeology, Dr. Tiffany Lindley, told the San Antonio Express-News that she had expected to find a considerable amount of material, given the number of people who had occupied the site over the years.The Alamo's Historian and Director of Research, Kolby Lanham, who collaborated with Dr. Lindley on the research, stated in the Trust's report that, "these weren’t just things that were just scattered along the battlefield and just left there. They were mostly picked up. So to find one is very rare."
+
+### **Four cannonballs with a connection to 1836**
+
+According to the Alamo Trust's October announcement, all four cannonballs were found outside the northeast corner of the church, at approximately the same depth, between two-and-a-half and three feet below the surface.
+
+Their composition, measurements, the soil layers in which they were found, and historical information about the artillery used during the battle helped the team arrive at the conclusion that they date back to the 1836 conflict.The first cannonball was discovered on March 5, 2026, just before the 190th anniversary of the Battle of the Alamo. Made of bronze, it measures 2.97 inches in diameter and is believed to have fitted a four-pounder cannon.
+
+A second, discovered in June, was made of iron and measured 3.28 inches, corresponding to a six-pounder cannon. The remaining two were also made of bronze, with one measuring 1.8 inches and corresponding to a one-pounder cannon, while the other measured 3.26 inches and fitted a six-pounder.The team has also noted that identifying the side to which each cannonball belonged is not quite as straightforward. Three of the projectiles were made of bronze, a material typically associated with Mexican artillery, while the iron cannonball is associated with the Texan side.However, as Lanham has reportedly explained, the site changed hands twice during the Texas Revolution, making it difficult to establish precisely which army last fired each projectile.
+
+### **From the excavation site to the conservation laboratory**
+
+Finding the objects is only one part of archaeological work, and the enormous collection recovered around the church has now brought another considerable task for the team: understanding what each item is and where it belongs in the site's history.As reported by the San Antonio Express-News on December 7, the recovered objects are taken to the Curtis C. Gunn Jr. Conservation Laboratory at the Ralston Family Collections Center, where they are carefully cleaned, sorted and prepared for further examination. The cleaning process involves washing the objects in water and using soft toothbrushes to loosen the soil, after which they are placed on screens to dry.The items are then bagged and stored in boxes until they can be catalogued, with archaeologists documenting what each object is and the location where it was discovered.Dr. Lindley has also emphasised the importance of understanding the enormous meaning of this discovery. Reflecting on it as a major milestone, she stated that, "Having a piece of history and holding it in your hand, when the last person who touched this possibly died during the Battle, that carries a lot of emotional weight to it.”As of now, the team is expected to take years to complete its analysis, with the final archaeological report anticipated in about a decade.The Texas Historical Commission will also have to approve the disposal of any objects that are eventually considered unsuitable for further research.
+
+### **More than simply a battle**
+
+Some of the recovered material may eventually find its way into the future Alamo Visitor Center and Museum, which is scheduled to open in 2028.
+
+Other objects could be included in special exhibitions and events, while those requiring continued preservation will be kept in climate-controlled storage facilities.As Dr. Lindley reflected in the Alamo Trust announcement, the Battle of the Alamo was not simply an event. She further added that, "These were people. They were individuals. They had lives before they came to the Battle. They had families that lived after them. And remembering those individuals, that’s what important."
+
+---
+
+### An American accountant believed she was dating actor Tom Hardy online and helped an impostor move more than $800,000; a US appeals court has upheld her four-year prison sentence and order to pay $594,037 to victims
+*TOI World Desk · politics*
+
+Woman who transferred over $800,000 to online impostor loses appeal against four-year jail termAI generated representative image using Canva
+
+Margo Ann Williams, a 63-year-old accountant from Scranton, Pennsylvania, believed she was in a romantic relationship with British actor Tom Hardy and moved more than $800,000 through her bank accounts at his direction.
+
+The money, according to the U.S. Department of Justice and the Eighth Circuit Court of Appeals on their website, came from a business email compromise scheme that defrauded a Cedar Rapids church, two businesses, a nonprofit and an individual.Williams was convicted on all eight federal counts in 2024 and sentenced to 48 months in prison, with restitution initially set at more than $831,000 before being reduced to $594,037.41 after funds were returned to one victim. On December 7, 2026, the Eighth Circuit upheld her conviction, sentence and restitution order, rejecting her arguments that she was simply a victim of a romance scam. 
+
+## The romance that started it
+
+In July or August 2022, Williams met someone online who claimed to be Tom Hardy.
+
+The two spoke daily, including over Zoom, and the person she spoke with appeared to be Hardy even in video calls.The relationship became romantic and lasted about a year, though the pair never texted, emailed or met in person. They discussed their children, their future together and problems Hardy was having with his marriage and businesses.Hardy told Williams that his accounts had been frozen because of his divorce and asked her several times to send money to help him get his finances together.
+
+He even sent documentation 
+
+## Opening accounts and moving money
+
+At Hardy’s instruction, Williams opened bank accounts herself, allowed Hardy to control her computer remotely to open other accounts in her name, and created a shell company. Hardy’s purported business associates then transferred hundreds of thousands of dollars into Williams’s accounts.After each deposit, Hardy would transfer the money out again. At least three times during the course of the scheme, a bank closed one of Williams’s accounts due to suspicious activity, but she continued moving money for Hardy through other accounts.Williams did some internet searches about Hardy, including a reverse-image search of a selfie he sent her, and looked up scams. But she did no other research into whether he was really Tom Hardy or whether the money transfers were legitimate.
+
+## The business email compromise
+
+The money flowing through Williams’s accounts came from a business email compromise scheme that targeted five victims between December 2022 and July 2023. Hackers compromised email accounts while the victims were making large wire and ACH transactions, then sent spoofed emails that appeared to come from legitimate and trusted sources.The fraudulent emails contained instructions to change the routing information for the wire and ACH transactions, directing the money to accounts controlled by Williams.
+
+After receiving the spoofed emails, victims instructed their banks to wire the funds according to the new payment instructions, and Williams received the money into accounts she controlled.In one example, a Cedar Rapids church was engaged in a $7 million renovation of its campus. Hackers compromised the email account of the project’s architect and caused the church to receive spoofed emails in which the email domain of the project’s general contractor was slightly changed, leading the church to wire over $466,000 to Williams’s shell corporation, MBCI & Evercorp, LLC.
+
+## What Williams kept
+
+Williams earned approximately $25,000 from the scheme, a relatively small amount compared to the more than $800,000 that flowed through her accounts. She made personal purchases with the stolen money, including an Apple Watch and a Louis Vuitton handbag.The court noted that while there was significant evidence Williams herself was scammed, including messages from the purported Tom Hardy, her small personal profit, her internet searches and her willingness to speak openly to law enforcement, she never denied her participation in the scheme.She denied only that she knew what she was doing. The jury ultimately found that her actions, including opening accounts and conducting money transfers despite their obviously illegitimate nature, showed a tacit or implicit understanding of her role in the scheme.
+
+## The FBI investigation
+
+In July 2023, Williams voluntarily spoke with FBI agents at her home. As recently as that morning, Hardy had been messaging her on Zoom, and Williams deleted some of those messages after the agents knocked on her door because she was afraid, telling them as much.During the interview, Williams told agents about her relationship with Hardy, that she had set up accounts at various financial institutions, that she transferred money into cryptocurrency, and that at least three financial institutions had closed her accounts. She admitted she was concerned about where the money came from and that fraud had been in the back of her head for a while.An FBI agent asked her whether the large transactions that banks clawed back raised her eyebrow and whether willful blindness was going on.
+
+Williams said it did raise an eyebrow and that she did not remember if she questioned it because she questioned a lot of things.
+
+## The trial and conviction
+
+Williams was indicted in January 2024 on eight counts, including bank fraud, money laundering, engaging in monetary transactions in property derived from specified unlawful activity, and money laundering conspiracy. A jury convicted her on all counts in September 2024.The district court denied her motion for judgment of acquittal and sentenced her to 48 months in prison, with restitution initially set at $831,186.17 before being reduced to $594,037.41.
+
+She was also ordered to serve three years of supervised release after her prison term, with no parole available in the federal system.Williams claimed evidentiary errors, improper jury instructions on wilful blindness, insufficient evidence, sentencing errors and restitution errors on appeal. The Eighth Circuit reviewed each claim and found none persuasive.
+
+## The willful blindness issue
+
+A central issue in the appeal was whether the district court properly gave a willful blindness jury instruction.
+
+Williams argued that she had been deceived by a persuasive and persistent scam and could not have acted intentionally or knowingly.The Eighth Circuit found that while Williams did some investigation, including asking Hardy why transactions were flagged and attempting to verify documentation, her efforts could reasonably be construed as a deliberate step to bolster her claim of ignorance. After her banks alerted her that they were closing her accounts, she chose not to dispute the closures or ask for more information.The court noted that Williams accepted without further inquiry Hardy’s explanation that the banks were just greedy, and never leveraged her education or accounting experience to determine whether the financial activities were legitimate. On this record, the court could not say the district court abused its discretion by giving the willful blindness instruction.
+
+## Restitution and sentencing
+
+Williams also challenged the calculation of her sentencing guidelines range and restitution amount.
+
+She argued that the district court should have used the amount she gained, $25,000, rather than the $831,186.17 she laundered.The Eighth Circuit rejected this argument, noting that Williams’s convictions were not limited to her personal gain but extended to the financial impact on others involved in the scheme. The court took a broad view of what conduct and 
+
+## What it means for ruling
+
+The Eighth Circuit’s decision upholds that being a victim of a romance scam does not exempt someone from criminal responsibility for continuing to participate in a scheme despite obvious warning signs.
+
+The court found that Williams’s actions, including opening accounts, transferring money and creating a shell corporation despite bank closures and suspicious activity, supported a finding of willful blindness.The case illustrates how rapidly funds can be moved through mule accounts and converted to cryptocurrency for victims of business email compromise schemes, making recovery difficult. The scheme involved victims across multiple states, including a church, businesses, a nonprofit and an individual, all of whom were defrauded through spoofed emails.
+
+The ruling is also a reminder that financial professionals – including accountants – are held to a higher standard in terms of spotting suspicious transactions.The court pointed to Williams’s education and experience in accounting as reasons she should have been suspicious of the money flowing through her accounts.
+
+---
+
+### How Indian Navy's eyes and ears kept maritime threats at bay for five decades
+*Cdr Kalesh Mohanan · general*
+
+With a vast coastline stretching over 11,000 km and vital sea routes passing through the Indian Ocean Region (IOR), India's maritime security challenges extend well beyond its territorial waters. The maritime domain is key to India's security and strategic interests; thus, monitoring it and tracking potential threats are crucial. At the heart of this effort is the Indian Navy's Long-Range Maritime Reconnaissance (LRMR) operations, which completed 50 years on November 18.
+
+Over the past five decades, this critical naval capability has evolved to transform India's ability to observe, understand and influence the maritime domain. It was on November 18, 1976, that Indian Naval Air Squadron (INAS) 312, christened 'Albatross', was commissioned at INS Hansa, Goa. From modest beginnings with five Lockheed Super Constellation jets to the induction of technologically advanced Boeing P-8I maritime patrol aircraft, India has come a long way in the LRMR domain amid the changing character of maritime warfare.
+
+Indian Navy's Long-Range Maritime Reconnaissance (LRMR) operations completed 50 years this year
+
+### THE BEGINNING: A STRATEGIC TRANSFORMATION
+
+In the 1960s, the Indian Air Force (IAF) operated the Maritime Reconnaissance (MR) aircraft for the Navy. The hostilities with Pakistan in the 1965 war highlighted the inadequacy of this arrangement. In 1966, the Navy recommended to the government that responsibility for MR and the command and control of shore-based MR aircraft be transferred from the Air Force to the Navy.
+
+During the 1971 Indo-Pak war, Pakistan navy submarine Hangor sank the Indian Navy frigate Khukri. After the war, the Navy pressed its requirement for a versatile MRASW aircraft having radar, sonobuoy system, sensors like Magnetic Anomaly Detector (MAD), and submarine diesel exhaust trail indicator sniffer, which could rapidly search a probable submarine operating area, locate a surfaced or snorting submarine whilst recharging batteries and with its weapons attack and sink the submarine.
+
+Recognising this requirement, the Indian Navy assumed responsibility for long-range maritime reconnaissance. On November 18, 1976, INAS 312 was commissioned at INS Hansa with five Lockheed L-1049G Super Constellation aircraft transferred from the IAF.
+
+These aircraft, which had previously served in the civil aviation sector, represented the Navy's first dedicated shore-based LRMR platform. Their induction enabled the Navy to develop its own operational expertise, establish specialised aircrew and maintenance capabilities and integrate airborne reconnaissance into its maritime operational framework.
+
+The next major advancement came with the induction of the Soviet-origin Ilyushin IL-38 aircraft and the commissioning of INAS 315, 'Winged Stallions', on October 1, 1977.
+
+Equipped with advanced maritime surveillance and anti-submarine warfare systems, the IL-38 significantly enhanced the Navy's ability to detect, track and engage underwater threats.
+
+With a vast coastline stretchingÂ over 11,000 km, LRMR operations are a crucial facet in martime security
+
+### EXPANDING OPERATIONAL REACH
+
+A defining chapter in the evolution of LRMR operations began with the induction of the Tupolev Tu-142M aircraft into INAS 312 in 1988. With its exceptional endurance, speed and operational range, the Tu-142M enabled the Indian Navy to undertake extended surveillance missions across the vast expanse of the Indian Ocean. Its induction considerably strengthened India's ability to safeguard strategic interests across the region.
+
+The commissioning of INS Rajali at Arakkonam in 1992 further consolidated this capability. The establishment of a dedicated shore-based aviation facility on the eastern seaboard provided the infrastructure necessary to operate large, long-range maritime patrol aircraft. It also strengthened the Navy's surveillance presence over the Bay of Bengal and India's eastern maritime approaches.
+
+The Tu-142M served the Navy for nearly three decades before its de-induction in March 2017, having accumulated approximately 30,000 hours of accident-free flying.
+
+The IL-38 fleet, meanwhile, underwent significant modernisation through the Il-38SD upgrade programme, which enhanced its surveillance, electronic warfare and operational capabilities. It was in service until 2023.
+
+The induction of the Boeing P-8I Poseidon in 2013 was a transformational phase
+
+### THE P-8I ERA: TECHNOLOGY AND TRANSFORMATION
+
+The induction of the Boeing P-8I Poseidon in 2013 marked a transformational phase.
+
+Operating initially from INS Rajali, the P-8I brought together advanced sensors, sophisticated mission systems, secure communications and enhanced anti-submarine warfare capabilities. Its ability to undertake wide-area surveillance, intelligence gathering, electronic intelligence, anti-submarine warfare and maritime strike missions has substantially expanded the Navy's operational reach.
+
+Its ability to operate in coordination with surface ships, submarines, other aircraft and joint-service assets has made it a vital component of India's maritime domain awareness architecture.
+
+The establishment of INAS 316 at INS Hansa, Goa, further strengthened the Navy's long-range maritime reconnaissance presence on the western seaboard.
+
+LRMR aircraft have made significant contributions to key operations, from Vijay to Sindoor
+
+### OPERATIONAL CONTRIBUTION AND STRATEGIC RELEVANCE
+
+Over the past five decades, LRMR aircraft have made significant contributions to key operations.
+
+Their participation in Operations Cactus, Vijay, Parakram and, more recently, Sindoor demonstrates the enduring relevance of airborne maritime surveillance during security challenges. Beyond conventional military operations, these aircraft have also supported anti-piracy missions.
+
+The Indian Ocean is home to some of the world's busiest shipping routes, critical energy supply chains and strategically important maritime chokepoints. The growing presence of competing navies, the proliferation of submarines and the emergence of unconventional maritime threats have further underscored the requirement for comprehensive maritime domain awareness.
+
+LRMR aircraft essentially serve as the Navy's extended eyes and ears over the ocean. They provide commanders with timely information and facilitate the identification of potential threats. Their ability to cover vast maritime areas within relatively short periods makes them indispensable.
+
+### HONOURING THE LEGACY AND LOOKING AHEAD
+
+The Golden Jubilee of LRMR operations is ultimately a tribute to the generations of naval aviators, observers, mission commanders, technical personnel, air traffic controllers and support staff who have worked tirelessly to ensure operational readiness, aircraft availability, technical reliability and mission effectiveness.
+
+Their dedication, often exercised away from public attention, has been instrumental in maintaining an uninterrupted vigil over India's maritime interests.
+
+As the Indian Navy looks towards the future, the evolving character of maritime warfare will demand even greater integration of manned aircraft, unmanned aerial systems, artificial intelligence, advanced sensors, satellite-based surveillance and network-centric operations.
+
+The future of LRMR will increasingly depend upon the ability to fuse information from multiple sources, develop a comprehensive maritime operational picture and deliver actionable intelligence to commanders in real time.
+
+Fifty years ago, the Super Constellation marked the beginning of a new chapter in Indian naval aviation. Today, the P-8I symbolises the technological sophistication and operational maturity achieved through decades of experience, innovation and institutional commitment.
+
+Yet, the fundamental objective remains unchanged - to maintain constant vigilance over the seas and protect India's maritime interests.
+
+The Golden Jubilee is therefore not simply a celebration of an illustrious past; it is a reaffirmation of India's commitment to maritime security and its responsibilities as a leading maritime nation. From the pioneering aircrew of INAS 312 to the contemporary warriors of INAS 312 and INAS 316, the legacy of LRMR represents fifty years of courage, commitment and professional excellence.
+
+As the Indian Navy celebrates five decades of airborne maritime vigilance, the Albatross continues to soar, watching over the Indian Ocean and safeguarding India's maritime future.
+
+**_(The author is a naval historian. He is the officer-in-charge of Naval History Division of the Indian Navy.)_**
+
+\- Ends
+
+---
+
+### 25–30 Discarded Cartridges Found Near Ganesh Temple At Carter Road In Mumbai
+*Aanchal Sinha · general*
+
+Acting on a tip-off, Khar Police recovered the cartridges and sent them for forensic analysis. The recovered cartridges are of .32 calibre.
+
+[Read full article](https://www.news18.com/india/25-30-discarded-cartridges-found-near-ganesh-temple-at-carter-road-in-mumbai-ws-kl-10459758.html)
+
+---
+
+### Diesel car share falls to 16.7% as alternative powertrains gain ground
+*Auto Today · general*
+
+India’s passenger vehicle market is witnessing a gradual shift away from diesel, with the fuel’s share of retail sales falling to 16.73% in November 2026, compared to 18.34% in the same month last year, according to data released by the Federation of Automobile Dealers Associations (FADA). The decline comes as petrol, CNG, hybrid and electric powertrains continue to shape consumer choices.
+
+FADA’s fuel-wise retail data shows that petrol and ethanol-powered passenger vehicles accounted for 43.81% of sales in November 2026, down from 48.87% a year earlier. Meanwhile, CNG and LPG vehicles increased their share to 22.44%, compared to 20.84% in November 2025.
+
+Hybrid vehicles recorded a notable increase in market share, rising to 9.70% from 7.82% a year ago. Electric passenger vehicles also strengthened their position, with their share climbing to 7.34% in November 2026, up from 4.12% in November 2025.
+
+The data indicates a more diversified passenger vehicle market, with alternative powertrains accounting for a growing proportion of retail sales. While diesel continues to retain a significant presence, particularly among certain SUV and utility vehicle buyers, its declining share highlights the changing fuel preferences of Indian consumers.
+
+Overall, passenger vehicle retail sales stood at 4,73,673 units in November 2026, registering a 10.74% year-on-year increase. The figures underline how the Indian car market is evolving, with CNG, hybrid and electric options gaining ground alongside conventional petrol-powered vehicles.
+
+****Subscribe to Auto Today Magazine****
+
+\- Ends
+
+---
+
+### NC MLAs don't want to weaken govt: Omar dismisses rumours of rift within party
+*Sunil Bhat · general*
+
+Jammu and Kashmir Chief Minister Omar Abdullah on Wednesday played down growing discontent within the National Conference (NC), saying disgruntled legislators had assured him that they did not want to weaken either the party or the government.
+
+Speaking to reporters on the sidelines of an event in Srinagar, Omar acknowledged that the MLAs had grievances, particularly over their lack of involvement in government decisions, but said their meetings did not indicate a split in the ruling party.
+
+Dismissing concerns over their recent gatherings, he said the legislators had simply got together for a meal and pointed out that none of them had skipped the District Development Board meetings.
+
+"Those MLAs had meals together. It's okay. Even I have food with my colleagues," Omar said. "Except one or two, all of them met me individually as well. They have assured me that they don't want to weaken the party or the government. They have some grievances. They want to be consulted on government decisions," he added.
+
+### OMAR TAKES A DIG AT DISSENTING MLAs
+
+The chief minister also took a dig at the legislators for not responding to a letter written by NC patron Farooq Abdullah, asking them to indicate which ministers they wanted to be attached to for regular consultations.
+
+"Farooq Abdullah wrote to all those MLAs and asked them with which minister they wish to be attached so that they could be consulted regularly," Omar said.
+
+Except for two MLAs, none had responded to the letter, he added. "When they get time after having meals together, they must respond to the letter so that we can form the consultative groups for serving the people better," Omar said.
+
+His remarks came days after a fresh meeting of the disgruntled NC legislators on Saturday, during which they reportedly expressed disappointment over the non-fulfilment of assurances made by the party leadership.
+
+### HOW THE DISCONTENT BEGAN
+
+The discontent within the National Conference became visible in October after Omar Abdullah reshuffled his cabinet, inducting four new ministers and dropping Satish Sharma. The exercise, which came after months of speculation and delays, triggered resentment among several party MLAs who felt overlooked for ministerial berths.
+
+Jammu and Kashmir Lieutenant Governor Manoj Sinha administered the oath of office and secrecy to the four new ministers at Lok Bhawan in Srinagar. Those inducted were veteran NC leader Ali Mohammad Sagar, former minister Saifullah Mir, three-time MLA Shamim Firdous and Altaf Ahmad Wani, popularly known as Kaloo.
+
+The resentment led to a November 6 meeting, when a group of 16 legislators met Farooq Abdullah and Omar to raise concerns over the functioning of the government and the party.
+
+The MLAs submitted a memorandum seeking an immediate manifesto committee to oversee the implementation of the party's 2024 Assembly election promises. They also wanted legislators attached to cabinet ministers to monitor their work and ensure greater consultation in government decisions.
+
+Another key demand was a cabinet reshuffle within six months, rather than after a year, as indicated by the leadership. The legislators also sought the removal or change of portfolio of Deputy Chief Minister Surinder Choudhary and the removal of Omar Abdullah's adviser Nasir Aslam Wani.
+
+### FAROOQ'S LETTER FAILED TO ADDRESS ALL CONCERNS
+
+Following the November 6 meeting, Farooq Abdullah wrote to the legislators announcing informal advisory groups of MLAs to be attached to each member of the Council of Ministers.
+
+According to the letter accessed by India Today, the groups were intended to act as a bridge between the party and the government. Ministers would hold regular meetings with the legislators, keeping them informed about major policy initiatives and the progress of their respective departments.
+
+Each MLA was asked to submit the names of three ministers in order of preference within 14 days. Every legislator could be part of two advisory groups.
+
+However, the letter did not spell out any immediate action on the other major demands, including the formation of a manifesto committee and a cabinet reshuffle. Sources in the dissenting camp had told India Today that the communication fell short of their expectations following the November 6 meeting.
+
+After that meeting, Farooq had acknowledged that the legislators' concerns were genuine while dismissing speculation about a split in the party. He had indicated that some measures would be taken quickly and others gradually.
+
+Omar had also reportedly offered to step down as chief minister and focus on party affairs, but the MLAs rejected the suggestion and insisted that he continue leading them.
+
+Despite the leadership's assurances, Saturday's meeting and the legislators' reported disappointment suggest that the internal discontent remains unresolved.
+
+\- Ends
+
+---
+
+### GK: Does Honey Never Really Expire?
+*Mallika Bhagat · lifestyle*
+
+Honey is often described as one of the few foods that never goes bad. But does that mean a jar sitting in your kitchen for years is still safe to eat?
+
+[Read full article](https://www.news18.com/photogallery/viral/gk-does-honey-never-really-expire-10459539.html)
+
+---
+
+### Carlsberg is said to value India unit at $2.7 billion for IPO
+*Bloomberg · business*
+
+Carlsberg India could launch a ₹37 billion IPO, valuing the unit at ₹24,500 crore ($2.7B), with 15% stake offered by parent.
+
+[Read full article](https://www.bloomberg.com/news/articles/2026-12-09/carlsberg-is-said-to-value-india-unit-at-2-7-billion-for-ipo)
+
+---
+
+### Despite lower crops output, India’s agri-GVA set to grow at 1.2% in FY27: ICRA
+*BL New Delhi Bureau · business*
+
+s per the first advance estimates for 2026-27 crop year, India’s Kharif season’s foodgrains production has dropped 6 per cent to 167.14 million tonnes (mt) from 177.89 mt year-ago. | Photo Credit: Anuwar Hazarika/ANI
+
+Predicting 1.2 per cent growth in agriculture sector during 2026-27 fiscal despite a fall in crops output, rating agency ICRA has said that impact of the contraction in crop output on farm incomes could dampen rural demand during October-March period of FY27.
+
+Releasing a report on the overall food and agriculture situation, including procurement, production, current sowing areas, rainfall deficit and reservoir positions, ICRA said: “Agri-GVA growth is seen at ~1.2 per cent in FY2027.While crop output is likely to decline in this year, a better turnout by the non-crop portion (livestock, forestry and logging, and fishing and aquaculture) of the agri segment, which is less dependent on rainfall, would prevent a dip in the overall agri-GVA, as seen in many of the past El Nino years.” The GVA growth of agriculture, forestry and fishing was 3.3 per cent in FY26.
+
+ICRA remains circumspect around the potential impact of the contraction in crop output on farm incomes, which could dampen rural demand in H2 FY2027, it added.
+
+“Rural CPI inflation is expected to remain elevated during Q3 FY27, amid the West Asia conflict-led price pressures, firming domestic food prices, and a low base. This is expected to continue to exert pressure on real rural wages unless nominal wage growth rebounds sharply from the current levels in the immediate term,” it said.
+
+The YoY contraction in real rural wages (nominal wages adjusted by rural CPI) steepened further in September (-2.8 per cent) and August (-2.1 per cent), relative to June-July (-1.4 per cent), reflecting the moderation in nominal wage growth as well as pick-up in rural inflation. Real rural wages have dipped 1.3 per cent YoY during H1 FY27.
+
+Pointing out that rural sentiments remain subdued, the study said: “This is reflected by the deterioration in 1Y ahead expectations for non-essential spending as per the RBI’s survey, along with a contraction in the 2-Wheeler and Tractor retail volumes during October-November 2026 (albeit on high base). Moreover, elevated rural inflation in Q3 FY2027 is likely to keep real rural wages (-1.3 per cent in H1 FY27) in the contractionary territory, unless nominal wages growth rebounds sharply (+3.5% in H1) during October-December.”
+
+Quoting the RBI’s latest Rural Consumer Confidence Survey (RCCS), the ICRA study said that the Current Situation Index (CSI) for rural and semi-urban households rose to 91.6 in November from 90.6 in September, although it remained in the pessimistic zone for the fifth consecutive round. “Nevertheless, rural sentiment appears to be showing signs of improvement after weakening steadily since January 2026 amid a sub-par southwest monsoon and the decline in Kharif foodgrain output.
+
+As per the first advance estimates for 2026-27 crop year, India’s Kharif season’s foodgrains production has dropped 6 per cent to 167.14 million tonnes (mt) from 177.89 mt year-ago. Rice production is estimated to have dipped 3.5 per cent to 121.91 mt, pulses dropped 6.8 per cent to 7.13 mt and oilseeds fell 10.9 per cent to 23.95 mt. Production of maize and nutri cereals too has declined 13.2 per cent to 38.11 mt.
+
+ICRA said that the one-year ahead outlook of rural and semi-urban households regarding the economic situation, employment, income and spending improved slightly to 114.8 in November from 112.8 in September, after softening over the previous four survey rounds. However, low reservoir levels amid El Nino conditions continue to cloud the outlook for Rabi sowing and output, which could weigh on expectations 
+
+Current perceptions for non-essential spending eased to 137.5 in November from 139.3 in September and that for the year-ahead period inched up to 146.1 from 145.3, indicating continued optimism as both remained firmly lodged in the positive territory.
+
+Published on December 9, 2026
+
+---
+
+### Oura Ring 5 review: One ring to rule them all?
+*Ashwin Rajagopalan · business*
+
+At 6.09 mm wide and 2.28 mm thick, the Oura Ring 5 is 40 per cent smaller and weighs 2 to 2.69 g (depending on the size) vis-à-vis 3.3 to 5.2 g for the Oura Ring 4
+
+Oura’s India journey began with the Oura Ring 4 in March 2026; it hasn’t taken Oura long to bring the Oura Ring 5 to a consumer base that’s becoming increasingly conscious of sleep patterns and wellness routines. Smart rings are gaining wider consumer adoption with bullish sales projections for the next decade.
+
+It’s been a decade since Oura (founded in Finland) pioneered the smart ring, with each subsequent generation bringing improvements. The company continues to dominate the segment globally, and its growing market share is also reflected in the increasing ASPs (average sales prices).
+
+According to Smart Analytics Global, overall industry shipments grew 72 per cent in Q3 2026, while global market revenue increased by 100 per cent, suggesting consumers are spending more in a category that is still in a nascent stage in India.
+
+I’ve been testing wearables and smartwatches for over a decade, and I began my smart ring journey with the Oura Ring 4 in April. One month with the Oura Ring 5 has made me more comfortable with the smart ring category. Should you consider a smart ring, and if so, is the Oura Ring 5 the best option?
+
+The second question is easier to answer. The Oura Ring is arguably the best smart ring you can buy right now. It’s the first question that requires a more nuanced answer.
+
+## Design
+
+The Oura Ring 5 makes significant design improvements over its predecessor, upgrades you’re unlikely to appreciate unless you’ve been using the Oura Ring 4. At 6.09 mm wide and 2.28 mm thick, the Oura Ring 5 is 40 per cent smaller and weighs 2 to 2.69 g (depending on the size) vis-à-vis 3.3 to 5.2 g for the Oura Ring 4. Most buyers choose a smart ring for its compact, ‘almost not there’ form factor. A compact, multi-functional device was the second most important reason why consumers opt for a smart ring, according to the same report by Global Market Insights.
+
+You’ll barely notice the weight of the Ring 5; this also holds true for users like me who have never worn a ring on their fingers. The Oura Ring 5 is available in six colours or finishes, and it can pass off as a piece of jewellery.
+
+Oura claims that this ring is more durable and scratch-resistant than its previous iteration. I always used gym gloves for weight training during my time with the Oura Ring 4 and now with the Ring 5. I’ve not noticed any scratches with the Oura Ring 5, even as I examined it under a light source.
+
+While Oura might have improved the overall durability, it still doesn’t address longevity concerns that deter potential buyers: the ring is not repairable, and the battery is not replaceable.
+
+## Performance
+
+Oura’s redesigned sensor array is evidence that the Oura Ring 5 is a ground-up improvement. According to the brand, this redesigned system features precision-engineered, low-profile sensor domes that improve skin contact; more efficient LEDs; and 12 stronger, more accurate signal pathways.
+
+The device connects effortlessly to my smartphone via Bluetooth. The companion app is excellent; this is a bare necessity for screenless trackers like the Google Fitbit Air or smart rings, where the smartphone app is your window to all the data points and insights.
+
+The navigation path on the app is intuitive. ‘Today’ reveals daily highlights. It’s a timeline of sorts for your day with shortcuts to sleep and readiness scores as well as other parameters like heart rate and stress.
+
+‘Vitals’ digs deeper with overviews of activities like readiness and sleep. ‘My Health’ presents a longer-term health analysis and includes useful insights like Symptom Radar. You can keep digging further for granular data. But you certainly don’t want to get obsessed with numbers like your sleep data; that’s now a condition called Orthosomnia (coined in 2017).
+
+All you need to know is the Oura Ring 5 has heaps of actionable data and insights from everything from sleep to stress to menstrual cycles and readiness. You need to know what to use. The Oura Ring 5 does a good job with workout tracking (I synced it with my Apple Watch data on the Apple Health app), sleep and nap tracking, as well as steps and calorie counts.
+
+## Battery life
+
+Battery life is one of the key strengths of most newer generations of smart rings. Oura claims an improved battery life (this will also depend on the size of your ring). You can expect about 7-8 days of battery life for each charging cycle; that represents a one-day improvement over the Oura Ring 4 in my experience. The charging dock is compact and easy to pack for trips longer than a week.
+
+**Pros:** Wellness insights, sleek and improved design, and an excellent companion app.  
+
+**Cons:** Requires a subscription fee, You might still need a smartwatch for active lifestyles.  
+
+## Verdict
+
+The Oura Ring 5 is not just one of the best smart rings but possibly one of the best wellness wearables that integrates seamlessly into your daily routines.
+
+It doesn’t come cheap; you also have to factor in the subscription ( ₹599/month) that allows you to unlock all the data and insights. The ring looks elegant and it is equally a lifestyle accessory. It is more durable than most smart rings out there.
+
+The Oura Ring 5 makes huge upgrades and is a generational change over its predecessor. So, it is easy to recommend if you’re sold on the idea of a smart ring.
+
+Published on December 9, 2026
+
+---
+
+### Jharkhand High Court restores cancelled forest officer recruitment, orders appointments
+*Satyajeet Kumar · general*
+
+The Jharkhand High Court has set aside the state government's decision to cancel recruitment for Forest Range Officers (FRO) and Assistant Conservators of Forests (ACF), bringing relief to candidates who had cleared the examinations.
+
+The court directed the government to issue appointment letters within four weeks and complete recruitment within 10 weeks. However, appointments will remain subject to the ongoing investigation, and selected candidates must cooperate with investigating agencies.
+
+The order was passed by Justice Deepak Roshan while hearing petitions filed by Nagendra Kumar Yadav and Anoop Kumar, who challenged the cancellation of recruitment processes conducted by the Jharkhand Public Service Commission (JPSC). Advocate Naveen Kumar represented the petitioners. They asked the court to protect selections already completed before the cancellation decision.
+
+### CANCELLATION PUT THOUSANDS IN LIMBO
+
+The state government's decision followed student protests in August 2026. Citing alleged examination irregularities, the government cancelled 22 recruitment notifications. The Cabinet approved the decision that month, affecting several groups of candidates selected for government posts.
+
+Those affected included 342 officers recruited through the 11th, 12th and 13th JPSC examinations and 1,932 candidates selected through the Jharkhand Staff Selection Commission's Combined Graduate Level (JSSC-CGL) examination. Recruitment for Child Development Project Officer (CDPO), FRO and ACF posts was also affected.
+
+The cancellations left successful candidates uncertain about their appointments, prompting several groups to approach the High Court.
+
+### COURT RELIEF FOR SELECTED CANDIDATES
+
+JSSC-CGL candidates had earlier obtained a stay against the cancellation. Other affected candidates, including those selected through JPSC examinations, also secured relief. The state government subsequently reversed its decision to cancel the 11th to 13th JPSC and JSSC-CGL examinations.
+
+The latest order extends relief to candidates selected for FRO and ACF posts. The court directed the government to restore the recruitment process and meet the deadlines set out in its order.
+
+The direction does not end the investigation. The court clarified that recruitment will remain subject to its outcome. Candidates who receive appointments must also cooperate fully with agencies probing the alleged irregularities.
+
+For selected candidates, the ruling clears an immediate hurdle after months of uncertainty. The government must now act within the High Court's timelines, while the investigation continues.
+
+\- Ends
+
+---
+
+### Earning Rs 14.65 lakh a year and still paying zero tax? Here's how it works
+*India Today Business Desk · general*
+
+A salary package of Rs 14.65 lakh may appear to put an employee well above the income tax-free limit. But the way a salary is structured can make a significant difference to the final tax bill. By using employer contributions to the provident fund and National Pension System (NPS), a salaried employee may be able to bring taxable income below the threshold for paying tax under the new tax regime.
+
+An explainer shared by tax expert Sujit Bangar on X outlines how employees can potentially pay zero income tax on a Rs 14.65 lakh cost to company (CTC) package for FY 2025-26. It highlights the role of employer contributions, the standard deduction and the tax rebate available under the new regime.
+
+### HOW THE NEW TAX REGIME HELPS REDUCE TAX LIABILITY
+
+Under the new tax regime, salaried employees can claim a standard deduction of Rs 75,000. The tax explainer points out that income up to Rs 12 lakh is eligible for a rebate under Section 87A, bringing the effective nil-tax level for salaried employees to Rs 12.75 lakh.
+
+However, the way an employee's CTC is divided between basic salary and other components can also affect taxable income.
+
+One of the key suggestions is to use the employer's contribution to the Employees' Provident Fund (EPF). The employer's contribution, within the prescribed limit of 12% of basic salary and dearness allowance, is not taxable.
+
+The explainer also highlights the benefit of employer contributions to the National Pension System. Under Section 80CCD(2), an employer's NPS contribution can be claimed as a deduction under the new tax regime, subject to the applicable limit.
+
+### HOW A Rs 14.65 LAKH SALARY CAN RESULT IN ZERO TAX
+
+The example shared in the post assumes an annual CTC of Rs 14.65 lakh, with basic salary making up half of the package. This puts the basic salary at Rs 7.32 lakh, while the remaining Rs 7.32 lakh is treated as other allowances.
+
+The employer's EPF contribution at 12% of basic salary works out to Rs 87,900. The employer's NPS contribution at 14% comes to Rs 1,02,550.
+
+After accounting for the standard deduction of Rs 75,000, employer EPF contribution of Rs 87,900 and employer NPS contribution of Rs 1,02,550, the example brings taxable income down to Rs 11,99,550.
+
+This is below the Rs 12 lakh threshold for the Section 87A rebate under the new tax regime. As a result, the tax payable in this illustration comes to zero.
+
+The post also points out that an employee's own EPF or NPS contributions do not offer the same deduction benefit under the new regime. It is the employer's contribution that can help lower taxable income.
+
+Employees looking to use this approach need to speak to their human resources team about the salary structure. They can ask whether their CTC can be reworked to include a higher employer contribution to NPS and confirm how the employer's EPF contribution is calculated.
+
+The explainer also flags a combined annual limit of Rs 7.5 lakh for an employer's contributions to recognised provident funds, NPS and approved superannuation funds. Any excess over this limit is taxable as a perquisite. Interest earned on the excess contribution is also taxable.
+
+However, the exact calculation depends on the salary structure, the employer's willingness to make changes and the employee's total income from other sources. Employees should check their individual tax position before making any changes to their CTC.
+
+\- Ends
+
+---
+
+### Kia Sorento secures 5-star Bharat NCAP safety rating
+*Auto Today · general*
+
+Kia India has announced that the Sorento has secured a 5-star safety rating under the Bharat New Car Assessment Programme (Bharat NCAP). The SUV scored 30.29 out of 32 points in Adult Occupant Protection (AOP) and 45 out of 49 points in Child Occupant Protection (COP).
+
+The rating highlights the Sorento's occupant protection capabilities, supported by its global N3 platform and a body structure incorporating high-strength steel and reinforced components. The SUV comes with 26 standard safety features, seven standard airbags, with up to 10 airbags available, and a Level 2+ Advanced Driver Assistance Systems (ADAS) suite offering 30 features.
+
+The ADAS package includes Forward Collision-Avoidance Assist, Highway Driving Assist and Smart Cruise Control. Other safety and driver assistance features include a 360-degree camera, Remote Smart Parking Assist, Blind View Monitor, Digital Inside Rear View Mirror (IRVM) and a head-up display. The SUV also gets 12 parking sensors and five radars.
+
+### Kia Sorento: Powertrain and features
+
+The Kia Sorento is offered with two powertrain options: a 1.6-litre turbocharged GDI hybrid and a 2.2-litre diesel engine. According to the company, the hybrid delivers an ARAI-certified fuel efficiency of 19.6kmpl, while the diesel returns 17.7kmpl. Both powertrains are available with all-wheel drive (AWD) and terrain modes.
+
+The SUV also features a Kia AI Assistant powered by generative AI and Kia Connect 2.0, which offers more than 85 connected-car features. It is available in six- and seven-seat configurations, with the six-seater featuring second-row captain seats. Other highlights include ventilated seats across multiple rows, a panoramic sunroof and a 12-speaker Bose sound system.
+
+### Kia Sorento: Price and after-sales support
+
+Manufactured at Kia India's Anantapur facility, the Sorento is priced from Rs 27.99 lakh for the diesel variant and Rs 29.49 lakh for the hybrid variant (ex-showroom). These are introductory prices, according to the company.
+
+Kia India has also introduced a dedicated Premium Service Programme for Sorento owners. Benefits include a dedicated service advisor, priority appointments, vehicle pick-up and drop, and a 90-minute express service commitment for eligible periodic maintenance jobs.
+
+The SUV is also covered by Kia's Assured Buyback Programme, which offers a residual value of up to 70 per cent after three years, subject to the applicable terms and conditions.
+
+****Subscribe to Auto Today Magazine****
+
+\- Ends
+
+---
+
+### Pune woman loses Rs 75 lakh in 2-day digital arrest by men posing as CBI officers
+*India Today News Desk · general*
+
+A 75-year-old woman in Pune was defrauded of Rs 75 lakh by cybercriminals posing as Central Bureau of Investigation (CBI) officers, who kept her under 'digital house arrest' for two days and forced her to remain on a video call under the pretext of investigating a money-laundering case.
+
+The fraud came to light after the woman's lawyer intervened and reached her residence, following which she approached the cyber police and lodged a complaint.
+
+The woman, a 75-year-old yoga teacher, lives alone in the upscale Koregaon Park area of Pune. One of her sons is employed in Bengaluru, while her other son, who worked as a chef at the Taj Hotel in Mumbai, was killed in the 26/11 terror attacks. He had reportedly saved several lives during the attack.
+
+According to the FIR, the elderly woman’s ordeal began on December 1, when the she received a video call from an unidentified number.
+
+The caller introduced himself as a CBI officer and claimed that her mobile number had been used to send obscene messages and photographs to women, leading to the registration of a case against her number.
+
+When the woman denied the allegations, the caller claimed that her Aadhaar card was linked to a money-laundering case.
+
+When she expressed her intention to consult her lawyer, the fraudsters threatened to arrest her and also warned that her son could be arrested and her grandson killed.
+
+The accused subsequently obtained details of her bank accounts and told her that, considering her age, she would be allowed to assist with the investigation from home.
+
+They strictly instructed her not to disclose the matter to anyone and even provided her with a letter purportedly issued by the CBI.
+
+The woman was kept on a video call from December 1 to December 3, during which the fraudsters monitored her movements and instructed her to remain in front of the camera.
+
+Claiming that her bank account was under investigation, they asked her to transfer money to accounts specified by them, assuring her that the funds would be returned after verification.
+
+Following their instructions, the woman transferred Rs 60,54,890 through RTGS.
+
+The accused then connected her to another individual, who identified himself as senior CBI officer Samadhan Pawar. He claimed that the Reserve Bank of India (RBI) would investigate the matter and assured her that the money would be refunded.
+
+Subsequently, two other individuals identifying themselves as CBI officers, Rahul Gupta and Vikrant Singh, contacted her and demanded that she transfer the remaining money in her possession.
+
+Acting on their instructions, she transferred another Rs 15 lakh to an account specified by them.
+
+The money was transferred from a joint bank account held by the woman and her son. When the son noticed the withdrawals, he alerted his friend, Advocate Parth Chanchlani, who immediately contacted the woman and asked her to disconnect the video call before rushing to her residence.
+
+Around the same time, a beat marshal from Koregaon Park Police Station also reached the house. When the lawyer asked the woman to reconnect the call, another video call came through.
+
+The caller identified himself as Praveen Kumar, claiming to be associated with the Delhi Police, and demanded that she transfer an additional Rs 1 crore.
+
+He threatened to send two police officers to her residence if she failed to comply.
+
+The lawyer questioned the beat marshal about his arrival. The officer reportedly said that Praveen Kumar had directed him to visit the address, claiming that his senior citizen relatives lived there and threatening that a complaint would be lodged against the officer with his senior if he failed to reach the location.
+
+Following the intervention, the lawyer and the woman approached the cyber police station and lodged a complaint.
+
+The police have registered a case and are trying to track down the accused, while further investigation is underway to trace the bank accounts used in the fraud and recover the defrauded amount.
+
+\- Ends
+
+Inputs by Rahul Gaikwad
+
+---
+
+### Australia fines TikTok $240,000 in first penalty under landmark social media ban - The Times of India
+*Karan Manral · politics*
+
+The announcement a day before the legislation marks its first anniversary (Representational image)
+
+TikTok has become the first platform to face penalties under Australia's landmark social media law, with the announcement coming a day before the legislation marks its first anniversary amid widespread reports of noncompliance.Australia's eSafety Commissioner Julie Grant announced that TikTok has been fined A$364,000 ($240,000) for failing to provide documents detailing its compliance with the country's ban on social media accounts for users under 16.According to Grant, an infringement notice had been issued to the ByteDance-owned platform, which is used by more than 33% of Australians. The law, the first of its kind globally, prohibits major social media companies from allowing children under 16 to hold accounts."We are playing the long game, and we will continue to use our powers to the fullest extent to hold these companies to account. I remain concerned the platforms are not doing enough," Reuters quoted Grant as saying. She did not provide further details.Reacting to the penalty, Australian Prime Minister Anthony Albanese warned social media companies that continued non-compliance could lead to further action."This is the first time our laws have been used to hold big tech to account for failing to act and if they continue non-compliance, it won't be the last.
+
+If you want to do business in Australia you need to follow Australian laws," Albanese said in a statement.The penalty marks a small but significant step as Australia completes a year of its world-first social media ban. However, studies and media reports suggest that minors in the country continue to use the platforms despite being required to have their accounts deactivated since December last year.
+
+Since March, the government has accused platforms, including Google's YouTube, Meta's Instagram and Facebook, and Snapchat, of delaying compliance.
+
+It also passed a new law in September granting the eSafety Commissioner stronger powers to demand internal information from social media companies.Although the TikTok fine is far below the maximum A$99 million penalty for systemic non-compliance, it signals the government's continued enforcement of the law, even as it released data earlier this week suggesting that compliance was improving.A TikTok spokesperson said the company took its obligations under the law "extremely seriously" and continued to work with eSafety to meet its document production requirements.
+
+
+---
+
 ## 8 December 2026
 
 ### Akhilesh Yadav, Dimple Visit Ram Temple In Ayodhya, Offer Prayers
