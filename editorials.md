@@ -1,8 +1,171 @@
 # Editorials
 
-_Last updated: 2026-12-08 12:15 UTC_
+_Last updated: 2026-12-09 13:24 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
+
+## 9 December 2026
+
+### High and dry: On gig workers, social security
+*The Hindu · Editorial*
+
+The day after the strike by a lakh or so gig workers across India on December 31, the CEO of one platform commended police intervention to help the platform meet demand. This backdrop was unmissable shortly after the Labour Ministry had published draft Rules to operationalise the refreshed labour codes for public consultation. According to the Rules, these workers will be inducted into the new framework only on social security, not on wages or working conditions, rendering their strike more urgent. While the Code on Wages will apply across sectors and job categories, it excludes gig work from an ‘employment’ relationship for wage purposes. Instead, it is being treated as distinct and the platform is only obligated to make a gross contribution to a social security fund. The workers’ demands, including over algorithmic rate cuts and opaque incentive structures, thus remain unaddressed. Similarly, the OSH&WC (Central) Rules are built around employer compliance via the Shram Suvidha Portal, but this is a conventional model that does not address concerns of app-mediated work. Only the social security changes are concrete. The draft Rules here require gig workers to register on a portal and every aggregator to upload details of engaged workers and update them every quarter. The Centre may also notify additional eligibility conditions; in any case, a worker must have engaged for at least 90 days with an aggregator or 120 cumulative days across aggregators in the financial year.
+
+However, one calendar day can count as multiple days if a worker earns via multiple aggregators that day: if this helps workers qualify faster, it does not constrain platforms on how they organise work. The windows could also penalise workers for care-giving work or those responding to a demand slump beyond their control. To these ends, the draft Rules need to be redesigned so that the social security they promise is accessible and secure in practice. For instance, the 90- and 120-day thresholds must include explicit protections for illness, maternity and demand collapses, and should not lapse because a worker had a bad quarter. The Rules should also specify what benefits exist, how disputes will be resolved, the minimum benefits the Social Security Fund will support, and a time-bound claims and appeals process not dependent on platforms’ goodwill. Finally, aggregators should give every worker a periodic statement of jobs, hours logged, earnings and deductions, and workers must be able to contest irregular data. Without these changes, the new regime will leave the insecurity that produced the strikes structurally intact.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/high-and-dry-on-gig-workers-social-security/article70470838.ece)
+
+---
+
+### Tantalising hunt: on the elusive Vandalur tiger
+*The Hindu · Editorial*
+
+In the infinite sea of manufactured drama that pours out of OTTs and social-media reels, nothing — even sport — compares with unscripted reality, edged with danger. A 12-year-old tiger that escaped from the rescue and rehabilitation centre at the Arignar Anna Zoological Park in Vandalur, on the outskirts of Chennai, in the early hours of December 5, has been at large for three days. At least 100 forest and about 250 police personnel, veterinary teams, trackers and sniffer dogs, supported by thermal-imaging drones, camera traps, CCTV surveillance and baited cages, have been deployed. In the last 84 hours, the tiger has appeared near a wildlife institute and in front of a bus, only to vanish into the forest. This is not just a wild tiger that has strayed into an urban landscape. It fatally attacked two people working in the Nilgiri plantations. After an intensive search, it was captured and relocated to the rescue centre, from where it broke through the locks that confined it. The Madras High Court has ordered that the animal must not be hunted down and efforts must be made to capture it alive.
+
+While unusual, this sequence of events is not alien to India. In 2018, the search for Avni, a tigress accused of killing people in Maharashtra’s Yavatmal district, involved camera traps, thermal imaging and forest personnel, but ended with the animal being shot dead. In December 2024, forest departments across Odisha, Jharkhand and West Bengal tracked Zeenat, a radio-collared tigress that had strayed from the Similipal Tiger Reserve, eventually tranquilising and capturing her in West Bengal. Transfixed humans, watching from the shelter of their mobile phones, await the denouement of the ‘Vandalur tiger’ (officially still an anodyne GFD-22). But in the Sundarbans of West Bengal, there is no such luxury. Residents entering the mangrove forests to fish, collect crabs and gather honey cannot rule out an attack. An estimated 35 people were killed annually during 1963-78, declining to 18 during 1985-2000 and 6.7 during 2001-13. A 2013 study recorded 80 attacks in the latter period, 95% of which were fatal. Wildlife management here is less about tracking individual tigers and more about managing a permanently tenuous co-existence. Since the 1970s, measures have included freshwater ponds, restrictions on forest-product collection, masks worn on the backs of people’s heads to make tigers think they are being watched, and electrified dummies intended to associate human faces with electric shocks. Nylon-net fencing along vulnerable forest boundaries subsequently emerged as a more effective intervention, alongside the capture and relocation of straying tigers. Co-existence with predators requires sustained investment and a state willing to provide the personnel and the resources needed to protect human lives.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/tantalising-hunt-on-the-vandalur-tiger-t37/article71791724.ece)
+
+---
+
+### A crisis call from the reservoirs
+*Deccan Herald · Editorial*
+
+Karnataka is heading into a difficult summer. The state's 23 major reservoirs held just 177.7 TMC of live storage on December 7, barely 33.19% of their total live storage capacity. This is less than half the 391 TMC recorded on the corresponding date last year and far below the 418.62 TMC in 2024. With rainfall deficient this year and little prospect of substantial replenishment before the southwest monsoon returns, the months ahead will test the state's ability to manage a scarce and vital resource. The pressure is already evident across the Cauvery and Krishna basins. The four Cauvery reservoirs – Krishna Raja Sagar, Kabini, Hemavathi, and Harangi – together hold about 35 TMC, which officials estimate is sufficient to meet drinking-water needs in southern Karnataka until June. But that leaves little room for a delayed monsoon, an extended heatwave, or peak summer demand. The situation is particularly worrying in North Karnataka. Irrigation releases have largely been curtailed, triggering protests from farmers. Tungabhadra's 18.81 TMC live storage must cover drinking-water needs and Karnataka's obligations to Andhra Pradesh after accounting for losses. Almatti, too, is below capacity. The severity of the challenge may vary from basin to basin, but none can afford complacency.
+
+The government cannot wait until March or April, when tanker shortages and public pressure force reactive decisions. It must immediately publish a basin-wise water budget detailing usable storage, anticipated losses, drinking-water reserves, and allocations through June 2027. Drinking water must be ring-fenced. Fresh irrigation releases for water-intensive summer crops should be restricted in stressed command areas, while standing crops should receive carefully assessed protection. Farmers should be supported to shift towards less water-intensive alternatives such as millets and pulses. Urban areas must also contribute to conservation. Treated wastewater should be mandated for construction, parks, and industrial use. Leaking distribution networks require urgent attention, while groundwater extraction and private tanker operations must be regulated more effectively. Basic household consumption should be protected, but excessive use should attract higher tariffs.
+
+The current predicament is particularly troubling because Karnataka already possesses the policy framework to prepare for such risks. The State Action Plan on Climate Change and Bengaluru's Climate Action and Resilience Plan identify many of the necessary adaptation measures. But implementation remains fragmented. Low reservoir levels should be treated as a warning, not a seasonal surprise. The state's climate resilience plan must translate into funded, measurable action that manages every drop of water as a public resource.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/a-crisis-call-from-the-reservoirs-4247104)
+
+---
+
+### HDI milestone also marks inequalities
+*Deccan Herald · Editorial*
+
+India’s entry into the ‘high human development’ category, for the first time, in the 2026 UN Human Development Report is an important achievement for the country, which has ranked low on multiple development indices. The report places India at 127th among 193 countries, with an HDI score of 0.700. It has recorded a 60.6% improvement since 1990 due to significant advances in life expectancy, education, and per capita income. But the statistics do not tell the whole story, which is marked by glaring inequalities. India’s HDI value records a 30% drop when adjusted for inequality in health, education, and income, bringing it down from 0.700 to 0.490. The benefits of economic growth are not even. Multidimensional poverty still affects 16.4% of the population. Gender disparities persist, as seen in the female human development markers. Regional disparities are striking, too. According to the Global Data Lab estimates for 2023, Goa and Keralam recorded the highest HDI values at 0.806 and 0.804, respectively, while Bihar recorded the lowest at 0.614.
+
+The report noted that several national initiatives have helped expand access to healthcare, reduce medical expenses, and strengthen nutrition and maternal and child health. Life expectancy at birth increased from 69.3 years in 2015 to 72.5 years in 2025, recovering from the setback caused by the pandemic. In education, an average adult in India has 7.3 mean years of schooling, and a child entering school today can expect 13 years of schooling. Gross National Income per capita, adjusted for differences in prices across countries, increased from $6,419 in 2015 to $10,332 in 2025. Per capita carbon dioxide emissions and material footprint are less than half the global average.
+
+While the country has improved its human development profile, it still has some distance to cover. The report places India below China (74th), Sri Lanka (91st) and Bhutan (125th), but above Bangladesh (134th), Nepal (144th), and Pakistan (166th). India needs to fast-track efforts to ensure progress across areas, particularly health, education, gender equality, and standard of living, to make wellbeing real for people. That the HDI growth rate has been slowing down in the country is a matter of concern. The pace of improvement has slowed since 2010. The average annual growth increased from 1.48% during 1990-2000 to 1.55% during 2000-10, but declined to 1.16% during 2010-25. Steps should be taken to sustain the gains; even a fractional drop in percentage indicates an impact on millions of lives.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/hdi-milestone-also-marks-inequalities-4247103)
+
+---
+
+### India's trade deal with US cannot be a transient affair
+*Deccan Herald · Opinion*
+
+Against the backdrop of a shifting American and global political landscape, noted foreign policy commentator Fareed Zakaria, whose perspectives draw attention in India given his long association with Democratic administrations, argued in a December interview that the Narendra Modi government should proceed with the US trade deal keeping a Plan B in reserve to reset it in 2029, once Donald Trump leaves office.
+
+Simply put, the argument is ‘sign now, renegotiate later’. The postulate is pivoted on some crucial assumptions. Zakaria’s principal assumption is that Trump’s successor in the Oval Office will only be too happy to roll back an India-US trade agreement that is patently weighed in the US’ favour so as to accommodate India’s interests.
+
+The saying ‘a week is a long time in politics’ was popularised by former United Kingdom Prime Minister Harold Wilson in the 1960s to show how fast political fortunes and public mood can shift. In the prevailing political environment in the US, the outcome of the November 2028 presidential election is anybody’s guess.
+
+Democrats’ midterm victory could shift Trump's focus to foreign policyIt is too much to expect that India, a quintessential swing state like Brazil or Indonesia, will be in great demand for the next president’s foreign policy strategy. What is the certainty that 2029 will mark the return of the two-worlds scenario reminiscent of the Cold War characterised by two duelling blocs led by Washington and Beijing?
+
+The point is, the US-led ‘rules-based order’, which has been under siege from without, is nearing its end. Critical norms, such as freedom of the seas and the sanctity of national sovereignty, are getting battered. The wars in Iran and Ukraine are examples. There is no question that Washington contributed significantly to discrediting the liberal order thanks to its brutal military interventions and covert intrigues, merrily flouting or breaking the rules when the US’ self-interests demanded it.
+
+China has turned globalisation, an American invention, on its head to build the manufacturing heft it now uses to challenge the US. Meanwhile, the US itself has become fatigued and disillusioned with its own creation, which led to the rise of Trump 10 years ago. Basically, ‘Trumpism’ aims to aggressively renegotiate the terms of US engagement and revive US power, which, ironically, requires tearing down the very system it created. Suffice to say, the unsettled feel of the present moment must first be accounted for instead of daydreaming like lotus eaters.
+
+No, the future of international politics will not lead back with the return of the neocon-globalists toward the Cold War past. A rerun of the sort Zakaria visualises is not going to happen. In fact, something beastly is unfurling, as the fragmentation of the international economy advances, as sanctions and supply chains are weaponised. The genie is out of the bottle.
+
+US-Russia-China Triangle | What’s there in it for IndiaThis is not to overlook China’s drive for mastery in critical technologies, in global trade, and in the Western Pacific, where its ambitions increasingly clash with US power and prerogative. Such rivalry has spawned Great-power competition that tends to polarise world politics, where interdependence becomes a source of vulnerability amid vicious disputes. In many respects, the momentum toward such an uncertain future is accelerating. The Ukraine war turbocharges such a future.
+
+In all this, the big question is whether Trump’s successor can rally the West. The demons tell a different story, though — Trump’s ethos, coercive and asymmetric dealmaking, gives the impression that he prioritises wringing maximum concessions out of the allies, ripping apart the trans-Atlantic core of the West. In such a milieu, reforging a new compact of collective effort and burden-sharing is impossible.
+
+The more likely scenario in the near term is that the post-US world fragments into several smaller regional spheres. The rise of a US sphere in the Western Hemisphere could encourage the rise of a Russian sphere in Eastern Europe and a relentless Chinese buildup making the first island chain indefensible. China’s surge to primacy along the vast crescent from Southeast to Northeast Asia and Russia’s dominance in the former Soviet space and parts of Eastern Europe engender spheres of influence — informally or incrementally.
+
+But this will not remain a Great-power game alone. It is entirely conceivable, for example, that India seeks primacy in South Asia and the Indian Ocean. Revanchism is a recipe for deep future resentment that stokes renewed conflict. Again, Türkiye reclaims a post-Ottoman domain at the intersection of Europe, West Asia, and Africa. West Asian states will jostle for hegemony in the Red Sea that links the Persian Gulf and the Horn of Africa. Welcome to a new age of empires.
+
+Hegemony comes in myriad forms. But power politics will be the leitmotif as international law disintegrates, and regional potentates dictate rules of behaviour. Disobedient clients will be punished, as the regional satraps reroute the flows of trade, investment, and resources, and apply limits to their weaker neighbour’s external relations. What ensues will be a ‘multisphere’ world rather than a multipolar one.
+
+The quests for regional mastery may already have begun. In India’s case, Operation Sindoor can be seen as a preview. Türkiye’s forays into regime change in Syria and in the Levant in general have elements of neo-Ottomanism. Trump keeps emphasising the US’ hemispheric primacy. Under him, the US is behaving like a roguish superpower which engages in aggressive territorial expansion, appropriates through force or coercion vital resources from weaker powers, demands ever-greater tribute from dependencies, interferes in the politics of Europe and other regions, and weaponises its global role.
+
+The emerging scenario is dire. The war in Ukraine is a precursor of the shape of things to come. Canadian Prime Minister Mark Carney suggested a ‘middle power opportunity’. But it is an old dream, an illusion. Essentially, every nation for itself — is the only plausible response. More states would pursue nuclear weapons. Nuclear armament debates are intensifying in South Korea, Japan, Sweden, and Germany. The multipolar disorder ahead wouldn’t last forever; eventually, a new hierarchy with new rules would solidify. But it won’t happen by 2029.
+
+Zakaria sizes up the Trump presidency to be the problem. He overlooks the forces of history. As American foreign policy scholar Hal Brands, professor of global affairs at Johns Hopkins, pointed out recently, “It took a global economic depression and two world wars to bridge the interregnum between Pax Britannica and Pax Americana.” Hopefully, the transition ahead will be shorter than a century.
+
+M K Bhadrakumar is a former diplomat.
+
+Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.
+
+[Read full article](https://www.deccanherald.com/opinion/indias-trade-deal-with-us-cannot-be-a-transient-affair-4247545)
+
+---
+
+### Aadhaar and PAN misuse: How stolen identities are fuelling fake GST registrations
+*Deccan Herald · Opinion*
+
+India’s digital public infrastructure has made transactions faster and widened access to banking and commerce. Yet routine verification still relies heavily on physical copies of identity documents.
+
+Customers hand over an Aadhaar or Permanent Account Number (PAN) card, pay a few rupees, collect the copy and leave. But an extra sheet left on a counter, or a document retained after verification, can put sensitive details in the wrong hands.
+
+Media reports describe a salaried telecom employee who faced an income-tax inquiry after GST returns filed by fictitious entities reportedly showed a turnover of Rs 6.5 crore in two months. The Income Tax Department also attributed transactions worth Rs 9.2 crore to his PAN. The case illustrates how identity misuse can leave ordinary citizens answering for transactions they neither authorised nor knew about.
+
+Investigations reported by the Delhi Police Economic Offences Wing point to two ways identity details may be acquired. Extra copies made without customers’ knowledge, or documents submitted for routine verification, can reach third parties. Elsewhere, intermediaries persuade financially strained people to surrender PAN and Aadhaar details for small payments.
+
+Fraudsters use these details to register fictitious businesses on the GST portal. They issue false invoices to businesses seeking to reduce tax through input tax credit, which allows companies to offset taxes paid on purchases against tax payable on sales. Bank transfers create an appearance of genuine trade; funds are quickly withdrawn, and the fictitious firm may close before scrutiny begins.
+
+Central tax authorities detected fraudulent input tax credit worth Rs 74,781.56 crore in 30,162 cases nationwide in 2025–2026, according to data shared by the finance ministry in Parliament. In November 2025, the Delhi zonal unit of the Directorate General of GST Intelligence uncovered 229 fictitious firms allegedly involved in fraudulent credit of about Rs 645 crore. These figures reflect wider GST evasion; registrations built on stolen or misused identities are one part of the problem.
+
+Public discussion often blames either careless citizens or weak institutional oversight. Housing societies, courier agencies and local service providers routinely request photocopies. People who surrender identity details for a few hundred rupees may also be financially vulnerable and unaware of the legal and tax liabilities attached to their documents.
+
+To curb misuse without stifling commerce, the GST Network and central tax authorities have introduced biometric Aadhaar authentication at designated centres, physical verification of premises in flagged cases and data analytics to identify irregular registrations. The challenge is improving reliability without obstructing applicants.
+
+International experience offers useful lessons. In Singapore, MyInfo, part of the Singpass digital identity framework, allows organisations to retrieve government-verified details with citizens’ explicit consent. This reduces the need to repeatedly submit identity cards and address proofs. During a banking pilot, participating institutions reported reductions of up to 80% in application time, showing how secure digital transfers can improve convenience while limiting unnecessary sharing of personal documents.
+
+Australia’s Document Verification Service checks document details against records held by issuing authorities. Its Credential Protection Register prevents compromised documents from being reused. By November, the register had blocked more than 860,000 fraudulent verification attempts since its launch in 2022.
+
+India has mechanisms pointing in a similar direction. Banks use the Central KYC Records Registry (CKYCR) to store and retrieve verified customer records. With consent, a bank can access details verified by another regulated institution instead of demanding fresh photocopies. CKYC cannot prevent every misuse, so institutions must verify applicants and monitor accounts. Still, regulated entities should avoid demanding Aadhaar and PAN photocopies when current, verified records can be retrieved directly. If an identification number is necessary, it should be shared through an official, secure channel after its purpose is clarified. A verification framework, backed by accountability and secure data-sharing, can reduce identity theft without placing unnecessary burdens on genuine applicants.
+
+Individuals can take practical precautions. Where Aadhaar is accepted and the full number is unnecessary, masked Aadhaar from the UIDAI portal conceals the first eight digits. Writing the date and purpose across a photocopy, such as ‘For mobile connection verification only’, can discourage misuse. Customers should also retrieve originals and check that no extra copies remain.
+
+Periodic checks can reveal irregularities early. The Annual Information Statement on the Income Tax Department’s portal may show unfamiliar financial entries, though it does not capture every misuse of PAN. The GST portal lets individuals check whether registrations have been linked to their PAN and report unauthorised entries. Such steps cannot eliminate fraud but can make casual misuse harder and speed up a response.
+
+(The author is an independent writer)
+
+[Read full article](https://www.deccanherald.com/opinion/plug-the-identity-leak-4247101)
+
+---
+
+### The political logic behind Mayawati’s four-state demand
+*Deccan Herald · Opinion*
+
+Bahujan Samaj Party (BSP) chief and former Uttar Pradesh chief minister Mayawati chose the 70th Mahaparinirvan Diwas of B R Ambedkar, her party’s most emotive platform, to revive a demand she has owned since November 2011: the quadrisection of Uttar Pradesh into Paschim Pradesh, Awadh Pradesh, Bundelkhand, and Purvanchal.
+
+On its face, this is an administrative argument, grounded in historical precedent, since Ambedkar, in 1955, proposed dividing Uttar Pradesh into three, and the state with nearly 25 crore people is too large to govern. However, Mayawati’s statement is a calculated attempt to convert India’s most consequential political geography into four smaller arenas where an electorally diminished BSP might regain relevance.
+
+The timing is not accidental. The Constitution (132nd Amendment) Bill has raised the ceiling on Assemblies from 500 to 650 seats, allowing Uttar Pradesh’s 403-member House to expand to 605 without being divided. Simultaneously, its Lok Sabha representation is projected to rise from 80 to 120. Mayawati’s intervention inserts the old reorganisation question into this new arithmetic, arguing that a state gaining 40 additional MPs and 202 additional MLAs cannot continue as a single administrative unit.
+
+Mayawati to revert to ‘social engineering’ formula, to go solo in Uttar Pradesh, Punjab, Uttarakhand pollsBut the political logic runs deeper than the administrative or constitutional one. The division of the state would change the geography of political competition. Four states would mean four electoral arenas, four social coalitions to negotiate, and four opportunities for a party that has collapsed statewide to rebuild region by region. That is the strategic core of Mayawati's move. More than administrative efficiency, it is aimed at territorial redistribution of political opportunity.
+
+The BSP’s decline explains this urgency. In 2007, Mayawati won 206 of 403 seats with 30.43% of the votes. By 2012, that fell to 80 seats; by 2017, to 19; and by 2022, it went down to a single seat with 12.88%. In the 2024 Lok Sabha elections, the BSP won no seats in Uttar Pradesh, and its vote share slid to around 9.39%. The ‘Bahujan plus Sarvjan’ coalition that once delivered a majority has fractured: Brahmins, Rajputs, and other upper castes have moved to the Bharatiya Janata Party (BJP); non-Jatav Dalits have drifted away; and Muslim voters have tactically consolidated behind the Samajwadi Party.
+
+Mayawati is now attempting to turn that statewide weakness into regional opportunity. The Scheduled Caste population is distributed across all four proposed states. Smaller units would allow the BSP to construct region-specific coalitions around its Jatav core, rather than fighting a single, sprawling contest dominated by the BJP’s organisational machine and the SP’s PDA consolidation.
+
+The proposal also serves another purpose: it differentiates the BSP from both its political rivals. The BJP has invested heavily in keeping Uttar Pradesh united — Home minister Amit Shah has said the state’s territorial arrangement will remain unchanged until 2051. The SP, whose Yadav-Muslim base is geographically dispersed, has opposed the division consistently; SP leader Akhilesh Yadav’s retort that Delhi should be divided instead was more than a quip — it signalled that the SP sees no advantage in the proposed fragmentation. Mayawati, by contrast, can claim a concrete institutional record as her government passed the four-state resolution in the Assembly in 2011 and sent it to the Centre.
+
+'Divide Delhi instead,' says Akhilesh Yadav on Mayawati's demand to split Uttar PradeshThat record matters because it allows her to frame the demand as unfinished administrative reform rather than an election-season promise. It also connects the BSP’s social-justice vocabulary to regional grievances that predate the current political cycle: Bundelkhand’s drought and agrarian distress, Purvanchal’s migration and underdevelopment, western UP’s demand for a separate high court bench, and Awadh’s case for decentralised administration.
+
+Mayawati’s four-state demand comes as the BJP leadership seeks to project itself as the guarantor of a united Uttar Pradesh amid the national delimitation debate. This hints that the BJP aims to make its commitment to a united UP, alongside women’s reservation, a key political plank in the 2027 electoral battle.
+
+Mayawati’s statement could help the BJP reinforce its claim of being the guarantor of ‘Ek Uttar Pradesh, Sashakt Uttar Pradesh’. Akhilesh Yadav’s sarcastic response attacking New Delhi suggests that he also senses a political opportunity for the BJP in Mayawati’s move.
+
+Yet the gambit carries obvious risks. Statehood is an emotive issue, but it is not an election-winning one in the absence of a sustained movement. The BJP’s allies — the Rashtriya Lok Dal, which has a significant presence in ‘Harit Pradesh’ and the Suheldev Bharatiya Samaj Party, a player in Poorvanchal — have their own statehood demands, but they have largely muted them inside the NDA. Mayawati is fighting the 2027 elections alone, against a BJP that has neutralised the division debate through the delimitation Bill and an SP that is expanding its Dalit and OBC outreach under the PDA umbrella.
+
+Mayawati, politically inactive for a long time, opened her 2027 campaign with the defiant ‘I am still relevant’, yet her party has no MLA and no MP in Uttar Pradesh. The succession drama has become a family soap opera — with Akash Anand expelled and reinstated three times in two years, and S C Mishra's son Kapil Mishra now handling the field. In western UP, Chandrashekhar Azad's 2024 Nagina victory has given Dalit voters a younger alternative.
+
+Against this backdrop, the four-state demand is a besieged leader's attempt to redraw the political battlefield before the ground shifts beneath her — asking Uttar Pradesh to divide itself so that the BSP, for decades the flagbearer of the Bahujan movement that dominated the state's politics, might not disappear from UP’s politics.
+
+(Mahendra Kumar Singh is a political commentator and teaches political science at DDU Gorakhpur University, Uttar Pradesh.)
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/the-political-logic-behind-mayawatis-four-state-demand-4247546)
+
+---
 
 ## 8 December 2026
 
@@ -28,6 +191,23 @@ Ladakh has become a political hot potato for the BJP-led central government. It 
 
 ---
 
+### A ‘Peace20’ for a world without direction
+*The Hindu · Opinion*
+
+In the midst of the G-3 summit between the United States President Donald Trump, Chinese President Xi Jinping and Russian President Vladimir Putin in Shenzhen, China, on November 19 — which many Indian commentators were at pains to downplay — and the Quad Summit in Manila on November 17 — which they were at pains to overstate — India’s significant geopolitical step forward has not received the attention that it should. After the outbreak of war in Ukraine, Gaza and Iran, India has come out with a set of proposals on the Russia-Ukraine war.
+
+While India has underlined that it is the U.S. that can catalyse an overall deal to end the Ukraine war, India’s ‘limited’ framework is focused on protecting critical energy infrastructure, ensuring the uninterrupted flow of grain and energy shipments through Black Sea ports, and stopping strikes on commercial vessels, especially to safeguard civilian crews, many of whom are Indian nationals. The proposal has been welcomed by both sides.
+
+What is important is not just the proposal per se, but the fact that India has finally overcome its hesitation to take the initiative in a conflict that has been plaguing the world for more than four years.
+
+It was during India’s 2021-22 tenure on the United Nations Security Council, that the Ukraine war broke out in February 2022. The UN Secretary-General, António Guterres, reached out to this writer within days, requesting Prime Minister Narendra Modi to speak to Mr. Putin. He mentioned that the West was too invested in Ukraine, and China in Russia, to reach out to Mr. Putin. He underlined that as a democracy and a friend of Russia, India was uniquely placed to engage with both sides; he requested India to convey to Russia the need for an immediate ceasefire and a return to negotiations. Mr. Modi spoke to both Presidents. However, after Europe forced Ukraine to withdraw from the negotiations, India decided not to involve itself further unless the parties themselves sought its intervention.
+
+Now, with its proposal on Ukraine, India has finally come out of its shell to announce to the world that it is willing to play a geopolitical role and has the heft to carry it forward. It may still be premature to draw a broader conclusion about whether India will play a larger role in the ongoing war in Iran or in the worsening situation in the West Bank and Gaza.
+
+[Read full article](https://www.thehindu.com/opinion/lead/a-peace20-for-a-world-without-direction/article71792472.ece)
+
+---
+
 ### Every Keralite a partner in shaping Keralam’s future
 *The Hindu · Opinion*
 
@@ -42,6 +222,94 @@ Today, youth unemployment stands at 18.2%, rising to 29.8% among young women. Ca
 But financial constraints are stark. The government’s white paper shows that salaries, pensions and interest payments alone formed 77.6% of revenue receipts in 2024-25. The State’s outstanding liability is ₹5 lakh crore in the 2025-26 Budget Estimates. The approach paper recognises this reality, and sets a target of 7% annual real growth and an economy of about ₹28 lakh crore by 2031-32. Achieving this requires better tax compliance and curbing wasteful expenditure. But the bulk of investment will have to come from outside the government.
 
 [Read full article](https://www.thehindu.com/opinion/lead/every-keralite-a-partner-in-shaping-keralams-future/article71788255.ece)
+
+---
+
+### DC Edit | Congress Must Lead, Not Alienate
+*Deccan Chronicle · Editorial*
+
+The fallout is still playing out after MPs from INDIA bloc parties backed the government's Constitution amendment bills on redrawing Lok Sabha and state Assembly seats. The latest are reports of the Congress unit in Bihar wanting to end its three-decades-old tie-up with the Rashtriya Janata Dal (RJD), led by former chief minister Lalu Prasad Yadav.
+
+The battle between the NDA-led government and the Congress-led Opposition over the contentious bills began in April, when the government moved them and the Opposition managed to prevail. Six months later when the government re-introduced them, the political landscape has changed dramatically, with the bills sailing through comfortably in both houses of Parliament.
+
+What happened in between is that the government consolidated its own political power while the Opposition presented a picture of disarray. Some of the formidable forces, such as the DMK and the NCP (SP) that once gave the INDIA bloc the required ballast, called it quits while others, such as the Trinamul Congress and the Shiva Sena (UBT), got themselves splintered.
+
+It is incumbent upon the Congress, by far the largest political party in the Opposition bloc and hence the natural choice for its leadership, to ensure that it can form the broadest political platform that can accommodate all forces that are opposed to the BJP-led NDA. The party, has, however, miserably failed in this role. And its truculence is causing more damage to the existence of the bloc.
+
+If the Congress believes it has a natural right to governing the country, then it should take on its shoulders the responsibility of convincing the people that it is capable of doing so. Otherwise, it will slowly push the other political forces to look for their own alternatives.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-congress-must-lead-not-alienate-2012065)
+
+---
+
+### DC Edit | Private-led AMCA Boosts India’s Defence Self-reliance
+*Deccan Chronicle · Editorial*
+
+In an increasingly unpredictable world, where powerful nations do not even pay lip service to international rules, multilateral consensus and the established global order, a country cannot depend on others to defend itself. Diplomatic friendships can change, strategic alliances can unravel and commercial commitments can become casualties of geopolitical expediency.
+
+For a country of India’s size, aspirations and security challenges, self-reliance in defence production is, therefore, not merely an economic objective but a strategic imperative. The selection of a Bharat Forge-led consortium — comprising BEML and Data Patterns — to build five prototypes of India's fifth-generation fighter jet under the ambitious Advanced Medium Combat Aircraft (AMCA) programme marks a crucial step towards achieving this objective.
+
+For decades, India has depended heavily on foreign suppliers for its combat aircraft and other sophisticated military equipment. Such dependence comes with considerable strategic vulnerabilities. The availability of spare parts, ammunition, maintenance support and technological upgrades could be influenced by the foreign policy priorities of supplier nations. Even a country with adequate financial resources may find itself unable to procure critical military equipment when it needs it most.
+
+Though India began its self-reliance project in defence in 1980s in missiles, battle tanks, light combat aircraft (LCA) among others, the initiative, mostly helmed by public sector companies, was marred by missed timelines. The Rs 15,000-crore AMCA project, therefore, noteworthy because it is led by India's private sector companies, which are not bogged down by bureaucracy.
+
+The private sector will also be in a better position to acquire necessary technology more effectively than the public sector companies. The manufacturing of an indigenous fifth-generation fighter aircraft could also lay the foundation for a sophisticated aerospace manufacturing ecosystem, encompassing advanced materials, avionics, radar systems, precision engineering, propulsion technology and defence electronics. The technological capabilities acquired in the process could also benefit several civilian industries.
+
+The importance of India's efforts becomes particularly evident in the latest report of the Stockholm International Peace Research Institute (SIPRI). Three Indian defence manufacturers — Hindustan Aeronautics Limited (HAL), Bharat Electronics Limited (BEL) and Mazagon Dock Shipbuilders — have secured places among the world's 100 largest arms-producing and military services companies in 2025.
+
+Their combined arms revenues increased by 7.7 per cent to $8 billion. HAL, ranked 48th globally, recorded revenues of $4 billion, while BEL, ranked 62nd, registered an impressive 11 per cent growth to $2.7 billion. Mazagon Dock Shipbuilders secured the 96th position with revenues of approximately $1.27 billion.
+
+While their inclusion in the prestigious global ranking is commendable, the figures also underscore the enormous distance India has yet to cover. The three Indian companies accounted for barely one per cent of the combined arms revenues of $766 billion recorded by the world’s top 100 companies.
+
+In comparison, eight Chinese companies generated revenues of $98 billion, more than 12 times those of the three Indian companies. Even Japan and South Korea, countries considerably smaller than India in population, have established larger footprints in the global defence manufacturing industry. Unless India bridges this gap, it cannot be called a global power.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-private-led-amca-boosts-indias-defence-self-reliance-2012077)
+
+---
+
+### More MPs and MLAs Soon, But Where Are The Administrators?
+*Deccan Chronicle · Opinion*
+
+India is ready for a massive expansion of its political establishment. Recently, Parliament cleared the 2026 delimitation package that proposes a 50 per cent increase in the number of seats in the Lok Sabha and State Assemblies. In the Lok Sabha, the elected representatives can rise to 850, up from the existing 543. According to PRS, the eventual strength will be 824. State Assemblies will witness a similar 50 per cent expansion, although their combined strength will depend on subsequent delimitation exercise. The number can increase from 4,123 seats to 6,185. Together, India may have over 7,200 legislators, up from around 4,900 today. One can argue about the pros and cons of the higher number of MPs and MLAs, but a more crucial issue is whether the country has, or will have, enough civil servants to implement the decisions of the political establishment.
+
+The fact remains that the administrative-bureaucratic ecosystem is far less reassuring. The Union government had 39.23 lakh sanctioned civilian posts in March 2024, of which only 30.99 lakh were occupied. Hence, 8.23 lakh posts, or just over a fifth of the total, remained vacant. The three All-India Civil Services — IAS, IPS (police), and Indian Forest Service — had a combined sanctioned strength of 15,169, of which 12,335 were filled as on January 1, 2025. This left 2,834 vacancies, which included 1,300 IAS, and 505 IPS. The state-level picture is opaque. India does not have an updated, comprehensive, and national database of IAS, state civil services, police, teachers, doctors, engineers, Group B and C employees, contractual workers, and multitasking staff employed by the Central, state, and local governments. While the political representation expands, we have little clues about the strength of the administrative machinery. Global comparisons are an eye-opener. Government accounts for 18.4 per cent of the total employment across developed OECD nations, and global figures range between 16 per cent (World Bank bureaucracy data) and 30 per cent (ILO estimates). The contradictions are stark. Does India really need more legislators or more administrators?
+
+Do IAS clubs speak for governance?
+
+Over 100 young IAS officers, who are members of the Rajasthan State IAS Association — each state has one such club, with Central IAS having their own — are in silent revolt against their superiors. The youngsters demand elections to all posts within the association, fixed tenures and an end to the norm of the state’s chief secretary being automatically appointed as the president. The main argument, especially for the last demand, seems compelling. If the chief secretary is the association’s president, how can the juniors expect fairness in the addressal of their grievances? Sources contend that the state IAS association is considering the demands, and the election schedule remains undecided. This is more than an internal power struggle among the civil servants. It attacks the basic premise: Are these IAS associations professional entities, or merely extensions of the administration? The by-laws of the Rajasthan association define that the main purpose is to protect the legitimate interests of serving and retired officers.
+
+The Central IAS Association, which elected S. Krishnan, a 1989-batch Tamil Nadu cadre IAS officer, and secretary, ministry of electronics and IT, as the president in July 2025, promises ethical leadership, mentoring and stronger institutional contribution. Yet, it is often silent on key issues. A 2019 investigation documented officers’ reluctance to take positions on lateral entry, performance appraisals, and cadre reforms, partly due to fears of antagonising the government. In Uttar Pradesh, its IAS Association has faced prolonged inactivity, and missed annual gatherings, with divisions between direct-recruit and promotee officers. In the 1990s, there was an attempt by the officers to use secret ballots to identify corrupt colleagues, an extraordinary, if controversial, attempt at internal accountability. Across states, the questions at annual dinner conversations are about audited accounts, policy submissions, arbitrary transfers, short field tenures, vacancies, corruption and institutional autonomy.
+
+Nepal’s new diplomatic matrix
+
+Nepal’s 36-year-old Prime Minister Balendra Shah, better known as Balen, hopes to rewrite the diplomatic vocabulary. To begin with, black clothes, dark glasses and a different political style distinguish him from traditional politicians. More crucially, it took the new PM eight months after he took office on March 27, 2026, to visit India which, as per convention and tradition, was done within days and weeks by the earlier Nepalese PMs. Balen’s approach implies that he considers Nepal as neither India’s backyard nor China's buffer, but an independent player on the diplomatic stage. His initial reluctance to entertain individual foreign ambassadors and preference for collective meetings, sent an unmistakable...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/more-mps-and-mlas-soon-but-where-are-the-administrators-2012086)
+
+---
+
+### Myanmar’s Rule Genocidal, But Neighbours Look Away
+*Deccan Chronicle · Opinion*
+
+History dealt a severe blow to the impoverished, strife-ridden and tottering Union of Myanmar recently when it was handed the first-ever conviction for genocide. What rubs off some of the gilt from the nine votes to six landmark judgment is the Indian and Chinese response to the International Court of Justice’s judgment, as well as the ICJ’s inability to prescribe either solution or punishment for a daunting human tragedy affecting millions of Rohingyas.
+
+Sadly, when it comes to people in need of succour, Indians can sometimes seem more loyal to the ruling Bharatiya Janata Party’s ideological credo than to humanitarian considerations. For instance, while atrocities against the Rohingya continued unabated, India’s Supreme Court in New Delhi was busy examining whether the Rohingya are refugees or illegal immigrants. In practice, they are often lumped into the second category and pushed back across the border with Myanmar or Bangladesh which they may have illegally crossed in their flight from torture and persecution.
+
+The Narendra Modi government’s albeit-controversial relaxation of citizenship rules for Hindus stranded in neighbouring countries is certainly welcome because it serves a human — rather than an exclusively religious — purpose. But it’s debatable whether non-Hindu secular refugees are also entitled to the same kindness. The external affairs ministry’s emphasis on the “safe, speedy, and sustainable return” to Myanmar of “displaced” Rohingyas ignores the core problem of the fiercely majoritarian Myanmarese rejecting Rohingyas because they are Muslim or speak Bengali or look ethnically different.
+
+India’s Home minister Amit Shah has repeatedly pledged to identify and deport undocumented immigrants — contemptuously referred to in his speeches as "ghuspaithiya" (infiltrators) — while accusing Opposition leaders like the Congress’s Rahul Gandhi of being excessively indulgent to them.
+
+As for China, its explicit commitment being to economic advancement, factors like communications, raw materials and economic cooperation matter most there. No wonder the ICJ’s only Chinese jurist, Judge Xue Hanqin, supported Myanmar, a “key partner”, on all but one count. One cannot expect an equivalent of India’s Radhabinod Pal, the sole dissenting judge at the post-World War 2 Tokyo Trials. Reports suggest that after the trilateral Shenzhen summit, Donald Trump used the phone of his son-in-law, US special envoy Jared Kushner, to urge European allies not to fund Ukraine.
+
+An earlier but unexpected instance of expediency was provided by the famed nationalist leader, Aung San Suu Kyi, Myanmar’s state counsellor and de facto head of government from 2016 to 2021, when Rohingya persecution began in violent earnest in 2017. It was noticed then that she, the liberal Nobel laureate statesman educated in New Delhi and married to a British scholar, uttered not a single word in disapproval. Nor did she do or say anything to suggest that she did not wholeheartedly endorse her government’s racially partisan politics. The conclusion was that Madam Aung shared all the traditional Myanmarese bigotry including their dislike of Indian Tamils, especially the dark-skinned, labouring class that predominated among the poorer immigrants from India. That attitude ensured that the ethnically South Asian and by religion mainly Muslim, largely Bengali-speaking Rohingya remained the world’s biggest homeless community.
+
+They maintain they are indigenous to western Myanmar (mainly Rakhine state on the Indo-Myanmar border) with a heritage of over a millennium and influence from the Arabs, Mughals and Portuguese. Harking back to an era before colonial cartography, when Asia knew civilisations but not map or borders, the community claims descent from Indic and Muslim populations in both precolonial and colonial Arakan. Historically, the region was an independent kingdom situated between Southeast Asia and the Indian subcontinent.
+
+One of the most persecuted minorities in the world, the Rohingya are denied Myanmar citizenship under the country’s 1982 nationality law. There are attendant restrictions on their freedom of movement, access to state education and to civil service jobs. No wonder some academics argue that this amounts to a form of apartheid against the community.
+
+The most recent mass displacement of Rohingyas in 2017 prompted the International Criminal Court to investigate crimes against humanity, and the International Court of Justice to take up the genocide charge on behalf of a small country (The Gambia) that urged investigation as a matter of principle. The discussions took place at a time when the Holocaust, when some six million Jews were liquidated in Nazi Germany, was still fresh in human memory. The outcome was the ICC’s verdict upholding the charge that Myanmar was in violation of fundamental clauses of the Convention on the Prevention and Punishment of the Crime of Genocide that the UN General Assembly adopted unanimously on...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/myanmars-rule-genocidal-but-neighbours-look-away-2012102)
 
 ---
 
@@ -22011,206 +22279,6 @@ Bharat Bhushan is a New Delhi-based journalist.
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/two-runners-one-india-modi-chases-cool-ramabai-chases-school-4141371)
-
----
-
-## 9 September 2026
-
-### Falling edifice: On the Delhi private hostel building collapse
-*The Hindu · Editorial*
-
-The collapse of a five-storey building in Delhi, being run as a private hostel that killed seven and injured five in a densely populated colony abutting Delhi University’s South Campus, has brought to light the twin issues of haphazard development in the capital city’s residential areas and the shortage of affordable housing for students. With over 70,000 students entering Delhi University every year and almost half of them needing accommodation on a student budget, the city has failed to keep up with the growing demand. The University has, for all practical purposes, absolved itself of the responsibility, citing lack of land, leaving private players to cash in and run paying guest accommodations or private hostels that are not regulated. In a setup where every extra bed means more revenue, matchbox-sized rooms, often located in buildings that flout building bylaws and fire safety regulations and have no ventilation, are what several students call home. As soon as they arrive in the capital, students from many parts of the country realise that they are paying to live in the city not just in monetary terms but with their safety, security and sanity.
-
-The Delhi government says that it wants the city to be a national education hub and harness the soft power of its youth, but that will be not possible without addressing the need for affordable, safe student housing. The Delhi government has suspended five senior officers of the civic body, ordered a probe and announced that it was working on introducing a stringent policy under which every building used for public activity would be required to undergo periodic structural audits and obtain safety certifications. It must go beyond these reactive measures to seek more durable solutions. In 2024, the basement of a coaching centre flooded due to heavy rains claiming the lives of three civil service aspirants. After that incident as well, probes were ordered, basements were sealed and legal action was taken against owners but a larger systemic change remains elusive. The Centre and the Government of NCT must work together with educational institutions to develop more residential, travel and learning facilities for students. The introduction of four-year undergraduate programmes also means that students will stay on for an additional year, increasing the pressure on accommodation. Private hostels can be part of the solution, but crumbling civic infrastructure, illegal construction and lack of safety audits must be tackled through policy and strict enforcement.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/falling-edifice-on-the-delhi-private-hostel-building-collapse/article71442976.ece)
-
----
-
-### Perilous retreat: On gram sabhas, tribal land issues
-*The Hindu · Editorial*
-
-Tribal organisations should recognise the Indian state’s attempt to lower the legal barriers erected by the Forest Rights Act (FRA) as a threat to their survival. The Committee on Public Undertakings’ suggestion that a project require the consent of only most, rather than all, gram sabhas affected by that project, as the FRA intends in spirit, portends a significant jurisprudential change. A regime that deems the acquiescence of 70%-75% of affected gram sabhas to suffice will reduce gram sabhas from democratic bodies protecting the constitutional rights of its specific inhabitants to corporate stakeholders. If the rule enters force, a project developer may bypass the consent of a village located directly within a proposed reservoir, say, while ensuring that less affected villages have provided their no-objection certificates. The matter is of a piece with the political fight over classifying tribal communities: by altering the demographic composition of who qualifies as a community member, the state will have an easier time splitting a village assembly and engineering consent. The refusal of the Tribal Affairs Ministry to claim jurisdiction over this issue creates a dangerous regulatory vacuum that leaves the Centre and State governments unchecked to rewrite the rules by which forested land is diverted for non-forest use. While the FRA does not include a clause requiring a no-objection certificate from every affected gram sabha, it is untrue that there is at present no legal requirement that gram sabha decisions can be bypassed.
-
-The government has been rapidly scaling up energy infrastructure, including the long-stalled Teesta-IV project, to meet macroeconomic goals while, in a previous avatar, having passed the FRA to undo “historical injustices” meted out to forest-dependent communities. But the path the state seems willing to pursue, hewing to the notion that the consent requirement was never part of the FRA, is plainly ignoble. If the Environment Ministry entertains the idea, it must change the relevant rules or legislation openly and democratically. The Tribal Affairs Ministry resorting to a technicality, between the FRA and the Environment Ministry’s rules, to recuse itself is hardly better as the bureaucratic manoeuvre could strip forest-dependent communities of their most potent legal instrument. The foundation of these communities’ livelihoods, culture, identity, and political autonomy is land, so they have fought to resist displacement and dispossession and to secure customary collective ownership. In recognition of the social and environment services ST communities continue to render in India and their contribution to national development, including helping meet India’s climate commitments, the Centre and States must also strengthen the powers conferred by the Land Acquisition, Rehabilitation and Resettlement and Panchayats (Extension to Scheduled Areas) Acts to gram sabhas in Scheduled Areas.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/perilous-retreat-on-gram-sabhas-tribal-land-issues/article71442994.ece)
-
----
-
-### Reclaiming universities through trust, student voice
-*The Hindu · Opinion*
-
-Indian students, particularly Gen Z, are increasingly asserting their freedom and autonomy and demanding accountability. Now, some of the brightest law students are in the news for the wrong reasons, but Chief Justice of India (CJI) Surya Kant deserves some credit for his timely intervention in staying the Bar Council of India (BCI)’s atrocious order about the NALSAR graduating batch; quashing all FIRs against the protesting students; declaring that the BCI has no disciplinary control over the students, and reducing the three-year practice condition to just one year to write the judicial services examination.
-
-The question is not whether the students were right or wrong in seeking a say in their own convocation. The real question is why students are so upset with the governance model of universities that, at times, they not only lose hope but also cross the boundaries of decency and satire. To suggest that this happened simply because of an oral remark by the CJI, which was quickly clarified, is to oversimplify the deeper governance crisis in higher education. How should universities be governed? What is the role of free speech and academic autonomy? And why are Vice-Chancellors increasingly unable to command students’ respect or resolve such issues internally?
-
-At the core must lie academic freedomUniversities cannot function without academic freedom. The Indian Constitution does not explicitly mention academic freedom but there are number of Constitutions which do have such a provision such as Article 5(3) of German Basic Law specifically guarantees right to scientific freedom (Wissenschaftsfreiheit) as the constitutional right to everyone engaged in scholarly teaching and research. The Constitutions of Japan, South Africa, Portugal and Spain too contain such a freedom. Article 137 of Basic Law of Hong Kong says that educational institutions may retain autonomy and enjoy academic freedom. Ideally, government should not dictate universities what to teach, how to teach and what not to teach. Nor should universities deny this freedom to departments and faculties. Recently, the Delhi University dropped a paper on Delhi Sultanate along with some other papers. Gen Z is intelligent enough to see that such curriculum changes have ideological reasons. University curriculum should ideally be decided by the stakeholders including students.
-
-Related StoriesSilencing academia, weakening democratic space
-
-The ceding of academic freedom in universities
-
-Why academic freedom matters
-
-Is academic freedom a made-up concept?
-
-Academic freedom and free speech on university campuses are extremely important as universities are supposed to provide a special place for reflection, inquiry and discussion. It is nobody’s case that they have any right to defame people or indulge in anti-national activities. If an academic activity involves ‘conduct’ rather than free speech, the state would certainly be entitled to regulate such ‘conduct’. Today, even in the West, academic freedom is under serious strain. Federal funding in the U.S. has been weaponised to reshape campus culture, diversity programmes have been dismantled, and research funding in areas such as climate change has been reduced. Universities have also faced pressure for allowing student protests, including those over Gaza. Both right- and left-wing regimes have, at times, sought to control universities.
-
-History offers many examples — from Arnold Toynbee’s resignation from King’s College London in 1924 over his writings on the Greek army’s atrocities, to the persecution of professors during the McCarthy era. With declining public funding, research agendas are increasingly influenced by funders, corporations, and pharmaceutical companies, making a mockery of academic freedom.
-
-The shadow of ‘control’We are witnessing student protests because universities are not governed well. Governments increasingly seek to control universities, and administrations have consequently adopted a ‘control model’ of governance. Most universities remain Vice-Chancellor-centric, while students — who are the very reason universities exist — have little say in their governance. When grievances are not addressed promptly, students feel ignored and suffocated; some take extreme steps. The government is often blamed, but much of the backlash could be avoided if university administrations engaged students in meaningful dialogue and provided timely relief. Vice-Chancellors rarely hold open houses and are often inaccessible to ordinary students. Universities are communities of highly educated faculty and intelligent young people; they require dialogue, trust and openness—not excessive control and surveillance.
-
-Related Stories‘What happened was wrong. Gen Z has united against what is going wrong’
-
-Gen Z’s voice must lead to a humane education system
-
-The stark reality of the missing jobs for India’s Gen Z
-
-The object of universities is to innovate and create knowledge, but knowledge creation cannot happen in a controlled environment. It requires the freedom to question everything and challenge existing ideas. Despite the repeated reverence for ancient India, India’s education system remains over-regulated and grossly underfunded. Its ancient Gurukul system was entirely autonomous, yet, today, India remains far from the National Education Policy 2020’s promise of public investment of 6% of GDP in education. Public investment in education has steadily declined, hovering around 4%-4.1%, with higher education investment getting the smallest pie.
-
-Meanwhile, public university infrastructure has deteriorated and there is an acute shortage of hostels leading to tragedies such as the one in New Delhi, faculty positions remain vacant, and guest faculty are poorly paid. Faculty recruitment processes are faulty with an over-emphasis on ideological leanings rather than merit. Poor teaching frustrates students, while repeated examination paper leaks add to their stress. Eventually, this frustration erupts — not against university administrations, but against the government itself.
-
-We even over-look gross violations of natural justice principles in the appointment of Vice-Chancellors. In one case, a Vice-Chancellor not only changed the composition of the selection committee but also chaired it and voted in the selection of his wife. She was appointed as Vice-Chancellor, and the judiciary declined to follow its own precedents of quashing such appointments. Ultimately, the government received the brickbats for the actions of the Vice-Chancellor.
-
-On the ‘liberty model’Over 16 years as a Vice-Chancellor, this writer implemented what can be described as the new ‘liberty model of governance’ across three universities. Such a model works when students are trusted and, they in turn, act more responsibly. Students have often felt comfortable in meeting the Vice- Chancellor without appointments, sometimes sharing personal concerns and difficulties. This trust has also made it easier to have frank conversations with them, including when difficult or unpopular decisions had to be taken.
-
-Unlike the ‘control’ or top-down model, the ‘liberty model’ views universities as spaces where even the most unpopular ideas can be freely debated. Students should have a meaningful role in academic, administrative and financial decisions, including faculty appointments, procurement, curriculum design and drafting of university regulations. In older institutions such as Aligarh Muslim University, students even have a statutory role in selecting the Vice-Chancellor. We need to democratise our campuses if we want to address the growing problem of student protests.
-
-Ideological governments may in a few cases prefer candidates who have particular ideological leanings, but merit should not be completely undermined. There have also been appointments of individuals with questionable records and adverse CVC reports, while some State universities face allegations of bribery. Paper leaks reflect a similar systemic failure. No examination system can be foolproof if paper setters, moderators or testing officials are appointed for reasons other than absolute merit and integrity.
-
-If the government really wants to win back the confidence of students, universities must become student-centric rather than Vice-Chancellor-centric. Let us embrace the liberty model and reject the dated and regressive control model of university governance. India’s students deserve nothing less than the best.
-
-Faizan Mustafa is Vice-Chancellor of Chanakya National Law University, Patna, having previously served as Vice-Chancellor of NALSAR, Hyderabad, and the National Law University Odisha (NLUO), Cuttack. The views expressed are personal
-
-[Read full article](https://www.thehindu.com/opinion/lead/reclaiming-universities-through-trust-student-voice/article71443775.ece)
-
----
-
-### DC Edit | Cong Has A Real Shot In Punjab
-*Deccan Chronicle · Editorial*
-
-As Punjab heads for the polls early next year, the political scenario is becoming increasingly competitive. The ruling Aam Aadmi Party, the Congress and an increasingly ambitious BJP have begun preparing themselves. This could well become a closely fought contest, and the party that puts its house in order first could gain a decisive advantage.
-
-Sachin Pilot’s appointment as Congress general secretary in-charge of Punjab added another dimension to the battle for Punjab. The Congress, which remains a formidable force in the state, however, is ridden with factionalism. With state Congress leaders, particularly former chief minister Charanjit Singh Channi and state Congress president Amrinder Singh Raja Warring locked in a bitter power struggle, Mr Pilot might just have been called in to face one of his most difficult assignments. He is expected to douse the fires and make the Congress battle-ready. Before Mr Pilot can chalk out a plan to defeat AAP, he has to defend his own bastion. And that’s easier said than done.
-
-Another Rajasthan leader, Satish Poonia, has been made in-charge of the state by an ambitious BJP. If Mr Pilot has been sent to put the Congress’ house in order, Mr Poonia’s assignment is to turn the comparatively weak BJP into a credible fighting force. It’s a daunting task because the BJP’s problem in Punjab is not merely the vote share, but the party’s electoral base itself which remains too narrow to dream of any kind of a breakthrough. Moreover, there is an absence of a social and organisational base that can convert votes into seats. In short, the BJP does not yet have a state-wide political constituency. And BJP wants Mr Poonia to lead the charge in this mission impossible. And even as the BJP flexes its limited political muscle and threatens to go it alone, the party would struggle to make a serious electoral mark without the Shiromani Akali Dal (SAD).
-
-For AAP, which swept to power in 2022, the main hurdle is the burden of incumbency. The party has also lost its freshness and a widening gap between its promise and delivery has given the Opposition ammunition. If Mr Pilot can contain the simmering differences and factionalism within the party, the Congress has the capacity of breasting the tape. Bringing in former CM Captain Amarinder Singh after getting him to exit the BJP might provide a way forward, if backchannel efforts succeed. For, despite being an octogenarian, he remains the tallest and most charismatic leader in the state.
-
-The Congress, thus, with its deep grassroots network and leaders across Malwa, Majha and Doaba has a fighting chance to return to power. History shows that the party won Punjab in 1992, 2002 and 2017 despite factionalism. Of the 13 Lok Sabha seats in Punjab, the Congress had won seven indicating the party’s base has not yet disappeared. And the Akalis’ decline, AAP’s vulnerability, and the Congress’ ability to combine Jat Sikh, Dalit and urban Hindu votes could put the party ahead in the race. But again, for it, the danger comes from within. It badly needs to take a lesson from the 2024 Haryana Assembly elections. Then, even though the party had everything going for it, it squandered a winnable election because of internal feuding. It was not the BJP’s campaign or electoral strategy that defeated it as much as the raging Bhupinder Singh Hooda-Selja Kumari feud. The lesson here being, do not fight the CM battle, before winning the election.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-cong-has-a-real-shot-in-punjab-1985931)
-
----
-
-### Lateral Entry: Great Talent Hunt vs The Constitution
-*Deccan Chronicle · Opinion*
-
-It was a convincing experiment borrowed from the West, especially the US of A. Civil services in most nations was on shaky grounds: too bureaucratic, too rigid, sometimes more powerful than the legislature as was reflected in British series like Yes Minister and Yes Prime Minister, and a bit rusted as well as corrupt. Like the White House, Raisina Hill decided to follow suit, and recruit the so-called technocrats, the specialists from the outside, especially the private sector, into government’s top ranks. Such expertise, skills and efficiency would obviously break the stranglehold of the civil services, and inject it with fresh, hot, and boiling blood. But, alas, like most decisions with grand intentions, this one too ran into a giant, seemingly insurmountable obstacle, the Indian Constitution.
-
-The so-called lateral entry model, which envisaged hirings by the department of personnel and training (DoPT) to outsiders, rather than via state IAS and allied cadres, sidestepped a crucial component of the Constitution, i.e., reservations for Scheduled Castes, Scheduled Tribes and Other Backward Classes. An administrative reform became a political minefield. It was not just the numbers. It was the arithmetic and calculations too, along with a mind-blowing complexity. According to the 2011 Socio-Economic Caste Census, there are more than 46.7 million castes, with different names and spellings. It was a stark reminder that reservations were a ticking appointment-bomb, which could explode in the face of any neutrality-based administrative appointment mechanism.
-
-The Union Public Service Commission (UPSC) was forced to withdraw a major recruitment notification, which exposed the inevitable collision between market-driven talent hunt and constitutional equity. There was no option but to press the pause button. DoPT extended the tenures of 17 government officials, which will go on till late 2026 and early 2027. Among the joint secretaries who benefited are Balasubramanian Krishnamurthy in revenue, Samuel Praveen Kumar in agriculture, and Manish Chadha in commerce. Directors and deputy secretaries including Govind K. Bansal, Sagar Rameshrao Kadu, Mandakini Balodhi, Kapil Ashok Bendre, Shekhar Chaudhary, Neeraj Gaba, Hardik Sheth, Bidur Kant Jha, Gaurav Kishor Joshi, and G. Sarathy Raja across several ministries.
-
-A via-media was found, standalone recruitment, which wriggled around reservations, and could be done without attracting attention. Yet, the lateral-entry experiment received another traumatic blow. It sadly struggled to retain the talent it was designed to attract. Rigid government pay scales, limited increments, uncertain performance rewards and friction derailed the aspirations of private-sector aspirants.
-
-Rajasthan’s trio: One throne, two viziers
-
-In the strange theatre of Indian politics, like in a true democracy, anyone can rise from the deeply lows to superlative heights. This, in short, is the story of Bhajan Lal Sharma, the Rajasthan chief minister. He has deep RSS roots, and spent decades as a BJP worker, thrice as district president of the youth wing, and as the party’s state vice-president, and general secretary. At 27, he became the sarpanch of his village, Atari. In 2023, he entered the Rajasthan Assembly for the first time and, within days, became the chief minister. He is believed to enjoy the tacit backing of Union Home minister Amit Shah. Bhajan Lal’s two trusted lieutenants, his viziers, effectively run the state. V. Srinivas, the 1989-batch IAS officer, is chief secretary, and received an extension till February 2027. Akhil Arora, the 1993-batch troubleshooter, is the additional chief secretary in the chief minister’s office, the second-most powerful post. Together, with the blessings from the ‘king’, the trio dismantled old camps, repositioned experienced officers, and forged a new alignment that depended on delivery, investments, and centralised control. Until now, things proved to be smooth, too silken. Now comes the real test: ongoing elections to 309 urban local bodies, including 10 municipal corporations (September 9 and 11). There is another challenge. The OBC Commission’s new survey has reduced the percentage of these castes from the oft-believed 52 per cent to 43-45 per cent, or an overall reservation closer to 19 per cent, rather than the expected 21 per cent. Although the full report remains unpublished, the anger is simmering. Bhajan Lal’s future seems unsteady. Although he is the de jure chief minister, the de facto authority rests with his two lieutenants, and Mr Amit Shah.
-
-Foreign ambassadors go beyond briefings
-
-Diplomats posted in New Delhi are currently on a limb. After the Gen Z movement in July, subsequent political turbulence and the government’s efforts to connect with the youngsters, the foreign ambassadors do not know where to seek credible and insightful information. Confronted with restricted access and official narratives they do not entirely trust, they...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/lateral-entry-great-talent-hunt-vs-the-constitution-1985940)
-
----
-
-### A rethink on urban expansion
-*Deccan Herald · Editorial*
-
-The High Court’s decision to quash the acquisition of 1,938 acres of land in Anekal for the Karnataka Housing Board’s Suryanagar 4th Phase layout is a reminder that housing needs cannot be met at the environment’s expense.
-
-The division bench found that the proposed layout falls within the Eco-Sensitive Zone around Bannerghatta National Park and overlaps the Karadikkal-Madeshwara elephant corridor.
-
-Earlier, a single judge had permitted the acquisition on the condition that KHB obtain clearances from the Union Ministry of Environment, Forest and Climate Change (MoEFCC).
-
-Staying that order, the bench noted that KHB had failed to secure the mandatory approval from the standing committee of the National Board for Wildlife and had not conducted adequate environmental and socio-ecological assessments.
-
-'Tunnel may damage Lalbagh rock, widen cracks': GSI expert committee flags risksWith the boundaries of the ESZ still under litigation, pushing ahead with such a large development was especially questionable. The court held that the project was misconceived and would have irreversible ecological consequences.
-
-The ruling vindicates concerns raised for more than a decade. Farmers had opposed the acquisition over compensation and loss of agricultural land, while conservationists had warned of its impact on wildlife movement and the risk of human-elephant conflict.
-
-A subsequent proposal to build an 80,000-capacity international cricket stadium on 70 acres of the site has deepened concerns about pressure on the fragile landscape. Several acres have already been flattened, and officials who authorised such violations must be held accountable.
-
-More fundamentally, Suryanagar highlights the contradiction in the government’s approach to the ‘Beyond Bengaluru’ policy. Despite proclamations of decentralised growth, major projects continue to push the city’s urban footprint into its periphery.
-
-Bidadi township, KWIN City, and the rebranding of neighbouring districts as part of the capital’s extension risk producing a larger Bengaluru rather than independent economic centres.
-
-Bengaluru is already bursting at the seams and struggling to cope with its infrastructure and civic pressures. Its legal drinking-water allocation from the Cauvery is capped at 24 TMC a year.
-
-Extending the metropolis deeper into the surrounding areas will only add to that demand and risk worsening the scarcity Bengaluru already faces. Seen against this backdrop, NITI Aayog’s call for developing a second hub away from the capital deserves consideration.
-
-The Suryanagar verdict should prompt a larger rethink. Bengaluru cannot fix the fallout of over-concentration and its housing problems by destroying forests on its outskirts. As the High Court rightly observed,
-
-“Housing is not the only requirement for human existence. Ecology, wildlife, forests, water streams, etc., are equally important.”
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/a-rethink-on-urban-expansion-4139770)
-
----
-
-### EOS-05 mission: Thrust and rebound
-*Deccan Herald · Editorial*
-
-With its third and final orbit-raising manoeuvre complete, the EOS-05 is set for observations from about 36,000 km above the Earth’s surface. This is India’s first imaging satellite from a geosynchronous orbit. Its position and pace, locked to the Earth’s rotation, enable continuous observation – a marked improvement on the outcomes achieved through Low Earth Orbit (LEO) satellites.
-
-With the success of this mission, the second in the Gisat programme, the Indian Space Research Organisation (ISRO) is set to significantly enhance capabilities in monitoring weather events such as floods, cyclones, and forest fires through advanced imaging across visible, infrared, multispectral, and hyperspectral bands.
-
-With quicker revisits, the EOS-05 facilitates greater frequency in imaging compared to the LEO satellites. The 2,367-kg satellite is designed to track landforms and water bodies in close detail. With the space agency mentioning the strategic significance of the satellite, its utility basket likely includes national security.
-
-Eye in the sky: ISRO successfully launches India's first-ever imaging satellite EOS-05Configured for real-time observation, the EOS-05 can provide key input in disaster warning and damage assessment, and augment capabilities in agricultural management. These are important tools to possess at a time marked by heightened climate risks and frequent extreme weather events across the world.
-
-In the long term, learnings from a series of earth observations can help India sharpen its emergency response systems. The advantage of continuous imaging can extend beyond climate resilience and prove crucial in stepping up strategic surveillance along sensitive landscapes in the region.
-
-The EOS-05 mission comes after a recent run of failures for India’s space agency. In May 2025, the PSLV-C61/EOS-09 suffered a third-stage failure. The satellite was designed to deliver continuous remote-sensing data for applications across sectors. In January this year, the PSLV-C62/EOS-N1 mission failed, too, following an anomaly in the PS3 stage.
-
-The commercial mission was intended to launch the Earth observation satellite EOS-N1, along with 15 co-passenger satellites from domestic and international customers.
-
-The setbacks had caused concerns for ISRO, after a series of successful launches and big-ticket missions such as Chandrayaan-3. These reverses occurred at a time when ISRO’s capabilities for cost-effective, impactful missions were gaining credence.
-
-The two failures also left the agency facing questions regarding its workhorse launcher, the PSLV. With the GSLV-F17 placing the EOS-05 on its intended orbit, ISRO will now hope to carry the momentum into its mission line-up. Topping the list is India’s first human spaceflight programme, Gaganyaan, which has achieved the validation of human-rating systems. The mission is scheduled to have its first uncrewed flight in late 2026.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/eos-05-mission-thrust-and-rebound-4139769)
-
----
-
-### India still cannot count its displaced population
-*Deccan Herald · Opinion*
-
-On July 24, as floods hit Upper Assam, official reports said more than 700,000 people were affected. A week later, with 82 deaths reported, another update put the number at 178,000. By August 10, the death toll had passed 100, and officials said at least 49,000 people were still staying in 125 relief camps and distribution centres.
-
-These numbers all mean different things: people affected at different times, and those still in shelters weeks later. Look closely, and even the most detailed coverage of this disaster can't answer a basic question: how many people in Assam lost their homes, and for how long?
-
-That should worry us more than the flood itself. Assam floods almost every year. An assessment by World Weather Attribution found that this year's rainfall was not unusual by local standards: measured over both three and 30 days, it had a return period of under two years, meaning rain on this scale is due roughly every year or two — not once a generation. The study blamed expanding settlement, vanishing wetlands, and unstable construction — not an intensifying climate. Roughly a tenth of Assam's people, more than three million, live on chars (low-lying river islands) that flood almost on schedule, and ~40% of Assam’s land is flood-prone. This is not a freak disaster, but a known, mapped, recurring liability India has had decades to build a matching accounting system for, and largely has not.
-
-Climate change making floods in Assam more frequent, harder to predict: ReportThe scale is not small. In 2024, India recorded 5.4 million disaster-related displacements, its highest in more than a decade, with Assam's floods accounting for almost half. Over the past 10 years, India has seen 32.3 million such displacements, more than any country except China and the Philippines. Yet no single institution maintains a permanent, comparable figure for how many people remain displaced, and for how long, with the regularity of a death toll.
-
-Oddly, money is tracked far more closely than people. The 16th Finance Commission raised the five-year budget for State Disaster Response and Mitigation Funds to Rs 2,04,401 crore for 2026-2031, up nearly 28%, with another Rs 79,406 crore set aside nationally; Assam alone will receive Rs 5,825 crore. The Union home ministry's system, the NDMIS, already tracks damage and spending district-by-district. Yet, the money often goes unspent.
-
-In the last cycle, the Comptroller and Auditor General found that more than half the National Disaster Response Fund meant for states went unused in FY2025 — about Rs 6,118 crore of Rs 11,474 crore approved by Parliament — with still more idle in the mitigation and special-assistance funds. India can say how much approved money went unused, but not how many people were still without a home three months after a flood.
-
-Part of the reason is that displacement has no legal home in India. No national law or policy recognises internally displaced persons as a category, and India has not accepted the United Nations' Guiding Principles on Internal Displacement. The Disaster Management Act of 2005 authorises relief and rehabilitation, but relief is triggered by a certified death or a damaged house, not by a running count of who remains away from home. Displacement, as a result, is nobody's specific job.
-
-Odisha floods: 3 killed, over 2 lakh affected; all major rivers in spate after heavy rainThis is fixable without new legislation. The Finance Commission has tied future access to disaster funds, from FY2028, to states keeping real-time data on the NDMIS portal. The Union home ministry could use the same lever to require a displacement module: a shared national definition of who counts as displaced, reported not only during the emergency but at fixed intervals afterwards — say at 30, 90, and 180 days. States could extend the granular daily bulletins Assam's disaster authority produces well past the point where camps close, since chronic displacement on the chars continues long after the cameras leave. The National Disaster Management Authority could make that duration data, not just expenditure data, a condition for the next tranche of funds, as it now proposes for real-time damage data.
-
-News about Assam's floods have faded from mainstream media well before its displaced residents are back home. What India's disaster system still lacks is not sympathy, or funds. It is a settled answer to an ordinary bureaucratic question: how many of its citizens are, right now, still not home — and for how long.
-
-Ankit Mishra is an ICSSR Fellow at the Govind Ballabh Pant Social Science Institute, Prayagraj. Samanta Sahu is an Associate Professor at the Govind Ballabh Pant Social Science Institute, Prayagraj.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/india-still-cannot-count-its-displaced-population-4140111)
 
 ---
 
