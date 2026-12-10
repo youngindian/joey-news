@@ -1,8 +1,174 @@
 # Editorials
 
-_Last updated: 2026-12-09 13:24 UTC_
+_Last updated: 2026-12-10 15:52 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
+
+## 10 December 2026
+
+### A new start: on forming the next government in Israel
+*The Hindu · Editorial*
+
+Israel’s Yashar party chief Gadi Eisenkot has formally notified President Isaac Herzog and Knesset speaker Matan Kahana that he has the numbers to form the next government. According to Israel’s Basic Law, Mr. Eisenkot would get seven days to prove his majority once the Speaker notifies Parliament of his claim. The former military general who ran a campaign focused on ousting Benjamin Netanyahu from power, appears to be confident, but his path to power is far from certain. His bloc has the support of 47 legislators in the 120-member Knesset. An option is to get the (outside) support of the Arab parties, Ra’am and the Joint List, which together have 19 MKs. But anti-Arab racism runs so deep in mainstream politics that if Mr. Eisenkot accepts the backing of Arab parties, particularly the left-leaning Joint List, he risks losing the support of some of his allies, including Yashar MKs. Mr. Netanyahu’s Likud party, which wanted a unity government, has accused Mr. Eisenkot of seeking support from parties that “support terrorism”. Mr. Eisenkot has also reached a coalition agreement with the ultraorthodox United Torah Judaism (UTJ), but it wants the government to exempt ultra-orthodox religious students from mandatory military service. It is unclear whether there is common ground between them on the issue.
+
+The message of the October 27 election was clear. Despite the wars and high-decibel national security rhetoric and racist anti-Arab fear-mongering, Mr. Netanyahu’s coalition lost its majority in the Knesset. Israel needs a new beginning and redemption. His genocidal war on Gaza has left an indelible black mark on the soul of Israel. The wars Israel has launched in its neighbourhood, including two attacks on Iran, have only deepened its security anxieties. Its violence, bellicosity and destabilising behaviour has left it with few friends. Even in the U.S., its strongest patron, public opinion has begun to shift — evident in the recent midterm elections. At home, Israel remains as divided as ever. In the occupied West Bank, Jewish settler terrorism has been normalised on Mr. Netanyahu’s watch. The next government has a historic responsibility to undo the many excesses of the extremist Netanyahu regime. It should establish an independent inquiry into the failures surrounding October 7, reopen Gaza to humanitarian aid and the international media, crack down on settler terrorism in the West Bank, end Israel’s permanent wars and rebuild international ties. Mr. Eisenkot and his allies should demonstrate the courage to go beyond the conventional barriers of Israel’s mainstream politics and form a stable Arab-Zionist unity government.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/a-new-start-on-forming-the-next-government-in-israel/article71795769.ece)
+
+---
+
+### Stop the spread: on the Nipah cases in Telangana
+*The Hindu · Editorial*
+
+Telangana has become the third State to report human cases of the Nipah virus after Keralam and West Bengal and raises once more the question of how well India’s zoonotic surveillance programme matches the geographical spread of its diseases. At least four deaths have been recorded and contact-tracing has seen officials tracking down over 500 people potentially at risk. Some research has reported that the Keralam strain belongs to the broader Bangladesh-associated lineage but also constitutes a separate genetic cluster. Sequencing the genetic material from samples in Telangana should reveal the answer; experts have been urging authorities to release this information along with details from past outbreaks in Keralam. Without this, scientists cannot say whether the cases have involved multiple simultaneous bat-to-human spillovers or are part of a hitherto undetected human chain of transmission, and are uncertain which public health intervention to prioritise. After the 2018 outbreak in Keralam, Pune’s ICMR-National Institute of Virology surveys found Nipah viral RNA and antibodies in Pteropus bat populations in multiple States that had not reported outbreaks, suggesting circulation in colonies before spillover. There are also concerns in Telangana over whether the spillover could have been via palm sap; in Bangladesh, bats are known to visit palm trees at night and contaminate the sap with saliva or urine. However, local authorities erred in preemptively banning palm toddy in Jagtial and Karimnagar before concluding their investigation. Together with inadequate or no compensation, the move could push the thousands of Goud families whose culture and livelihoods depend on the product to resist public health interventions. Instead, as in Bangladesh, the State should install barriers made of local materials such as bamboo to keep bats away from the sap.
+
+Bangladesh has more than two decades’ experience in responding to food-borne spillovers, and the two governments should cooperate on surveillance and preventive interventions. Repeated outbreaks also suggest that containment protocols do not address the virus’s ability to enter the human population. Telangana should thus adopt Keralam’s decentralised model to localise transmission, including having primary care centres triage in favour of fever and encephalitis symptoms and maintain protocols to protect health-care workers at risk. The Centre should also screen clusters of unexplained acute encephalitis syndrome or acute respiratory distress syndrome cases nationwide for henipaviruses and ensure that States are prepared to respond irrespective of whether an outbreak is ongoing. The sporadicity of new human cases should neither breed complacency nor give way to fears of a wider epidemic.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/stop-the-spread-on-the-nipah-cases-in-telangana/article71795751.ece)
+
+---
+
+### Lok Sabha expansion without a rational formula
+*The Hindu · Opinion*
+
+The passing of the 132nd Constitution (Amendment) Bill of 2026 with more than the requisite majority in Parliament is indeed a feather in the cap of the central government which had faced an earlier and uncomfortable defeat in the Lok Sabha in April this year. Now, the maximum strength of the Lok Sabha will be raised to 850 members and each State will have a 50% increase in its share of seats in the Lok Sabha — which seems to have satisfied some of the political parties which had vehemently opposed the Bill in April for valid reasons.
+
+Article 82 of the Constitution provides for periodic readjustment of the seats in the Lok Sabha allotted to the States and the re-delimitation of constituencies after each Census. The principle is that the strength of the House of the people should reflect the change in the population. Article 81 provides that Lok Sabha seats shall be allotted to the States in such manner that the ratio between the total population of a State and the number of seats allotted to it shall be, as far as practicable, the same for all States. It is also called the “one person-one vote-one value” principle. This principle was followed till 1976 under which Lok Sabha seats had on an average a population base of 10 lakh and the population in 1971 was taken as the base line.
+
+It was also decided not to readjust the Lok Sabha and Assembly seats for another 25 years, given the rapid population growth in certain northern States, such as Uttar Pradesh and Bihar, which had failed to control their populations, resulting in a serious demographic imbalance, particularly between the north and the south. In the southern States, the population was effectively controlled through the strict implementation of family planning programmes, educational advancement, and a remarkable improvement in the standard of living and quality of life. Therefore, if the 10-lakh formula had been applied to readjust the seats, the States that had failed to control their populations would have gained a far greater number of seats, while the southern States would have lost several seats.
+
+It was precisely for this reason that Prime Minister Indira Gandhi extended the freeze based on the 1971 population figures until 2000 in 1976, and Prime Minister Atal Bihari Vajpayee further extended it until 2026 in 2001. However, during these 50 years, no rational formula could be worked out to replace the formula contained in Article 81(2)(a). According to the mandate of Article 82, the re-adjustment of the strength of the Lok Sabha and individual States’ seat share is required to be done on completion of the first Census after 2026. The Census operations are underway when the government, without waiting for its completion, took a hasty step of re-adjusting the strength of Lok Sabha to 850 and raising the individual States’ seat share by 50% across the board.
+
+Through this latest amendment, the government has extended the freeze from 2026 to 2051. But, at the same time, both the strength of the Lok Sabha and the seat share of States have been raised. So, the question is: what exactly has been extended from 2026 to 2051? As per the amendment, the existing seat share of States fixed in 1976 can now be re-adjusted only in 2051 instead of 2026. This is clear from the fact that item (i) of the proviso to clause (3) of Article 81 remains un-amended. This would mean that the next allotment of Lok Sabha seats to the States will be done in 2051; till then the seat share of States as was allotted on the basis of 1971 Census will remain unchanged.
+
+[Read full article](https://www.thehindu.com/opinion/lead/lok-sabha-expansion-without-a-rational-formula/article71796477.ece)
+
+---
+
+### Ladakh has spoken, New Delhi must listen
+*Deccan Herald · Editorial*
+
+Ladakh may be too small and remote to set a national political narrative, but the local elections in the Union Territory (UT) have sent an emphatic message to New Delhi and the rest of India. The verdict rejects the Union government’s policies towards Ladakh, from its conversion into a UT and the imposition of its development model to the suppression of democratic rights, including the right to protest. In the first elections to the eight Autonomous Hill Development Councils (AHDC), the Congress emerged as the biggest winner, with 50 out of the 97 seats, followed by independents with 23 seats. The BJP managed only 20 seats. The Congress also won 18 of the 21 wards in the Leh Municipal Committee. Leh has been at the forefront of the recent protests against the Narendra Modi government. The arrest of activist Sonam Wangchuk and the authorities’ handling of the protests alienated the people. The high turnout of about 71%, despite the biting cold, adds to the decisiveness of the mandate. The BJP suffered a humiliating defeat. Its former MP and prominent leader Jamyang Tsering Namgyal was himself defeated.
+
+Ever since Ladakh was carved out as a UT in 2019, demands for statehood, constitutional safeguards under the Sixth Schedule, and greater political autonomy have steadily grown. The Centre had indicated that the demands for constitutional protections for land ownership, economic opportunities, and preserving tribal cultures and languages would be met. The BJP had included the demand for Sixth Schedule protections in its manifesto for the 2020 LAHDC polls. But disappointment mounted as these promises went unfulfilled and public protests gathered momentum. A government crackdown in 2025 left four people dead. Talks on the demands broke down, and distrust grew.
+
+The message from the electorate is clear: regional aspirations and demands cannot be smothered by force, and promises made should be honoured. The Centre has not cared to keep the promises it made to the people of Kashmir in general and Ladakh in particular. The Congress has now said that it will address the concerns and fulfil its promises. A high-powered committee set up in 2023 under Union Minister of State for Home Affairs Nityanand Rai to look into Ladakh’s demands has made little progress. Given Ladakh’s strategic importance and unique circumstances, policymaking and politics in the region must be guided by greater sensitivity to local realities.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/ladakh-has-spoken-new-delhi-must-listen-4248505)
+
+---
+
+### Parks protected, challenges remain: Bengaluru needs stronger protections for green spaces
+*Deccan Herald · Editorial*
+
+The legislature’s withdrawal of the Karnataka Government Parks (Preservation) (Amendment) Bill, 2026, is a significant victory for citizens, environmental groups, and civic organisations that resisted an attempt to weaken protections for public parks. It is also an acknowledgement that the government misread public sentiment on an issue central to Bengaluru’s environmental future. The amendment sought to permit the alienation of up to 5% of notified parkland through sale, lease, gift, exchange, or other means for public utility projects. It would have allowed transfers to government departments, statutory authorities, and local bodies, creating a pathway for roads and other infrastructure within protected green spaces. The Bill also proposed an executive-led committee to evaluate such diversions, with little provision for transparency, public consultation, or independent oversight. Together, these changes undermined the spirit of the Karnataka Government Parks (Preservation) Act, 1975, enacted to shield parks from encroachment and alienation.
+
+Public opposition was driven largely by concerns that the amendment would facilitate the proposed tunnel road through Lalbagh. The Bill passed both Houses in August without meaningful debate, despite warnings from citizens and the Opposition. The government's subsequent retreat underscores the power of sustained civic engagement. Yet, the threat to Bengaluru's green spaces persists. The Greater Bengaluru Authority (GBA)’s draft road circulation plan proposes a 15-metre-wide road through Lalbagh, connecting Siddapura Gate to West Gate, and widening Krumbiegel Road to 18 metres. According to environmental platform Mapping Malnad, the proposed alignments could also affect 111 lakes and their buffer zones. Lake buffers are essential for groundwater recharge, flood mitigation, and maintaining natural drainage. Converting them into road corridors could aggravate Bengaluru’s recurring floods and water scarcity. Road development must not come at the cost of these vital natural assets.
+
+Meanwhile, the government's proposal to develop 10 tree parks or mini forests across 3,271 acres around Bengaluru, at an estimated cost of Rs 315.55 crore, is welcome. If implemented with ecological sensitivity, the initiative could restore biodiversity, improve groundwater recharge, and expand the city's shrinking green cover. Native vegetation, waterbody rejuvenation, and habitat conservation must take precedence over ornamental landscaping and recreational infrastructure. As urbanisation accelerates, Bengaluru needs both better infrastructure and stronger environmental safeguards. Roads can be redesigned, and mobility solutions reimagined, but mature trees, lakes, and natural ecosystems cannot be replaced at will. The government must recognise that preserving the city's ecological assets is not an obstacle to development but a prerequisite for making it sustainable.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/parks-protected-challenges-remain-bengaluru-needs-stronger-protections-for-green-spaces-4248504)
+
+---
+
+### The feel-good power of appreciation
+*Deccan Herald · Opinion*
+
+‘The art of pleasing lies in being pleased’ wrote the well-known writer, William Hazlitt. In other words, it is by being pleasant to others that we please ourselves.
+
+We see how important this is when we read what happened to Dale Carnagie, the writer of How to win friends and influence People.
+
+He had been to the post office which was manned by a person who seemed glum and discouraged. He was handing out stamps and weighing postal material mechanically. Dale decided he would make him happy.
+
+He said to himself, ‘I am going to make him like me. Obviously, something nice, not about myself, but about him. What is there about him that I can honestly admire? I instantly saw something I admired no end. While he was weighing my envelope. I remarked with enthusiasm, ‘I wish I had your head of hair!’ He looked up, half-startled, his face beaming with smiles. ‘Well, it isn’t as good as it used to be’ he said modestly. We carried on a pleasant conversation. I bet he went to lunch walking on air. Did I want something from him? Absolutely not! If we can’t radiate a little happiness, if our souls are no bigger than sour crab apples, we shall meet with failure we so richly deserve. Oh yes, I did want something from him. I wanted something priceless. And I got it. I had done something for him. That is a feeling that flows and sings in your memory long after the incident is past!’
+
+Much of our lives, we are enmeshed in work that is routine. We do not have the time to consider the persons who help us in performing everyday tasks --- the maid who cooks and cleans, the gardener or the people who assist us in completing our work. We do not stop to praise them or their work.
+
+Yet even a single word of praise can give rise to happiness that illuminates their lives and lasts more than we can imagine. Being positive and grateful to others wields great power.
+
+A word of sincere praise raises happiness that pleases not only the person to whom it is directed, but also our own selves. Yes, there are only winners here, no losers!
+
+[Read full article](https://www.deccanherald.com/opinion/the-feel-good-power-of-appreciation-4248511)
+
+---
+
+### The world’s first social media ban can afford to fail
+*Deccan Herald · Opinion*
+
+By Catherine Thorbecke
+
+It’s been one year since D-Day in Australia, or deactivation day, when the government (attempted to) become the first country in the world to kick under-16s off social media.
+
+The data now confirms what many, myself included, predicted: Most young people are still using Meta Platforms Inc.’s Instagram, TikTok, Alphabet Inc.’s YouTube or the other supposedly banned platforms. That doesn’t mean I’m celebrating.
+
+Research published this week in JAMA Pediatrics found that 91 per cent of 14-year-olds and 15-year-olds surveyed during the first eight months of the ban reported no change in their overall social media use. It’s consistent with regulators’ own findings that 81.5 per cent of children continued to use at least one barred service three months after the law took effect. Ultimately, it’s way too early to look at this data and deem the efforts a failure. And it’s not the time for bad faith actors (or tech industry lobbyists) to use Australia’s messy experiment as proof that this kind of policy simply can’t work.
+
+A digital pandemic at the door — one we can still preventI was one of the most vocal initial sceptics of Canberra’s efforts, calling out of all the loopholes and the magical thinking of policymakers that this will somehow make kids go play outside and abandon their smartphones. But I argued that the regulation’s real power will come if other governments follow. That’s now happening.
+
+Dozens of jurisdictions are currently in some stage of debating, introducing or implementing similar age restrictions. Not to mention a series of court cases in the US has put new pressure on platforms to actually do something. Facebook-parent Meta, earlier this year, agreed to pay as much as $18 billion as part of a settlement in a landmark case, and pinky-promised to put new guardrails that curb how much time young users can spend on their services, among other measures. The upsurge of global pressure has become impossible for the broligarchy to dismiss.
+
+Still, policymakers attempting to replicate what Australia kicked off can’t turn a blind eye to the fact that kids are finding ways around the ban. They must acknowledge the loopholes, the limits of the regulation and the reality of growing up in a digital era.
+
+To Australia’s credit, it’s tracking and publishing a mountain of information that can be incredibly useful for the rest of the world. The data I’m looking for next won’t come for years. The current crop of teens and preteens that already had accounts were always likely to find a way back on. But what about the next generation, the current nine-year-olds and 10-year-olds? Will this prevent them from ever getting sucked in? Probably not, but I remain a hopeful skeptic that maybe we can make the internet a better place for them.
+
+I first downloaded TikTok as a tech reporter trying to see what all the hullabaloo was about. I was initially flooded with brain rot. But during the height of the Covid pandemic, when I was forced to spend more time at home, the algorithm figured out what would keep me hooked. Even my fully developed frontal cortex wasn’t strong enough to resist the recommendation engine; I would find myself scrolling for hours without even realising. It’s clear that developing brains are no match for a machine so powerful that there are now gadgets to help even adults reduce screentime. The sense of helplessness from parents and caregivers in fighting back is real.
+
+Britain's sweeping social media ban for under-16s to begin in May 2027But between the lip-syncing and cat videos, I also found recipes, book recommendations and learned how communities around the world live. There’s an element of authenticity from myriad individual creators that can’t be replicated by traditional media. Yet is it possible to keep the good while cracking down on the bad? I have to believe so. The solution might not be as simple as banning people based on their age. But if that’s the first step in figuring it out, I’ll take it. And waiting a few years to discover the good stuff might not be a bad thing.
+
+The public no longer trusts Big Tech to police themselves and the industry’s recurring failure to do the right thing has led to major distrust in its leaders. That’s bad for business, manifesting in widespread public backlash that threatens future AI ambitions.
+
+These days, you’d be hard pressed to find someone who thinks social media is a net positive for 13-year-old girls. At the same time, any teen with a smartphone or laptop will inevitably spend time online. The risk is that politicians exploit the former while ignoring the latter. Rather than pretend young people can be kept off the internet, policymakers should focus on making it safer for them. And that difficult work will take the global coordination we’re seeing now.
+
+Australia’s social media ban is flawed, but progress rarely moves in a straight line. The kids might still be scrolling, but the world is finally telling Big Tech that it’s time to grow up.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/the-worlds-first-social-media-ban-can-afford-to-fail-4249149)
+
+---
+
+### Why China's stock market can't keep up with India's
+*Deccan Herald · Opinion*
+
+By Srinivasan Sivabalan for Bloomberg
+
+A dollar invested in Chinese equities at the end of 1992 would be worth just $1.41 today. The same dollar invested in Indian stocks would have grown to $15.50. That extraordinary performance gap is back in focus as the two markets diverge once again.
+
+It’s one of the enduring puzzles of global markets. Why has India so consistently beaten China when its economy is much smaller and technological and manufacturing capabilities lag so far behind?
+
+The answer has less to do with economics than with how the two governments treat their stock markets. India largely lets investors decide what companies are worth. China repeatedly intervenes to influence that judgment. New Delhi’s approach exposes investors to volatility but builds resilience over time. Beijing’s approach can deliver spectacular rallies that are difficult to sustain.
+
+Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 pointsNovember offered another reminder. After trailing Chinese equities in 2024 and 2025, Indian stocks reversed its underperformance, reasserting a dominance that stretches back more than three decades.
+
+The pattern is remarkably consistent. India has outperformed China over 10, 20 and 25 years. Beijing may be better at building industrial champions, but Mumbai has proved far superior at rewarding shareholders.
+
+There are plenty of explanations for this gap: India’s uninterrupted market history compared with China’s upheavals; the familiarity of English-speaking Mumbai to global investors; and India’s consumption-driven economy versus China’s reliance on exports.
+
+All have merit. But a more fundamental difference lies in how their governments view capitalism. For New Delhi, the stock market is primarily a source of capital and tax revenue. Beijing sees it as an instrument of state policy, a strategic asset that must be guided, protected and, when necessary, rescued.
+
+Don’t get me wrong. I am not suggesting that India is a paragon of free markets. It is highly interventionist, especially in the rupee market. Even in equities, public-sector companies such as the Life Insurance Corp. of India can influence market movements through large purchases. The government can dictate corporate affairs to shareholders’ detriment, as it did with the Yes Bank Ltd. bailout.
+
+But India’s interventions pale in comparison with China’s. Over the past three years, Beijing has introduced extraordinary measures to steer the market. Forget conventional stimulus, monetary easing or property-sector support. Beijing has resorted to measures few governments would contemplate. These include restricting major shareholders from selling, slowing initial public offerings and using state funds to buy exchange-traded funds.
+
+Then came the big bang in 2024. The “national team” — state-backed investors — moved decisively into the market, while the central bank created dedicated facilities to make borrowing cheaper for financial institutions and companies buying shares or funding buybacks. The message was clear: the stock market would go where the government wanted it to.
+
+Well into last month, China’s national team was still trying to shore up stock markets. But the perpetual “slow bull market ” that it wants to engender continued to prove elusive.
+
+Stock markets turn negative after initial gains; IT, metal stocks dragContrast that with India. When foreign investors pulled out in late 2024 amid disappointing earnings and stretched valuations, New Delhi did little to cushion the fall. It had raised taxes on equity capital gains and derivatives transactions just months earlier. While policymakers focused on infrastructure spending and credit growth, the stock market was largely left to absorb the selling.
+
+That restraint is now paying off. By the time the technology rally faltered in November and global investors looked for alternatives, Indian equities had already undergone a painful valuation reset. China, meanwhile, was still contending with weaknesses that years of state intervention had failed to resolve.
+
+India's outperformance over China was its strongest monthly margin since January 2024 and may be a sign of things to come. China’s valuation relative to India’s has fallen to a six-year low, while analysts are cutting earnings estimates for Chinese companies and raising them for Indian firms. The divergence could extend into 2027.
+
+Resilient domestic consumption, lower oil prices and a potential US trade deal could bolster Indian equities. China, meanwhile, faces far more entrenched problems. Among them are a prolonged property crisis, deflationary pressures, weak demand and industrial overcapacity. Unlike India’s challenges, these cannot be resolved by a favorable turn in global conditions. They require years of difficult policy reforms.
+
+The lesson is that when governments shield markets from the forces they must learn to withstand, you only make them more fragile.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/why-chinas-stock-market-cant-keep-up-with-indias-4249226)
+
+---
 
 ## 9 December 2026
 
@@ -25,6 +191,44 @@ In the infinite sea of manufactured drama that pours out of OTTs and social-medi
 While unusual, this sequence of events is not alien to India. In 2018, the search for Avni, a tigress accused of killing people in Maharashtra’s Yavatmal district, involved camera traps, thermal imaging and forest personnel, but ended with the animal being shot dead. In December 2024, forest departments across Odisha, Jharkhand and West Bengal tracked Zeenat, a radio-collared tigress that had strayed from the Similipal Tiger Reserve, eventually tranquilising and capturing her in West Bengal. Transfixed humans, watching from the shelter of their mobile phones, await the denouement of the ‘Vandalur tiger’ (officially still an anodyne GFD-22). But in the Sundarbans of West Bengal, there is no such luxury. Residents entering the mangrove forests to fish, collect crabs and gather honey cannot rule out an attack. An estimated 35 people were killed annually during 1963-78, declining to 18 during 1985-2000 and 6.7 during 2001-13. A 2013 study recorded 80 attacks in the latter period, 95% of which were fatal. Wildlife management here is less about tracking individual tigers and more about managing a permanently tenuous co-existence. Since the 1970s, measures have included freshwater ponds, restrictions on forest-product collection, masks worn on the backs of people’s heads to make tigers think they are being watched, and electrified dummies intended to associate human faces with electric shocks. Nylon-net fencing along vulnerable forest boundaries subsequently emerged as a more effective intervention, alongside the capture and relocation of straying tigers. Co-existence with predators requires sustained investment and a state willing to provide the personnel and the resources needed to protect human lives.
 
 [Read full article](https://www.thehindu.com/opinion/editorial/tantalising-hunt-on-the-vandalur-tiger-t37/article71791724.ece)
+
+---
+
+### DC Edit | PM Sets Poll Ball Rolling in Punjab
+*Deccan Chronicle · Editorial*
+
+Addressing a massive crowd at Moga, Prime Minister Narendra Modi on Tuesday set the tone for the upcoming 2027 Punjab Assembly polls. Speaking in the third person as “Modi” alongside Shiromani Akali Dal (SAD) president Sukhbir Singh Badal, he launched a renewed BJP-SAD political offensive against both the ruling Aam Aadmi Party (AAP) and the Congress.Held on the 99th birth anniversary of former chief minister Parkash Singh Badal, the rally marked the allies' first major joint appearance since reviving their partnership last month — six years after splitting over the farm laws. Invoking the Badal legacy, Mr Modi sought to ground the reunion in its original promise of peace, communal harmony and development.Drawing the battle lines, Mr Modi aimed not just to attack Congress, but to stop it from capitalising on anti-incumbency against AAP. He made the “drug menace” the centrepiece of his address, holding both parties responsible for Punjab’s descent into addiction and youth migration. Rather than treating it as a routine governance failure, Mr Modi focused sharply on ‘chitta’ (synthetic drugs), describing its spread into villages and streets, and portraying distressed families and worried mothers watching a generation lose its future. He framed his pledge to eradicate drugs if the BJP-NDA alliance wins in 2027 as a personal guarantee to Punjab’s families.In a dual strike, Mr Modi accused Congress and AAP of conspiring to block 33 per cent reservation for women in legislatures. Invoking Congress’s ‘panja’ symbol alongside AAP’s ‘jhadoo’, he portrayed the rivals as united against the NDA’s legislative agenda, turning a national debate into a local electoral issue. By consistently clubbing both parties together, he sought to broaden the political argument beyond the Bhagwant Mann government’s record, forcing the Opposition to answer for Punjab’s longer governance history.Mr Modi’s attack on AAP was scathing; he branded the party a “shraap” (curse) for Punjab. He linked alleged administrative breakdown to rising gangsterism, extortion, deteriorating law and order, a weak investment climate and youth migration. Beyond criticising rivals, he positioned the BJP as the force capable of rescuing Punjab, attempting to turn the election into a referendum on non-BJP governments.However, projecting the SAD-BJP alliance as Punjab’s “saviour” faces steep challenges. Reuniting the parties restores an old partnership, but rebuilding the political equations that once made it successful will be difficult. Their six-year separation left significant baggage, and the 2020 farm laws continue to cast a long shadow. Winning back farmers’ trust will require more than Mr Modi’s assurances that he understands their pain, especially as the lack of a concrete commitment to a legal guarantee for Minimum Support Price (MSP) leaves a critical question unanswered.With drugs, law and order, governance, development and women’s representation established as core campaign planks, Mr Modi has put Congress and AAP on notice. The real test ahead is whether the BJP-SAD combine can convert this early offensive into a credible alternative for Punjab.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-pm-sets-poll-ball-rolling-in-punjab-2012352)
+
+---
+
+### DC Edit  | Temple Visits Turn Campaign Trails
+*Deccan Chronicle · Editorial*
+
+The religious beliefs of public figures and those in authority should ideally remain a private affair in a secular democracy. Indeed, these were the ideals holding ground in the initial years of the republic when people of steely resolve were at the helm. Unfortunately, religious beliefs are today a tool to garner votes and capture power for their successors.
+
+For, look at the political landscape now.While Congress leaders Rahul Gandhi and Priyanka Vadra are making the most of their darshan at a temple in Kashmir in the northernmost part of India, in the south, Prime Minister Narendra Modi is milking the photo-op to the hilt by visiting a temple at Thiruparankunram, now in the news for controversies associated with it. And over in Ayodhya, Samajwadi Party president Akhilesh Yadav has suddenly received an intimation from the deity at the Ram temple in Ayodhya. Which makes it convenient for him to forget that the temple was built after illegally demolishing the very same mosque his father as chief minister of Uttar Pradesh had protected using force and firepower. These pilgrims have their reasons, and those are mostly political. The Lok Sabha elections may be two-and-a-half years away in 2029 but seven states — Uttar Pradesh, Gujarat, Punjab, Uttarakhand, Goa, Manipur, Himachal Pradesh — will elect their Assemblies in a few months from now. These are high-stakes elections which will decide the future course of Indian politics. The road to Delhi passes through Lucknow; former Prime Minister and BJP leader Atal Behari Vajpayee has once famously said, and hence those who want to retain power and those who want to capture it alike would have set their eyes on Uttar Pradesh. Even while no state is unimportant given the uncertainties of the times.So, pilgrimages make sense for the political leaders. Now how that benefits the nation is a different question altogether. As the Mahatma used to sing, sabke sanmati de Bhagwan… let better sense prevail.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-temple-visits-turn-campaign-trails-2012378)
+
+---
+
+### Patralekha Chatterjee | The Two Most Awkward Truths About Migration
+*Deccan Chronicle · Opinion*
+
+With Spain’s November 29 snap election ending the eight-year socialist-led government of Pedro Sánchez and giving the conservative People’s Party and far-right Vox a parliamentary majority, Europe’s last major pro-legal migration holdout has fallen. Vox wants much tougher restrictions. But Antonio Garamendi, president of Spain’s main business association, is blunt: “We have a very clear problem. Whether we like it or not, we are short of people. That’s a fact.”There are two awkward truths about migration that governments would rather discuss separately.The first is that rich, ageing countries are becoming increasingly dependent on foreign workers even as immigration becomes a political flashpoint.The second is that developing countries that send large numbers of workers abroad gain economically from migration, even as the migrants face hostility and their departure leaves skills in short supply at home.India received a record $135.4 billion in remittances in the financial year 2024–25, according to the Economic Survey, making it the world’s largest recipient.Across Europe, North America and parts of East Asia, low birth rates and rising life expectancy are reshaping labour markets. Fewer children are being born, fewer young people are entering the workforce, and people are living longer. The result is a double squeeze: a shrinking pool of working-age people alongside a growing elderly population that needs healthcare, assistance and long-term care. The European Union's fertility rate fell to 1.34 children per woman in 2024, far below the replacement level of about 2.1.Shortages span the entire labour market. Hospitals need nurses. Older people need caregivers. Farms need seasonal workers. Construction companies need labourers and tradespeople. Hotels, restaurants, factories, warehouses and logistics companies need people. At the other end of the labour market, employers need engineers, doctors, scientists, accountants and technology specialists.In 2023, nearly one-third (32%) of doctors across OECD countries were aged over 55. Eldercare reveals the demographic arithmetic. Across 26 European OECD countries, the share of foreign-born long-term care (LTC) workers increased from 14% in 2014 to 21% in 2024; four out of 10 LTC workers in Luxembourg, Sweden, Ireland and Switzerland were foreign-born.Japan illustrates the problem even more starkly. Nearly three in ten people there are aged 65 or over. Low birth rates and a shrinking workforce are making it increasingly difficult to meet the needs of its elderly population. Japan will need 2.72 million care workers by 2040 — 570,000 more than in 2022. It has long recruited care workers from Southeast Asia. It is now looking to India as well. In July 2025, Japanese care provider Sompo Care welcomed its first six caregivers trained in India through a programme developed with India's National Skill Development Corporation International. The company plans to recruit around 60 Indian caregivers annually. These workers are being trained in caregiving skills as well as the Japanese language.Automation and artificial intelligence will ease some of the pressure. But technology cannot repeal demography. A machine can make a warehouse more efficient; it cannot provide personal care to a lonely, elderly patient. Nor can higher birth rates solve an immediate labour shortage. A child born today will not enter the workforce for roughly two decades.What lies ahead?In rich countries, rising domestic immigration anxieties will keep alive loud talk of porous borders and deportation. Meanwhile, economic and societal necessities will prod the immigration-wary developed world to become more selective about the migration they permit. This opens up opportunities and threats for countries like India, which view international migration as part of the family survival and success template. The money sent home goes directly to households, finances education and housing, supports consumption and savings, and provides a major source of foreign exchange. The danger is that destination countries can select the workers they need while countries of origin bear much of the cost of training them and the consequences of their departure, without sharing responsibility for replenishing the skills they recruit.India has signed Migration and Mobility Partnership Agreements or equivalent arrangements with nearly two dozen countries. These include several European countries, including Germany, France, Denmark, Austria and Italy, among others; nine of India's migration and mobility or labour agreements include specific skill-development provisions, including those with Germany, Italy and the UK. India has also been developing training and language programmes aimed at matching workers to overseas labour shortages. Even so, implementation still runs into major practical, legal and political roadblocks. One key challenge is qualification and skills mismatch. There is some good news: the UK's Financial Reporting...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/patralekha-chatterjee-the-two-most-awkward-truths-about-migration-2012392)
+
+---
+
+### Pradeep C. Nair | Manipur: Let Christmas Herald a New Dawn of Peace
+*Deccan Chronicle · Opinion*
+
+Manipur is on the boil, yet again, or so, most people think. Yet, what has gone unnoticed recently is the meeting of Manipur chief minister Yumnam Khemchand Singh with representatives of the Indigenous Tribes Advocacy Committee (ITAC) of Pherzawl and Jiribam districts and also members of a Hmar delegation on November 28. It is a very welcome development. More significant is the chief minister’s assurance that he would convene a meeting of representatives of all communities before Christmas to explore ways of restoring peace and harmony in the state. Coming as it does after more than three-and-a-half years of turbulence, the initiative merits wholehearted support. There could perhaps be no better occasion than Christmas to make a concerted effort towards truth and reconciliation in Manipur.The biggest barrier to restoring normalcy in Manipur is the deep trust deficit between stakeholders. While security forces and administrative measures can temporarily halt violence, true peace requires rebuilding inter-community trust. As long as people fear crossing into each other’s areas, an absence of violence is not true peace. Manipur cannot afford an entire generation growing up amid mutual suspicion, hatred and geographical segregation.Yet what is equally encouraging is the recent meeting of Naga and Kuki Church and civil society leaders at Kolkata on November 22-24, facilitated by the Forum for Naga Reconciliation. Their appeal for a Christmas truce and willingness to engage in further dialogue assume considerable significance in the backdrop of the violence since February this year. The fact that religious and community leaders have once again demonstrated the willingness to engage with each other is reassuring.Those familiar with the Naga-Kuki conflict of the 1990s would recall the significant role played by the Church, tribal elders and community leaders in bringing an end to much of the violence. The influence that the Church wields amongst both communities cannot be underestimated. Given their common Christian faith, Church leaders are uniquely positioned to impress upon their respective communities the futility of continued violence. Christmas, with its message of forgiveness and compassion, provides them with an opportunity to do so. There is invariably an element of fatigue that sets in amongst communities after prolonged periods of violence, as was discernible amongst the Meiteis and Kukis following the bloodletting that commenced in May 2023. It is this sentiment that needs to be capitalised upon. The aspirations of the common man cannot be held hostage indefinitely to the political objectives of various organisations or the interests of armed groups.It is, therefore, essential that the chief minister’s proposed meeting witnesses the participation of prominent civil society organisations. The Kuki Inpi Manipur (KIM), Committee on Tribal Unity (CoTU) and Indigenous Tribal Leaders’ Forum (ITLF), representing sections of the Kuki-Zo community, as also the United Naga Council (UNC), Tangkhul Naga Long (TNL), Chandel Naga People’s Organisation (CNPO), Zeliangrong Union (ZU) and Liangmai Naga Council, need to come together. The All-Manipur Christian Organisation (AMCO), along with representatives of the Meitei community and other communities, could play a significant role in facilitating this process.An equally important responsibility rests with the two deputy chief ministers, Nemcha Kipgen and Losii Dikho. Coming from the Kuki and Naga communities, respectively, the two need to engage with each other and be seen doing so publicly. A joint appeal by them to their respective communities to eschew violence would go a long distance. The present political dispensation, with representation from the three major communities, provides an opportunity that must not be frittered away.What should be of considerable concern to the governments both at the Centre and in the state is the growing frustration amongst the internally displaced persons (IDPs). The protest march in Imphal on November 29 was a manifestation of this frustration. Having remained away from their homes for over three and a half years, they cannot be gainsaid in their demand for a safe and dignified return to their native places. The psychological impact of prolonged displacement, particularly on children, is an issue that has perhaps not received the attention it deserves. The rehabilitation of IDPs, irrespective of their ethnic affiliation, must figure amongst the foremost priorities of both governments. A time-bound roadmap, adequate financial assistance, reconstruction of houses, restoration of livelihoods and credible security assurances are imperative. Their voluntary and safe return to their homes would be the most credible indicator of normalcy returning to Manipur.Amidst all this come the unfortunate deaths of at least 20 people following the consumption of spurious liquor, predominantly in Chandel district. Apart from fixing accountability,...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/pradeep-c-nair-manipur-let-christmas-herald-a-new-dawn-of-peace-2012381)
 
 ---
 
@@ -21943,342 +22147,6 @@ Sushant teaches English at VIT, Vellore; Navneet teaches Education at CUHP, Dhar
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/war-economy-how-defence-budgets-fuel-global-conflict-not-peace-4142318)
-
----
-
-## 10 September 2026
-
-### Dangerous phase: On the crisis in West Asia
-*The Hindu · Editorial*
-
-The crisis in West Asia is escalating on two fronts. On Tuesday, the U.S. said that its forces had struck five Iranian oil tankers in the Gulf waters after what it claimed were Tehran’s attacks on U.S. warships in the region. Iran retaliated with a massive ballistic missile attack on the Muwaffaq Salti U.S. air base in Jordan and vowed to respond with greater force to every U.S. attack from now on. It has also announced a new restricted zone in the Strait of Hormuz, warning commercial ships against crossing it under American naval escort. Separately, Yemen’s Houthis, who are closely aligned with Tehran, launched an attack on Saudi Arabia, wounding dozens. Riyadh has vowed a response. The Houthis, who control northern Yemen and parts of its Red Sea coast, have already enforced a naval blockade of Saudi Arabia’s western ports and launched an offensive against the forces of Yemen’s Saudi-backed government in Taiz and Mocha. With both the Strait of Hormuz, which connects the Persian Gulf with the Gulf of Oman, and the Red Sea, a critical trade channel between Europe and Asia, remaining flashpoints, a horizontally escalating conflict from Tehran to Jordan and Riyadh to Bab-el Mandeb threatens to plunge the entire region into an economic and security abyss.
-
-The current phase of the conflict could prove to be deadlier for several reasons. The U.S., which in the recent past has used intense military strikes and economic strangulation as separate policy tools in an attempt to force Iran to surrender, is now using both simultaneously to exert maximum pressure on Tehran. The U.S. naval blockade has largely prevented Iran from exporting its oil, while the American naval escort to a limited number of ships out of the Strait of Hormuz has helped Washington blunt the impact of Iran’s chokehold on the waterway on global energy prices. But President Donald Trump was wrong if he thought his maximum economic and military pressure would force Iran to make concessions. Iran, instead, decided to escalate the conflict by attacking American warships outside the Persian Gulf, fully aware that this would invite a stronger U.S. military response. Iran appears to believe that it has a window of opportunity with the U.S. heading into its midterm elections within weeks and Mr. Trump remaining politically weak at home. If Iran’s strikes on U.S. military vessels signal a clear decision at the top to escalate the conflict, its missile attack on U.S. bases in Jordan suggests that Tehran has been rebuilding its strike capabilities — capabilities that Mr. Trump had claimed were destroyed. As neither Washington nor Iran seems ready to step back from the precipice, the war is set to enter a more dangerous phase with global economic implications.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/dangerous-phase-on-the-crisis-in-west-asia/article71447652.ece)
-
----
-
-### Ray of hope: On courts and reflexive arrests
-*The Hindu · Editorial*
-
-The district administration in Noida, Uttar Pradesh, went to great lengths to detain 25-year-old Delhi University law student and activist Akriti Chaudhary on April 11, 2026, in connection with protests by workers in the city. But on September 2, the Allahabad High Court quashed her National Security Act (NSA) detention, terming it an “abuse of the draconian preventive detention law” and came down heavily on the administration. The High Court’s intervention is a silver lining in the dark cloud of extreme executive arbitrariness that is smothering the democratic soul of India. It termed the Noida administration’s conduct “despotic”, its allegations against the activist a “concocted story”, and noted that the District Magistrate had passed the NSA detention order “without application of mind”. Without mincing words, the High Court warned that an unhinged bureaucracy could reduce the State of Uttar Pradesh to an “Orwellian dystopia”. The Division Bench of Justices Atul Sreedharan and Achal Sachdev ordered compensation of ₹5 lakh for Ms. Chaudhary, which is to be deducted from the salaries of the officers concerned. The facts of the case were brazenly in contradiction with the claims of the police and the district administration, but it also took a rigorous and conscientious Bench to provide this relief. It noted in its order that Ms. Chaudhary was already in the custody of the police when the violence that she is accused of took place.
-
-The relief from the High Court has not set the activist free, as she is named by the U.P. Police in 11 other cases. It will be a long journey of legal battles to get her the freedom that every citizen in a democratic country deserves. That the police would go to such an extent to make life difficult for someone who stood up for the underprivileged must shock the conscience of the nation. Between April 10 and 18, 2026, industrial and contractual workers in Noida had staged protests demanding a wage hike and wage parity with neighbouring Haryana. On April 13, the protests allegedly turned violent. The Noida Police claimed to have “strong electronic and videographic evidence” of incitement against Ms. Chaudhary, and it turned out to be merely that, a claim which could not be established. Ms. Chaudhary could receive legal support and media attention that hundreds of others in comparable situations cannot easily access, while the workers remain trapped in miserable conditions because of oppressive business models and state policies that favour capital owners, with the promises made to them still unfulfilled. Yet, the Allahabad High Court’s intervention in Ms. Chaudhary’s case is a ray of hope that democratic protests will be heeded rather than suppressed by the strong-arm tactics of the executive.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/ray-of-hope-on-courts-and-reflexive-arrests/article71447323.ece)
-
----
-
-### A Karnataka powered by many economic engines
-*The Hindu · Opinion*
-
-A State’s development story cannot be the story of its capital alone. Bengaluru is indeed India’s pride and the city that has placed Karnataka on the global map. From Information Technology (IT), startups, aerospace and biotechnology to global corporations and new-generation entrepreneurs, Bengaluru has everything that makes it the pillar of India’s economy.
-
-But when opportunities are concentrated in one city, so is the pressure. With a population of around 12.5 million and over 11.5 million vehicles, Bengaluru is already facing enormous pressure on its roads, housing and infrastructure. We need to change the pattern of people from rural areas and other cities migrating to Bengaluru in search of opportunities. This is why cities such as Delhi and Mumbai have developed alternative growth centres such as Gurugram and Noida, and Navi Mumbai and Thane, respectively.
-
-[Read full article](https://www.thehindu.com/opinion/lead/a-karnataka-powered-by-many-economic-engines/article71448397.ece)
-
----
-
-### DC Edit | TN Hooch Trade: Punish Officials
-*Deccan Chronicle · Editorial*
-
-When a hooch tragedy struck Kallakurichi, a backward district in Tamil Nadu, in June 2024, taking a toll of 70 lives, besides sending 161 persons through hell in hospitals, it raised a plethora of questions on a wide range of issues relating to society and the obvious malfunctioning of the police, administrative and prohibition enforcement apparatuses. But there had been more to it, according to the one-man commission appointed to go into the circumstances leading to the disaster.
-
-Besides pointing fingers at the corrupt police force and village bodies, the Justice Gokuldas Commission blames the lack of development as a reason for the disaster by recommending establishment of industries in the district to create jobs for youth as a panacea.
-
-The illicit trade of bootlegging, carried out in a totally unscrupulous manner by mixing methanol to arrack that is banned in the state, with no concern for human lives, was the main cause for the disaster. The 484-page report, presented in the Assembly, alleged a strong nexus between the bootleggers and policemen, blamed the excise and revenue departments for serious lapses and recommended rehabilitation measures for the victims.
-
-It has sought legislative and administrative reforms to regulate the storage, transport and use of methanol to prevent recurrence of such events and asked for the families of victims to be taken care of, particularly orphaned children, by giving them priority access to government hospitals, for food, shelter, education and, in future, employment opportunities. Even survivors should be given low-interest loans for starting small ventures and also additional compensation, says the report, taking a compassionate, and not a victim-bashing, view.
-
-In fact, when the tragedy unfolded it was told the illicit arrack vendor with a sobriquet, ‘Kannukutti’ (young calf), was popular among the people and that his existence was common knowledge. But the report looks at the tragedy through the prism of the affected community’s economic and social backwardness, sans any judgement, with genuine human concern for the deprived people while being harsh on the failure and corruption of the powerful officialdom.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-tn-hooch-trade-punish-officials-1986257)
-
----
-
-### DC Edit | Why Govt Must Evolve Fairer Spectrum Policy
-*Deccan Chronicle · Editorial*
-
-The Digital Communications Commission (DCC) has approved a revenue sharing model recommended by the telecom regulator Trai for the administrative allocation of satellite spectrum, bringing India closer to the commercial rollout of satellite broadband.
-
-The companies will get spectrum for five years and they will be required to pay a spectrum usage charge (SUC) of five per cent of adjusted gross revenue (AGR), which will be lowered by one per cent in rural and remote areas. The decision will benefit companies such as Elon Musk’s Starlink, Bharti Airtel led Eutelsat OneWeb and Reliance Industries’ Jio Satellite, which are preparing to offer commercial satellite broadband services in India.
-
-Satellite broadband can connect remote villages, islands and border regions, where laying terrestrial networks is either difficult or uneconomical. However, the method chosen for allocating spectrum, a valuable public resource, could potentially to questions of fairness, transparency and equality.
-
-According to Section 4(4) of the Telecommunications Act, 2023, spectrum will ordinarily be assigned through auction but allows administrative allocation for services listed in its First Schedule. The 19 exempted services include certain satellite-based communication services. An administrative assignment does not involve competitive bidding, which was preferred by the Supreme Court.
-
-In Centre for Public Interest Litigation vs Union of India (the 2G judgment), a two-judge bench held that public auctions must be adopted for allocating spectrum to ensure fair price discovery. In its opinion for a Presidential Reference, the five-judge bench said competitive mechanisms like auctions are the baseline to maximise public revenue and avoid Article 14 violations, if finite resources are transferred to private entities for commercial profit. However, it said the state may adopt non-auction routes for public welfare and statutory mandates.
-
-Though the government is justified in choosing the administrative sanction of satellite spectrum because of its distinctive technical characteristics, the satellite broadband service providers are multinational companies and they do not come under the categories enlisted by the Supreme Court.
-
-The administrative allocation will put satellite broadband companies in an advantageous position compared to terrestrial telecom companies, who were forced to pay thousands of crores of rupee to stay in business. This creates two sets of companies targeting the same customers with the same product but with two different spectrum pricing, which violates the fundamental right to equality guaranteed by the Constitution under Article 14.
-
-Ever since the telecom sector opened to the private sector, India has taken many controversial U-turns. The 1994 policy preferred the discovery of annual fees for spectrum through auction, but the government introduced the revenue sharing model in 1999. Initially, mobile meant GSM, but later local WLL operators were allowed to offer services across the nation. In 2012, the auction route was brought back. In 2013, companies with cheaper Broadband Wireless Access spectrum, which could be used only for data services, were allowed to offer calls over their data spectrum.
-
-Inconsistent policies are one of the major reasons that prevent foreign capital from coming into India. The government, therefore, should ensure that its policy on satellite spectrum does not end up in litigation by taking public opinion and evolving consensus on the issue.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-why-govt-must-evolve-fairer-spectrum-policy-1986268)
-
----
-
-### Forget GDP Nos., Can Indian Household Incomes Keep Up?
-*Deccan Chronicle · Opinion*
-
-India’s GDP numbers have become a war zone. Economists, statisticians and politicians continue to fiercely contest one another’s methodologies and motives.
-
-But an ordinary Indian does not live inside those figures. She is concerned with whether this month felt easier or harder than the same month last year. The economy arrives at the household not as aggregate growth but as rent, school fees, groceries, medical bills, a son or daughter still waiting for a job, lack of a salary hike or a business doing less well than it used to. She worries whether the family income is keeping pace with the cost of living and whether there are enough savings to pay the EMI or absorb a sudden shock.
-
-I was reminded of this recently while talking to a young man in his early thirties at my neighbourhood café in south Delhi. He worked in finance, lived with his parents and earned a decent salary. He was unmarried, and had no immediate financial anxiety in his own life.
-
-But many of his friends, he said, had taken loans; some had even borrowed to get the latest smartphone or fund a holiday. The young, he said, wanted to live in the “now.” The basic calculation was that things would get better: salaries would rise, careers would progress and tomorrow’s income would take care of today’s borrowing.
-
-But, as a finance professional, he could also see the large “if” lurking behind that assumption. What if salaries did not rise as expected? What if someone was laid off and took months to find another job at the same pay? The EMI would not disappear in the meantime. Nor would the rent, school fees or medical bills. Borrowing helps people aspire and cope with the present. It also assumes that tomorrow will be better.
-
-That conversation brought home what is sometimes missed when the economic debate becomes a contest over headline numbers.
-
-Urban India is changing not only in what people earn and consume, but also in how they finance the lives they want. The city life many Indians want has a price — homes, furnished apartments, vehicles, good education for their children and the other markers of a better life all require money, often long before the hoped-for income has actually materialised. Today, credit is no longer that difficult to obtain for many people. The lending landscape has expanded well beyond traditional banks, making borrowing faster and more accessible than it once was. Loans against gold jewellery have also taken off in a big way in the last few years.
-
-The question therefore is not whether borrowing is necessarily bad. Credit can help people buy homes, build businesses and manage legitimate needs. But what happens when borrowing becomes part of the way people maintain their present standard of consumption on the assumption that their future incomes will keep rising? Given the global turmoil and uncertainties, the nagging big ‘if’ persists. What does national growth feel like for people whose job prospects and incomes are not rising?
-
-According to the Reserve Bank of India’s (RBI) June 2026 Financial Stability Report, India’s household debt has climbed to 45.5% of Gross Domestic Product (GDP) by September 2025. The rise in household borrowing is driven primarily by non-housing retail loans, with consumption-related borrowing a major driver. Non-housing retail loans have climbed to 58.4% of household borrowing by March 2026.
-
-The young finance professional I met was not opposed to borrowing. But he was acutely aware of the assumption built into it. The assumption is that the future will be kinder to the borrower than the present. Salaries will rise. Careers will progress. Employment will continue. A temporary squeeze will remain temporary. But if that chain breaks, the arithmetic changes very quickly. An EMI remains an EMI whether the salary has risen or not, even amid layoffs and a potential spike in AI-related redundancies. What does growth feel like when good jobs are scarce, and incomes stand still for millions?
-
-Arguably, India’s household debt-to-GDP ratio is lower than that of many rich countries, but Indian households have much lower incomes and thinner financial buffers, so a rise in debt can leave them more exposed when income falls or an unexpected expense arrives. In India, a lost gig, a hospital bill or a failed monsoon can still mean a moneylender or a gold loan. Formal household debt is also only part of the picture; informal credit sits on top and does not show up comprehensively in official data. When both rise together, distress can be acute.
-
-If you go by headlines, the debate over India’s gross domestic product is the big story. Equally important is how Indian households are negotiating the economy that the GDP number describes. The increase in household debt has coincided with a fall in net household financial savings, given that people are using larger portions of their income to repay loans. Household financial savings temporarily surged during the Covid pandemic, as lockdowns curtailed consumption,...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/forget-gdp-nos-can-indian-household-incomes-keep-up-1986276)
-
----
-
-### Time For SCO To Refine Focus & Work On A Few Key Areas
-*Deccan Chronicle · Opinion*
-
-The Charter of the Shanghai Cooperation Organisation (SCO) was adopted in 2002 by the six original members; the two regional Giants China and Russia and four Central Asian Republics — Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan. The Charter defines among its goals promotion of “effective regional cooperation” in politics, trade economy, defense, law enforcement, S&T etc. Also, SCO is a forum for “multidisciplinary cooperation in the maintenance and strengthening of peace, security and stability in the region and promotion of a new democratic, fair and rational political and international order”.
-
-Initially the focus of the activities of SCO was firmly on the Central Asian Region (CAR).
-
-But gradually the operational area of the ‘region’ expanded to include Northern part of the Indian sub-continent with the admission of India and Pakistan as members in 2017.
-
-There was a certain logic to this evolution as North India and Pakistan are civilisational, historically and culturally a continuum of Central Asia.
-
-Subsequently, the two main drivers of SCO — China and Russia — worked together to admit Iran in 2023 and Belarus in 2024. This was in the background of deteriorating US-Iran relations and Russian aggression against Ukraine in February 2022. These new members were globally seen as an attempt to give an anti-West direction to the SCO. But the four Central Asian countries, India as well as Pakistan were not comfortable with any anti-West trajectory. At the 26th SCO Summit at Bishkek on August 31, 2026, President Sadyr Japarov, as chairman, clearly stated that “SCO will be free from bloc thinking and confrontation and serve as a platform for strengthening trust and ensuring peace and stability”.
-
-The SCO Summit in Tianjin in 2025 as well as the Bishkek Summit have reaffirmed that Central Asia is the core area of the SCO. However, the words “Central Asia” went missing from the statements of the major non-Central Asian leaders at Bishkek.
-
-Prime Minister Narendra Modi stated that “…. SCO has developed a strong tradition of dialogue and co-operation across the vast expanse of Eurasia”. In his statement Russia’s President Vladimir Putin noted that “SCO has de facto become the largest regional association…. on our shared Eurasian continent”.
-
-At the Bishkek Summit, there were 15 dialogue partners of SCO — Armenia, Azerbaijan, Bahrain, Cambodia, Egypt, Kuwait, Laos, Maldives, Myanmar, Nepal, Qatar, Saudi Arabia, Sri Lanka, Turkey and UAE. There does not appear to be any geographical criterion to qualify to become a Dialogue Partner.
-
-A question to be answered is whether SCO is evolving into a Eurasian regional organisation.
-
-In the last 25 years, the Central Asian republics have transformed themselves into confident sovereign republics with growing strategic autonomy. These five countries are looking for investments, and road and rail connectivity towards South Asia, Iran and Turkey, as all the five are landlocked. They also need technology, trade and employment for their growing young populations.
-
-For their development Central Asian republics have now institutionalised a joint approach towards extra regional powers in the CAR -5+1 format. Even with China and Russia, they decide their aid and development agenda in this format rather than through SCO. The Second CAR-China Summit was held in Astana in June 2025 and Second Russia-CAR Summit was held in Dushanbe in October 2025.
-
-An important initiative of SCO was to establish in 2005 a “SCO Contact Group on Afghanistan” as a regional diplomatic mechanism created to address security and counter-terrorism. The group became inactive in 2009 but was revived in 2017 at deputy foreign minister level. After the Taliban takeover of Afghanistan in August 2021, the group has again paused its formal operations. On Afghanistan, the Central Asian republics now have their own separate and pragmatic approach with Uzbekistan playing a leading role for economic engagement with Kabul.
-
-In three decades of independent existence the CAR nations have now become more cohesive.
-
-There is a new generation of leaders except in Tajikistan. After Shavkat Mirziyoyev became President of Uzbekistan in 2016 he has pushed for more regional dialogue, and Summits of Central Asian leaders are now regularly held to coordinate policies and strategy.
-
-In Bishkek, on the future agenda for SCO, there were some differences in emphasis and priorities.
-
-Prime Minister Narendra Modi suggested that for the next 25 years, the people-to-people ties should be at the center of SCO co-operation. A victim of Western sanctions, Russia’s President Vladimir Putin singled out strengthening of commercial ties between member states and encouraged settlement in national currencies. China’s President Xi Jinping put “development first” for SCO to “open up the prospects for shared prosperity”.
-
-He exhorted the members to “taking security as a key goal, and foster an environment of common security”.
-
-At the 26th Summit,...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/time-for-sco-to-refine-focus-work-on-a-few-key-areas-1986263)
-
----
-
-### Teachers belong in classrooms
-*Deccan Herald · Editorial*
-
-The primary duty of teachers is to teach, but in Karnataka, as in many other states, they spend more time outside classrooms than within them.
-
-In a memorandum to Chief Minister D K Shivakumar, teachers have complained of increasingly being treated as clerks, with much of their time consumed by non-academic tasks.
-
-They are routinely pulled away for election duty, surveys, and census; many were diverted for the Special Intensive Revision (SIR) exercise for a month. Even in schools, they spend considerable time updating the Student Achievement Tracking System (SATS) and other departmental portals.
-
-Technical glitches, slow servers, and inadequate digital infrastructure, particularly in rural schools, can make this work even more time-consuming, sometimes extending beyond school hours.
-
-‘Zero-Teacher’ schools reflect state's deepening education crisisTeacher in Karnataka writes letter in blood to education minister over lack of fundsThe teacher who forgot everythingThe state already suffers from an acute shortage of teachers, and every day a teacher spends away from the classroom is a day of lost instructional time. In understaffed schools, the absence of even one teacher can disrupt classes altogether.
-
-For students who need additional attention, particularly those requiring remedial support, such interruptions can have lasting consequences. Teachers also lose time needed for lesson preparation, assessment, and meaningful interaction with students. This leads to a backlog in syllabus completion, putting undue pressure on the students.
-
-Administrative fatigue also inevitably affects classroom engagement and learning outcomes. The irony is that the government has already diagnosed this problem.
-
-One of the eight education guarantees announced recently promises to relieve teachers of non-academic responsibilities by providing adequate non-teaching staff. The government also aims to build one of the best public school systems in the country over the next three to five years – a tall order unless teachers remain in classrooms where they belong.
-
-The government has already brought legislation to prevent teachers and lecturers from being transferred or deployed to non-teaching posts. Logically, this principle should apply to clerical, administrative or unrelated government duties, except in narrowly defined emergencies.
-
-However, the statutory nature of electoral and census duties may be an impediment. The Centre should address this so that teachers are not treated as the easiest available workforce. The state must fulfil its promise of appointing non-teaching staff without delay.
-
-What is urgently required is a firewall between teaching and non-teaching responsibilities. The Chief Minister has announced that teachers will be accorded the prefix ‘Tr’, akin to doctors and professors. The most meaningful way to honour the profession is to allow teachers to do what they are best at – teach.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/teachers-belong-in-classrooms-4141020)
-
----
-
-### The making of a preventable tragedy
-*Deccan Herald · Editorial*
-
-The collapse of a building in Delhi’s Satya Niketan, which killed at least seven people, had all the markings of a tragedy foretold – a familiar detail being that the building, functioning as a paying-guest facility, was an unauthorised construction with poor safety systems.
-
-It has been reported that the building was originally sanctioned as a ground-plus-one structure but was expanded with additional floors without the necessary permissions.
-
-This collapse extends a series of incidents involving unsafe and unauthorised buildings, illegal alterations and extensions, commercial misuse of residential properties, and abject failure of regulatory supervision.
-
-Four years ago, Satya Niketan witnessed a three-storey building collapse while under renovation, killing two people. Sunday’s tragedy also exposes a culture of exploitation in areas near universities and educational institutions, where students are forced to live in unsafe conditions.
-
-Delhi, one of India’s major educational centres, has consistently failed to provide safe and affordable accommodation for the thousands of students who land in the city every year to pursue opportunity and a better life.
-
-Delhi building collapse: Three truckloads of debris filled in basement before tragedy, say policeDelhi building collapse: Two-day police custody for owner's son, PG operator, contractor'Don't send your children to Delhi to study': Father who lost his young son in building crashSimilar incidents and fire tragedies have occurred in other areas of the city, including Vivek Vihar and Malviya Nagar, each exposing abysmal enforcement and entrenched corruption.
-
-The costs are irreversible.
-
-The Delhi High Court said that apart from the owner of the paying-guest facility, the Municipal Corporation of Delhi (MCD), which erred as an enforcement agency, and the Delhi University (DU), which failed to provide adequate housing facilities to its outstation students, were responsible for the tragedy.
-
-The High Court has directed the MCD to conduct an executive-level inquiry. A case has been registered, officials suspended, and the owner of the building arrested.
-
-However, legal proceedings typically drag on for years, and the suspended officials, if history is any indication, are likely to rejoin service. Real, systemic accountability is rarely fixed.
-
-This causes preventable incidents to recur. Even with a ‘triple-engine sarkar’ at the helm, Delhi has suffered because of poor administrative oversight. It has struggled under the weight of its expansion, facilitated by rampant violation of building rules.
-
-However, this pattern of negligence is not limited to the national capital. India’s cities are increasingly witnessing the rise of illegal constructions and unsafe paying-guest facilities. Building collapses are one fallout of unchecked urban sprawl.
-
-Given this backdrop, the Supreme Court’s proposal for pan-India safety audits of all paying-guest and student accommodations is a crucial and necessary intervention. It should lead to clearer, universal compliance mechanisms and certain punishment for corrupt officials.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/the-making-of-a-preventable-tragedy-4141019)
-
----
-
-### From watching Om Puri and Naseeruddin Shah to finding my own stage
-*Deccan Herald · Opinion*
-
-Recently, I performed in a skit as part of a school’s annual day function. No, I am no schoolgirl with stars in my eyes. I had recently reconnected, after a long time, with a theatre actor-couple, quite active in Delhi's vibrant theatre scene, one among the many unsung heroes staging small-scale productions relentlessly, without much remuneration or recognition coming their way.
-
-Having watched stellar performances by stalwarts like Om Puri, Naseeruddin Shah and Shabana Azmi, to name a few, in award-winning films in the good old Doordarshan days as a teen, I had always aspired to train at their alma mater, the National School of Drama (NSD).
-
-I was forever charmed by the world of performing arts, its players and the world they inhabited. So, on a whim, I applied to the theatre department at the Panjab University (often considered a stepping stone to NSD), along with the Mass Communication Department.
-
-Having cleared both the written exams, I dared not take the stage audition for the former, for I had never stepped on stage, except at my school annual functions earlier on.
-
-One look was enough: Remember the teachers who could silence a classroom without a word?Soon, marriage happened and brought me to Delhi. And thus began my long journey as a theatre buff, watching numerous shows at Mandi House, turning wistful as I went past the hallowed grounds of NSD. And my joy knew no bounds when my pre-teen son acted in a play with the actor couple.
-
-“Amma, don’t try to live your dreams through me. Why don’t you join them?,” my son retorted this time as I cajoled him to rejoin their group. It rang a bell somewhere and I got in touch with them.
-
-Soon, my son took charge of my rehearsals at home, as I struggled with the barely 10 one-liners I had in the production. I would just go blank and he would show me clips of Sir Anthony Hopkins, Heath Ledger, Joaquin Phoenix, and Al Pacino (all his favourites). “Ma, this is acting,” he would reprimand me and, in the process, make me more jittery.
-
-"You ought to have been the queen of the stage,” an old friend had exclaimed on hearing my inherited name. “Huh,” I remained clueless. “Ranganayaki means just that, doesn’t it?" she pointed out. My paternal grandmother answered to that name and I was supposed to have acquired it, as is the practice in many communities south of the Vindhyas.
-
-Anyway, I debuted on stage, butterflies in my stomach, my heart pounding, and mouthed my lines in a monotone without much fumbling, at the same venue where my son had done some 20 years back. For me, life had come full circle. And I am a middle-aged woman, full of dreams in my heart.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/from-watching-om-puri-and-naseeruddin-shah-to-finding-my-own-stage-4141021)
-
----
-
-### India is spending more on R&D. But where are the technologies, companies and jobs?
-*Deccan Herald · Opinion*
-
-The latest Department of Science and Technology (DST) numbers are encouraging. R&D spending has climbed from 0.64% of GDP in 2020-21 to 0.84% in 2023-24, and private companies now fund more than half of all research, a role government alone used to carry.
-
-But spending more is not the same as becoming an innovative economy. A country can pour money into laboratories for years and still fail to turn a discovery into a product or a job. The question that matters here is not how much it spends but what happens after: whether a laboratory idea becomes a technology in someone’s hands.
-
-Rising private spending does not mean companies can take over from the state on their own. A firm that discovers something valuable cannot prevent rivals from benefiting once a paper is published or an employee moves on, so it will always underinvest, however healthy its balance sheet.
-
-Private capital must drive defence R&DIndia’s tax code shows how easily this gets forgotten: a deduction for in-house research spending, once 200% under Section 35(2AB), fell to 150% in 2017, and to a flat, incentive-free 100% in 2020.
-
-The Anusandhan National Research Foundation, set up in 2023 for competitive, matching grants, requires companies to co-invest instead of simply rewarding whoever applies. Done well, such funding pulls in private investment rather than replacing it; left to a shrinking tax break, it risks doing the opposite.
-
-India’s scientists also publish more papers each year, but a paper is not a product. Patent filings by Indian applicants have risen from 13,066 in 2015-16 to a record 1.43 lakh in 2025-26, making India the world’s sixth largest filer.
-
-The Patent Office has struggled to keep pace: First Examination Reports fell 42% between 2023 and 2024 after a restructuring promoted nearly 370 examiners and left entry-level examination thin. Much of the delay further down the chain comes from a simpler problem: nobody is quite sure who owns the idea.
-
-When a researcher, their university, and the funding agency each make unclear claims, everyone has reason to be cautious rather than helpful. Settling ownership and licensing terms upfront would push discoveries towards the market instead of letting them sit.
-
-India’s research capacity also sits overwhelmingly in a small number of cities: Bengaluru for software, Hyderabad for pharmaceuticals, Pune for automotive engineering, and little in between.
-
-Researchers cluster because proximity to skilled workers and suppliers makes innovation cheaper and faster, so concentrating funding around a region’s existing strength beats spreading it thinly.
-
-What gets researched matters as much as where. The Mars Orbiter Mission was completed in 2014 for less than the cost of the Hollywood film it was compared with: proof that Indian science can do more with less when institutions are aligned.
-
-UPI, cheap enough for a vegetable seller and a software firm alike, is now spreading to countries facing the constraints India once had. Both show frugal innovation working. India needs more of it.
-
-None of this can be judged properly if India keeps measuring success by how much was spent and how many papers were published. Chase those numbers hard enough, and both will rise while the underlying economy stays unproductive.
-
-A better scorecard for 2047 would track how many patents are actually licensed and used, how many companies grow out of university research, and whether Indian technology shows up in exports and productivity.
-
-South Korea’s research spending was below 1% of GDP in the early 1980s, with the government covering more than half. Private industry took the lead only once that public foundation was in place.
-
-Korea’s research intensity is now among the world’s highest, well over 4% of GDP, setting the pace in semiconductors and batteries that India is chasing.
-
-If India’s spending keeps rising while its patent office stays understaffed, universities sit on unclear intellectual property, and research stays concentrated in three cities, the money will show up in next year’s DST report, not in the technologies, companies, and jobs it is meant to justify.
-
-None of this requires choosing between basic science and commercial research, or between public and private money. It requires building linkages between them that are currently missing.
-
-India in 2047 should not be judged by how much it spent on research or how many papers it published, but by whether what its laboratories discovered changed how people, in this country and beyond, live and work.
-
-The writer is an associate professor of Economics and Director, Centre for Economics, Law and Public Policy, at the National Law University, Jodhpur, Rajasthan.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/india-is-spending-more-on-rd-but-where-are-the-technologies-companies-and-jobs-4141022)
-
----
-
-### Two runners, one India | Modi chases cool, Ramabai chases school
-*Deccan Herald · Opinion*
-
-Addressing students at Delhi University's Shri Ram College of Commerce (SRCC), Prime Minister Narendra Modi claimed he was giving his critics a “homeopathic dose”, branding them "Dimagi Naxals”.
-
-Days later, in Beed, Maharashtra, a far more potent dose of reality unfolded: a 47-year-old widow, Ramabai Ranvir, ran a 3-km race in a sari and slippers, discarding the slippers when they became a hindrance, and finishing barefoot. She intends to use the Rs 3,000 prize she won to pay for her daughter's books.
-
-Modi's SRCC speech celebrated India's economic success and Gen Z's aspirations. Ramabai's story exposed the distance between such macroeconomic triumphalism and the reality faced by an ordinary mother trying to educate her daughter.
-
-Modi recalls how as Gujarat CM he toured villages in intense heat to promote girl child educationHer desperate barefoot run posed a question no critic had posed as sharply: if India is truly becoming prosperous and developed, why does something as basic as a child's education demand such extraordinary personal sacrifice from families like hers?
-
-A poor widowed mother delivered exactly the reality check that a speech at a commerce and economics college should have invited — and didn't, because Modi was addressing some of the most privileged beneficiaries of India's education system. Ramabai, by contrast, is fighting to keep her daughter from being excluded from that system by poverty. Her distress poses the more consequential question: what does economic growth feel like at the bottom of the ladder?
-
-What happened at Modi’s meetings at SRCC and later at Vadodara shows two things: first, Modi’s communication strategy is failing; and second, political problems cannot be solved with a linguistic spin.
-
-His political messaging has worked brilliantly for a decade, but now Modi faces a far less deferential generation — one that has turned social media, once his greatest strength, against him, converting the prime minister into meme material and dismantling the taboo against mocking him. The hierarchical relationship he carefully built through mass adulation and choreographing youth engagement has been inverted. He can no longer deliver monologues like ‘Mann ki Baat’ to a generation that talks back in a language he doesn't command.
-
-His desperation to connect with Gen Z was visible in both speeches. At SRCC, he reached for words like "OG" and "flex", telling students that being SRCC alumni was "flex" and that they were the real "OGs". At Vadodara, his youth outreach included a Y-shaped ramp and popular music — a fusion of Queen's 1977 hit We Will Rock You and Aari Aari from Dhurandhar. His speech invoked AI, skills, and future. The effect: a leader working overtime to appear fluent in a register not his own.
-
-Neither a cockroach, nor a Dimagi Naxal, yet… His references to the "naraz fufa" — the disgruntled uncle who appears at every family function only to complain — were aimed at Opposition critics, but the joke more suited to a wedding didn’t fit into Gen Z's idiom. Paired with "flex" and "OG”, Modi's efforts produced cringe rather than connection. Slipping into a middle-aged register he came across as an elderly figure impersonating youth culture rather than belonging to it.
-
-In Modi's usage, a naraz fufa objects to everything and stays perpetually dissatisfied — but the label flips easily. Critics can just as well say it applies to him as someone who can't stand being mocked by the young, who call his government to account and refuse to accept his touted achievements as self-evident truths. This is where Gen Z’s irreverence can flip the insult and Modi’s outreach begins to unravel.
-
-Some social media posts have turned the metaphor back on Modi, casting him as the irritable relative. His bid to be Gen Z's cool uncle by giving them a new, supposedly funny target has failed. Besides, this generation may not want a cool uncle at all. It may simply want him out of the way.
-
-From Naxalbari to ‘Dimagi Naxal’: How a political label became a debate over dissentThe deeper problem is that Modi is trying to resolve a political problem with linguistic spin. But can he appropriate generational rebellion without conceding its political grievances? He is asking the entire political establishment for a Gen Z outreach but will adopting the language of youth help in co-opting those who are challenging the authority of the establishment itself?
-
-The problems of Indian youth are not one of vocabulary or language — they are structural rather than verbal. They relate to youth unemployment, fairness and accountability in exams, policing, inequality, and their sense that established institutions do not listen to them. Using Gen Z slang or calling the Opposition naaraz fufa cannot answer these grievances. They did not stay protesting for seven weeks on the streets of Delhi so that the prime minister could learn their youthful patois to talk about Viksit Bharat and AI.
-
-This is where Ramabai’s three-kilometre run calls out Modi’s narrative. She may well be optimistic about India’s future, but she has a bill to pay — for school fees and books for her daughter. Viksit Bharat requires money here and now for Ramabai and her daughter. And for that she must run desperately — putting one bare foot in front of another to run to the finishing line. In doing so, she has converted youth aspiration from a slogan into a material question.
-
-Modi exhorts India’s youth by talking of aspirations, skills, AI, entrepreneurship, and the future. Ramabai asks a more basic question: ‘How can my daughter afford to reach that future?’ Her worry is that if education, examinations, and employment are the steps of the ladder to the future, how her daughter can be enabled to climb that ladder.
-
-Modi is trying to establish cultural proximity to Gen Z to demonstrate that he is young in his thinking. But Ramabai’s daughter does not need the prime minister to sound young — she needs an educational opportunity that her family can afford.
-
-Ramabai does not fit any of the categories that Modi uses to denigrate his critics — she is not angry, she is not a critic, and she does not complain about everything around her. She is struggling to make the system work for her daughter — and this is where Modi’s rhetorical trick collapses. Her poverty is a fact, not an opinion. In her run to meet the costs of her daughter’s education, Modi’s spectacle of power meets the spectacle of necessity.
-
-Both Modi and Ramabai are running -- one trying to keep pace with Gen Z, the other running for the next generation.
-
-Bharat Bhushan is a New Delhi-based journalist.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/two-runners-one-india-modi-chases-cool-ramabai-chases-school-4141371)
 
 ---
 
