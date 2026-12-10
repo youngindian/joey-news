@@ -1,3 +1,446 @@
+## 10 December 2026
+
+### End of Jewish state: Netanyahu attacks Eisenkot's proposed government
+*India Today World Desk · world*
+
+Israeli caretaker Prime Minister Benjamin Netanyahu on Thursday accused opposition leader Gadi Eisenkot of aligning with Arab parties that seek to end Israel's identity as a Jewish state, as the Knesset prepared to vote on a proposed government that could end Netanyahu's long tenure in office.
+
+In a post on X, Netanyahu shared a video featuring Arab leader Jamal Zahalka, alleging that he had described full citizenship for Arabs as a step towards ending the Jewish state.
+
+“These are Eisenkot’s partners in the dangerous government: ‘Full citizenship for Arabs — the end of the Jewish state,’” Netanyahu wrote.
+
+Zahalka, a former Knesset member and current head of the High Follow-Up Committee for Arab Citizens of Israel, is heard saying in the video: “Full citizenship for Arabs — the end of the Jewish state. There is no Jewish state. Instead of citizenship (Israeli citizenship) being a sword at our throats — it has become a tool in our hands.”
+
+The remarks came hours before the Knesset was scheduled to hold a confidence vote on Eisenkot's proposed government. If approved, the new administration would bring an end to Netanyahu's tenure as prime minister. He has served as Israel's prime minister for 19 of the past 30 years.
+
+### EISENKOT CLOSE TO FORMING NEW GOVERNMENT
+
+Former Israeli army chief Gadi Eisenkot was close to securing enough support to replace Netanyahu as prime minister on Thursday, despite defections by some of his supporters, Reuters reported.
+
+Eisenkot has assembled a coalition comprising right-wing, centrist, left-wing and ultra-Orthodox parties. The grouping has marginally more support in the 120-member Knesset than Netanyahu's nationalist-religious bloc, although neither has an overall majority.
+
+To take office, Eisenkot would need Arab-led parties to abstain from the confidence vote. However, after at least three lawmakers from parties in his coalition indicated that they would withhold support, he could need at least one Arab-led party to vote in favour of the government.
+
+The proposed arrangement has exposed divisions within Eisenkot's coalition, particularly over its reliance on parties representing Arab citizens of Israel.
+
+The Arab-led Ra'am and Joint List parties, which together won 19 seats in parliament, have rejected Netanyahu's characterisation of them as supporters of terror.
+
+Eisenkot accused Netanyahu of deepening divisions and fuelling hatred. In a social media post, he said his aim was to bring about political change, unite Israelis and strengthen the country's security.
+
+### NETANYAHU TARGETS ARAB PARTIES' ROLE
+
+Netanyahu has repeatedly criticised Eisenkot's reliance on parties representing Israelis of Palestinian heritage, who make up around a fifth of Israel's population.
+
+In a statement late on Wednesday, Netanyahu described the proposed administration as "the government of the left and supporters of terror, the enemies of Israel".
+
+Eisenkot, a former army chief, is expected to adopt a softer approach than Netanyahu on the Palestinian issue, including curbing settler attacks on Palestinians in the occupied West Bank. However, he remains opposed to an independent Palestinian state and is considered a security hawk.
+
+His proposed government is also expected to include Avigdor Lieberman as defence minister, former opposition leader Yair Lapid as foreign minister and Liran Avisar Ben-Horin as finance minister, who would become Israel's first woman to hold the post.
+
+The inclusion of the ultra-Orthodox United Torah Judaism party has also created potential differences within the coalition over military service exemptions for religious students and funding for religious schools.
+
+Netanyahu has vowed to mount a strong opposition to Eisenkot's government. He also faces a corruption trial and possible scrutiny over security failures preceding the Hamas-led October 7, 2023, attacks.
+
+\- Ends
+
+---
+
+### From breaking Kairon family's stronghold to death in jail: Laljit Bhullar's story
+*Navjot Singh Sidhu · general*
+
+It was March 13, 2022. A massive victory parade rolled through the streets of Amritsar following the Aam Aadmi Party's historic victory in Punjab. Supporters from across Punjab and other parts of the country had gathered to celebrate the party's sweeping mandate of 92 of the 117 Assembly seats.
+
+For established political parties such as the Congress and the Shiromani Akali Dal, it was a crushing defeat.
+
+White and blue flags, saffron turbans and jubilant supporters dancing to the tunes of 'Mera Rang De Basanti Chola' filled the streets. Among them were several newly elected legislators, mingling with ordinary people without security personnel or the trappings of official protocol.
+
+I remember newly elected Nabha MLA Dev Mann calling out to me, asking me to interview him. A little further ahead, Hoshiarpur MLA Bram Shanker Jimpa was having tea with his associates.
+
+### 'NOW WATCH HOW WE CHANGE PUNJAB'
+
+Towards the end of the victory parade, I met Laljit Singh Bhullar, who was sitting on a scooter outside a sweet shop with his associates.
+
+The moment I heard the familiar Majha dialect, I turned towards him.
+
+"Madam ji, assi vi Patti ton jit ke aaye haan," he said. (Madam, I too have won from Patti.)
+
+Coming from the Majha region myself, I immediately connected with him through the familiarity and warmth of his dialect.
+
+His victory was significant. Patti had long been a political stronghold of the influential Kairon family.
+
+"Hun vekhyo kiven Punjab nu badalde haan," he told me enthusiastically. (Now watch how we change Punjab.)
+
+After the formation of the Bhagwant Mann government, Bhullar was inducted into the Cabinet and entrusted with important portfolios, including transport and prisons.
+
+More than four years later, that conversation came back to me when news broke of his death inside Amritsar Central Jail.
+
+### FROM CABINET MINISTER TO JUDICIAL CUSTODY
+
+In March 2026, Bhullar found himself at the centre of a controversy following the suicide of Gagandeep Singh Randhawa, an official of the Punjab State Warehousing Corporation.
+
+Bhullar resigned from the Punjab Cabinet on March 21 and was arrested two days later. A chargesheet was filed against him in May.
+
+Nearly nine months after his resignation, on December 10, Bhullar died in judicial custody at Amritsar Central Jail.
+
+His family has alleged that he was subjected to harassment and murdered in custody. The circumstances surrounding his death remain under investigation.
+
+### TWO DIFFICULT QUESTIONS FOR THE MANN GOVERNMENT
+
+The death of a former Cabinet minister and sitting MLA in judicial custody raises questions for the Bhagwant Mann government that extend beyond the Patti constituency.
+
+Ahead of the 2027 Assembly elections, the government faces two distinct questions.
+
+The first concerns the death of a government official and the alleged involvement of a then-serving minister. The second concerns the death of a sitting legislator in judicial custody and the accountability of the prison administration.
+
+The latter assumes particular significance because Bhullar himself had once held the prisons portfolio.
+
+### AN ELECTION ISSUE FOR THE OPPOSITION?
+
+AAP has consistently projected itself as an honest and corruption-free political alternative in Punjab.
+
+The allegations against Bhullar and his subsequent death in judicial custody have raised questions about corruption, administrative accountability and prison security.
+
+The Opposition has already begun demanding an independent investigation into Bhullar's death and the resignation of the Chief Minister.
+
+With Assembly elections due in 2027, the government's handling of both cases is likely to come under greater political scrutiny.
+
+### THE BATTLE FOR THE KAIRON FAMILY'S TRADITIONAL STRONGHOLD
+
+The Patti Assembly constituency in Tarn Taran district has a distinct political history, shaped largely by the influence of the Kairon family.
+
+Of the 16 Assembly elections held in Patti, the Shiromani Akali Dal won nine, while the Congress secured six victories.
+
+Former Punjab Chief Minister Partap Singh Kairon won the constituency on a Congress ticket in 1952. Akali Dal leader Adesh Partap Singh Kairon subsequently won four consecutive elections in 1997, 2002, 2007 and 2012.
+
+In 2022, Bhullar defeated Adesh Partap Singh Kairon by a margin of 10,999 votes, bringing the constituency into AAP's fold.
+
+### CAN AAP RETAIN BHULLAR'S POLITICAL BASE?
+
+Bhullar had announced in November that he would not contest the 2027 Assembly elections.
+
+Following his arrest, AAP appointed Jaskanwar Singh Gill, popularly known as Jassa Patti, as the constituency in-charge and subsequently named him its candidate from Patti.
+
+Following Bhullar's death, the challenge for AAP's new local leadership will be to retain his supporters and consolidate the political ground the party gained in 2022.
+
+### A TEST OF AAP'S POLITICAL CREDIBILITY
+
+Beyond electoral calculations, Bhullar's death raises larger questions about governance and accountability in Punjab.
+
+Will the Punjab government order an independent judicial inquiry into his death? Will the legal proceedings in the Gagandeep Singh Randhawa case proceed transparently? Can AAP's new leadership in Patti retain Bhullar's political base?
+
+I remember the enthusiasm with which Bhullar spoke that afternoon in Amritsar about changing Punjab. His words reflected the confidence of a party that had swept to power promising to transform the state.
+
+More than four years later, as AAP prepares to seek another mandate, the circumstances surrounding his death have left its government with difficult questions to answer.
+
+\- Ends
+
+---
+
+### Hillary Clinton takes dig at Trump’s deportation record, says Clinton & Obama did more
+*Gokul Ankari · politics*
+
+US ex-Secretary of State Hillary Clinton
+
+Former US Secretary of State Hillary Clinton has questioned President Donald Trump’s immigration enforcement record, arguing that his administration has deported fewer migrants than those of previous presidents despite making mass deportations a central policy priority.Speaking on Tuesday’s episode of the High Stakes podcast, co-hosted by Kara Swisher, Clinton said Trump’s enforcement campaign had involved incidents of violence while failing to match the deportation figures recorded under former presidents Bill Clinton, George W Bush and Barack Obama.“Here’s the great irony: Even though people have been shot and murdered in the streets by ICE agents with this big deportation push, he hasn’t even deported in his six years, first term and the two of this one, as many people as my husband did,” she said.Clinton added that she believed Bush and Obama had also deported more people without similar incidents involving federal immigration agents. Swisher acknowledged that Trump had secured the US border, a point Clinton said deserved some credit, but maintained that his administration’s enforcement methods remained a concern.The White House rejected her assessment. Spokesman Davis Ingle told Fox News Digital that Trump’s immigration policies had produced record enforcement figures and accused Clinton of misrepresenting the administration’s performance.
+
+“Thanks to President Trump’s bold immigration policies, ICE has shattered the record for most arrests and deportations in the agency’s history,” Ingle said. He added that the administration would continue border enforcement and the removal of undocumented immigrants with criminal records.Department of Homeland Security figures show that Immigration and Customs Enforcement recorded more than 491,000 arrests and 483,200 deportations in fiscal year 2026.
+
+The department described both figures as the highest annual totals in the agency’s history.Former White House and Pentagon official Morgan Murphy also challenged Clinton’s comparison, arguing that the figures from her husband’s presidency included large numbers of migrants turned away at the border rather than people formally removed from the country.
+
+“Hillary Clinton is comparing bourbon to bananas. Most of the 12 million deportations under her husband were people caught at our revolving-door border and sent right back,” Murphy told the outlet.Murphy also pointed to the 1996 immigration law signed by Bill Clinton, arguing that the legislation established parts of the enforcement system used by the Trump administration.Historical data support the distinction between formal removals and border returns. The Migration Policy Institute estimates that 11.4 million of the 12.3 million deportations recorded during Bill Clinton’s two terms were returns, accounting for about 93% of the total. These included migrants sent back without undergoing formal removal proceedings.
+
+---
+
+### Average smartphone price goes up even as retailers report decline in post-Diwali sales
+*Vallari Sanzgiri · business*
+
+While premium smartphones continue to attract consumer interest and support higher ASPs, rising device prices are creating affordability challenges across the market, say experts. | Photo Credit: REUTERS/Manuel Orbegozo
+
+Average selling price of smartphones rose in 2026 even as 54 per cent mainline retailers in India flagged a decline in sales after Diwali this year.
+
+While 50 per cent reported lower festive season sales volumes compared to 2025, 67 per cent of retailers reported higher ASPs than last year, as per Counterpoint Research. The price was boosted by multiple rounds of smartphone price hikes throughout the year, which lifted device prices across segments. Further, 60 per cent of retailers said there were more enquiries for premium devices, as well as for entry-level and mid-range smartphones, suggesting that consumer interest is holding across price segments.
+
+“Consumers are increasingly dissatisfied at having to settle for lower specifications at the same price points they paid earlier. This is making them more cautious about spending, and many are postponing upgrades and holding on to their existing devices for longer,” said Counterpoint Research in its note, adding that 38 per cent retailers reported delayed purchases and 37 per cent observed a shift towards used and refurbished devices. Discounting on online and quick-commerce platforms added further pressure, cited as a challenge by 56 per cent of retailers.
+
+“While premium smartphones continue to attract consumer interest and support higher ASPs, rising device prices are creating affordability challenges across the market. At the same time, deep online discounting by brands on select models is adding pressure on mainline retailers. Going forward, brands will need to balance premiumization with affordability, while strengthening retailer profitability and channel competitiveness, to sustain momentum in mainline retail,” said Saurabh Kumar, Research Analyst at the firm**.**
+
+The higher ASP has done little to address retailer sentiment for the coming year as 44 per cent still expect smartphone sales volumes to decline in 2027. Retailers with a positive outlook point to expectations of more stable pricing, better affordability through discounts and financing, and a recovery in demand as consumers who delayed upgrades return to the market.
+
+“Retailers also want stronger support from brands: 59 per cent are seeking better margins, and 54 per cent want greater price parity between online and mainline channels,” said Poorva Goyal, Senior Analyst at Counterpoint Research.
+
+Published on December 10, 2026
+
+---
+
+### What are Account Aggregators?
+*Ashokamithran T · business*
+
+AAs provide data privacy, in addition to more customer data with the consent of the customer | Photo Credit: nespix
+
+**What is account aggregator framework?**
+
+Account Aggregators (AA) are companies that enable customer data sharing between two financial institutions in transactions. It is recognised by the Reserve Bank of India (RBI) as a non-banking financial company in its Master Directions in 2016. Of the four layers of NBFCs’—base layer, middle layer, upper layer and top layer—AA s will always be base layer, the RBI directions said.
+
+**What does an AA do?**
+
+It acts as an intermediary between two financial institutions and enable data sharing to enable service provisions. For instance, if customer who has an account in Bank A seeks a loan from Bank B, lending banks—called financial information user (FIU)—send a request the customers’ bank (Financial Information Provider) in order to enable the loan transaction., the AA provides the technological platform to enable data sharing.
+
+**Is sharing the data safe?**
+
+The framework rests on customer consent. The FIU will send the request for consent for data to the customer. Once the customer approves the data request for the FIP to share with the FIU, will his or her bank share the financial details with the banks that they are trying to borrow from. The data is also end-to-end encrypted akin to Whatsapp messages. This is not limited to banks. FIU include investment advisors, health and life insurance brokers, and stock brokers and portfolio managers.  FIPs include depositories and asset management companies, insurance and pension funds and GST network. 
+
+**How many AAs are there?**
+
+There are 11 major AAs. Anumati, CAMS, Pb Fintech are some of the major ones that provide this service. They are regulated by the Reserve Bank of India (RBI) and Sahamati, a self regulatory organisation below that having an oversight on the players.
+
+**How is data sharing with AA a better idea than the previous methods?**
+
+Earlier, banks used to send their representatives, scan documents physically and upload. In some cases, customers had to visit the branches to complete loan processes. Then there were digital uploads. Some banks used to digitally scrape customer information through net banking. These methods either have low privacy, high cost or are inconvenient, Sahamati said. AAs provide data privacy, in addition to more customer data with the consent of the customer. With RBI’s recent announcement in October, customers can now choose which AA they would like to share their data with.
+
+Published on December 10, 2026
+
+---
+
+### Indian rice export prices surge to 20-month high. What's driving the rise?
+*India Today Business Desk · general*
+
+Indian rice export prices rose to their highest level in more than 20 months this week, supported by steady demand from overseas buyers. Prices of Vietnamese rice remained unchanged, while Thai rice rates were largely stable, reported Reuters.
+
+India's 5% broken parboiled rice was quoted at $398-$404 per metric tonne, compared with $396-$401 a week earlier. The country's 5% broken white rice was priced at $400-$407 per tonne.
+
+### AFRICAN DEMAND SUPPORTS INDIAN RICE PRICES
+
+Demand from African countries remains steady as Indian rice is cheaper than supplies from competing countries, a Kolkata-based exporter said.
+
+However, India's rice production is expected to decline in the coming crop year. Summer-sown rice output is projected to fall 2.3% to 121.91 million metric tonnes in the 2026-27 crop year. This would be the first annual decline in a decade.
+
+### VIETNAMESE RICE PRICES REMAIN UNCHANGED
+
+Vietnam's 5% broken rice was offered at $475-$485 per tonne on Thursday, unchanged from the previous week.
+
+Traders said sales were slow as the Philippines continued to limit its rice purchases.
+
+A Ho Chi Minh City-based trader said buyers in the Philippines were willing to purchase rice, but the country's government was not granting Sanitary and Phytosanitary Import Clearance (SPS).
+
+The trader added that more SPS clearances from the Philippines government could push up Vietnamese rice prices and affect existing contracts.
+
+Thailand's 5% broken rice was mostly steady at $520-$530 per tonne, compared with $523-$530 a week earlier.
+
+Demand is coming from regular buyers in the Philippines, Malaysia and South Africa, a trader said.
+
+On the supply side, traders are waiting for next year's early harvest to get a clearer picture of production. There are also concerns about the impact of El Nino.
+
+Indonesia could resume buying rice early next year, the trader said.
+
+Another trader expects prices to remain firm until the end of the year, supported by regular customers replenishing their stocks. Supply is currently being held by rice millers, the trader added.
+
+### BANGLADESH RICE PRICES REMAIN HIGH DESPITE GOOD STOCKS
+
+Meanwhile, retail rice prices in Bangladesh remained high across the country despite adequate stocks.
+
+Accelerating domestic procurement and expanding open-market sales will be important in the coming weeks to bring down retail prices and stabilise supply.
+
+Bangladesh's local procurement drive for rice and paddy during the ongoing Aman harvesting season has yet to gain momentum, officials said.
+
+\- Ends
+
+---
+
+### Vedanta to invest ₹80,000 crore in Rajasthan for Hindustan Zinc expansion
+*PTI · business*
+
+Vedanta Group Chairman Anil Agarwal on Thursday announced an investment of ₹80,000 crore in Rajasthan to double the capacity of Hindustan Zinc Ltd over the next three to five years.
+
+He said the expansion would make the company the world's largest zinc and silver producer.
+
+The investment is over and above the ₹1 lakh crore investment committed by Vedanta last year. It is expected to generate lakhs of jobs and strengthen thousands of MSMEs in Rajasthan.
+
+Speaking at Pravasi Rajasthani Divas, Agarwal said Rajasthan is a land where divine energy resides. "I do not see anything that is not available in Rajasthan, whether above the ground or below it."
+
+He urged entrepreneurs to build downstream industries. “Set up downstream industries, bring technology. This is the age of AI."
+
+On critical minerals, he said, "You will see that in the next one or two years, we will become India’s biggest critical materials manufacturer.” He informed that work is in progress on materials that India imports and on which China has imposed curbs.
+
+The board of Hindustan Zinc had cleared the ₹80,000 crore expansion, which will take its annual zinc capacity to 2 million tonne and silver to 1,500 tonne.
+
+Hindustan Zinc is developing a Zinc Park in Bhilwara, enabling entrepreneurs to establish upstream and downstream zinc, lead and silver-based units with investments ranging from ₹5 crore to ₹500 crore.
+
+Opportunities also exist across copper, aluminium, and oil and gas.
+
+In oil and gas, Vedanta targets production of 3-5 lakh barrels per day with an investment of ₹20,000 crore, covering 10,000 sq km. The group is also aiming to develop 10 GW of renewable energy capacity through Serentica.
+
+Vedanta holds a 64.9 per cent stake in Hindustan Zinc Ltd.
+
+Published on December 10, 2026
+
+---
+
+### India's exports to FTA partners rise 22.1% to $42.2 billion in July-September: Niti Aayog
+*SECTIONS India's exports · general*
+
+India's exports to free trade agreement (FTA) partners increased 22.1% year-on-year to $42.2 billion in the July-September quarter of 2026-27, despite trade disruptions and geopolitical tensions, according to a Niti Aayog report released on Thursday.
+
+Imports from FTA partners grew at a slower pace of 9.1% to $72.5 billion, compared with a 13.2% increase in India's overall imports. This helped narrow the trade deficit with FTA partners to $30.3 billion in the second quarter from $31.9 billion in the corresponding period last year.
+
+In its 'Trade Watch Quarterly' report for July-September, Niti Aayog said India's expanding network of trade agreements was opening up more markets to domestic exporters on preferential terms.
+
+  
+
+Agreements with the European Free Trade Association (EFTA) countries, Oman and the UK came into force between October 2025 and July 2026. India also concluded negotiations on a free trade agreement with the European Union and signed a trade pact with New Zealand.
+
+Releasing the report, Niti Aayog Vice Chairman Ashok Kumar Lahiri said free trade agreements were delivering results but stressed the need to address domestic supply-side constraints and meet international standards to strengthen India's export competitiveness.
+
+The United States remained India's largest export market and its biggest source of trade surplus, at $9.3 billion. Exports to the US rose 25.2% to $25.4 billion during the quarter, when the additional US tariff on most Indian goods stood at 10%, compared with up to 50% a year earlier.
+
+Indian exporters also expanded their presence in other markets. Exports to the Association of Southeast Asian Nations (ASEAN) increased 62.4%, led by Singapore and Malaysia, while shipments to East Africa more than doubled.
+
+The report's thematic focus was on basic chemicals and trade in chemical products. Lahiri said India's chemical industry had developed a strong manufacturing base and export potential, but needed to focus on quality and sophisticated, value-added products to become a bigger participant in global value chains.
+
+Between 2015 and 2025, India's export share increased in 11 of the 15 leading basic chemicals and 12 of the 15 leading chemical products, the report said. It identified hormones, diagnostic reagents and biodiesel as segments with further growth potential.
+
+India exported basic chemicals worth $24.7 billion in 2025, up 7% from the previous year, while exports of chemical products rose 6.7% to $10.5 billion.
+
+To strengthen the sector's competitiveness, Niti Aayog recommended rationalising customs duties and tightening rules of origin. It also called for incentives to promote domestic production of critical intermediates, including operating expenditure subsidies linked to import dependence, export potential and single-source reliance.
+
+The report further suggested time-bound, single-window environmental clearances, a dedicated research and development fund or concessional financing for indigenous and priority technologies, and stronger regulatory data protection.
+
+Wider access to major importing markets could provide further opportunities for India's chemical exports, it said.
+
+(With PTI inputs)
+
+---
+
+### IBM and AWS launch APAC CoE to help enterprises scale AI businesses
+*BL Mumbai Bureau · business*
+
+IBM and AWS announced a five-year strategic collaboration to establish an APAC Center of Excellence to help organisations modernise core technology environments and put AI into production. The Indian region will be a focus market in this move.
+
+The Center combines IBM Consulting’s industry and engineering expertise with AWS-skilled practitioners, AWS cloud and AI services with the help of a dedicated team of specialists across ASEAN, Australia, and India. The Center will serve clients across Asia Pacific, including Hong Kong, Korea, and Taiwan.
+
+Organisations will be able to leverage more than 6,000 AI agents of IBM and assets deployable on AWS, alongside more than 40 proprietary accelerators and frameworks developed by IBM on AWS.
+
+These capabilities will help accelerate industry-specific AI use cases, initially focused on financial services, public sector, automotive, and energy and utilities, across areas such as customer service, IT operations, employee productivity, finance, and procurement.
+
+“Across Asia Pacific, organizations are moving from AI adoption to AI transformation. We can help more organizations accelerate their technological and cultural transformation, turning early momentum into lasting value,” said Jaime Vallés, Vice President, Managing Director, Asia Pacific, Japan and China, Amazon Web Services.
+
+“By combining Intelligence as Code, Forward Deployed Units, and IBM Enterprise Advantage on AWS, we can help clients tackle critical transformation priorities with the expertise and capabilities needed to drive sustained business impact,” said Juhi McClelland, Managing Partner, IBM Consulting APAC.
+
+Published on December 10, 2026
+
+---
+
+### FCRA Bill not to be tabled in Winter Session, may come in Budget Session: Sources
+*Himanshu Mishra · general*
+
+The Centre is unlikely to introduce the contentious Foreign Contribution (Regulation) Amendment Bill, 2026, during the ongoing Winter Session of Parliament and may instead seek to get it passed in the Budget Session, sources said. The proposed legislation, however, remains a priority on the government's legislative agenda, with the Centre looking to tighten provisions governing foreign contributions.
+
+Sources said the government would consider amendments suggested by its allies and the Dravida Munnetra Kazhagam (DMK) before moving ahead with the Bill.
+
+The development comes amid growing opposition to the proposed legislation and a demand for wider consultations by the Joint Parliamentary Committee (JPC) examining it. The 31-member panel, headed by BJP MP Sanjay Jaiswal, is also set to seek an extension of its tenure to hold further discussions and consult more experts before finalising its report.
+
+Jaiswal said on Wednesday that the committee needed more time to examine the proposed legislation. More than two dozen organisations, social activists, a former Supreme Court judge and a senior lawyer made presentations before the panel during its meeting.
+
+"All members feel that we should carry out more deliberations. For that, we will talk to the Speaker. All these will be discussed in Parliament. It is the unanimous opinion of the members that we need to do more work on the Bill. We feel that we should consult with more experts," Jaiswal told reporters after the meeting.
+
+In a letter to Jaiswal, DMK MP and JPC member P Wilson urged the chairman to initiate the process of seeking an extension for the submission of the committee's report to the House. He said the additional time would allow the panel to complete regional sittings and remaining hearings before finalising its recommendations.
+
+Seven Opposition members endorsed Wilson's letter. They included A Raja (DMK), Anto Antony, Hamdullah Sayeed, Christopher Manickam and Captain Viriato Fernandes (Congress), Kalyan Banerjee (Trinamool Congress) and Javed Ali Khan (Samajwadi Party).
+
+### DMK OPPOSES FCRA BILL IN PRESENT FORM
+
+The DMK has made it clear that it will not support the FCRA Amendment Bill in its present form. However, the party may reconsider its position if the government accepts amendments proposed by it, including an exemption for minority institutions.
+
+The MK Stalin-led party has raised concerns that the legislation could result in the arbitrary seizure of assets belonging to minority institutions and increase government control over their functioning, raising questions about religious freedom.
+
+DMK MPs have also pointed out that the Bill requires only a simple majority to pass in Parliament and that the ruling National Democratic Alliance (NDA) does not need the party's support to secure its passage. This makes it unlikely that the government will accept the DMK's demands to accommodate its proposed changes.
+
+The party's position comes amid speculation about its possible support for the legislation after it recently backed the Centre's constitutional amendment on delimitation aimed at operationalising the women's reservation quota.
+
+### EX-SC JUDGE CALLS BILL EXTREMELY HARSH
+
+Wednesday's JPC meeting saw presentations by former Supreme Court judge Madan Lokur and senior advocate Arvind P Datar, among others.
+
+Lokur reportedly described the proposed legislation as "extremely harsh" and "unreasonable", while Datar is said to have termed it "unconstitutional", sources said.
+
+Lokur also reportedly suggested conducting a judicial impact assessment of the Bill before bringing it back to Parliament for debate.
+
+Both legal experts are understood to have recommended distinguishing between NGOs engaged in legitimate social work and organisations involved in violations or wrongdoing.
+
+\- Ends
+
+---
+
+### Value addition beginning to reshape India’s coconut economy
+*Vishwanath Kulkarni · business*
+
+No longer confined to traditional culinary uses, the humble coconut is increasingly finding its way into processing units, retail shelves and new-age consumer products, signalling a shift towards greater value addition and commercialisation in India’s coconut sector.
+
+According to the Commission for Agricultural Costs and Prices (CACP), the use of coconuts for domestic and religious purpose and for making copra, both milling and ball copra, has seen a decline in recent years, while the consumption of tender nuts, and the use for industrial and value added products has seen an rise.
+
+“Over the past two decades, coconut utilization has shifted from traditional domestic consumption towards industrial and other value-added uses. This indicates growing diversification and commercialisation of coconut sector in India,” CACP observed in its latest price policy report.
+
+## Tech mission’s role
+
+“The Technology Mission on Coconut has played an important role in promoting and supporting processing units across different regions, with emphasis on the development of a broad range of value-added coconut products such as virgin coconut oil (VCO), tender coconut water, coconut milk, coconut chips, inflorescence sap, etc. However, export potential of value-added coconut products has not been fully tapped,” the crop advisory body said.
+
+The share of coconut used for tender purpose has increased from nine per cent in 2022 to 16 percent in 2026. Conversely, use of coconut for domestic and religious purposes has declined drastically from 32 per cent to 21 percent during the corresponding period, indicating a clear shift towards commercial processing and industrial utilization, it said.
+
+Further, CACP observed that have also been notable shifts within industrial utilization. For example, in 2022, ball copra accounted for 15 percent of total coconut use, which increased to around 17 per cent in 2023.
+
+In quantity terms, coconut used for edible purposes recorded a sharp increase of 36 percent between 2020-21 and 2022-23.
+
+## Divergence in milling, ball copra
+
+The share of ball copra remained more than 16 per cent in 2024 leading to a sharp decline in its prices. However, share of ball copra declined to 14 per cent in 2025 and further to 13.5 per cent in 2026.
+
+“It is pertinent to note that while ball copra and milling copra prices typically move in tandem, they diverged sharply after July 2025; ball copra prices climbed steeply, whereas milling copra prices declined. This unusual divergence signals a supply-demand mismatch in the ball copra segment as ball copra processing requires a lengthy period of eight to 12 months,” CACP observed.
+
+The use of mature coconuts for other industrial purposes, such as desiccated coconut, VCO, coconut milk/cream and grated/sliced/dried and miscellaneous products exhibited a notable increase, from 9.3 percent in 2022 to 17.4 percent in 2026, except in 2024.
+
+Despite a 5 per cent decline in coconut production during 2025, India remained the world’s largest producer. India’s coconut production stood at 20301 million nuts during 2025, accounting for 30 per cent share of the global output of 67584 million nuts.
+
+Published on December 10, 2026
+
+---
+
+### Top-100 companies create ₹122 lakh crore wealth in 5 years: Motilal Oswal study
+*BL Mumbai Bureau · business*
+
+The pace of wealth creation at a compounded annual growth rate of 23 per cent was much higher than the Sensex’s 8 per cent | Photo Credit: gopixa
+
+The top-100 companies have created wealth of ₹122 lakh crore wealth in last five years despite the market turbulence amid growing global geo-political uncertainness.
+
+The Motilal Oswal 31st Annual Wealth Creation Study (2021–2026) analyses has listed out Bharti Airtel, GE Vernova T&D and CG Power as the biggest, fastest and most consistent wealth creators.
+
+The pace of wealth creation at a compounded annual growth rate of 23 per cent was much higher than the Sensex’s 8 per cent. The wealth creation in last five years was the third highest in the 31-year history of the study.
+
+## Wealth measurement
+
+Wealth created was measured as the change in market capitalisation over five years, adjusted for mergers, demergers, buybacks, capital issuance and dividends.
+
+Bharat Electronics was the best all-round wealth creator while banking and finance emerged as the largest wealth creating sector for the third time in a row, followed by capital goods and engineering, metals and mining and auto.
+
+PSUs extend their massive comeback with 28 companies accounting for almost a third of the wealth created, said the report.
+
+## Market outlook
+
+On the market, the study finds the mean reversion of Nifty P/Es suggests a strong upward trend for the Nifty over the next 2 years with sectors such as banks, FMCG and IT benefiting from their earnings growth and better valuations.
+
+The study has listed HDFC Bank, Hindustan Zinc, Britannia Industries, Nestle India, Hindustan Unilever, TCS, Asian Paints, IOC, Infosys and Titan Company as the most attractive based valuations.
+
+Similarly, the least attractive stocks include Torrent Pharma, Bosch, Divis Labs, Dr Reddy’s Labs, Cummins India, Bharat Electronics, Adani Ports, Grasim Industries, Zydus Lifesciences and Solar Industries, said the study.
+
+Raamdeo Agrawal, Chairman and co-founder, Motilal Oswal Financial Services said markets move through cycles of optimism and pessimism, often creating extremes in valuations, earnings expectations and investor sentiment.
+
+For investors, he said the opportunity lies in recognising these extremes, understanding when things have moved too far from their fundamentals and having the conviction to act.
+
+“Money is made at the extremes, and exploiting them by buying what is extremely unpopular and selling what is extremely popular can change the odds in an investor’s favour. Wealth creation is not just about identifying good businesses, but also about knowing when to invest in them,” he added.
+
+Published on December 10, 2026
+
+
+---
+
 ## 9 December 2026
 
 ### Archaeologists spent 18 months excavating around the historic Alamo Church in Texas and recovered more than 500,000 artifacts; with much of the material still being processed, the total could reach 750,000
