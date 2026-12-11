@@ -1,3 +1,573 @@
+## 11 December 2026
+
+### ‘Museum of Ordinary Things’: Instagram’s New Microdrama Arrives in India
+*Sucharita Ganguly · technology, internet*
+
+Directed by Samudra Sengupta, it uses comments on a collaborative Instagram post to influence the story's direction.
+
+[Read full article](https://www.gadgets360.com/apps/news/instagram-launches-eight-episode-microdrama-with-audience-participation-12450703)
+
+---
+
+### Supreme Court questions CBI after 92 witnesses turn hostile in Sohrabuddin case
+*India Today News Desk · general*
+
+## The Supreme Court questioned the CBI after 92 witnesses turned hostile in the Sohrabuddin encounter case. Its concerns exposed possible failures in investigation, witness protection and the wider justice system.
+
+Newdelhi,Dec 11, 2026 20:37 IST
+
+The Supreme Court on Friday questioned the Central Bureau of Investigation over 92 witnesses turning hostile during the trial in the alleged fake encounter killings of gangster Sohrabuddin Shaikh, his wife Kausar Bi and his aide Tulsiram Prajapati, news agency Press Trust of India reported. All 22 accused in the case were acquitted.
+
+A bench comprising Chief Justice of India Surya Kant and Justices Joymalya Bagchi and V Mohana reserved its verdict on an appeal filed by Sohrabuddin's brother, Rubabuddin Shaikh. The appeal challenged a Bombay High Court order upholding the acquittals. The bench expressed serious concern over the credibility of the investigation and the failure to protect witnesses during the trial.
+
+Rubabuddin challenged the Bombay High Court's May 7 judgment, which upheld the December 2018 acquittal of all 22 accused by a special CBI court in Mumbai.
+
+According to PTI, the Supreme Court said the fact that 92 witnesses had turned hostile raised questions about the effectiveness of the witness protection mechanism and the functioning of the criminal justice system.
+
+Justice Bagchi questioned the CBI about the circumstances in which the witnesses changed their statements before the trial court. He asked whether their earlier statements, recorded during the investigation, had been fabricated or whether they had later withdrawn their versions for reasons that needed examination.
+
+“Who is responsible for the protection of those witnesses? Or are we to believe that the CBI had concocted their statements and they came up with the truth before the court?” Justice Bagchi asked Additional Solicitor General K M Nataraj, who represented the central agency.
+
+The remarks came after Nataraj said the CBI had conducted its investigation after identifying the witnesses. “Their statements were recorded. However, when it finally went before the court, substantial witnesses, most of the witnesses, turned hostile,” he said.
+
+Justice Bagchi said: “Either those witnesses who have turned hostile have somehow incorrectly recorded statements before the CBI or, for reasons unknown, they have changed their stance. The protection for the latter is the witness protection paradigm. How does that come and stand breached in this case?”
+
+“There are two ways, either we blame you, or there was a shoddy investigation where statements are recorded of witnesses who appear to come up and speak the truth, which means the CBI manufactured statements,” the judge said.
+
+“Alternatively, the statements were genuine, but due to some unknown reasons, the witnesses are not sticking to their statements. That is the area where witness protection comes in. We would like you to explain which of these options we should accept,” Justice Bagchi added.
+
+After Nataraj reiterated that a proper investigation had been conducted, the judge said this indicated a failure to protect witnesses during the trial.
+
+“There is a need for serious introspection,” Justice Bagchi said. Addressing Nataraj, he added: “If we are to uphold the criminal justice system, this observation is not an observation on guilt or innocence of these persons. But on the credibility of the system itself.”
+
+The Chief Justice questioned the long list of prosecution witnesses. He said it would have been easier “if you have only some selected witnesses to the point to complete this like chain of circumstances in a case of circumstantial evidence”.
+
+He also questioned whether a retrial would be effective after such a long period and with 92 witnesses having turned hostile, saying that sending the case back for a fresh trial could amount to mere lip service.
+
+Appearing for Rubabuddin, senior advocate D S Naidu argued that the deaths of Sohrabuddin and Prajapati were clearly homicidal and that medical evidence established they had died from firearm injuries.
+
+Naidu said the prosecution's case was that Sohrabuddin had been taken into custody and later killed in a staged encounter. He argued that the absence of direct eyewitness support after the witnesses turned hostile had led the trial court to rely on circumstantial evidence, but it had failed to consider the complete chain of circumstances.
+
+Citing medical and forensic evidence, Naidu said the deaths could not be treated as natural and that the circumstances surrounding the disappearance from custody and the subsequent killings required closer judicial scrutiny.
+
+The Chief Justice, however, reminded Naidu that a strong case would have to be established for the Supreme Court to interfere with the findings of the two lower courts.
+
+According to the prosecution, Sohrabuddin, Kausar Bi and Prajapati were travelling by bus from Hyderabad to Sangli in Maharashtra when a police team allegedly took them into custody on the night of November 22-23, 2005.
+
+The CBI alleged that Sohrabuddin was killed in an encounter near Ahmedabad on November 26, 2005, involving police personnel from Gujarat and Rajasthan. Kausar Bi was allegedly killed three days later.
+
+Prajapati, who was lodged in Udaipur Central Jail and was considered a key witness to the alleged encounter, was killed in a separate police encounter near the Gujarat-Rajasthan border on December 27, 2006. The Supreme Court later transferred the investigation to the CBI.
+
+The Supreme Court has now reserved its verdict on Rubabuddin's appeal, while raising questions about the CBI investigation, the protection of witnesses and whether a fresh trial would serve any purpose after 92 witnesses turned hostile.
+
+\- Ends
+
+---
+
+### Yuvraj Singh Manchanda Murder: Chargesheet Points To Fake 'Anil Gupta' Identity, Rs 1.26-Crore Dispute
+*Oindrila Mukherjee · general*
+
+The alleged plot revolved around a financial dispute, a fake identity and a carefully constructed cover story
+
+[Read full article](https://www.news18.com/india/yuvraj-singh-manchanda-murder-chargesheet-points-to-fake-anil-gupta-identity-rs-1-26-crore-dispute-ws-l-10463212.html)
+
+---
+
+### Canara Robeco Infrastructure Fund turns ₹10,000 monthly SIP into ₹1.31 crore in 21 years: Returns, risks explained | Mint
+*Kirti Jha · economy*
+
+A monthly systematic investment plan (SIP) of ₹10,000 in Canara Robeco Infrastructure Fund would have grown to approximately ₹1.31 crore over nearly 21 years, against a total investment of ₹25.10 lakh. The fund's Regular Plan delivered an annualised SIP return of 13.83% since its inception on December 2, 2005, according to its October 2026 factsheet.
+
+However, its shorter-term performance has been considerably weaker. The fund delivered negative 11.41% annualised returns on a one-year SIP basis, while its three-year annualised return stood at just 1.84%. This highlights the volatility investors can face when investing in thematic mutual funds, even when their long-term performance appears strong.
+
+## **How ₹10,000 monthly SIP grew to ₹1.31 crore**
+
+An investor who started a monthly SIP of ₹10,000 in Canara Robeco Infrastructure Fund's Regular Plan at its inception would have invested approximately ₹25.10 lakh over nearly 21 years. By October 30, 2026, this investment would have grown to ₹1.31 crore, generating an annualised return of 13.83%.
+
+The fund also delivered varying returns across shorter investment periods.
+
+## Canara Robeco Infrastructure Fund: SIP performance
+
+**Investment period**
+
+**Total investment**
+
+**Final value**
+
+**Annualised return**
+
+Since inception (nearly 21 years)
+
+₹25.10 lakh
+
+₹1.31 crore
+
+13.83%
+
+7 years
+
+₹8.40 lakh
+
+₹16.05 lakh
+
+18.18%
+
+5 years
+
+₹6 lakh
+
+₹8.21 lakh
+
+12.51%
+
+3 years
+
+₹3.60 lakh
+
+₹3.70 lakh
+
+1.84%
+
+1 year
+
+₹1.20 lakh
+
+₹1,12,528
+
+\-11.41%
+
+_Source: Canara Robeco Infrastructure Fund's October 2026 factsheet. Figures are as of October 30, 2026._
+
+The seven-year SIP generated the highest annualised return among the shorter investment periods, at 18.18%. However, the three-year investment barely moved beyond the amount invested, while the one-year SIP generated a loss.
+
+These figures show that even funds with a strong long-term track record can experience extended periods of weak performance.
+
+## **How did the fund perform against its benchmark?**
+
+Canara Robeco Infrastructure Fund's performance against its benchmarks has been mixed across investment horizons. It outperformed the BSE Sensex TRI over several periods but did not consistently beat its sectoral benchmark, the BSE India Infrastructure TRI.
+
+## Annualised SIP returns across investment periods
+
+## Period
+
+## Canara Robeco Infrastructure Fund
+
+## BSE India Infrastructure TRI
+
+## BSE Sensex TRI
+
+7 years
+
+18.18%
+
+19.33%
+
+8.17%
+
+5 years
+
+12.51%
+
+12.16%
+
+4.15%
+
+3 years
+
+1.84%
+
+\-3.41%
+
+\-1.37%
+
+1 year
+
+\-11.41%
+
+\-13.90%
+
+\-8.60%
+
+Over seven years, the fund delivered an annualised SIP return of 18.18%, lower than the infrastructure benchmark's 19.33%. However, it outperformed the BSE Sensex TRI, which returned 8.17%.
+
+Over five years, the fund generated 12.51% returns, compared with 12.16% for the infrastructure benchmark and 4.15% for the Sensex TRI.
+
+Over three years, the fund outperformed both benchmarks. Its 1.84% return was higher than the infrastructure benchmark's negative 3.41% and the Sensex TRI's negative 1.37%.
+
+The fund house does not provide a since-inception return for the BSE India Infrastructure TRI because the index was launched on May 19, 2014. The BSE Sensex TRI delivered an annualised SIP return of 11.04% over the fund's since-inception period, compared with the scheme's 13.83%.
+
+## **Where does Canara Robeco Infrastructure Fund invest?**
+
+Canara Robeco Infrastructure Fund is an open-ended equity scheme investing in companies operating in the infrastructure theme. Its portfolio includes businesses involved in power, construction, engineering, transportation and industrial products.
+
+According to its October 30, 2026 factsheet, equities accounted for 96.11% of its portfolio, while money market instruments represented by TREPS accounted for 4.29%. Net current assets stood at negative 0.39%.
+
+Electrical equipment was the largest industry allocation at 11.41%, followed by power at 10.66%, telecom services at 8.08%, transport services at 7.94%, industrial products at 7.73% and construction at 7.32%.
+
+Large-cap stocks accounted for 62.44% of the portfolio, while mid-cap and small-cap stocks represented 17.30% and 16.36%, respectively. Its prominent holdings included Larsen & Toubro, Bharat Electronics, Bharti Airtel, NTPC and Tata Power.
+
+## **What should investors consider?**
+
+Infrastructure mutual funds can benefit from increased government spending, private-sector investment and demand for infrastructure development. However, they are thematic equity schemes with concentrated exposure to a particular segment of the economy.
+
+Their performance can be affected by changes in capital expenditure, project execution delays, interest rates, input costs and broader market conditions. A slowdown in infrastructure spending or weaker earnings growth can affect the valuations of companies held by these funds.
+
+The scheme carries a very high risk rating, according to its October 2026 factsheet. Its total expense ratio stood at 2.42% for the Regular Plan and 1.20% for the Direct Plan. The fund charges a 1% exit load if investors redeem or switch out their units within one year of allotment. No exit load applies after one year. The minimum monthly SIP investment is ₹1,000.
+
+Investors should evaluate the fund's performance across different market cycles, portfolio concentration and costs before investing. While its long-term SIP performance demonstrates the potential of staying invested, its weaker recent returns underline why investors should not select a mutual fund based solely on historical gains.
+
+### About the Author
+
+Kirti jha
+
+Kirti Jha is a Senior Content Producer at Mint, where she writes on mutual funds, taxation, personal finance and macroeconomic developments. Her reporting focuses on helping readers understand complex financial developments through data-driven, research-backed stories that explain how policy changes, market trends and regulatory decisions affect investors and households. <br><br> Before joining Mint, Kirti worked at ET Money, where she specialised in mutual fund research and investment analysis. She tracked portfolio disclosures, fund manager strategies, sectoral allocation shifts and investment trends, distilling large datasets into investor-focused insights. Her work combined quantitative analysis with consumer-centric storytelling, enabling readers to better understand fund positioning, portfolio changes and long-term investment opportunities.<br><br> Kirti holds a Bachelor's degree in Economics from Indraprastha College for Women, University of Delhi, and a Master's in Finance from the Jindal School of Banking & Finance at O.P. Jindal Global University. Her academic training emphasised analytical thinking, quantitative research and financial decision-making, providing a strong foundation in understanding capital markets, financial systems and economic policy. With a combined experience in investment research and financial journalism, she is committed to producing accurate, accessible and insightful journalism that empowers readers to make well-informed financial decisions.
+
+---
+
+### TN Industries Minister Keerthana proposes defence qualification wing at Sivakasi common facility centre
+*BL Chennai Bureau · business*
+
+Tamil Nadu Industries Minister S Keerthana | Photo Credit: BIJOY GHOSH
+
+Sivakasi’s existing capabilities in pyrotechnics, chemical processing and large-scale manufacturing provide a strong foundation for diversification into defence manufacturing, said Tamil Nadu Industries Minister S Keerthana.
+
+She proposed setting up a dedicated defence qualification wing from the outset at the upcoming Sivakasi Pyrotechnic Common Facility Centre, being developed by the Tamil Nadu Industrial Development Corporation (TIDCO).
+
+The centre, envisioned as a one-stop facility for testing, certification, research, automation and skills training, would enable local manufacturers to access essential testing and qualification facilities without having to travel across the country, she said at the CII Defence Manufacturing Summit 2026 in Sivakasi, which she addressed via video conference.
+
+The Minister said the government would work with TIDCO and Guidance Tamil Nadu to assist local manufacturers with vendor registration, quality assurance and licensing requirements, thereby facilitating their entry into the defence procurement ecosystem.
+
+She urged CII, TANFAMA and participating industry stakeholders to draw up a concrete roadmap outlining manufacturing opportunities, industrial capabilities, potential partnerships and procurement avenues.
+
+Although Sivakasi is not currently a designated node of the Tamil Nadu Defence Industrial Corridor, which has attracted investment commitments of over ₹32,000 crore, the Minister emphasised that defence manufacturing opportunities need not be confined to designated industrial nodes.
+
+She highlighted the proximity of Tiruchirappalli’s established defence and heavy engineering ecosystem as an opportunity for Sivakasi and the wider Virudhunagar region to integrate with existing manufacturing and supplier networks.
+
+“Every capable industrial cluster in the State, including Sivakasi and the wider Virudhunagar region, deserves a place in India’s defence supply chain. Our job is to connect these clusters to that demand,” she said.
+
+Published on December 11, 2026
+
+---
+
+### Incentivise seed drill machines to boost use of hybrid rice, says Icrier report
+*Prabhudatta Mishra · business*
+
+Pointing out that paddy area has been increasing despite 2026 being an exception due to the impact of El Nino, economic policy advocacy body ICRIER has asked the government to incentivise use of hybrid seeds to maintain rice production. This is required as the country targets to reduce its acreage by 5 million hectares. Besides, the use of hybrid rice seeds will also boost farmers’ net profit and reduce overall methane gas emission in India, it said.
+
+Releasing a case study after analysing application of hybrid seeds of Savannah Seeds through the direct seeded rice (DSR) technology adopted by farmers, Ashok Gulati, a co-author of the research, said that incentivising hybrid seeds adoption will help the government to increase yield so that the production could be maintained/increased from lower area and those paddy area could be used for oilseeds and pulses.
+
+Currently, Haryana is the only state to provide subsidy (50 per cent) on seed drilling machines, along with other incentives for adoption of DSR technology.
+
+## Low average yield
+
+India produced a record 154 million tonnes (mt) of rice in 2025–26, making the country become the world’s largest producer of the cereal relegating China to number two position. But India’s average yield is about 4.4 tonnes per hectare as against China’s 7.5 tonnes, the study said. China’s rice area is 29 million hectares (mh) as against India’s 52.8 mh, the study said.
+
+In hybrid rice coverage within the paddy area at all India level, it is 8 per cent, as against 60 per cent in China. However, farmers in Haryana have covered 30 per cent of the state’s total rice area under hybrid varieties and it is about 15-20 per cent in Punjab, industry sources said. At least 118 of the 162 rice hybrids notified in India have come from the private sector.
+
+Asked on private sector’s investment in R&D of pulses, Ajai Rana, CEO & MD, Savannah Seeds, said that a policy is required for that. He cited the assured procurement of paddy as a major factor in farmers’ adopting hybrid seeds as marginally higher input costs are also helping them to increase profitability significantly.
+
+The study shows Savannah’s hybrid variety Sava7501 has recorded 7.3–10.3 tonnes per hectare yield (paddy) in Haryana. With the adoption of hybrid rice through DSR technology, farmers in Haryana and Punjab have realised net profit between Rs 1.17 lakh and Rs 1.88 lakh per hectare. But, the net profit from conventional non-basmati paddy using transplanting method is Rs 73,556 in Haryana and Rs 1.02 lakh in Punjab.
+
+## Yield potential evidence
+
+“In Barnala cluster of Punjab, farmers reported an average yield of 9 tonnes per hectare, with the sample predominantly cultivating Sava7501. However, the results should be interpreted as evidence of yield potential and competitive performance rather than a definitive yield advantage given the small survey sample, differences in agro-climatic conditions and the use of different sources and benchmarks.” it said.
+
+If hybrid area is increased from 8 per cent to 16 per cent after reducing the area, still an extra 10 mt rice could be produced,” Gulati said adding the released area could be used for oilseeds and pulses crops.
+
+Rana said wider adoption of hybrids would enable crop diversification, particularly in ecologically stressed states such as Punjab and Haryana, where a gradual reduction in rice cultivation is essential to tackle groundwater depletion, soil degradation and greenhouse gas emissions.
+
+Published on December 11, 2026
+
+---
+
+### India seeks tighter rules for shadow lenders’ owners, trusts
+*Bloomberg · business*
+
+RBI proposes stricter oversight of shadow lender ownership, requiring prior approval for trustees and enhanced transparency on beneficial ownership.
+
+[Read full article](https://www.bloomberg.com/news/articles/2026-12-10/india-seeks-tighter-scrutiny-of-shadow-lenders-owners-trusts)
+
+---
+
+### US Stock Market Today: Wall Street In Green As Dow, Nasdaq Rise On AI Trade Recovery
+*Riya Alex · general, business*
+
+Nasdaq Composite rose 0.34%, to 23,412.91, while the advanced 0.24% to 7,063.81. The Dow Jones Industrial Average climbed 0.05% to 49,192.
+
+[Read full article](https://www.ndtvprofit.com/markets/us-stock-market-today-wall-street-in-green-as-dow-nasdaq-rise-on-ai-trade-recovery-12451295)
+
+---
+
+### Surgical robotics attracts fresh investments as India steps up adoption in public, pvt hospitals
+*Ankita Upadhyay · business*
+
+Surgical robotics is attracting fresh investments in India, with global and domestic medical technology companies looking to expand their manufacturing presence as hospitals increasingly adopt robotic-assisted procedures. US-based Intuitive Surgical plans to invest around ₹820 crore in a manufacturing facility at the SIPCOT Medical Devices Park in Oragadam near Chennai. The proposed facility, to be set up over five years, will initially manufacture its da Vinci 5 surgical systems. It will mark the company’s first dedicated surgical systems manufacturing facility outside the US.
+
+In another development, SS Innovations International Inc, a medical technology company specialising in surgical robotics, is planning to establish a Global Centre for Surgical Robotics and Advanced Medical Technologies on a 10 acre site in Delhi NCR with a proposed investment of over ₹1,000 crore, said sources. 
+
+The company has also reported growing adoption of its systems in India. In its September 2026 disclosures, SS Innovations said it had installed 225 surgical robotic systems in the country, and that its systems had been used for more than 14,500 procedures across 218 hospitals.
+
+## operating costs
+
+The investments come as hospitals, including government institutions, expand their use of robotic-assisted surgery. However, high equipment and operating costs continue to remain a barrier to wider adoption.
+
+Sunil Chumber, Professor and Head of the Department of Surgery at the All India Institute of Medical Sciences (AIIMS), Delhi, said India was still significantly behind countries such as the US and China in adopting surgical robotics. “We are already about 15 years, if not 20 years behind in the robotic race. The Americans have travelled so far. Even China is, I think, 10 years ahead of us. We are a little slow and we have to catch up in this,” he said.
+
+Chumber said the adoption of robotic surgery in India had been slow because of high costs, limited government funding and resistance among surgeons who were comfortable with conventional laparoscopic procedures. “The functioning of the robot is a little on the costlier side. So, all those people who were doing laparoscopy, they didn’t want the robot to come in. Otherwise, their business would have become tough,” he said.
+
+AIIMS began its robotic surgery programme with an initial purchase that included provisions for around 400 procedures. The institution has since crossed 2,000 robotic surgeries and trained several faculty members and residents, said Chumber. Demand for the technology is also increasing across departments. AIIMS has a robotic system for surgical oncology, while departments such as paediatric surgery have sought access to the technology. Other departments, including gastroenterology-
+
+Private hospital chains are expanding their robotic surgery programmes as well. Paras Health has introduced robotic-assisted surgical capabilities across its hospitals. Vineet Aggarwal, CEO, Paras Health, said the hospital group was adopting specialised robotic platforms based on the clinical requirements of individual hospitals and the healthcare needs of the populations they serve.
+
+## Core specialities
+
+The programmes cover several specialities, including oncology, urology, head and neck surgery, thoracic surgery, gynaecology and general and bariatric surgery. Procedures include prostate and kidney surgeries, operations for certain cancers, hysterectomies, hernia repairs and bariatric procedures.
+
+According to Sudhir Srivastava, Founder, Chairman and CEO of SS Innovations International Inc, the Indian surgical robotics market will evolve tremendously over the next five years. “Given the country’s population, growing number of hospitals and medical colleges and increasing demand from patients, the opportunities for robotic-assisted surgery are enormous. We are already witnessing growing interest from hospitals, surgeons and patients, which indicates that robotic surgery is moving towards wider adoption,” he said. 
+
+He said over the next five years, most hospitals in India will have at least one robotic surgical system, with the possibility of robotic systems eventually becoming available in every operating room. As more surgeons receive training in robotic-assisted procedures, the demand for hospitals equipped with these technologies will continue to increase.
+
+Published on December 11, 2026
+
+---
+
+### Delhi Assembly ratifies delimitation, women's reservation bills
+*India Today News Desk · general*
+
+The Delhi Assembly on Friday ratified by voice vote three delimitation bills linked to the reservation of seats for women, amid opposition from the Aam Aadmi Party, news agency Press Trust of India reported.
+
+The bills seek to increase the strength of the Lok Sabha and state Assemblies, maintain the proportion of seats among states until 2051, and implement 33 per cent reservation for women in the Lok Sabha and state legislatures.
+
+Social Welfare Minister Ravinder Singh Indraj tabled the Delhi government's resolution under Rule 90 of the House for ratification of the bills.
+
+During the debate, Chief Minister Rekha Gupta thanked Prime Minister Narendra Modi for the passage of the bills in Parliament. She said women had received their rights after a long wait, PTI reported.
+
+Gupta also criticised opposition parties, including the Congress and the Samajwadi Party, for voting against the bills in Parliament. She called them "traitors" for opposing reservation for women.
+
+Both Houses of Parliament passed the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill during a special sitting from November 30 to December 3.
+
+The bills propose raising the maximum strength of the Lok Sabha from 543 to 850 and that of state Assemblies from 500 to 650. They also provide for a uniform 50 per cent increase in seats across all states and Union Territories, freeze the proportion of seats among states until 2051, and bring into effect 33 per cent reservation for women in the Lok Sabha and state Assemblies.
+
+According to PTI, the bills have already been ratified by more than half of India's 28 states, as required under Article 368(2) of the Constitution before they are presented to the President for assent. The states listed include Chhattisgarh, Bihar, Assam, Andhra Pradesh, Madhya Pradesh, Manipur, Maharashtra, Arunachal Pradesh, Meghalaya, Mizoram, Odisha, West Bengal, Uttarakhand and Gujarat.
+
+\- Ends
+
+---
+
+### ‘No amount is too small’: Jay Kotak assures alerts for every rupee as banks cut SMS for transactions up to ₹500 | Mint
+*Garvit Bhirani · industry, economy*
+
+## Jay Kotak says Kotak Mahindra Bank customers will continue to receive real-time in-app alerts for every transaction, regardless of amount, even as other banks prepare to scale back SMS notifications for small transactions from January 2027.
+
+‘No amount is too small’: Kotak assures alerts as banks drop SMS for transactions up to ₹500. (AI-generated image for representational purposes only)
+
+As several major banks prepare to discontinue SMS alerts for low-value transactions, Jay Kotak has said customers will continue to receive real-time notifications for every transaction made through Kotak Mahindra Bank's apps, irrespective of the amount involved.
+
+Emphasising that even small transactions deserve customers' attention, Jay Kotak said the bank's app notifications would provide access to transaction details and additional context. His remarks come amid changes in how lenders plan to communicate routine account activity following a Reserve Bank of India (RBI) directive on transaction-alert charges.
+
+As several major banks prepare to withdraw SMS alerts for small-value transactions from January 2027, Jay Kotak has assured Kotak Mahindra Bank customers that they will continue to get real-time notifications for every rupee moving in and out of their accounts through the bank's apps.
+
+Responding to the changing transaction-alert policies across the banking sector, Jay Kotak said customers would continue to receive notifications irrespective of the amount involved. He also highlighted that users would be able to access the complete transaction details directly through the alerts.
+
+" ₹5 or ₹5,000. No amount is too small when it’s your money. You will continue to receive real-time notifications from Kotak apps for every rupee that moves in and out of your account. Clicking the notification takes you right to the transaction details and full context, in-app," Jay Kotak said in a post on X.
+
+## Why are banks changing their SMS alert policies?
+
+The changes follow the RBI's revised directions issued in June 2026, which will come into effect on January 1, 2027. Under the new framework, banks must send instant SMS alerts for electronic banking transactions exceeding ₹500.
+
+For transactions of ₹500 or less, lenders can decide whether to send SMS notifications based on their internal policies. However, banks cannot charge customers for SMS alerts sent in accordance with the regulatory requirements.
+
+The RBI has also mandated email alerts for electronic banking transactions where customers have provided their email addresses. Other notification channels, including in-app and push alerts, can be used alongside SMS and email notifications.
+
+## Which banks are changing their SMS alert rules?
+
+Several major lenders, including State Bank of India (SBI), HDFC Bank, ICICI Bank, Kotak Mahindra Bank, Axis Bank, IndusInd Bank and Canara Bank, are preparing to revise their transaction-alert services.
+
+HDFC Bank, for instance, will discontinue SMS alerts for UPI transactions of ₹500 or less from January 1, 2027. ICICI Bank will implement a similar change for electronic banking transactions of ₹500 or less from January 7.
+
+Canara Bank has adopted separate thresholds for debit and credit transactions. From January 1, it will send SMS alerts for debit transactions above ₹200 and credit transactions exceeding ₹500\. IndusInd Bank has also revised its customer communication policy to provide email alerts for transactions worth ₹500 or less.
+
+The changes do not mean that customers will stop receiving transaction information altogether. Email notifications and other available digital channels will continue to provide updates, depending on the bank's policy and the notification services enabled by customers.
+
+### About the Author
+
+Garvit Bhirani
+
+Garvit Bhirani is a journalist based in Gurugram. He is a Deputy Chief Content Producer at LiveMint, where he covers national and international news stories, focusing on accuracy and compelling storytelling for readers. <br><br> With a total of six years of experience in journalism, he has previously worked with Vaco Binary Semantics for Google, taking on the role of news curation lead, and reported from the field on health, education, and agriculture stories for 101reporters and News9. He has also served as a content editor for entertainment and news media organisations. <br><br> Garvit holds bachelor’s and master’s degrees in journalism and mass communication from Guru Gobind Singh Indraprastha University and Gurugram University, respectively. During college days, he joined India’s only non-profit student journalism network, where he anchored daily news updates and produced his own weekly show called ‘Data Fix’. <br><br> He was selected for the YES Foundation Media for Social Change Fellowship in Delhi, the Talking Data to the Fourth Pillar residential workshop, and the VOICE Fellowship in Pune. <br><br> He holds certificates in COVID-19-verification reporting, data journalism, food & agriculture, tech policy, media literacy and countering misinformation, and tackling election disinformation courses from Thomson Foundation, IndiaSpend, The Dialogue, US Mission in India, and AFP. <br><br> He can be reached on <a href="https://www.linkedin.com/in/garvit-bhirani">LinkedIn</a> or on <a href="https://x.com/GarvitBhirani">@garvitbhirani</a> on X
+
+---
+
+### Telcos oppose TRAI’s guidelines on responsible use of AI in telecom network
+*S Ronendra Singh · business*
+
+Under the TRAI draft rules, telecom service providers must formulate and implement a Board-approved internal AI policy
+
+Telecom operators in their submissions to Telecom Regulatory Authority of India (TRAI) have said that given the various policy frameworks already in place, the need for additional AI-specific policy guidelines should be carefully assessed.
+
+In their comments to “Draft Guidelines on Responsible Use of Artificial Intelligence (AI) in Telecommunication Networks and Provision of Telecommunication Service” by TRAI, they said if “the authority, still decides to introduce an AI governance framework, these should be minimal and advisory in nature.”
+
+Released on October 30, following the government’s February 2026 India AI Governance Guidelines, TRAI’s draft applies to companies holding licences under the Telegraph Act, 1885, or authorisations under the Telecommunications Act, 2023, that use or plan to use AI systems in telecom networks or services.
+
+“We would like to submit that other ministries, departments and agencies have already issued horizontally applicable AI guidelines and frameworks, so a separate, prescriptive sector-specific AI governance framework is not needed at this stage,” the Cellular Operators Association of India (COAI) said in its submission to TRAI, dated December 4, 2026.
+
+COAI that represents major telecom service providers (TSPs) such as Bharti Airtel, Reliance Jio and Vodafone-Idea said that if a regulatory impact assessment and industry consultation show that such guidelines are necessary, they should take a risk-based and proportionate approach.
+
+## Global experience
+
+Additionally, the authority can take learning from the global experience, it said, adding that telcos have examined AI governance proposals in multiple jurisdictions in the US, Europe, Asia, and proposals by global bodies and conclusions emerge that a global AI governance is less prescriptive and more inclusive with focus on applicability and obligations on AI developers and not on the AI deployers like TSPs.
+
+The global consensus overwhelmingly supports proportionality. GSMA, Connect Europe, US Telecom, tech UK, etc all argue for risk-based, principles-based or voluntary/ self-certifying regimes over prescriptive mandatory ones, and several explicitly warn against singling out telecom for stricter treatment than other sectors.
+
+“We submit that these learnings should be imbibed in draft AI governance guidelines and the telecom specific guidelines should cover only the portions which have not been covered under the generic sector agnostic guidelines being prepared,” sources quoting the COAI submissions told _businessline._
+
+The COAI said AI systems vary widely in purpose, autonomy and potential impact, so requirements should target applications and incidents that pose significant risks/ harms to consumers and telecommunications networks, and avoid imposing unnecessary obligations on low-risk uses.
+
+Under the TRAI draft rules, TSPs must formulate and implement a Board-approved internal AI policy, review it at least once a financial year, and file it or any amendments with the Authority within seven working days of taking effect.
+
+However, COAI said that there are already internal review cycle of the telcos and therefore such a proposal duplicates the annual cyber security review, and suggested to leave the review frequency to the TSP’s discretion.
+
+“Filing an internal policy with TRAI adds burden without benefit. Security matters are already overseen by DoT under the Telecom Cyber Security Rules,” it argued and suggested to delete the filing requirement. The TSP can furnish the policy only on specific request, it added.
+
+Published on December 11, 2026
+
+---
+
+### Gujarat HC rejects pleas against demolition of Pir Ahmedshah dargah near Somnath
+*Rajeev Singh · general*
+
+Justice Devan M Desai dismissed the pleas filed by members of the Muslim community.
+
+NEW DELHI: The Gujarat high court on Friday dismissed two petitions challenging the demolition of a centuries-old dargah near the Somnath temple, directing the petitioners to take their dispute to the Waqf Tribunal instead.The Pir Ahmedshah dargah, located in Prabhas Patan in Gir Somnath district, was demolished in August along with other structures as part of redevelopment work for the Somnath corridor project. The site also contained a Persian stone inscription associated with Pir Ahmedshah that was protected by the Archaeological Survey of India (ASI). The inscription was left in the rubble and later recovered by members of the Muslim community.Justice Devan M Desai dismissed the pleas filed by members of the Muslim community, including municipal councillors, after hearing arguments over whether the high court could intervene in a dispute that falls within the jurisdiction of a specialised Waqf Tribunal.
+
+## Dispute over transfer of dargah property
+
+The petitioners argued that the dargah was registered under a trust and that its property had been transferred to the state government without following the required legal procedure.
+
+They also questioned the transfer of the ASI-protected inscription and sought to have the Waqf Board's approval for the transaction declared illegal.They contended that the demolition violated Article 25 of the Constitution, which guarantees freedom of religion. The petitioners asked the high court to declare the demolition unlawful and direct the authorities to restore the site to its original condition.The pleas also challenged the Gir Somnath district collector's decision to provisionally appoint a 'mutavalli', or caretaker, who issued a no-objection certificate for the sale of the property without consulting the trustees of a consolidated trust.
+
+## Govt says Waqf Tribunal is the appropriate forum
+
+The state government opposed the petitions, arguing that the disputed property had been voluntarily handed over through a process overseen by its administrator. The Gujarat State Waqf Board subsequently passed orders concerning the property, the government said.
+
+The government also questioned the petitioners' right to challenge the transaction, arguing that they had no ownership rights or legally recognised role in managing the properties.
+
+Their membership of the local Muslim community alone did not give them the right to contest decisions taken by the authorities and the Waqf Board, the government contended.The government maintained that anyone seeking to challenge the Waqf Board's decisions had to approach the Waqf Tribunal, rather than the high court. It described the petitions as an attempt by third parties to interfere in decisions taken by the competent authorities.The demolition was carried out as part of the Somnath corridor project, which involves large-scale redevelopment around the Somnath temple in Gujarat, one of the country's most revered Hindu pilgrimage sites and a Jyotirlinga shrine.
+
+---
+
+### 457,029 Parliamentary Questions, One Click Away: New Free Archive Lets Indians Track Their MPs
+*Pathikrit Sen Gupta · general*
+
+Shared on X by economics researcher Piyush Zaware, the web platform brings together Lok Sabha questions from 2015 to 2026 and Rajya Sabha questions from 1995 to 2025
+
+[Read full article](https://www.news18.com/india/457029-parliamentary-questions-one-click-away-new-free-archive-lets-indians-track-their-mps-ws-lr-10463175.html)
+
+---
+
+### Wealthy households’ consumption shift to services, experiences: KKR
+*BL Mumbai Bureau · business*
+
+##### SENSEX   84,605.19
+
++ 765.42
+
+##### CRUDEOIL   7,152.00
+
+ -461.00
+
+##### SILVER   153,133.00
+
+ -3,050.00
+
+##### SENSEX   84,605.19
+
++ 765.42
+
+##### CRUDEOIL   7,152.00
+
+ -461.00
+
+##### CRUDEOIL   7,152.00
+
+ -461.00
+
+1.  Home 
+2.  Markets 
+
+## Healthcare, financial services, education, sports, travel and entertainment are among the sectors benefiting from this shift
+
+Updated - December 11, 2026 at 08:16 PM.
+
+| Mumbai
+
+The report notes that experiences are growing faster than physical goods for many higher-income households | Photo Credit: M.photostock
+
+India’s consumption story is undergoing a shift, with wealthier households spending more on services and experiences rather than just goods, according to the global investment firm KKR.
+
+Healthcare, financial services, education, sports, travel and entertainment are among the areas benefiting from this change, according to KKR’s 2027 Global Macro Outlook, _From Escalator to Staircase_.
+
+Henry McVey, CIO of KKR’s Balance Sheet and Head of Global Macro & Asset Allocation, said there are opportunities in India’s consumption upgrade, particularly among higher-income consumers.
+
+The report notes that experiences are growing faster than physical goods for many higher-income households. This shift is reflected in spending on travel, sports and entertainment, alongside healthcare, financial services and education.
+
+## Middle income
+
+However, the report cautioned against interpreting this as a broad-based consumption boom. Parts of the middle-income population remain under pressure from higher debt burdens, job uncertainty and cost-of-living concerns. The team therefore prefers to track where consumer spending is moving rather than focus only on aggregate consumption levels.
+
+The report also identifies a broader trend across emerging markets. As incomes rise and economies formalise, spending is expected to move towards services, experiences, healthcare and financial inclusion. These areas can offer more recurring demand and more durable margins.
+
+For India, the team prefers to remain selective and follow the movement of wallet share among higher-income consumers, where income and wealth creation continue to support higher-value consumption.
+
+Published on December 11, 2026
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+---
+
+### TVS Motor to accelerate global expansion without diluting existing strengths, says CEO-Designate Peyman Kargar
+*Sindhu Hariharan · business*
+
+Peyman Kargar, Chief Executive Officer-Designate, TVS Motor
+
+With demand outstripping supply across markets, two-wheeler major TVS Motor is looking to expand manufacturing capacity beyond India and hire more internationally as it prepares for its next phase of growth, Chief Executive Officer-Designate Peyman Kargar said on Friday.
+
+In his first interaction with journalists ahead of assuming charge in January, Kargar said the company would need to significantly up its manufacturing capacity to meet its growth ambitions for 2030. “We are looking at where we should put our legs” to better serve international markets, he said. Localisation requirements in some countries also create a need, he added.
+
+“The demand is higher than what we are able to supply; **In Brazil, we are selling now more than 100,000 units per year. Three years ago, it was not at this level,**“ he told media persons on the sidelines of its flagship motorcycling festival, TVS MotoSoul, in Goa. “We are investing more than our competitors in terms of percentage of investment versus turnover,” he added. 
+
+TVS Motor Company appointed Kargar as Director and CEO effective January 27, 2027. Peyman will succeed K. N. Radhakrishnan.
+
+The French automotive veteran has decades of experience and has held senior leadership positions at Renault and Nissan. Kargar headed TVS’ International Business for the last 1.5 years. 
+
+TVS Motor posted its highest-ever quarterly international business volume in Q2 FY27 selling 5.39 lakh units globally, up 35 per cent year-on-year (YoY). Kargar sees international business make up 40 per cent of total business in volume terms by 2030.
+
+“We are not in the push approach; we are not discounting anything and will never discount the brand,” the incoming CEO said.
+
+While Europe is strategically important for the brand, bulk of incremental volumes will also come from emerging markets. Congo, Nigeria, Guinea, Kenya, Indonesia and the Philippines are some strongholds, he said. 
+
+## Blind spots
+
+When asked about TVS’ blind spots, Kargar said his mandate was to make the fast-growing organisation run faster and build muscle. “I don’t see big areas of weakness we need to fix,” he said.
+
+**TVS is also increasingly taking direct control of its international operations instead of relying fully on distributors. He noted investments in local talent, sales networks, product understanding, and customer service in global markets.**
+
+**The company is hiring across five European countries, Indonesia, the Philippines, Mexico, and Colombia and also deploying Indian talent, abroad, he added.**
+
+## EV scooters
+
+For questions on standout growth in its EV scooters in India, Kargar stressed that TVS will continue investing in EVs irrespective of subsidies, even if their withdrawal affects profitability. “We did not get into EVs for any regulation point of view,” he said.
+
+Be it premiumisation of its product portfolio, entering newer developed markets, or flex-fuel push, Kargar says the company’s plans will be incremental and not at expense of existing strengths. “We want to address all global mobility needs; doesn’t mean we are switching from one segment to another,” he said.
+
+_(The writer is in Goa at the invitation of TVS Motor)_
+
+Published on December 11, 2026
+
+
+---
+
 ## 10 December 2026
 
 ### End of Jewish state: Netanyahu attacks Eisenkot's proposed government
