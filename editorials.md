@@ -1,10 +1,138 @@
 # Editorials
 
-_Last updated: 2026-12-11 16:59 UTC_
+_Last updated: 2026-12-12 15:57 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
 
+## 12 December 2026
+
+### Bitter blowback: On Pakistan and the Balochistan terror attack
+*The Hindu · Editorial*
+
+The December 4 terror attack on the Reko Diq gold-copper mining project in Balochistan has triggered another round of clashes between Pakistan and the Afghan Taliban. The Baloch Liberation Front has claimed responsibility for the attack, in which gunmen killed eight people and took at least 23 others hostage. Pakistani security forces later claimed to have rescued 19 hostages and killed the militants. Pakistan blamed ‘Fitna al-Hindustan’, a term it uses to describe Balochistan-based militant groups that it alleges are backed by India. Balochistan Chief Minister Sarfaraz Bugti said the perpetrators were sheltered on Afghan soil, while federal officials alleged that Indian intelligence had masterminded the attack. On December 8, Pakistan carried out air strikes in Nimroz, targeting a “terror planning and facilitation complex” and claimed that 37 militants were killed. A day later, the Afghan Taliban said they had struck a Pakistani intelligence-linked facility in Nushki, killing or wounding 24 officers. The clashes suggest that the ceasefire reached in October 2025 through Qatari and Turkish mediation, and put to the test several times in recent months, has collapsed. Pakistan accuses the Taliban regime of harbouring the Tehreek-e-Taliban Pakistan (TTP) and Baloch separatist groups, which carry out attacks in Balochistan and Pakistan’s tribal border regions.
+
+Pakistan accusing the Taliban of harbouring terrorists is one of the deepest ironies of the present time. First, Pakistan has provided sanctuary to anti-India militant groups for decades. Second, Pakistan was the principal backer of the Taliban when the Sunni extremist group emerged from madrasas in an Afghanistan ravaged by civil war. When the Taliban established the first emirate in 1996 and hosted al-Qaeda, Pakistan was among the three countries to have recognised the Taliban regime. After the Taliban were toppled in 2001 following 9/11, Pakistan continued to host the Taliban’s Shura Council in Balochistan’s Quetta. The TTP was formed during this phase. When the insurgents returned to Kabul in August 2021, after the U.S. decided to withdraw troops, Pakistan thought a grateful Taliban would act as the ISI’s external arm in Kabul and hand over the TTP. But after capturing power, the Taliban refused to crack down on the TTP, mainly out of fear that the TTP could switch to the Islamic State-Khorasan, the Taliban’s main armed rival, and adopted a pragmatic foreign policy towards other regional countries, including India. The Taliban’s return to power in Kabul, assisted by Islamabad, also emboldened the TTP, which is fighting the Pakistani establishment. So, in a way, Pakistan is partly responsible for the security situation it is in. If it thinks that it can get out of the mess by bombing Afghanistan, it could be proved wrong again. Instead, Pakistan should reassess its policy of backing select militant groups and address the underlying reasons for widespread public resentment in Balochistan and Khyber Pakhtunkhwa, which militant groups are exploiting.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/bitter-blowback-on-pakistan-and-the-balochistan-terror-attack/article71804637.ece)
+
+---
+
+### Decentralising the ECI, a case for electoral federalism
+*The Hindu · Opinion*
+
+The result of the recent local body elections in Rajasthan is significant. The Congress party trounced the Bharatiya Janata Party (BJP), sending shock waves through the dispensation in the BJP-ruled State. The election result has been reported as the BJP’s worst performance in recent years. In general, there have been no serious allegations about the conduct of elections in the State. There are no significant complaints about vote theft, the revision of electoral rolls or problems in the use of electronic voting machines, barring a few instances of technical glitches.
+
+As these were local body elections, the State Election Commission of Rajasthan conducted them independently. The Election Commission of India (ECI) does not have control over the State Election Commission in matters relating to local body polls. Under the 73rd and 74th Constitutional Amendments (1992), which inserted Articles 243K and 243ZA, respectively, elections to panchayats and municipalities are to be conducted by the State Election Commission. It is also responsible for the preparation of electoral rolls. Thus, for local body elections, the Constitution provides for a decentralised election authority in each State. Article 243 ZB of the Constitution extends this pattern to Union Territories also. This is different from the constitutional arrangement under Article 324, which governs elections to Parliament and State Legislatures.
+
+Notably, the consensus about the fairness of the Rajasthan local body polls happens when serious concerns are raised about the quality of Parliamentary and Assembly elections. Later, in the Ladakh hill council election also, the Congress had a decisive win over the BJP. This situation poses important questions: Would it be democratically desirable to decentralise the ECI by enabling States and the Union Territories to have their own election commissions to conduct elections to Parliament and State Legislatures? If such commissions were empowered to revise electoral rolls at the State level, without being under the control of the central Election Commission, would this improve people’s access to electoral institutions and grievance redress mechanisms? Would it also enhance transparency in the electoral process? To put it in perspective, is there a strong case for decentralising the ECI?
+
+These questions are relevant, especially as the ECI in general and the Chief Election Commissioner in particular face flak over alleged electoral manipulation and large-scale disenfranchisement. At the root of the alleged electoral fraud in India lies the danger of centralisation of the ECI, both structurally and functionally. The present system is capable of undermining the country’s electoral federalism through seemingly simple but deceptive means, including the use of technology. The ECI’s use of a single, unified database for all States and Union Territories, namely the Electoral Registration Officers Network (ERONET) and the ECINET (the ECI’s integrated digital platform for election-related information and services), has also been a matter of concern.
+
+Pertinently, in the Constituent Assembly, several members favoured provincial (State)-based, decentralised election commissions. H.V. Pataskar, a member from Bombay, moved an amendment to the draft Constitution on July 29, 1947, proposing independent election commissions (or tribunals) in the provinces as well. Subsequently, on June 15, 1949, he reiterated: “It would be difficult for one commission sitting in Delhi or somewhere else to supervise elections all over India.” He argued that commissions in the provinces, appointed by Governors who were to be elected and not nominated, could be quite independent. He opposed the Centre alone having the power to conduct elections to provincial legislatures, which he felt was a deviation from “the principles of federation”. Kuladhar Chaliha, a member from Assam, also opposed B.R. Ambedkar’s proposal for a centralised Election Commission and argued: “You seem to think that all the best qualities are possessed by people here in the Centre. But the provinces charge you with taking too much power and reducing them to a municipal body without any initiative left in them.” Pandit H.N. Kunzru, from the United Provinces, was of the view that provincial governments should not be deprived of the power to prepare electoral rolls and conduct elections.
+
+[Read full article](https://www.thehindu.com/opinion/lead/decentralising-the-eci-a-case-for-electoral-federalism/article71805304.ece)
+
+---
+
+### A win for mobility, safety, and livelihoods
+*Deccan Herald · Editorial*
+
+The Karnataka government’s decision to permit bike taxis with yellow (transport) number plates as required by the Motor Vehicles Act marks a welcome shift from prohibition to regulation. It has taken a Supreme Court order to push the State towards a policy it should have framed years ago. For too long, bike taxis were treated as a problem to be eliminated rather than a mobility service requiring balanced regulation. The Electric Bike Taxi Scheme, introduced in 2021 to promote electric two-wheelers, improve last-mile connectivity and create jobs, was withdrawn in March 2024 following opposition from autorickshaw and taxi unions. A ban from June 2025 halted operations. In January, the Karnataka High Court struck down the restrictions and directed authorities to consider applications for registering motorcycles as transport vehicles and granting permits. The apex court's dismissal of the State's appeal left it little choice but to frame a regulatory policy.
+
+Requiring yellow plates is an essential first step. Vehicles carrying passengers for a fee must have commercial registration and insurance, ensuring legal and financial protection. It also addresses the grievance of autorickshaw and taxi operators that bike taxis should not enjoy a lighter regulatory burden. However, converting private motorcycles into transport vehicles must be simple, affordable, and time-bound. Cumbersome permits or prohibitive costs would make regulation another form of prohibition. The policy should mandate valid driving licences, police verification, insurance, GPS tracking, and emergency response mechanisms. Every bike taxi must carry two certified helmets. Platforms should verify documents, provide accessible grievance redress, and act promptly on complaints. Norms on vehicle fitness and accountability for violations are equally important.
+
+A regulated bike taxi sector is preferable to an underground one. Registration makes vehicles traceable, permits identify authorised operators, and insurance provides financial protection in accidents. Enforcement must, therefore, focus on safety and licensing compliance, not on suppressing the service. The public interest case for bike taxis is strong. In congested Bengaluru, they offer quick, affordable links to Metro stations, bus stops, and workplaces, particularly in areas poorly served by public transport. They also provide flexible livelihoods for thousands of gig workers. Their interests deserve consideration alongside those of conventional transport operators. The government must notify a transparent policy without further delay. Karnataka needs neither an unregulated free-for-all nor another cycle of litigation and bans. It needs a framework that protects passengers, ensures fair competition, safeguards livelihoods, and retains an affordable mobility option for commuters. The focus must now shift from whether bike taxis should exist to how they can best serve the public.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/a-win-for-mobility-safety-and-livelihoods-4251199)
+
+---
+
+### Fifth-gen fighter dream takes wings
+*Deccan Herald · Editorial*
+
+There are two important takeaways from the government’s decision to award the contract for India’s fifth-generation stealth fighter, the Advanced Medium Combat Aircraft (AMCA), programme to a consortium led by Bharat Forge. First, it signals the high priority that the government attaches to the project, which will enhance the Indian Air Force’s (IAF) capabilities, by taking them to a qualitatively new level. A stealth aircraft delays or avoids detection through radar or other means and has an important role in modern warfare. China has stealth aircraft capability, and has deployed many J-20 ‘Mighty Dragon’ fifth-generation fighters near the Line of Actual Control. China is said to be developing its sixth-generation aircraft. There are also reports that Pakistan may acquire a variant of the stealth fighter from China. These developments underscore the need for India to develop the AMCA at the earliest.
+
+The second takeaway is the involvement of the private sector in the development and manufacture of one of the most sophisticated defence platforms. While the private sector already participates in defence manufacture, this is the first time a project of such importance is entrusted to it. The Bharat Forge consortium includes public sector company BEML and the defence electronics firm Data Patterns, and it will build the AMCA prototypes. Two other contenders — the Tatas and a consortium led by L&T — were shortlisted, but the Bharat Forge consortium won because it made the lowest bid. The fact that all the contenders had met the technical criteria for the AMCA project shows the technological ambitions and proficiency of India’s private sector. A number of other companies were also in the running for the project.
+
+The challenge is to follow the timeline and execute the project. The project has an aggressive timetable. While the prototype is aimed for 2028-2029, all five flyable prototypes are scheduled for delivery by 2031. Hindustan Aeronautics Ltd (HAL) has traditionally developed and built India’s fighter planes, but has often struggled to meet delivery schedules because of its heavy order book and other constraints. Serving and retired IAF chiefs have sharply criticised HAL for delays. Many believe that meeting the current timetable will be difficult for the consortium as well. Engine development is a major hurdle. The AMCA is likely to be fitted with the American GE Aerospace F414 jet engine. It reflects poorly on India that despite decades of research and investment it has yet to develop an indigenous aircraft engine.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/fifth-gen-fighter-dream-takes-wings-4251198)
+
+---
+
+### When should leaders step aside? The lessons from Nehru, Biden, Jobs and Dhoni
+*Deccan Herald · Opinion*
+
+On December 6, Chuck Schumer announced that he would not seek re-election to the US Senate in 2028. Just five days before his announcement he had successfully defended his Senate leadership against a challenge from Senator Chris Van Hollen. He has not announced when he will relinquish his position, but the Democratic Party now has time to prepare for his retirement from the Senate.
+
+This got me thinking: How does one recognise when it is time to let go? Knowing when to step aside requires us to consider not just how much more we can contribute, but also how much time others need to prepare to take over.
+
+Consider former US President Joe Biden’s experience.
+
+An Associated Press-NORC survey in August 2023 found that 77% of adults in the US considered Biden too old to serve another presidential term effectively. Even among Democrats, 69% held that view. Biden withdrew from the presidential race on July 21, 2024. Kamala Harris had just 107 days left to campaign before the election.
+
+Would an earlier withdrawal have changed the outcome? What the Democratic Party and its voters lost was the opportunity for an open presidential primary, a wider choice of candidates, and a longer campaign for the eventual nominee.
+
+The consequences of not letting go in time are often borne by others.
+
+In 1958, Jawaharlal Nehru contemplated stepping away from the prime ministership for a few months. His colleagues persuaded him to remain. During an interview for the US television programme Face the Nation in December 1959, an interviewer likened Nehru to a banyan tree whose shade inhibited the growth of others. Nehru explained that one of the reasons he had contemplated retirement was to see how things would develop in his absence. He was also conscious that his public activities after retirement might embarrass his successor.
+
+At a press conference in Colombo in October 1962, Nehru questioned the very notion of nominating a successor in a democracy. When asked about succession on May 22, 1964, he indicated that he did not expect his life to end anytime soon. He died five days later.
+
+The orderly transition to Lal Bahadur Shastri speaks well of the institutions Nehru had helped build. But there is a distinction between choosing one’s successor and creating opportunities for other leaders to emerge. While the former may be undesirable in a democracy, the latter is essential to its health.
+
+Unlike Nehru, who remained in office until his death, Mahatma Gandhi continued to serve the country without assuming governmental office after Independence.
+
+On January 29, 1948, Gandhi prepared a draft constitution proposing that the Congress be reconstituted as a Lok Sevak Sangh dedicated to public service. He was assassinated the following day. With political independence achieved, Gandhi had envisaged a different way of serving the country. One need not give up a cause merely because one’s role in it has changed.
+
+There are lessons from the corporate world as well.
+
+When Steve Jobs went on medical leave in January 2011, he entrusted Apple’s day-to-day operations to Tim Cook. On August 24, he resigned as chief executive and recommended implementing the company’s succession plan. Cook became CEO and Jobs assumed the chairmanship. Jobs died 42 days later.
+
+While his illness had made his departure unavoidable, Apple was not left scrambling to find a new leader. Cook already had considerable experience running the company.
+
+Closer home, M S Dhoni relinquished India’s limited-overs captaincy in January 2017 but continued playing under Virat Kohli. Explaining his decision in September 2018, he said he wanted the new captain to have enough time to prepare the team for the 2019 World Cup. Significantly, Dhoni’s decision considered what his successor needed rather than merely how much longer he himself could continue as captain.
+
+India lost to New Zealand in the semi-final of that World Cup. Dhoni was still a member of the team. Giving a successor time does not guarantee success. But as Biden’s experience illustrates, delaying a decision can considerably limit the choices available to others.
+
+Why then do so many of us find it difficult to let go?
+
+In a study published in Personnel Review in 2025, Mark Lamberti and Charlene Lew examined how 17 retired chief executives of South African companies rebuilt their sense of identity after retirement.
+
+After years of being consulted and making decisions that affect others, it is understandable that giving up a position of authority can feel like losing a part of oneself.
+
+Sometimes those around us make it even more difficult. Colleagues who have grown accustomed to depending on us may discourage us from stepping aside. In doing so, they may be postponing a change for which they themselves ought to be preparing.
+
+Many of us face a similar dilemma as parents. As our children become adults, our desire to protect them must gradually give way to their freedom to make their own decisions. Some of those decisions may not be the ones we would have made.
+
+None of this is to suggest that experienced people should automatically make way for younger ones. There are circumstances in which continuing in a role may be the more responsible decision. Age alone is a poor criterion.
+
+Perhaps those of us who occupy positions of responsibility should ask ourselves these three questions from time to time: If I were choosing the best person to lead this institution into its next phase, would I still choose myself on the strength of my present capabilities rather than my past contributions? Have I given others enough opportunity to develop and demonstrate their abilities? Am I prepared to give them the freedom to do things differently? Am I continuing in this role because those I serve still need me in it, or because I still need the role?
+
+Schumer’s announcement has opened possibilities for his party. Much will depend on what he and his colleagues do with the time available to them.
+
+Perhaps one of the greatest contributions we can make to an institution we care about is to prepare it for a future in which it needs us less.
+
+The author is a consulting professional who writes on innovation, institutions, and the recognition of ideas.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/knowing-when-to-let-go-4251194)
+
+---
+
 ## 11 December 2026
+
+### Checks on squares: On Sindarov’s chess victory
+*The Hindu · Editorial*
+
+Javokhir Sindarov’s victory against D. Gukesh in the World chess championship match in Geneva would not have surprised many. The challenger from Uzbekistan had begun as the firm favourite because of his extraordinary run on the chessboard for the past one year, starting with his win at the World Cup in Goa. He then came up with superb performances in tournaments, including the Candidates in Cyprus, which he won to qualify for the World championship. His rival, on the other hand, had slipped into poor form; so, it was only natural that most in the chess world did not give him much of a chance in the World title match. Gukesh may have lost the match by a margin of two points, but the scoreline of 7.5-5.5 does not reflect the quality of chess played at Fondation Martin Bodmer, which houses one of the world’s significant libraries. After suffering two successive losses, which was largely due to the costly mistakes induced by the time pressure, in games five and six, Gukesh fought back superbly to stretch Sindarov. His perseverance paid off in game 11, which he won, but he overstretched himself and lost, from a drawn position, in the very next game, and that left Sindarov needing just half a point from the last two games.
+
+Gukesh played some great chess in game 13 to create some winning chances, but Sindarov defended magnificently, not for the first time in the match, and got the draw he wanted to become the 19th World chess champion. He is the first undisputed World champion from Uzbekistan. Chess is already huge in the country which was part of the Soviet Union until 1991. The former USSR had been the only superpower in world chess for decades and its legacy had been continued by Russia, but, of late, Uzbekistan has been more successful. Uzbekistan has, in fact, won the Chess Olympiad, which Samarkand hosted in September, where India finished the runner-up. The Olympiad is the biggest team event in chess and Uzbekistan won it for the first time in 2022, in Chennai, and that victory proved a turning point. The champion players were rewarded handsomely by the Uzbekistan government, which is supporting chess in a big way. Sindarov was part of the Uzbekistan team that triumphed in Chennai, just as Gukesh was of the India-2 team that won the bronze. India may still boast the strongest bunch of young talents in the world, but Uzbekistan is catching up fast. Sindarov’s victory could inspire more young Uzbeks.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/checks-on-squares-on-sindarovs-chess-victory/article71804659.ece)
+
+---
 
 ### Symbol of syncretism: on the Court interim order and Thiruppurankundram
 *The Hindu · Editorial*
@@ -42,6 +170,48 @@ Rather than limiting the relationship to the exchange of commodities and finishe
 The formally launched negotiations for a Comprehensive Economic Partnership Agreement (CEPA), with the ambition of increasing two-way trade to $70 billion Canadian annually by 2030 can provide an important foundation. But trade targets by themselves do not make a partnership strategic. What matters is whether businesses find it worthwhile to invest, establish production facilities, develop long-term supply arrangements and build confidence in each other’s markets. Therefore, the agreement must address not just tariffs but also services, investment, regulatory barriers and the practical difficulties that businesses encounter. Its real test will be whether it changes the way the two economies engage with each other.
 
 [Read full article](https://www.thehindu.com/opinion/lead/india-canada-ties-a-new-normal-and-opportunity/article71800996.ece)
+
+---
+
+### DC Edit | A Whole New Era Begins In Gadi Eisenkot’s Israel
+*Deccan Chronicle · Editorial*
+
+A new era begins in Israel where the government of Gadi Eisenkot led by his centre-right Yashar party has won a trust vote 58-50 in the Knesset of 120 legislators with 11 abstentions and one member absent. What the former military chief of staff who dislodged his country’s longest serving Prime Minister in Benjamin Netanyahu is promising is a clean break from his predecessor’s toxic politics.
+
+In opening a new page in contemporary history, the new Prime Minister aske the world to judge his government according to its actions and not just words. He has pledged major shifts in foreign policy and national security, which had been projected as a necessary fight against constant existential threats from enemies leading to endless warfare and consequent internal strife.
+
+It is in a balanced approach of looking for political solutions for the region rather than war that Mr Eisenkot is promising the most. It is unlikely that Mr Eisenkot will be rushing to Washington to convince the US President to start bombing Iran again even if it will always remain a permanent concern for Israel that Iran may someday get its hands on nuclear weapons.
+
+It remains to be seen whether he can deliver despite all the contradictions that his coalition of right and centrist forces, with the support of the ultra-Orthodox United Torah Judaism party which broke away from Netanyahu’s alliance, and the Arab party Raam will bring to the political table.
+
+Behind the strategy and diplomacy that the new government may pursue lies a desire to repair the country’s image that suffered huge hits not only in the disproportionate response to the barbaric October 7, 2023, raid by Hamas in which the Israeli security forces reduced Gaza to a hellscape but also the virtual colonisation of the West Bank that Mr Netanyahu was allowing in line with his venomous Zionist policies.
+
+Mr Eisenkot is sending a very positive signal in his intent to curb settler violence in the West Bank to allow non-Jewish citizens to live in peace even if, because of political compulsions, he cannot be seen actively subscribing to the larger two-state solution to the Middle Eastern conundrum.
+
+At home, healing Israel’s troubled population amid the dangerous polarisation of the Netanyahu regime will remain Mr Eisenkot’s biggest challenge. He has sought to assuage some of the hurt in his immediate ordering of a commission of inquiry into the intelligence failures that preceded the October 7 assault on Israel.
+
+To write off Mr Netanyahu in Israel politics would, however, be foolish though he did his own image little good in his rabid ‘farewell’ speech in parliament in which he denounced everyone and was way over his time limit forcing the Speaker to order security to evict him if it became necessary. He left with an ominous message that he would be working to bring down the government.
+
+On the contrary, it is said that there is something about Mr Eisenkot’s temperament that makes it difficult to incite hatred against him though he may have served in the Netanyahu wartime Cabinet for a while as observer. What would be of great interest would be his strategic moves around the future of Gaza in which he sees a Mr Trump-inspired peace keeping force policing the territory after Hamas loses political power.
+
+As Israel heads in a new direction, it is to be hoped that its leaders would implicitly understand that whatever be the compulsions of national security, peace in West Asia is an ideal that will allow its people to flourish even more after years of relative economic prosperity in the last decade-and-a-half. There is every sign that Mr Eisenkot could be the man who makes it all possible.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-a-whole-new-era-begins-in-gadi-eisenkots-israel-2013037)
+
+---
+
+### DC Edit | Need Open Criteria For Delimitation
+*Deccan Chronicle · Editorial*
+
+The contentious delimitation exercise, expected to redraw India’s electoral map and possibly shift the balance of political power, is nearing fruition. With 14 state Assemblies having ratified the Constitution (132nd Amendment) Bill, the required support of one half of all the states has been secured. The legislation will now go to the President for assent. But the real battle lies ahead. Once the Delimitation Commission takes charge and sets the ball rolling, it could alter not only electoral boundaries, but the very balance of power. This could be one of the most consequential exercises in India’s electoral history.
+
+At the centre of this politically sensitive exercise will be the chief election commissioner (CEC) or an election commissioner nominated by him as one of the commission’s three members. Though the chairperson will be a serving or retired Supreme Court judge appointed by the Centre, the CEC’s participation will be crucial in determining the credibility of an exercise that will directly affect electoral representation. The commission will also include the state election commissioner of the concerned state as a member. The MPs and MLAs included as associate members will not have voting rights, leaving the final decision in the hands of the three-member commission.
+
+It is this concentration of decision-making power and how fairly or independently the commission will function that has troubled many, including the Opposition. And Rajya Sabha member Kapil Sibal has raised a fundamental question. Can a commission constituted under the proposed framework remain insulated from government interference? The Opposition has already put the CEC Mr Gyanesh Kumar’s role under scrutiny. Mr Sibal has argued that delimitation cannot become an exercise driven by political convenience. He has also warned that expanding the Lok Sabha to accommodate the exercise could undermine federal balance and diminish the Rajya Sabha’s institutional weight. He has indicated that the Opposition may challenge the legislation in court.
+
+The Opposition’s misgivings and Mr Sibal’s pointed questions deserve answers, not dismissal. Delimitation is more than a mere exercise in redrawing constituency boundaries. It will determine how votes translate into political representation and how the balance of power is distributed among states. The stakes, therefore, could hardly be higher. The government may have secured the requisite legislative and state-level support, but numerical strength cannot substitute for public confidence. The very sanctity of free and fair elections is being called into question. The commission must, therefore, be transparent, invite objections, make its criteria public and explain its decisions. Anything less will only deepen political mistrust.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-need-open-criteria-for-delimitation-2013044)
 
 ---
 
@@ -21845,343 +22015,6 @@ RBI data shows outstanding liabilities of all states amounts to Rs 104.28 lakh c
 Frédéric Bastiat—French economist and legislator, and someone who knew how the trick looks from inside—framed it succinctly in 1848: “The State is the great fictitious entity by which everybody endeavours to live at the expense of everyone else.” What has changed is not the fiction. It is who has learned to tell it best. When in doubt, the political right no longer turns right. It turns left, hands out cheques and leaves the mess to whoever inherits the maze.
 
 [Read full article](https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Sep/12/from-trump-to-yogi-populist-right-turns-left)
-
----
-
-## 12 September 2026
-
-### Eyes on the road: On India and road traffic fatalities
-*The Hindu · Editorial*
-
-Despite hosting only 1% of the world’s vehicular fleet, India accounts for around 11% of road traffic fatalities, due in some part to widespread non-compliance with wearing seat belts and helmets while driving. Post-crash investigations have often revealed victims being ejected from vehicles or suffering lethal secondary collisions against vehicles’ interiors; children are also vulnerable due to the patchy use of child restraint systems and rear-seat belts. Recently, a Supreme Court Bench asked the Road Transport Ministry to consider a petition to reduce road traffic deaths by habituating the use of these measures. Actual policing is certainly wanting, including due to chronic shortages of traffic police cadres; there is also room to constrain manufacturers to install tamper-proof seat belt reminders and thwart modifications after purchase. The Motor Vehicles (Amendment) Act 2019 instituted or scaffolded various mechanisms to prevent road traffic deaths whereas the national data so far have not presented evidence of improvement at the scale India needs.
-
-However, in 2024, Road Transport Ministry data said that two-wheeler riders constituted 46.2% and pedestrians 20.6% of road deaths. Seat belts and child restraints only protect occupants of enclosed vehicles, so better enforcing their adoption will address the reasons underlying only one-third of the total mortality. In fact, speeding has been found to be the dominant recorded violation associated with fatalities, and a national strategy focused on mitigating opportunities for vehicles to accelerate to high speeds may yield greater gains. Second, neither the Union government nor State governments have systematically employed the ‘Safe System’ approach. While individual responsibility and the duty of care accruing to schools and similar institutions matter, governments are still expected to design roads assuming that not everyone will behave perfectly. Put differently, they need to reduce the probability as well as the severity of crashes, including by identifying and fixing accident-prone locations, setting up physical environments that compensate for human error, reducing children’s exposure to two-wheeler traffic, and improving timely access to trauma care. Finally, India lacks a public culture that reinforces safe behaviour and deters unsafe behaviour. For India to reduce road mortality in a sustained manner, governments must treat safety through a combination of approaches that does not overstate the role of individual decisions. It is also commendable that the Court has referred the petition to the Centre, rather than assume an interventionist posture as it did in 2019, in a tacit acknowledgment that road safety has outgrown judicial fiat.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/eyes-on-the-road-on-india-and-road-traffic-fatalities/article71456612.ece)
-
----
-
-### More heft: On India and the 18th BRICS Summit
-*The Hindu · Editorial*
-
-Forging a joint statement at a major multilateral conference, in the midst of global conflicts where members are involved is never easy — for India, hosting the BRICS Summit in Delhi is the second time in recent years, since the G-20 Summit in 2023, that it has had to shoulder such a responsibility. That, however, is not the only reason India’s BRICS presidency comes at a difficult time. The past few occasions India has hosted the coalition of emerging economies — in 2012, 2016 and virtually in 2021 — it was a smaller grouping of just five major powers, where managing consensus was easier. Since the expansion in 2024 — adding Egypt, Ethiopia, Iran, Saudi Arabia, and the UAE — and Indonesia’s induction in 2025, BRICS’ identity has evolved, but a common focus remains elusive. In addition, global conflicts involving BRICS members have grown. The war involving Iran has heightened this impact, as Iran, a victim of the U.S.-Israel strikes, as well as the UAE that was attacked by Iran in retaliation, are members that have been unwilling to agree to a common narrative on the problem. India’s position on Israel also came into conflict with other members earlier this year, as the grouping has traditionally taken a much more critical line on Israel’s actions. The largest share of New Delhi’s problems as host comes however from the United States, where President Donald Trump has accused it of plotting to overthrow the U.S. dollar’s domination of the global economy, and has been threatening tariffs on all members for planning to increase intra-BRICS payments and trade. As the Modi government seeks to restore ties with the Trump administration, on trade and its Indo-Pacific strategy, hosting BRICS also risks invoking America’s ire, however irrational.
-
-As a result, a success in reconciling all these different strands at this time would indeed be a shot across the bow for the grouping and a big win for Indian diplomacy. Since it was first conceptualised 25 years ago, and a summit convened in 2009, the BRICS countries have risen in global stature and economic heft, benefitting intra-BRICS trade. Today, BRICS accounts for half the world’s population, two fifths of the global economy and a fourth of global trade; it also includes many of the world’s top energy producers and biggest consumers. While the grouping prefers not to be called anti-western it is certainly a powerful counter to the G-7, and western-led thinking. Being part of BRICS gives India more heft in advancing its ambitions on the global high table, and its presidency has ensured it prominence on the world stage, as leaders and representatives of 11 BRICS countries including Xi Jinping, Vladimir Putin and Masoud Pezeshkian begin deliberations on Saturday at the Bharat Mandapam to discuss the future of global governance.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/more-heft-on-india-and-the-18th-brics-summit/article71456976.ece)
-
----
-
-### The BRICS bank — an alternative that wasn’t
-*The Hindu · Opinion*
-
-When India hosts the 18th BRICS summit in New Delhi on September 12-13, 2026, under the banner of “Humanity First”, the occasion will be draped in a familiar promise: that the bloc is building an alternative to the western-dominated global financial order. A new bank to rival the World Bank. A reserve fund to free countries from the International Monetary Fund. A path away from the dominance of the U.S. dollar. Seventeen years into the BRICS project, it is worth asking a blunt question: has any of this actually materialised?
-
-The short answer is no; the reasons have less to do with intention than with structure. The BRICS countries, for all their rhetoric about reshaping the world, are deeply enmeshed in the very system that they claim to challenge. The institutions they built reflect that reality.
-
-[Read full article](https://www.thehindu.com/opinion/lead/the-brics-bank-an-alternative-that-wasnt/article71457282.ece)
-
----
-
-### DC Edit | Has America Lost Goodwill Of World?
-*Deccan Chronicle · Editorial*
-
-We are all Americans. “Nous sommes tous Américains”. The headline of the editorial on Le Monde, France’s No. 1 newspaper, the day after the September 11 attacks in the United States proclaimed these words. It was in solidarity with a wounded nation, and a wounded people, a feeling the whole world wanted to communicate with those who were the worst victims of terrorism during those times.
-
-And that feeling was justified. In coordinated attacks on the iconic World Trade Center twin towers and the Pentagon, 19 terrorists of Al Qaeda killed close to 3,000 people and forever shattered thousands of lives. Geopolitics, too, changed forever. West Asia and Afghanistan were never going to be the same again. The everyday lives of ordinary people there, and indeed everywhere, including Americans, changed into a different perceptual and security gear from then on, with fear being its most critical part.
-
-That the terrorists have not been able to repeat their misdeed on the same scale is marked as a success in the efforts of the global community as well as the United States, and it is a well-deserved achievement for humanity. However, it has come with a price paid by all communities and all nations.
-
-Yet today it is up to the US to decide if it has since repaid the camaraderie and goodwill shown to it by the world in its moments of crisis. History must have recorded how it has destabilised governments, attacked civilisations and shattered the balance of friendships that existed among countries when it prosecuted this act by waging what it called the “war on terror”. And it continues to send its armadas to distant lands for purposes its government can hardly explain; bombing and killing innocent people in their hundreds; and for a change, wrecking its own alliances with their governments for reasons that are hard to fathom.
-
-And thus it is that it is up to the US, too, to observe and understand exactly why there are no editors today, or citizens from other nations for that matter, either, who are standing up in sorrow and outrage and proclaiming, “We are all Americans”, even though the wounds of that tragedy 25 years ago still fester.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-has-america-lost-goodwill-of-world-1986872)
-
----
-
-### DC Edit | Summit Must Focus On Boosting Internal Trade
-*Deccan Chronicle · Editorial*
-
-Setting the tone for the two-day Brics summit in New Delhi, Russian President Vladimir Putin said the economic grouping is “not against anyone” but exists to advance its members’ interests. He was also vocal about Brics’ emergence as the real economic leader, noting its 40 per cent share of global output compared with the 29 per cent share of the US-led Group of Seven.
-
-The grouping was formed in 2009, eight years after British economist Jim O’Neill and his employer, Goldman Sachs, used the term Bric to refer to the four leading emerging markets of the time — Brazil, Russia, India and China. South Africa was admitted to the group in 2010 to represent the entire world.
-
-Ever since, Brics has attracted interest from several countries as a counterweight to the Western bloc. The group, which now counts Egypt, Ethiopia, Iran, the UAE, Saudi Arabia and Indonesia among its members, has also emerged as one of the most detested entities for US President Donald Trump.
-
-However, the Brics countries must recognise that numerical strength alone does not create an effective institution. They have different political systems, strategic priorities and relationships with the United States and Europe.
-
-India’s trade with the United States, for instance, is greater than its trade with its long-standing strategic partner, Russia. The US buys more from India than China does. Brazil’s trade relationship with India — despite the two being major economies — is weaker than its trade relationship with the UAE. This is the missing link that the Brics members must address.
-
-India and Russia, meanwhile, appear to have taken the initiative to correct this anomaly during the bilateral meeting between Prime Minister Narendra Modi and Mr Putin. They have decided to increase bilateral trade to $100 billion by 2030.
-
-During their talks, which lasted over 45 minutes, Mr Modi and Mr Putin also agreed to step up cooperation in defence, critical minerals, civil nuclear energy, fertiliser supplies and people-to-people exchanges. However, the two countries should also address the trade imbalance, which has always favoured Russia, as it has never imported from India in equal measure.
-
-On the Russia-Ukraine conflict, Mr Modi conveyed to Mr Putin India’s belief that dialogue and diplomacy were the way forward in resolving conflicts and that India stood ready to assist in peace efforts. He also raised the safety of Indian seafarers and emphasised the importance of freedom of navigation and secure supply routes.
-
-On Saturday, Chinese President Xi Jinping will arrive in New Delhi for the summit, his first visit in seven years. He will hold talks with Mr Modi, marking a major diplomatic breakthrough following the clash between their soldiers in the Galwan Valley in 2020. India-China relations are plagued by skewed trade, strategic mistrust and border disputes.
-
-India, China and Russia account for nearly 60 per cent of Asia’s landmass, economy and population. Unless they resolve their differences and seamlessly connect their economies, Brics cannot realise its full potential. Until Asia resolves its legacy issues, it cannot democratise the world order, which is currently dominated by the firmly entrenched but teetering Western grouping.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-summit-must-focus-on-boosting-internal-trade-1986875)
-
----
-
-### Labour Enjoys A Burnham Bounce... Will Parliament In UK Oust Farage?
-*Deccan Chronicle · Opinion*
-
-To insist that in this day
-
-Housework should be shared
-
-Women bring in salaries
-
-Genders should be paired.”
-
-—From Baiku Chi Haiku by BachchooTwo cheers for free speech and the right to protest in Britain. The far-right leaders, in effect one single fellow called Daniel Thomas, better known as ‘Danny Tommo’ is said to be responsible for organising two protests.
-
-The first one, gathering a few hundred demonstrators, all wearing balaclavas and dressed in black, disrupted road traffic and cross-channel ferries in Dover. It was, the local papers said, a loud but peaceful and hugely disruptive demonstration.
-
-Last week, this same ‘Tommo’ called his supporters, who came from all over the country, to Portsmouth where a precarious dinghy-load of a hundred or so asylum seekers had crossed 170 miles of the English Channel from France, to land in the city’s harbour escorted by coastguards. The police, who were assembled to minimise disruption, were attacked by the protesters and a few suffered minor injuries. Some peripheral damage was done to vehicles on Portsmouth’s roads.
-
-No arrests were made and no protesters suffered any assault. I note this, and don’t ascribe a third cheer to this demonstrative dimension of ‘free speech’, because last week at the annual conference of the far-right Reform Party, two women protesters who interrupted the speech of Reform’s leader, Nigel Farage, were not simply escorted out of the room, but were savagely assaulted by the ‘Reformists’. These moments were captured by TV. We saw five or six men grab one woman, as she stood up and started shouting at Farage on stage. They punched her, pulled her hair and aimed kicks at her body as they dragged her out of the conference room.
-
-The second female protester was treated in the same way and also hit with a metal crutch wielded by one of the Reformist thugs.
-
-Readers of this column may recall the fact that this Nigel Farage was, and still is, under investigation for several donations amounting to over six million pounds which he received before he was elected to Westminster from a constituency called Clacton. He protested, and still maintains, that he broke no parliamentary rules as he received the five-million donation from a crypto- currency billionaire and tax exile in Thailand called Christopher Harbone. Farage claims the money was given to him for his ‘security’, but he hasn’t over years spent it on any such. To distract from the investigation, Farage resigned as an MP and stood in the by-election he thus caused. All the main parties boycotted this by-election, calling it a stunt, but over 30 jokers and parodic candidates entered the contest, the chief of these being a comedian who wore a metal bin over his head and called himself Count Binface. He got 26 per cent of the vote. Others, one dressed as a chicken, lost their deposits.
-
-Farage, predictably, won against his mocking opponents with 63% of Clacton voters casting their ballots for the far-right, mainly anti-immigrant and anti-asylum-seeker polices, he stands for.
-
-When the result of the election was declared, the 30 opponents turned for the count in Clacton, but Farage stayed away, saying that the local police had said he should. Subsequently the police were reported as saying they issued no such caution. So Clacton’s Nigel was telling what British kids call ‘porkie pies’.
-
-One of the main speakers at the Reform annual conference was a fellow called Zia (Uncle Tom) Yusuf, who was chairman of the Party some months ago, resigned and left the party for 48 hours and then rejoined as the director of efficiency. He is a close associate and influential voice in the top ranks of the party, though he is far from popular. His speech was mainly noted for its threat to overtake the Tory Party. I am sure the Tory leader Kemi (Aunty Tamsin?) Bad-Enoch took note, and will at the soon-to-be Tory Party annual conference retaliate with right-wingish challenges to (imitations of?) Reform’s anti-asylum-seeker-anti-immigrant appeal.
-
-This year’s Reform conference faced a major embarrassment, to put it mildly. The evening before the conference began in Birmingham, Channel 4 TV broadcast a programme in which undercover agents, posing as possible financial donors to Reform, lured two of Farage’s top team into telling the world how they could turn illegal donations from foreign benefactors into seemingly legal ones.
-
-The story broke nationwide. The two top officials were voluntarily suspended from the Party as their annual show began.
-
-Of course, Farage dismissed these clandestine revelations as pub banter — just two guys bragging about how they could do a dodge. It never actually happened. True, but the banter was about cheating or circumventing the law, not upholding it. Ideal leaders of a political party that professes to be a government in waiting?
-
-Since Andy Burnham replaced Keir Starmer as PM, the Labour Party has experienced a slight ‘Burnham...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/labour-enjoys-a-burnham-bounce-will-parliament-in-uk-oust-farage-1986868)
-
----
-
-### Of Artifice, Artificial Imbecility & Midlife Joy
-*Deccan Chronicle · Opinion*
-
-AI (or eh-aye as Boris Johnson says it, almost like an endearment) is dangerous in ways we are only beginning to realise. Not only does it steal our sweat, blood, tears, and inspiration, it muddles our identity.
-
-As everyone knows, especially creatives, the stealing of one’s hard-wrought work by AI has absolutely no upsides, as seductive as its promises to ameliorate might seem. It ravages human imagination and agency, even as it decimates jobs, and ultimately, the global economy, leading to the bleakest future for humanity, the darkening of which we can already see.
-
-I recently uncovered another tentacle of AI’s insidious incursion into our lives, which left me as unsettled as does its untrammelled appropriation of our creative output. What shook me particularly were the creeping changes it’s been making to my identity.
-
-Alerted by a friend that it had changed my age online, I had a peek, and discovered it had added a couple of years. If you think it was my vanity that was knocked, it was, but mildly. The real worry was that this was just the tip of the iceberg, and that AI is sneaking in further misinformation about us all, like its routine replacement of well-established historical facts with hogwash. And sure enough, I found it had been hard at work on my bio.
-
-It claimed my parents were Amartya and Suchitra Sen! Which only amused me till a second go on Google produced a different set of parents with the same surname, though the wrong ones again! Amartya is a distant cousin of my paternal grandfather’s I’m told, but Suchitra I haven’t the remotest ties to (unless you’re playing Six Degrees of Kevin Bacon, and count having interviewed her daughter and granddaughters for television as a link). Also, whilst my knowledge of society gossip is negligible, S&A have never been romantically connected as far as I know! Fake news, eh? Aye, it is!
-
-Most of all, although funny on the face of it, AI’s attempt to erase my lineage, sweeping from view my recently deceased and much-missed father, not to mention my mother’s still vital presence (and both a generation younger than S&A), is no joke.
-
-I suspect the confusion over my age arose from a column in which I’d written about approaching 50 when I was two years away, though I’d clearly indicated it wasn’t imminent.
-
-But AI, in its assumption of superiority, and feeble grasp of both facts and language, either misunderstood what I’d said, or simply not read far enough into it (of that, humans are now equally culpable, our attention span so miniscule, blink and you miss it).
-
-But why dish out such tosh about my heritage? Quite possibly because it hasn’t any Sens(e)! And how could it, when it isn’t sentient? Yet the sentient can be immeasurably stupid too, and when we have such a surfeit of it, why artificially induce more? Not Artificial INTELLIGENCE then, Artificial Imbecility is what it should be named!
-
-Musing over a second childhood, as was the plan for this article, will undoubtedly also be misconstrued (which means I’m either cocking a snook at AI, or cutting my nose off to spite my face)! Be assured that if I’m Googled following the publishing of this column, you’ll find me exponentially matured, like a reverse Dorian Gray, with decades added to my age online while advancing a year at a time — as one does — in real life. I’ll take that risk, however, as I want to explore our rowing back to infancy, with the rewards of an early wallowing, even as I run out of column space!
-
-When we say someone is in their second childhood, we’re generally disapproving; suggesting they are skittish, self-absorbed and unschooled in social niceties, like a toddler let loose in a cake factory, embracing the sugar rush overtaking him. But to me it implies a return to an uninhibited, wide-eyed, and effusive state, drilled out of most of us by later childhood.
-
-Yet, why wait to reclaim it till our dotage, if we can sink back in, in middle-age, when society shifts its scrutiny (especially if you’re a woman and a non-celeb like me — not being S&A’s progeny actually!). And on our own terms, naturally, not impelled by brain disease. If we could all revive an unconstrained yet socially responsible avatar of ourselves as children, besotted with life’s wonders and not afraid to show it, wouldn’t that be a boon, not merely to us, but our artificially constricted world? Hadn’t Will Wordsworth espoused exactly this? I myself have seen signs of a second childhood dawning, in my own increasing emotionality, and I welcome it.
-
-In London to celebrate my birthday last week, I felt my high spirits rebounding. At a superb staging of Paddington the Musical, I laughed and cried openly (though quietly, not wanting to draw the attention of fellow spectators just after achieving invisibility)! Thereafter, I messily, and with great enjoyment (in the mess as much as the taste), ate some oozingly delicious pastry (a marmalade sandwich would’ve been more in keeping, I agree). Dazzled by the vibrancy of the ...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/of-artifice-artificial-imbecility-midlife-joy-1987027)
-
----
-
-### The Corrupt Collapse Of India’s ‘World-class’ Cities
-*Deccan Chronicle · Opinion*
-
-What is happening to our cities? To my mind, beyond the glitz of skyscrapers, flashy malls and hype of smart cities, the stark truth is that India’s urban infrastructure is on the verge of collapse, and nobody seems to care. Roads crumble, drains overflow, flooding is common, unauthorised colonies proliferate, pollution kills, power and water supply is uncertain, and manholes and potholes periodically take innocent lives. This is the nightmare an ordinary citizen has to go through daily in a city.
-
-The recent collapse of a five-storey PG hostel building in Delhi’s Satya Niketan is a grim illustration. The building, reportedly around five decades old, collapsed on September 6, killing seven people and injuring others. Preliminary reports establish structural weaknesses, unauthorised alterations, and criminal complicity by supervising authorities. The tragedy is that lakhs of students live in such PGs in Delhi alone. We praise our young, but let them die from neglect. Nor are these failures restricted only to the metropolises. Our second- and third-tier cities are urbanising rapidly, but in the most haphazard manner, without planning institutions, technical personnel or financial resources required to cope with the transformation.
-
-This is our pathetic state when, ironically, India has, compared to international standards, a minimum urban load. According to World Bank data based on UN urbanisation estimates, about 35.7 per cent of India's population lived in urban areas in 2025. China, by comparison, was already at 66.3 per cent. The contrast with developed countries is even more striking: the corresponding figure is around 80 per cent in the United States, 82 per cent in Canada, 78 per cent in Germany, and 85 per cent in the United Kingdom. The basic point is that India is much less urbanised than China and the developed world, but its urban infrastructure even at this level of urbanisation is in shambles.
-
-India is, therefore, confronted with a peculiar challenge. We have a relatively low level of urbanisation, but an enormous absolute urban population. Even at roughly 36 per cent urbanisation, this translates into hundreds of millions of people living in towns and cities. And the proportion will continue to rise. Before the country becomes predominantly urban, we can still build institutions capable of managing the transition. If we fail, today's potholes and overflowing drains will become tomorrow’s systemic crisis.
-
-China provides an instructive contrast. It crossed the 50 per cent urbanisation mark more than a decade ago and is now about two-thirds urban. India has not yet reached that threshold. But China’s experience also demonstrates what happens when urbanisation takes place on an enormous scale: Cities require massive investment in transport, water, sewage, housing, waste management and municipal governance.
-
-Apart from policy neglect, pervasive and persistently unchecked corruption is the root cause of what our cities have become. An entire chain of near institutionalised bribes — extending from municipal officials, the police, contractors and the political class — is a fact of life. Moreover, there is little incentive for policymakers to change things. Under the system of civic apartheid that we have, the powerful live in meticulously pampered conclaves, like Lutyens’ Delhi. Those with money increasingly live in gated communities, luxury apartment complexes and carefully maintained neighbourhoods. They can supplement public infrastructure with private security, generators, water tankers, housekeeping, landscaping and waste management. Essentially, they can purchase protection from municipal failure. It is the vast majority of those outside this privileged circle of power and money who are the real victims. The result is a vicious circle. Those with the power to change the system are insulated from its consequences, while those who suffer have little power to do anything about it.
-
-We often speak of the ‘Smart Cities Mission’, digital governance, artificial intelligence and technology-driven administration. But there is something faintly absurd about calling a city smart when its most elementary civic systems do not work. What is the intelligence of a city where a child has no safe pavement on which to walk to school? What is the sophistication of a city where a citizen can fall into an uncovered manhole? What is the modernity of a city where a building can be altered, overcrowded and structurally compromised until it becomes a death trap?
-
-Technology cannot substitute for municipal competence. A smart city is not one with the largest number of sensors or the most impressive command centre. It is one in which basic services work predictably. It is a city where roads are safe, water is reliable, sewage is properly treated, garbage is collected, buildings are inspected, traffic is manageable, air is breathable and public spaces are accessible.
-
-If we want to make our cities more liveable, we have ...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/the-corrupt-collapse-of-indias-world-class-cities-1987044)
-
----
-
-### Will Delhi Dare Call Out America On Iran At Brics?
-*Deccan Chronicle · Opinion*
-
-How does one assess the outcome or implications of three major (two multinational and one bilateral) Summits happening in the same month over 25 days? Yes, that is precisely the scenario today. No sooner did the 25th anniversary Summit of the 10-nation SCO (Shanghai Cooperation Organisation) get over on September 1 is India hosting the 10-member 18th Brics Summit. The Sino-American Summit on September 24 is the last event.
-
-The SCO Summit spanning August 31 to September 1 ended with a joint declaration condemning military strikes by the US and Israel on Iran and calling for a just settlement of the Palestine question. Committing to open, fair multilateral trading and agreeing to implement energy and economic development strategies through 2030, it emphasised upon the SCO’s non-military nature to reject bloc-based confrontation. The Bishkek Summit surely saw a satisfactory, though not perfect, conclusion. The performance of the 10 Euro-Asian states spanning across the Great “Heartland” of Halford Mackinder did look steady and inspiring confidence.
-
-In many ways, the Kyrgyzstan-hosted Summit stood out as a successful land-power experiment of our times. Despite many disagreements, the joint declaration signed by all 10 “Heartland” participants counts as an example of diplomacy, the focus being on “dialogue, discussion and agreement, however limited” in stark contrast to what the President of the US (POTUS), Donald Trump, is imposing on his cronies in the West, both business and political. It is his very own special brand of howling, abusing, threatening, insulting monopoly.
-
-India, however, did well to concur to condemn joint Israeli-American military strikes on Iran and opposed the Belt and Road Initiative, too, neither of which will please POTUS or the Chinese President Xi Jinping.
-
-Close on the heels of the Bishkek SCO, it is hosting the 18th Brics Summit from September 11 to September 13. Known world over for efficient handling and warm hospitality to participants of international conferences, it has been respected, since inception (1947), for being an independent and fair nation, taking neutral and principled stand on key issues in world politics. Even at the height of the Cold War and several years into the post-Cold War era, too, New Delhi steered clear of Big Boy rivalry notwithstanding the antics of Pakistan and China, its two main irritants.
-
-Nevertheless, politics has changed since those times. India’s dogged opposition to chronic bloodshed in Palestine is now more nuanced. New Delhi today faces strong headwinds, different from the good old days when its head of government was revered across South Asia through good and bad times. In retrospect, the bilateral oil transactions conducted of one’s own volition and closeness to Moscow evinced by the landmark “Treaty of Friendship” of August 9, 1971, appear to be in the distant past. India, the host of the 18th Brics Summit of Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Indonesia, Iran and UAE today is openly “with US and Israel” for reasons that are well known.
-
-The external scenario for India today does not appear rosy. With his characteristic unpredictability and verbal invectives, Mr Trump has created unprecedented unease for the best of his time-tested partners like Canada and Nato members. Hence, the real problem for India is likely to arrive in the concluding day of the Summit at the time of the joint declaration, when the war in Iran must be mentioned.
-
-At the SCO Summit in Bishkek, it had gone along with the rest of the nine member states to condemn the US-Israel military strikes on Tehran. Today, Iran is at war with Tel Aviv and Washington who are both India’s friends.
-
-On Russia, Mr Trump has suddenly been unusually accommodative and appreciative owing to potential mega-contracts keeping in view his family business as well as, hopefully, the future of the American economy. On China, too, he will soft-pedal owing to the proximity of the Sino-US Summit. Consequently, India emerges as the softest target for him. As things stand, the delay in finalising the India-US trade deal has already irked him no end. India has also been showing signs of shaking off other demands of the US. That said, Sunday’s events will undoubtedly call for a tightrope walk, coming as it does between two shows of SCO and Beijing-Washington tango.
-
-Now to the Sino-US Summit of September 24. There is no doubt that Beijing-Washington is the most consequential bilateral of the 21st century owing to the geoeconomics and repercussions thereof. Aside the set agenda of trade, tariff, tech, commerce, investment, banking, “opening of market”, buying more American goods and agriculture product and artificial intelligence, what needs to be kept in mind is the Financial Times, London, report of August 26: “Beijing threatens to strike back if US sanctions on Iran hit China’s interests”. If Chinese companies are included in any expansion of Mr Trump’s new secondary...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/will-delhi-dare-call-out-america-on-iran-at-brics-1986879)
-
----
-
-### Will Pilot Treat Randhawa Right? Yogi Gains Edge From Saharanpur
-*Deccan Chronicle · Opinion*
-
-The Congress leadership’s decision to hand over charge of poll-bound Punjab to Sachin Pilot has a side story which has set tongues wagging in the party. In his new capacity, Mr Pilot will necessarily have to deal with Gurdaspur MP and former Punjab deputy chief minister Sukhjinder Singh Randhawa. There is a history to Mr Pilot’s relationship with Mr Randhawa. As Rajasthan in-charge four years ago, Mr Randhawa had openly supported Mr Pilot’s bete noire Ashok Gehlot, going to the extent of lauding his governance record and declaring him to be the best chief minister. Mr Pilot and his supporters had then complained that the state in charge played a partisan role in his handling of their ongoing feud with Mr Gehlot. Congress insiders are wondering how the dynamic between the two leaders will work out as their roles have now been reversed. Mr Randhawa is positioning himself as a contender for the chief minister’s post in case the Congress wins Punjab. So, will it be payback time for Mr Pilot or will he bury the past and move on?
-
-With Bahujan Samaj Party chief Mayawati declaring that she was releasing her nephew and one-time heir apparent Akash Anand from the party, a section in the Congress is suggesting that the party leadership reach out to him with an eye on next year’s Uttar Pradesh Assembly polls. Mr Anand, it is argued, would prove to be an asset on the campaign trail as he is a forceful speaker, makes rousing speeches and does not hesitate to take on the Modi government which resonates with Dalit youth. The Samajwadi Party is also said to favour the proposed outreach to Mr Anand by the Congress. It is believed Mr Anand can help the Congress consolidate the Dalit vote in its favour. However, it’s still too early to predict if Mr Anand will be amenable to shift loyalties to the Congress though there are indications that he is not giving up on a career in politics and could explore other options if the break with BSP is final this time.
-
-The Bharatiya Janata Party leadership was hoping to rein in Uttar Pradesh chief minister Yogi Adityanath by denying him a free hand in the distribution of tickets in next year’s Assembly election. This has been an ongoing effort ever since Yogi emerged as a leader in his own right and is even seen as Prime Minister Narendra Modi’s successor. But Yogi has always been a step ahead of his detractors. The chief minister set the tone for the coming election with the demolition of a century-old mosque in Saharanpur in an obvious attempt to polarise the state ahead of the election, a move which can hardly be objected to by the party bosses in Delhi. If the BJP is seen to be gaining from this move as it believes it will, the party will find it increasingly difficult to deny Yogi a role in ticket distribution which is critical in any election.
-
-There was a time when Congress leaders lobbied hard to be appointed general secretary in the organisation as the post earned them a seat in the party’s working committee and, often, charge of a state. While general secretaries belonged to the party’s top echelons, the secretaries attached to them functioned in anonymity. They were barely seen or heard and given little responsibility. But there’s a sea change now as the party is currently witnessing a race for the relatively junior post of secretary. This shift in attitude follows the appointments made by the Congress leadership in the last few months. A number of secretaries have been promoted and given charge of a state. For instance, Srivella Prasad has been given charge of Maharashtra, P.V. Mohan is entrusted with the responsibility of Andhra Pradesh affairs, Sukhdeo Bhagat is in charge of Chhattisgarh, Sanjay Dutt has been given Haryana and Prakash Joshi West Bengal. They were all secretaries but have now got independent charge. In addition, Rahul Gandhi has been interviewing candidates from the states for induction as party secretaries as there is a view that the large talent pool of secretaries had not been tapped and given the due they deserved.
-
-There was all-round surprise in the Congress when senior leader Mukul Wasnik was retained as general secretary without portfolio even after being divested of the charge of the state of Gujarat in the latest round of appointments announced recently.
-
-The only other general secretary without any charge is Priyanka Gandhi Vadra. As always, there is considerable speculation about Mr Wasnik’s staying power and longevity. One view is that Rahul Gandhi was not in favour of sacking Mr Wasnik as he is a Dalit and removing him would send out a wrong message when the Congress is actively wooing the Scheduled Castes. There are others who believe that Mr Wasnik could take over as general secretary in charge of party organisation, a position currently held by K.C. Venugopal as and when Rahul Gandhi finds an appropriate posting for him. There is also a buzz in the party that the long-awaited election management department could finally be set up next month...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/will-pilot-treat-randhawa-right-yogi-gains-edge-from-saharanpur-1987039)
-
----
-
-### A timely rap on arbitrary arrests
-*Deccan Herald · Editorial*
-
-The Allahabad High Court’s sharp rebuke of a top district official in Uttar Pradesh and its critical comments on the preventive detention of a Delhi University student in April under the National Security Act (NSA) should serve as a warning to the bureaucracy.
-
-The court not only quashed Akriti Chaudhary's detention but also awarded her Rs 5 lakh in compensation, to be deducted from the salaries of the officials concerned.
-
-The police claimed they had evidence of the student-activist inciting workers who staged protests in Noida in April demanding a wage hike. However, the court found no such evidence and determined the police had fabricated the records to implicate her.
-
-'Bunch of liars, apologise to victims': Allahabad High Court raps cops over 'illegal detention'Justices Atul Sreedharan and Achal Sachdev of the division bench noted that District Magistrate Medha Roopam passed the detention order without “application of mind” and termed her conduct “worthy of derision”.
-
-The court said the magistrate violated her oath of office and may have tried to make an “example” of the student. This is a severe indictment of the bureaucrat expected to act according to law and established processes.
-
-The court found several factual, chronological, and procedural discrepancies that exposed the detention as predetermined and illegal. WhatsApp messages and videos presented as evidence in court could not support the charges.
-
-The court described the officials’ conduct as “despotic” and warned that such behaviour could turn the state into an “Orwellian dystopia”.
-
-The court’s stern action and strictures arrive as a welcome intervention at a time when normal democratic freedoms are under severe strain, and dissent and protests are routinely punished.
-
-The case involved an alarming abuse of authority: a citizen’s participation in a protest was dubbed incitement, leading to her detention. By quashing the action, the court has sent a clear message to bureaucrats who take arbitrary measures to please their political masters.
-
-Courts have often hesitated to fix personal accountability on erring police officials and bureaucrats. Even judicial and constitutional offices are frequently found wanting in their duty to enforce the rule of law and protect vulnerable citizens, as seen when lower courts upheld the student's unjust detention.
-
-This judgment throws a disturbing light on senior officials kowtowing to the regime of the day, discarding their sworn allegiance to the Constitution. The UP government’s decision to appeal the judgment only proves that the court’s warnings about an Orwellian state are all too real.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/a-timely-rap-on-arbitrary-arrests-4143622)
-
----
-
-### State must pursue broad-based growth
-*Deccan Herald · Editorial*
-
-Karnataka’s ambition for a $1 trillion economy by 2037 befits a state that has long been among India’s fastest-growing.
-
-Chief Minister D K Shivakumar’s Nava Sankalpa vision goes beyond an economic target, encompassing poverty eradication, zero school dropouts, malnutrition below 5%, better healthcare, regional parity, upgrading five major cities, Rs 1.5 lakh crore in capital investment over 500 days, and Rs 3 lakh crore in fresh investments. It envisages one lakh government recruitments and five lakh private-sector jobs.
-
-The scale of the challenge is formidable. Karnataka’s economy is currently valued at about $343 billion. Tripling it within 11 years demands sustained high growth, not episodic spurts.
-
-The task is not impossible, as the state stands on a strong foundation: GSDP grew by 8.1% in 2025-26, with services accounting for about 70%, industry 19%, and agriculture 11%.
-
-D K Shivakumar’s mega pledge: To make Karnataka $1 tn economy by 2037The composition exposes a structural imbalance. Almost half the population depends on agriculture, yet the sector contributes only about a tenth of output and remains vulnerable to climate shocks.
-
-Services, particularly IT, have created extraordinary wealth, but over-reliance on high-skill services exposes the state to global technology cycles, protectionism, and AI-driven shifts in employment. The disparities are equally striking.
-
-The Bengaluru Metropolitan Region accounts for more than 43% of GSDP, highlighting the need to disperse growth. Karnataka’s per capita income was Rs 4,33,326 in 2025-26, but Bengaluru Urban recorded Rs 8,55,960 against just Rs 1.44 lakh in Kalaburagi. North Karnataka continues to lag in economic and social indicators.
-
-A trillion-dollar economy will mean little if prosperity remains concentrated in a few districts. Human capital is another fault line. Zero dropouts must be matched by better learning outcomes and employability, as graduates often lack the requisite skills. Expanding female participation in the formal workforce is equally vital to enlarging the productive base.
-
-The financial arithmetic cannot be ignored. Funding Rs 1.5 lakh crore in capital investment while sustaining welfare guarantees and managing rising debt will require fiscal discipline and substantial private capital. Attracting Rs 3 lakh crore in investment will depend on easier clearances, regulatory certainty, and effective single-window mechanisms.
-
-The $1 trillion goal must not become a race to enlarge Bengaluru’s economy. What is needed is a granular blueprint translating the vision into district- and sector-wise annual targets, funding commitments, and measurable KPIs. Progress should be reviewed regularly.
-
-Nava Sankalpa will acquire credibility only when its ambitions are translated into a clear, funded, and measurable programme that delivers broad-based prosperity across Karnataka.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/state-must-pursue-broad-based-growth-4143623)
-
----
-
-### Protecting Western Ghats is a constitutional obligation, not an impediment
-*Deccan Herald · Opinion*
-
-The seventh draft notification of the Western Ghats Ecologically Sensitive Area (WG-ESA) is unprecedented in India’s environmental history. Unprecedented, because it has been ongoing since 2013 with no end in sight.
-
-The proposed WG-ESA spans 56,825 sq km across six states, with 20,668 sq km in Karnataka. According to the High-Level Working Group headed by Dr Kasturirangan, the WG-ESA covers just 37% of the natural landscape.
-
-This fraction includes areas of exceptionally high biological richness, low fragmentation, and low population density. It encompasses protected areas, World Heritage Sites, and critical elephant and tiger corridors.
-
-Several elected representatives of Karnataka have already expressed their apprehensions about the notification. Publicly cited concerns claim the notification will harm farmers’ interests and restrict infrastructure like roads and housing.
-
-A special session of the State legislature is also being convened to debate the issue. This urgency calls for a clear analysis based on facts and legal positions.
-
-Western Ghats panel gets more time to bring all on board as standoff over Ecologically Sensitive Areas continuesKarnataka Assembly to hold 1-day special session on Western Ghats ESA notificationMass protest against 38 proposed Western Ghats projects in Karnataka on Sept 6: SeerWhat is the justification for the WG-ESA cited in the 2026 notification? It states that the Western Ghats are an important geological landform and the origin of three major river systems – Godavari, Krishna, and Cauvery – and many other rivers.
-
-The notification identifies the Western Ghats as a global biodiversity hotspot and a treasure of biological diversity harbouring many endemic species of flowering plants, fish, amphibians, reptiles, birds, mammals, and invertebrates. It records that the landform is a critical centre of evolution for economically important plant species such as pepper, cardamom, cinnamon, mango, and jackfruit.
-
-Its forests perform a significant ecological function in sequestering atmospheric carbon dioxide and thus have a key role in mitigating the impact of climate change. The justification is also based on the fact that some parts of the Western Ghats are prone to landslide hazards, requiring protection.
-
-Furthermore, scientific studies show that the Western Ghats act as a key barrier intercepting the rain-laden southwest monsoon winds, which have immense implications for drainage patterns, agriculture, and the water security of millions of people.
-
-It is a biodiversity vault that safely holds several invaluable genes of food crops, yet undiscovered medicinal plants, designs, chemicals, and fibres, all of which are vital for ensuring food security and agricultural livelihoods. No amount of tree-planting can recreate the outstanding universal value of this ecosystem.
-
-Despite such a credible, scientific justification, why has the WG-ESA run into such intense opposition? Primarily because misconceptions in the minds of people about losing their land holdings and livelihoods have not been dispelled.
-
-So, will private lands and properties be acquired? No. The Environment (Protection) Act, 1986, does not contain any provision that empowers the government to acquire any land or private interest. It is explicitly stated in the draft notification that ownership of property in the ESA will not be affected. This should allay the anxieties.
-
-Will farming, plantations, or house construction be stopped? No. It has been expressly clarified that agriculture and plantation activity shall not be affected due to the provisions contained in the draft notification.
-
-There is no restriction on renovating or repairing houses on private properties within the villages listed. As regards the construction of a bona fide house, the Supreme Court in its final Judgment dated 26.04.2023 has already clarified that it is permissible in eco-sensitive zones. That decision in a related matter applies to the WG-ESA as well since it is under the same provisions of the Environment (Protection) Act.
-
-Will existing industries and commercial activity be shut down? No. The draft notification also makes it clear that all existing industries in the ‘red’ (prohibited) category, including healthcare establishments, shall continue.
-
-The notification mentions that industries in the ‘orange’ (regulated) and ‘white’ (non- or low-polluting) categories, as specified by the central/state pollution control boards, shall be allowed if they strictly comply with environmental regulations.
-
-It also states that all efforts shall be made to promote industries with low environmental impacts. Such activities include dairy, cashew and groundnut production, coffee processing, rice and flour mills, bricks/blocks manufacturing, etc. This makes it amply clear that the genuine needs of local people have been duly considered, and there is no blanket ban on most of the activities that are part of rural and agricultural economies.
-
-There shall be a complete ban on mining and quarrying, and all existing mines located within the identified WG-ESA shall be phased out within five years. While existing thermal power plants can continue, no new plants can come up.
-
-All new building projects and expansion of projects with a built-up area of 20,000 sq m and above, townships and area development projects with an area of 50 hectares and above or with built-up area in excess of 1,50,000 sq m, are in the prohibited category. The notification also prescribes strict regulations on hydropower projects.
-
-The facts are clear. Protecting the Western Ghats is not an impediment to rural growth. It is an insurance for water security and agricultural livelihoods for millions of people. It is also crucial for sequestering carbon and mitigating the impact of climate change.
-
-The Western Ghats are also an area of outstanding natural beauty that must be preserved for future generations. The Precautionary Principle and the doctrine of Intergenerational Equity are cornerstones of environmental jurisprudence.
-
-The State is under a constitutional obligation to protect the environment and safeguard forests and wildlife. It is fervently hoped that the legislature, in its collective wisdom, will consider all these important aspects and take an environmentally sound and socially conscious decision to protect the Western Ghats.
-
-The writer is a trustee of Wildlife First and has served on the National Board for Wildlife.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/protecting-western-ghats-is-a-constitutional-obligation-not-an-impediment-4143620)
 
 ---
 
