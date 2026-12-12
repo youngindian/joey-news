@@ -1,3 +1,458 @@
+## 12 December 2026
+
+### Data centres to account for 1/3rd of power demand in Mumbai, Hyderabad, Chennai by 2030: Moody’s Ratings
+*Rishi Ranjan Kala · business*
+
+About 72 per cent of operational data centre IT capacity, and about 73 per cent including capacity under construction and planned IT capacity, are in the broader Mumbai, Hyderabad and Chennai regions | Photo Credit: aislan13
+
+Even as the proliferation of data centres in India will only add a modest share to the national power demand by 2030, cities hosting these digital storage clusters such as Mumbai, Hyderabad and Chennai are expected to witness a significant uptick in their electricity requirements.
+
+Moody’s Ratings expects India’s data centre expansion to have its greatest credit effect at the regional level (states and cities) because capacity is highly concentrated in a small number of metropolitan areas.
+
+## National consumption
+
+“Data centress’ share of national consumption will rise to only 1.9-2.3 per cent. However, Mumbai, Hyderabad and Chennai host about 72 per cent of operational capacity, and data centres could account for 30-34 per cent of these cities’ combined electricity requirement by FY30,” it projected.
+
+About 72 per cent of operational data centre IT capacity, and about 73 per cent including capacity under construction and planned IT capacity, are in the broader Mumbai, Hyderabad and Chennai regions. 
+
+Delhi NCR and Bengaluru are established secondary hubs, while Visakhapatnam is emerging as a new cluster, with planned campuses including an integrated data centre and technology park.
+
+In these cities, data centres will be among the largest sources of demand growth, Moody’s Ratings emphasised. 
+
+Central Electricity Authority (CEA) projects Mumbai, Hyderabad and Chennai’s cumulative energy requirement to hit around 94 terawatt-hour (TWh) by FY30 from 64 TWh in FY23, with peak demand increasing to 17.8 GW from 11.4 GW. Only Chennai’s forecast explicitly includes data centre load of around 1.5 GW. 
+
+## Precise share
+
+Treating the remaining two cities’ data centre consumption of around 21-29 TWh as additional to CEA’s forecasts, data centres could account for 30-34 per cent of their combined electricity requirement by FY30. The precise share will depend on where capacity is built, but the order of magnitude is clear, the rains agency explained.
+
+“Because these cities already account for a large part of their states’ demand, data centre growth will shape state-level supply planning, not just city networks,” it added. 
+
+In FY23, Hyderabad accounted for 30.8 per cent of Telangana’s energy requirement and 23.6 per cent of its peak demand, while Chennai accounted for 15.1 per cent and 21.2 per cent, respectively, of Tamil Nadu’s. 
+
+As data centre load runs flat around the clock, it raises energy requirements at least as much as peak demand, increasing the volume of firm power that distributors must contract, Moody’s pointed out.
+
+"The real test is delivery. Power demand is likely to grow 6-7 per cent a year through FY30, so the question is less whether demand shows up and more whether generation, transmission and storage get built in time. With most new battery capacity due in FY28 and FY29, a delay in battery cells or grid connections could hit many projects at once,” Ray Tay, Moody’s Ratings, Executive Director and APAC Lead for Digital Infrastructure and Data Centres said in a post on LinkedIn.
+
+Published on December 12, 2026
+
+---
+
+### 83% of Indian investors confident, but only 35% pass financial literacy test: What WEF report reveals | Mint
+*Bhanu Pratap · economy*
+
+India’s retail investing boom has brought millions of first-time participants into the financial markets. However, a widening gap between investors’ confidence in their financial knowledge and their actual understanding of investment products is emerging as a concern, particularly as participation in complex and high-risk segments grows.
+
+The World Economic Forum’s (WEF) _Global Saving and Investing Report 2026_, prepared in collaboration with Boston Consulting Group (BCG), highlights this disconnect.
+
+While Indian investors rank among the most confident across the 25 markets surveyed, a significantly smaller proportion demonstrates a sound understanding of basic financial concepts.
+
+## Only 35% of Indian investors demonstrate financial literacy
+
+According to the report, only 35% of Indian investors answered all three questions in the basic financial literacy test correctly. The questions, known as the 'Big Three', assess understanding of fundamental concepts such as compound interest, inflation and risk diversification.
+
+In contrast, 83% of Indian investors described their understanding of the financial products in their portfolios as good or very strong.
+
+India ranks fifth among the 25 markets surveyed in terms of the gap between perceived financial knowledge and tested literacy, trailing Saudi Arabia, the UAE, South Africa, and Indonesia.
+
+The disconnect is particularly pronounced among derivatives investors. About 47% of Indian investors trading in derivatives scored in the lowest financial literacy category, answering either zero or one question correctly. Yet, 91% of them claimed to have a high understanding of the products they hold.
+
+Even among investors with low financial literacy overall, 74% described themselves as very or extremely confident.
+
+The findings point to an overconfidence problem that could leave inexperienced investors vulnerable when navigating complex financial products. An inflated assessment of one's understanding can also discourage individuals from seeking professional advice or recognising risks before committing money to volatile investments.
+
+## Why is investor confidence rising faster than financial literacy?
+
+The expansion of India's investor base provides important context for the findings.
+
+According to the WEF, the number of unique registered investors in India increased more than seven-fold, from 20 million in 2015 to 145 million in 2026.
+
+The growth reflects wider access to financial markets, the expansion of digital trading platforms and the growing popularity of equity investing among younger participants.
+
+However, the report classifies India as a growing market where retail participation is advancing faster than the development of supporting financial infrastructure and investor habits.
+
+Mobile-based trading applications have made market access considerably easier. But the convenience of executing trades, accessing charts and tracking portfolios does not necessarily translate into an understanding of market risks, product structures or investment costs.
+
+The report also identifies an advice gap. Instead of relying on qualified financial advisers, investors increasingly turn to social media, friends, family, online communities and general-purpose artificial intelligence tools for investment guidance.
+
+Fear of missing out (FOMO), influencer recommendations and peer validation can further encourage investors to follow market trends without adequately assessing the underlying risks.
+
+## AI and social media emerge as important sources of investment advice
+
+Technology is playing an increasingly important role in shaping investment decisions.
+
+The report found that 82% of Indian investors had used at least one AI-powered tool for investing, placing India seventh among the surveyed markets. It also highlighted that investors with lower financial literacy were more likely to use AI tools and turn to AI chatbots for investment advice than their more financially literate counterparts.
+
+Among Indian Gen Z investors aged 18-29, 38% rely on social media for financial advice. Friends, family and online communities also feature prominently among their sources of guidance.
+
+While these platforms can improve access to financial information, the absence of reliable verification can expose inexperienced investors to misleading claims, speculative recommendations and herd behaviour.
+
+## Borrowing to invest and overlooking hidden costs
+
+The report also flags concerns around how investors finance their market participation.
+
+About 17% of Indian investors said they borrowed money specifically to invest, placing India third among the 25 surveyed markets, alongside China. Only Vietnam and Saudi Arabia reported higher proportions, at 21% each.
+
+Borrowing to invest can magnify losses during market downturns, while repayment obligations can add pressure on household finances.
+
+Another finding concerns investors' understanding of investment costs. About 89% of Indian investors who answered zero or one question correctly in the financial literacy test claimed to understand the fees they pay.
+
+## What does the report say about investor protection?
+
+Despite these concerns, Indian investors reported relatively high confidence in regulatory protection. About 83% said they felt well or adequately protected by the government or local regulator, placing India fifth among the surveyed markets.
+
+The report also highlighted the Securities and Exchange Board of India's (SEBI) use of technology to strengthen investor protection. Its AI-powered Project Sudarshan monitors misleading investment-
+
+### About the Author
+
+Bhanu Pratap
+
+Bhanu Pratap is a journalist who reports and writes on foreign affairs, India’s foreign policy, geopolitics and strategic affairs. He closely follows diplomatic developments in New Delhi and has a keen interest in defence and national security.<br> <br> Bhanu also focuses on in-depth, interview-based reports and regularly speaking with experts and policymakers to bring perspectives and context to major developments around the world.<br> <br> He is also interested in stories with strong humanitarian angles.<br><br> One such report examined the cases of Indian nationals who were allegedly recruited and forced into Russia’s war against Ukraine. While reporting the story, Bhanu spoke to the families of those affected and documented their experiences. The report was later taken into account by the United Nations in its findings on human rights violations linked to the war in Ukraine.<br> <br> For Bhanu, the zeal to produce meaningful and impactful journalism remains at the heart of his work.<br> <br>He has previously worked with Firstpost, NDTV, Newslaundry and Republic.<br><br> Bhanu studied at the Delhi School of Journalism, University of Delhi. He initially chose science with plans to pursue engineering, influenced by conventional expectations, but fate had other plans and eventually led him to journalism.<br><br> Beyond the newsroom, Bhanu enjoys exploring culture and history and often spends his days off on heritage walks. He is also passionate about travelling, biking and listening to folk music.<br> <br>For tips, reviews and suggestions, you can reach him at bhanu.pratap@htdigital.in.
+
+---
+
+### China blocks Azealia Banks on music platforms over derogatory comments on Jacky Liang; 31 NYC lawmakers urge cancellation of rapper's concert in Manhattan. She doubles down, says she will wait for 'Chinese psyop' to fizzle out
+*TOI World Desk · politics*
+
+Azealia Banks faces ban in China after she called Chinese chef Jacky Liang an illegal Chinese laborer high on meth.
+
+American rapper Azealia Banks is facing an international backlash over her remarks about Jacky Jie Cai Liang, the 42-year-old Chinese immigrant and Brooklyn chef who died after being brutally attacked by teenagers at a New York subway station.
+
+While major Chinese music-streaming platforms have removed her songs and artist profiles, more than 30 New York elected officials have urged a Manhattan concert venue to cancel her upcoming performance.The controversy erupted after Banks posted a series of messages on X questioning Liang's immigration status and making unsubstantiated allegations about his personal life and activities. Her remarks included racist slurs and claims that he was an undocumented Chinese worker who used drugs.
+
+The rapper also made allegations linking Liang to human trafficking, drug smuggling and money laundering, without providing evidence.The comments triggered outrage among Chinese social media users, with many calling for her music to be removed from streaming services and urging a boycott.
+
+## What did Azealia Banks write about Liang?
+
+Banks alleged that Liang was "most definitely one of those illegal Chinese laborers" being trafficked in by the Chinese government before engaging in more unfounded speculation.
+
+"High on Meth or whatever drug he does to work his slave hours at the Chinese restaurant- high as f\*\*k out of his mind on that train, probably started fondling himself in front of those kids and they whipped his f\*\*\*ing ass," she commented."His mother-in-law and cousin say he spoke no English, then the cousin said he kept english books and notes by his bed actively preparing for US citizenship??? Who with a valid green card in america is working a 13 hour cash pay Chinese wok shift?' Banks wrote.Then she went on to double down on her allegations and engaged in X fight with everyone who raised voice against her comment.
+
+## Chinese music platforms remove Azealia Banks
+
+QQ Music, NetEase Cloud Music and KuGou Music removed Banks' artist page and songs from their platforms on Wednesday, December 9, following the backlash. NetEase Cloud Music publicly condemned her remarks, describing them as unacceptable, unforgivable and inexcusable. QQ Music also issued a statement saying it stood for justice.The removal of her music prompted widespread discussion on Chinese social media, where users praised the platforms for responding to the controversy.The backlash also extended beyond China's music industry, with calls for the rapper's upcoming New York performance to be cancelled.NYC lawmakers demand cancellation of Manhattan concertThe controversy reached New York after 31 elected officials, including City Council Speaker Julie Menin, called on Sony Hall to cancel Banks' scheduled December 14 performance.
+
+The campaign was led by City Council member Carl Wilson, whose district includes the Midtown Manhattan venue. A letter was sent to Blue Note Entertainment Group, which operates Sony Hall, and its corporate sponsor, Sony Corporation. The letter was signed by 29 officials, including 23 City Council members, Congressman Jerrold Nadler, Manhattan Borough President Brad Hoylman-Sigal and five state lawmakers.The elected representatives described Banks' comments about Liang as part of what they called a longstanding pattern of racism, Islamophobia, antisemitism and bigotry towards the LGBTQIA+ community."In a city whose very identity is defined by its diversity, providing a platform to someone who repeatedly espouses such hatred is unconscionable and an affront to the communities that make New York City home," they wrote. Menin described Banks' remarks as "abhorrent" and said she was proud to join her colleagues in standing against anti-Asian hate.Wilson also argued that the venue should not provide a platform to someone who had made such remarks about a man who died following a violent attack.
+
+## Azealia Banks says concert has been postponed
+
+Banks responded to the pressure on Friday evening, saying that she had already postponed her December 14 performance, titled Liquorice Champagne: A Holiday Jazz Revue.Replying to a post by Council member Sandra Ung about the demand to cancel her show, Banks wrote: "Ive already postponed it sis."
+
+She then appeared to dismiss the controversy, adding: "The chinese psyop has a weeks worth a news cycle in nyc shelf life."
+
+"I'll wait…," she added.The concert was scheduled to take place at Sony Hall in Midtown Manhattan, with tickets advertised between $60 and $120. A meet-and-greet package was priced at $260. The venue removed the concert listing from its website. However, it was not immediately clear whether the postponement was initiated by Banks or the organisers. No new date was announced.Wilson, meanwhile, maintained that postponement was not enough and called for the performance to be cancelled outright.
+
+---
+
+### President gives assent to 3 legislation for women's quota, delimitation
+*Business Standard · business, entrepreneur, finance*
+
+President Murmu gave her assent to The Constitution (107th Amendment) Act 2026, The Delimitation Act 2026 and The Union Territories Laws (Amendment) Act 2026
+
+[Read full article](https://www.business-standard.com/india-news/president-gives-assent-to-3-legislation-for-women-s-quota-delimitation-126121200718_1.html)
+
+---
+
+### Why NFL Superstar Patrick Mahomes Invested In An Eight-Acre Missouri Property Instead Of Buying Another Traditional Mansion
+*NDTV Sports Desk · sports*
+
+Patrick Mahomes bought 8 vacant acres in Belton, Missouri, in September 2020, shortly after signing Chiefs extension. He and Brittany built a compound with a practice field, golf hole, basketball court and pool.
+
+[Read full article](https://sports.ndtv.com/us/nfl/why-nfl-superstar-patrick-mahomes-invested-in-an-eight-acre-missouri-property-instead-of-buying-another-traditional-mansion-12455088)
+
+---
+
+### After Kirti Azad, Yusuf Pathan sends defamation notice to Mahua Moitra over 'traitor' remark
+*Rajeev Singh · regional, india*
+
+Yusuf Pathan sends defamation notice to Mahua Moitra
+
+NEW DELHI: A political dispute involving Trinamool Congress (TMC) MPs Mahua Moitra and Yusuf Pathan has moved towards a legal confrontation, with the former cricketer sending his party colleague an 18-page defamation notice over remarks allegedly made about his loyalty to the country.Pathan, who represents Baharampur in the Lok Sabha, has demanded that Moitra withdraw her statements, delete the allegedly objectionable content from her social media accounts and issue an unconditional public apology within 48 hours of receiving the notice. He has also sought a written assurance that she will not repeat or circulate the remarks.The notice, sent through his lawyer, Advocate Vedanta Varma of Vedanta Varma & Associates, concerns a speech Moitra allegedly delivered on December 10 at an event titled Bazm-e-Insaniyat in New Delhi.
+
+The programme was organised by the Muslim Youth League National Committee at the Quaid-e-Millath Centre.According to the notice, Moitra said Pathan's name should be at the top of a list of India's "traitors". She also made remarks about his cricket career, professional activities after retirement and election campaign.Pathan's legal team has argued that the comments crossed the line between political criticism and personal attacks, questioning his integrity, professional reputation and loyalty to India.
+
+## Pathan threatens legal action
+
+The notice rejects any suggestion that Pathan received money or other improper benefits in return for his political decisions or parliamentary responsibilities. It calls on Moitra to support her allegations with credible and verifiable evidence.It acknowledges that elected representatives are open to scrutiny and that political disagreements are part of democratic life. However, it argues that such differences do not justify unsubstantiated claims about someone's patriotism, character or professional integrity.Pathan has reserved the right to initiate legal proceedings if Moitra does not meet his demands within the 48-hour deadline.The latest dispute comes amid tensions within the TMC's parliamentary ranks, including reports that a group of party MPs was seeking recognition as a separate parliamentary group.
+
+## Kirti Azad has also taken Moitra to court
+
+Pathan is not the first TMC MP to initiate defamation proceedings against Moitra over allegations of disloyalty.
+
+On December 6, party colleague Kirti Azad, a member of India's 1983 Cricket World Cup-winning team, initiated civil and criminal defamation proceedings against her.Azad approached the Delhi high court with a civil defamation suit seeking interim and permanent injunctions. He also filed a criminal defamation complaint before the Rouse Avenue Court, alleging that Moitra's remarks had damaged his reputation.That dispute followed the December 1 Lok Sabha vote on the Delimitation Bill. Azad voted in favour of the legislation despite the party's reported directive to oppose it, triggering a public confrontation between the two MPs.According to Azad's court pleadings, Moitra allegedly called him a "traitor" and suggested that his vote was influenced by an assurance that cases against him would be withdrawn. He also objected to her alleged claim that he deliberately ensured the voting system recorded a blank vote.
+
+Azad further disputed Moitra's alleged assertion that he admitted voting in favour of the Bill when she and senior TMC leader Abhishek Banerjee confronted him.The two disputes have brought separate legal challenges against Moitra from fellow party MPs, both arising from allegations about their conduct and political decisions.
+
+---
+
+### LeBron James’ Opponents Had Plenty To Fear, Fan Video Reminds Skip Bayless
+*NDTV Sports Desk · sports*
+
+A fan compilation revisits comments from Kendrick Perkins and Draymond Green as it challenges Skip Bayless’ claim about LeBron James.
+
+[Read full article](https://sports.ndtv.com/us/nba/lebron-james-opponents-had-plenty-to-fear-fan-video-reminds-skip-bayless-12455057)
+
+---
+
+### Wall Street’s great money machine cracks as Fed turns the screws
+*Bloomberg · business*
+
+Rising rates and AI profit doubts sap Wall Street as the Fed tightens, threatening hefty market losses and tighter credit conditions.
+
+[Read full article](https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws)
+
+---
+
+### Khan Sir admitted to Medanta Hospital in Gurugram, may undergo micro-surgery: Reports - The Economic Times
+*ET Online Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print · general*
+
+### Synopsis
+
+Khan Sir was admitted to Medanta Hospital in Gurugram after a road accident in Bihar. Sources said he would undergo micro-surgery after difficulty opening his right eye despite initial observation. An associate said doctors adjusted stitches near his eye, providing relief, but officials gave no confirmation. Earlier scans showed no internal injuries, while several days at Medanta may follow his surgery.
+
+Educator and YouTuber Faisal Khan, professionally known as Khan Sir has been admitted to Medanta Hospital
+
+Patna-based educator, YouTuber and entrepreneur Faisal Khan, popularly known as Khan Sir, has been admitted to Medanta Hospital in Gurugram following a road accident in Bihar on December 9, PTI reported, quoting hospital sources.
+
+Doctors had initially decided to keep him under observation for 72 hours. However, he is likely to undergo micro-surgery, hospital PTI sources said. Khan Sir has also been experiencing difficulty opening his eyes due to stitches near the affected area, which doctors have since replaced.
+
+According to the sources, he may have to remain admitted at Medanta for several days following the procedure. Earlier, an X-ray and a CT scan reportedly showed no internal injuries.
+
+There has been no official confirmation from the hospital management regarding Khan Sir's admission or his current health condition.
+
+Rahman, a teacher and close associate of the educator, said Khan Sir was having considerable difficulty opening his right eye because of the stitches placed near it. Doctors at Medanta subsequently adjusted or replaced the stitches, providing him with some relief, he added.
+
+Khan Sir sustained injuries on December 9 while returning to Patna after attending a wedding ceremony in Ghazipur, Uttar Pradesh. His vehicle met with an accident in Bihar's Bhojpur district on the Ara-Patna highway, near Sakaddi Bazaar and the Kulharia toll plaza.
+
+Following the accident, Khan Sir and his driver were taken to the ESIC Hospital in Bihta, where they received initial treatment before being referred to a hospital in Patna.
+
+(You can now subscribe to our Economic Times WhatsApp channel )
+
+---
+
+### WWE WrestlePalooza 2026: Tiffany Stratton Retains Her Women's Title After Blake Monroe Costs Chelsea Green
+*NDTV Sports Desk · sports*
+
+WWE Women's Champion Tiffany Stratton narrowly retained her title against Chelsea Green at WrestlePalooza 2026 in Perth after Blake Monroe interfered twice, pushing Green off the ropes to set up the Prettiest Moonsault Ever. Here is more.
+
+[Read full article](https://sports.ndtv.com/us/wwe/wwe-wrestlepalooza-2026-tiffany-stratton-retains-her-womens-title-after-blake-monroe-costs-chelsea-green-12455050)
+
+---
+
+### Govt notifies Delimitation Act linked to women's quota hours after President's nod
+*India Today News Desk · general*
+
+The Centre on Saturday notified the Constitution (One Hundred and Seventh Amendment) Act, 2026, and the Delimitation Act, 2026, within hours of President Droupadi Murmu giving her assent to the legislation, setting the stage for a nationwide delimitation exercise linked to the implementation of 33 per cent reservation for women in Parliament and state Assemblies.
+
+The two legislations have come into effect from December 12, 2026. While President Murmu gave her assent at 5 PM, the government notified the laws at 6.30 PM, bringing them into force on the same day.
+
+The Ministry of Law and Justice, through its Legislative Department, issued a notification on Saturday, formally appointing December 12 as the date on which the provisions of the Constitution (132nd Amendment) Act, 2026, would come into force.
+
+The government also brought the Delimitation Act, 2026, into effect, providing the legislative framework for the proposed redrawing of parliamentary and Assembly constituencies.
+
+The President's assent followed the constitutional amendment receiving ratification from the requisite number of state legislatures.
+
+At least half of India's 28 states were required to approve the legislation as it concerns provisions affecting states' representation in Parliament.
+
+The constitutional amendment was passed by the Lok Sabha on December 1, with 363 members voting in favour and 166 against it. The Rajya Sabha subsequently cleared it with 177 votes in favour and 65 against.
+
+The legislation is expected to pave the way for a 50 per cent increase in the strength of the Lok Sabha and state Assemblies through delimitation. The strength of the Lower House is projected to rise from the existing 543 seats to 824, within the revised constitutional ceiling of 850.
+
+The exercise is also intended to facilitate the implementation of the women's reservation law passed by Parliament in September 2023, which provides for reserving one-third of seats in the Lok Sabha and state Assemblies for women.
+
+The Centre is expected to constitute a Delimitation Commission later this month.
+
+The proposed panel will be headed by a sitting or retired Supreme Court judge appointed by the government, with the Chief Election Commissioner or an Election Commissioner nominated by him also serving as a member.
+
+State Election Commissioners will participate in exercises concerning their respective states.
+
+With both legislations now in force, the next major step will be the constitution of the Delimitation Commission and the commencement of its work.
+
+The proposed exercise will determine the revised constituency boundaries and pave the way for implementing women's reservation in elected legislatures.
+
+\- Ends
+
+---
+
+### Small-cap mutual funds: What Nippon India, SBI, HDFC and Bandhan bought and sold in November | Mint
+*Aachal Maniyar · economy*
+
+## Nippon India Small Cap Fund continues to sit well ahead of peers by size, managing an AUM of ₹83,583.66 crore as of December 9, according to AMFI data.
+
+Small-cap mutual funds in November**(AI generated image)**
+
+Small-cap mutual funds remained the top draw among equity mutual fund categories in November 2026 even as overall equity inflows saw a sharp drop. Data released by the Association of Mutual Funds in India (AMFI) on December 10 showed net inflows into equity schemes fell nearly 79% during the month to ₹6,929 crore, while small-cap schemes alone brought in ₹5,258 crore.
+
+Although the November tally was lower than the ₹6,408 crore recorded in October, investor appetite for the segment held up despite market volatility, valuation concerns and profit-booking. An analysis by Upstox using AMFI's daily assets under management (AUM) figures as of December 9 and November portfolio disclosures from ACE MF highlighted how India's four biggest small-cap schemes performed and reshuffled their holdings.
+
+## Which are India's four largest small-cap mutual funds?
+
+Nippon India Small Cap Fund continues to sit well ahead of peers by size, managing an AUM of ₹83,583.66 crore as of December 9, according to AMFI data. SBI Small Cap Fund ranks second with ₹42,495.31 crore, followed closely by HDFC Small Cap Fund at ₹40,965.12 crore and Bandhan Small Cap Fund at ₹39,414.21 crore.
+
+## How do 1-, 3- and 5-year returns compare across the four schemes?
+
+ACE MF data as of December 9, cited by Upstox, shows that fund size has not translated directly into the highest returns. Bandhan Small Cap Fund, the smallest of the four by AUM, topped the pack across all three timeframes, delivering 12.37% over one year, 18.32% over three years and 18.26% over five years.
+
+Bandhan Small Cap Fund: 12.37% (1-year), 18.32% (3-year), 18.26% (5-year)
+
+Nippon India Small Cap Fund: 11.70% (1-year), 11.25% (3-year), 16.75% (5-year)
+
+SBI Small Cap Fund: 10.72% (1-year), 9.25% (3-year), 11.84% (5-year)
+
+HDFC Small Cap Fund: -0.43% (1-year), 7.09% (3-year), 12.95% (5-year)
+
+## What stocks did Nippon India, SBI, HDFC and Bandhan buy and sell in November?
+
+Portfolio disclosures from ACE MF, compiled by Upstox, show contrasting strategies across the four schemes in November, with some fund managers trimming positions and others holding steady.
+
+Nippon India Small Cap Fund made selective adjustments, adding three new stocks: Balkrishna Industries, IIFL Finance and Mahanadi Coalfields. Over the same period, it completely exited five companies: LIC Housing Finance, Tata Steel, Coal India, Raymond Lifestyle and Lohia Corp.
+
+Bandhan Small Cap Fund recorded the highest number of exits among the four. It added two stocks, Affle 3i and Alivus Life Sciences, while exiting six holdings: Reliance Industries, Aurobindo Pharma, Petronet LNG, PB Fintech, Lalithaa Jewellery Mart and Honasa Consumer.
+
+SBI Small Cap Fund reported no fresh additions in November and exited two stocks, Acutaas Chemicals and Jio Platforms.
+
+HDFC Small Cap Fund was the least active in terms of new entries and full exits, reporting zero additions and zero exits for the month. Its portfolio remained unchanged at 88 stocks spread across 22 sectors.
+
+## What should investors keep in mind before choosing a small-cap fund?
+
+While small-cap schemes give investors access to emerging businesses and long-term growth potential, they also come with sharper volatility and higher liquidity risks than large-cap funds.
+
+Returns can vary widely across market cycles, making it important for investors to align any allocation with their financial goals, investment horizon and risk tolerance rather than relying solely on past returns or fund size.
+
+### About the Author
+
+Aachal Maniyar
+
+Aachal Maniyar is a Senior Content Producer at LiveMint, where she covers US sports with a focus on major leagues, marquee events, and athlete-driven stories, while also reporting extensively on cricket and global sports. With over five years of first-hand journalism experience, she combines sharp editorial judgment with real-time sports storytelling across platforms. <br><br> Her reporting journey spans leading newsrooms including Thomson Reuters, India TV, BTVI, ET NOW, and CNBC TV18, where she has worked across breaking news, live match coverage, feature writing, interviews, video scripting, and anchoring. This multi-platform exposure has shaped her ability to deliver context-rich sports and business journalism tailored for both television and digital audiences. <br><br> Aachal has conducted and produced exclusive interviews with athletes and public figures such as India cricketer Dhruv Jurel, Indian women’s hockey captain Savita Punia, and industrialist Ratan Tata, along with several emerging and established sports personalities. Her body of work includes in-depth explainers, athlete profiles, emotionally resonant fan narratives, and data-backed match analysis across cricket, Olympic sports, and international competitions. <br><br> She holds a Master’s degree in Journalism from Symbiosis Institute of Media and Communication, Pune, and believes in reporting that is grounded in accuracy, clarity, and credibility. Her philosophy is simple: sports journalism should go beyond scores and statistics, capturing the human stories, pressure moments, and decisions that shape the game and the people who play it.
+
+---
+
+### J&K Congress Divided Over Tariq Hameed Karra’s 'Muslim Countries' Remark As BJP Demands FIR And Stages Protests
+*Pathikrit Sen Gupta · politics*
+
+Karra had asked Muslim countries to snap ties with India over remarks made by Union Home Minister Amit Shah recently
+
+[Read full article](https://www.news18.com/india/jk-congress-divided-over-tariq-hameed-karras-muslim-countries-remark-as-bjp-demands-fir-and-stages-protests-ws-blrt-10464268.html)
+
+---
+
+### Aaron Rodgers Has Gone Quiet Since Steelers Exit, With No Team Reportedly Pursuing Released QB
+*NDTV Sports Desk · sports*
+
+Aaron Rodgers has gone quiet in the 17 days since the Steelers released him, and there is still no reporting of a team looking to sign him.
+
+[Read full article](https://sports.ndtv.com/us/nfl/aaron-rodgers-has-gone-quiet-since-steelers-exit-with-no-team-reportedly-pursuing-released-qb-12455029)
+
+---
+
+### Federal prosecutors seek life sentence for Luigi Mangione over killing of UnitedHealthcare CEO Brian Thompson
+*Gokul Ankari · politics*
+
+US federal prosecutors have asked a judge to sentence Luigi Mangione to life in prison for the killing of UnitedHealthcare chief executive Brian Thompson, arguing that the shooting was an act of politically motivated violence comparable to terrorism.In a court filing submitted on Saturday, prosecutors from the Manhattan US Attorney's Office said a life sentence was necessary to reflect the severity of the crime and prevent similar attacks. They also cited the possibility of future violence by people who support Mangione.“The defendant committed a heinous act of violence to make a political point. His crime is more akin to a crime of terrorism than the other types of murders prosecuted in this court,” prosecutors said as cited by Reuters.Mangione, who pleaded guilty to federal stalking charges in Manhattan court and admitted to killing Thompson, is scheduled to be sentenced on December 18 by US District Judge Margaret Garnett.His defence team has sought a prison term of no more than 25 years. In a letter submitted alongside its sentencing request last week, Mangione apologised to Thompson's family and said those celebrating the killing were wrong to do so.
+
+The sentencing proceedings follow a series of legal developments in both federal and state courts. Judge Garnett had earlier dismissed federal murder and weapons charges on legal grounds, removing the possibility of a death sentence in the federal case.However, Mangione still faces a separate state prosecution in New York over murder, weapons and forgery allegations. On Thursday, state court judge Gregory Carro rejected his attempt to have those charges dismissed under double-jeopardy protections, which prevent defendants from being prosecuted twice for the same offence.The state trial is scheduled for February.Thompson was shot dead on a Manhattan street in December 2024 while visiting New York for an investor conference organised by UnitedHealth Group, the parent company of UnitedHealthcare. The killing triggered a five-day search for the suspect, with footage of the shooting and the subsequent investigation receiving widespread media and social media attention.Mangione was eventually arrested in Pennsylvania. During his federal guilty plea on August 14, he acknowledged travelling to New York with the intention of killing Thompson.
+
+He also told the court that he had used a 3D printer to manufacture part of a firearm.Mangione referred to difficulties he had experienced with his health insurer after breaking his back, although he did not provide further details about the dispute.
+
+The killing drew condemnation from public officials and commentators, who criticised the use of violence to advance political grievances. However, the case also prompted public debate about the American health insurance industry, with some people expressing anger over insurers' coverage decisions and access to medical treatment.That public reaction has continued during the legal proceedings. Mangione's defence fund has collected more than $1.6 million through online contributions, while supporters have regularly gathered outside court hearings.Prosecutors have pointed to the possibility of further violence inspired by Mangione as part of their argument for a life sentence. His lawyers, meanwhile, have urged the court to impose a substantially shorter term, setting up a dispute over the punishment he should receive when he appears before Judge Garnett on December 18.
+
+---
+
+### A North American bird once found in huge numbers was last confirmed alive in 1963, when one was mistakenly shot in Barbados; 63 years later, Canadian wildlife experts have formally declared the species extinct
+*TOI Science Desk · politics*
+
+(Image credit: Wikimedia Commons)
+
+There was a time when the skies across parts of North America would fill with flocks of birds so large that they could cover enormous stretches of land as they flew across continents.
+
+One such bird was the small migratory shorebird, the Eskimo Curlew, which, unfortunately, is no longer believed to exist anywhere in the world.As reported by the Committee on the Status of Endangered Wildlife in Canada (COSEWIC), in a press release dated December 10, 2026, the Eskimo Curlew (Numenius borealis) has been declared globally extinct following its latest assessment of wildlife species. The announcement came after decades without a confirmed record of a living individual, with the last known bird having been mistakenly shot in Barbados in 1963.
+
+### A bird that once travelled across continents
+
+The Eskimo Curlew's known breeding grounds were located in the Arctic tundra of northwestern Canada, particularly the Northwest Territories, although it may also have bred in Alaska. Its wintering grounds extended to the grasslands of South America, especially the Pampas region of Argentina.The species was known for travelling in large flocks, and historical accounts describe the sheer scale of these gatherings. According to the Texas Parks and Wildlife Department, reports from the mid-19th century described enormous flocks passing through the prairie states and provinces, with one account even documenting a single flock feeding in Nebraska that was said to have covered between 40 and 50 acres of land.
+
+### How did the Eskimo Curlew disappear?
+
+The decline of the Eskimo Curlew is closely associated with commercial hunting during the 19th century. Between the 1870s and 1890s, the species experienced a dramatic fall in numbers, as large flocks became easy targets for hunters. The birds were considered good to eat, and their tendency to gather in dense groups made it possible for hunters to kill large numbers at a time.As mentioned in the Alaska Department of Fish and Game's account of the species, historical population estimates suggest that it once numbered in the hundreds of thousands, although earlier estimates of millions are now considered exaggerated.
+
+As grasslands across central North America were converted into agricultural land, the birds lost important stopover areas where they could feed and rest during migration.
+
+Changes in the grasslands of their South American wintering grounds added to these pressures.The decline in grasshoppers and other invertebrates, which were important food sources for the birds during migration, may have further affected their ability to find sufficient food.
+
+According to Canada's 2009 COSEWIC assessment and status report on the Eskimo Curlew, uncontrolled market hunting, the loss and fragmentation of native grasslands, and changes in the availability of invertebrate food sources were among the principal factors believed to have contributed to its decline.This deeply saddening report, therefore, points towards a failure to protect the species and the continued attention that the natural world demands.
+
+As co-author of the report, Louise Blight, put it in words regarding the extinction: "The deep sadness felt when declaring a species formally extinct reminds us why we must pay attention to nature and act to protect it."
+
+### The last confirmed bird and decades of uncertainty
+
+By the time conservation measures began to take shape, the Eskimo Curlew had already suffered a devastating decline. The United States introduced the Migratory Bird Treaty Act in 1918, while Canada also brought in protections for migratory birds.There were occasional reports of possible sightings in the years that followed, giving researchers some reason to continue looking. However, none of these reports could be substantiated with sufficient evidence to establish that the species was still surviving. Its remote Arctic breeding grounds and extensive migratory range also made it difficult to establish with absolute certainty whether a small population could have remained undiscovered.According to COSEWIC's December 2026 announcement, searches have been carried out across the bird's former breeding, migration and wintering grounds, stretching from the Northwest Territories in Canada to Argentina, but none of these efforts have been successful. COSEWIC's announcement is not only about a species that has disappeared, but also about the importance of recognising conservation threats before populations reach a point from which recovery is no longer possible.
+
+The committee assessed 17 wildlife species during its latest round of deliberations, with the Eskimo Curlew being the only one declared globally extinct.There were, however, some more encouraging developments in the assessment. The Northern Abalone, a marine snail of immense importance to local First Nations on Canada's Pacific Coast, showed promising signs of recovery in the northern part of its range after receiving legal protection.
+
+However, it was nevertheless assessed as Threatened, with illegal harvesting, pollution and climate change continuing to pose significant risks.The committee had also assessed Atlantic Mackerel as Threatened, while different populations of Striped Bass received varying conservation classifications. What these assessments can help us understand is that timely intervention can make a significant difference in protecting species. This effort is not merely about introducing conservation measures, but also about maintaining continued attention to species populations and the factors responsible for their decline.
+
+---
+
+### A Louisiana son signed a document giving his share of his late father's property to his stepmother rather than letting it pass to his own children; appeals judges have ruled that his gift was legally valid
+*TOI World Desk · politics*
+
+A man in Louisiana gave his share of his late father's property to his stepmother, even though the land would normally go to his own kids. Appeals judges have now ruled that the transfer was valid under state law.
+
+That lets his stepmother keep the share he gave her. In a ruling on 11 December 2026 in Succession of James Roy Davis Jr. (No. 26-C-514), the Louisiana Fifth Circuit Court of Appeal backed the son's choice to give up his inheritance for his father's surviving wife. The court found that the signed paper met Louisiana's rules for giving property as a gift.Even so, the judges kept part of a lower court order that stops the surviving wife from getting a final ruling on the whole property. The late man's daughter had not joined the inheritance request or formally accepted her share of the estate. Because of that, the appeals court sent the case back to the lower court for more steps. The case involved Carmelita Johnson, who survived her husband James Roy Davis Jr., and his two children from an earlier marriage, James R.
+
+Davis III and Kayla Davis.
+
+## How the inheritance dispute began
+
+James Roy Davis Jr. died without a will on 24 December 2024. His wife, Carmelita Johnson, and two children from a past marriage survived him. The estate held an interest in property at 11614 Juban Parc Avenue in Denham Springs, Louisiana. On 22 May 2026, Johnson filed a Petition for Possession. She asked the court to say she owned an undivided half of the property. She said she and her late husband each held half of the property as community property, meaning marital property shared by spouses.
+
+Johnson also asked the court to recognise the shares of her stepdaughter, Kayla Davis, and her stepson, James R. Davis III. The petition said Kayla had accepted her father's inheritance. It also included a paper showing James had given his share to Johnson. Under Louisiana law, a surviving spouse can get a usufruct over the late spouse's share of community property when the person who died leaves descendants. A usufruct is the right to use or get income from property owned by someone else.
+
+Under Article 890 of the Louisiana Civil Code, this right usually ends when the surviving spouse dies or remarries, whichever happens first. Johnson wanted to be named the owner of her own half of the property, while also getting the rights a surviving spouse can receive.
+
+## Why the lower court refused the document
+
+The lower court set a hearing for 16 June 2026 and pointed out three problems to fix before signing the proposed Judgment of Possession. First, the court said Johnson's Affidavit of Death, Domicile, and Heirship did not use exact wording to show the late man's children were not forced heirs under Louisiana law.
+
+Forced heirs are children with special protected inheritance rights under state law. The court let Johnson explain this at the hearing, but told her to fix the affidavit.Second, the court said the paper James signed lacked the wording needed to show a gift of his inheritance to his stepmother. It agreed he gave up his share, but said the paper did not clearly show a gift-style renunciation. Third, the proposed Judgment of Possession did not clearly list each person's ownership share.
+
+Johnson agreed those numbers could be made clearer. The lower court refused to sign the proposed judgment as written.
+
+Johnson appealed the ruling to the Fifth Circuit. She argued the court should not have turned down the whole request over the wording in her affidavit or the paper signed by her stepson.
+
+## Why the son's gift was legally valid
+
+A key part of the appeal focused on an Act of Renunciation that James signed on 15 October 2025. He signed it in front of two witnesses and a notary, giving his share of the Juban Parc Avenue property to his stepmother.
+
+Johnson also signed the paper before the witnesses and notary. She wrote that she "accepts the renunciation made to her aforesaid, for herself, her heirs, successors and assigns, and acknowledges due delivery and possession of the above-described property, so renounced to her.
+
+" The lower court had ruled that the paper lacked the wording needed to show a gift. The appeals judges looked at Louisiana Civil Code Articles 960 and 964 to decide if the transfer was valid.Article 964 generally says that when an heir turns down an inheritance, that share goes to the people who would have inherited it if the person giving it up had died before the deceased. Here, James had his own children. If he had simply turned down his share, it would have gone to his children under normal inheritance rules. Instead, he specifically gave his share to his stepmother, Johnson. The appeals court found that differed from a standard renunciation because the property was going to someone who would not otherwise get that share that way.
+
+Under Article 960, turning down an inheritance in favour of someone else counts as accepting the share first and then giving it as a gift to that person.The court also checked the formal rules for property gifts under Articles 1541 and 1542 of the Louisiana Civil Code. Those rules require a gift of real estate to be made in an authentic act, which is a formal document signed before a notary and witnesses. The paper must also name who is giving and who is getting the property, and describe the property clearly.
+
+The judges ruled that the Act of Renunciation met those rules.
+
+It named James as the person giving up his share, named Johnson as the person getting it, and described the property clearly. A notary and two witnesses also witnessed the signing. So the appeals court ruled the transfer was a valid gift-style renunciation under Article 960. It found no extra paper or step was needed for James's gift of his property share to Johnson to take effect.
+
+## Why the daughter's inheritance remains unresolved
+
+Even though the appeals judges approved the son's transfer, they did not sign off on the full proposed Judgment of Possession. The last issue involved Kayla Davis, the late man's daughter. Under Article 3001(A) of the Louisiana Code of Civil Procedure, every heir must join the petition and accept the inheritance on their own before a court can put them in possession of estate property without a formal administration process.
+
+Johnson's petition said Kayla had accepted her father's inheritance and wanted her share. Still, the appeals court said that statement was not enough. Kayla had to join the petition herself and formally accept the inheritance. So the judges agreed with the lower court that the proposed judgment could not be signed as submitted.The Fifth Circuit granted Johnson's request in part and denied it in part. It overturned the lower court's objections about the affidavit and James's Act of Renunciation, while keeping the ruling on Kayla not joining the petition. The case went back to the trial court for more steps. The appeals judges said that if Kayla joins the petition and formally accepts the inheritance, the lower court can issue a judgment naming Johnson the full owner of an undivided half share in the property, Kayla the owner of an undivided one-fourth share subject to Johnson's usufruct, and Johnson the owner of the other one-fourth share given to her by James.
+
+The ruling came out in Gretna, Louisiana, on 11 December 2026 from a panel of Judges Jude G. Gravois, Scott U. Schlegel and Timothy S. Marcel.
+
+---
+
+### Josh Allen's Super Bowl Dreams Go Beyond the Game-Winning Play As Bills QB Imagines Buffalo Parade
+*NDTV Sports Desk · sports*
+
+Josh Allen described his vivid dreams of a Bills Super Bowl parade, complete with freezing temperatures, downtown Buffalo and a celebration at City Hall.
+
+[Read full article](https://sports.ndtv.com/us/nfl/josh-allens-super-bowl-dreams-go-beyond-the-game-winning-play-as-bills-qb-imagines-buffalo-parade-12455020)
+
+
+---
+
 ## 11 December 2026
 
 ### ‘Museum of Ordinary Things’: Instagram’s New Microdrama Arrives in India
