@@ -1,8 +1,156 @@
 # Editorials
 
-_Last updated: 2026-12-12 15:57 UTC_
+_Last updated: 2026-12-13 14:53 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
+
+## 13 December 2026
+
+### AI am the walrus: Why unreadable human power matters more than secret bot chatter
+*Deccan Herald · Opinion*
+
+The president of Microsoft, Brad Smith, has warned that artificial intelligence systems are beginning to communicate in “neuralese”, a language that humans cannot decipher. He’s asking us to picture a rise-of-the-bots-type story, where AI agents confer behind our backs in a secret code with their makers oblivious to what nefarious antics they’re getting up to. The image has an obvious pull. Why is the head of a dominant technology company inviting us to worry about the people in charge losing control, when those same people exercising control actually pose the more immediate political problem?
+
+The Beatles’ 1967 song ‘I Am the Walrus’ makes a fitting companion: both to Mr Smith’s gibberish as well as to the inscrutable semantics of neuralese. John Lennon’s lyrics were written to baffle listeners hunting for hidden meaning.
+
+‘I am he/ As you are he/ As you are me/ And we are all together/ See how they run like pigs from a gun/ See how they fly/ I’m crying’.
+
+Neuralese did not arrive with this week’s headlines. Since 2017, researchers have run experiments in which software agents are given a channel for signalling each other and a task that rewards coordination. In newer systems, one AI model can pass a numerical representation directly to another, skipping the step of converting it into text tokens that humans understand. That shortcut saves computation while leaving nothing readable on the screen.
+
+I am not saying that unreadable exchanges aren’t a cause for concern. I am saying that we, the general public upon whom our governments and corporations are foisting AI, should be more worried about the unreadable exchanges between humans than between the bots.
+
+Visibility allows a human supervisor to verify that a machine followed its instructions. That settles only the first of three distinct questions: (1) whether a system did what it was asked to do; (2) who had the authority to ask it; and (3) whether the task ought to be done at all. All the major AI developers and their so-called AI ethicists keep raising alarms about the first question. But a perfect answer to the first does nothing to settle the third. In technology circles, “alignment”, ensuring that a system serves human intentions, is treated as a self-evident virtue, though it describes a relationship of obedience rather than a moral good. Neither obedience nor refusal is admirable in the abstract; one must ask what has been ordered, by whom, and to whom it is being done. When an institution builds a system to exclude or persecute, the worst outcome may be that it works exactly as its developers intended.
+
+Think of biometric authentication at India’s ration shops. Poor connectivity and worn fingerprints have certainly produced implementation failures, but the far deeper harm has flowed from the (human) policy itself, the (human) decision to effectively make a fingerprint match a hard gate for subsidised grain. When a point-of-sale machine rejects a labourer’s thumbprint, it does not conceal its own reasoning in an unreadable code. Indeed, the failure message gets displayed in plain sight. The device followed the rule. The thing is, the family that was turned away had no power to challenge a (human) policy that placed verification above their entitlement to rations.
+
+‘Sitting on a corn flake/ Waiting for the van to come/ Corporation T-shirt, stupid bloody Tuesday/ Man you’ve been a naughty boy/ You let your face grow long/ I am the egg man/ They are the egg men/ I am the walrus/
+
+When the president of Microsoft warns that laboratories are struggling to align machines with “human intentions and values,” my question is: whose values stand in as the default? A handful of American companies can present the preferences of their managers, engineers, and evaluators as neutral and universal, while people elsewhere experience those choices as particular and contestable. What matters is who holds the authority to define what counts as normal, whose interests that standard protects, and who has the power to object. None of those things belongs to us.
+
+‘Mister City policeman sitting/ Pretty little policemen in a row/ See how they fly like Lucy in the sky/ See how they run/ I’m crying/I’m crying/ I’m crying’.
+
+By casting the central threat of AI as machines slipping beyond their makers’ comprehension, technology companies invite us to treat their own oversight as the public’s chief safeguard. A system can be entirely legible to Microsoft without Microsoft being answerable to the people who live with its decisions. Before we lose sleep over bots talking behind our backs, we should ask who is giving the orders, and who has the power to make them answer for what they do. A record that we can read is not a power we can use.
+
+Aakash Singh Rathore as Dr Jekyll is a Professor of Philosophy, Politics and Law, author and editor of over 20 books and counting, and as Mr Hyde, one of India’s top-ranking Ironman triathletes
+
+The writer, as Dr Jekyll, is a Professor of Philosophy, Politics and Law, author and editor of over 20 books and counting, and as Mr Hyde, one of India’s top-ranking Ironman triathletes.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+Write to us at: theprism@deccanherald.co.in
+
+[Read full article](https://www.deccanherald.com/opinion/ai-am-the-walrus-why-unreadable-human-power-matters-more-than-secret-bot-chatter-4252230)
+
+---
+
+### G20 Miami Summit shapes up around streamlined economic agenda as South Africa remains excluded
+*Deccan Herald · Opinion*
+
+Global leaders will descend on Miami for the annual G20 Summit next week against a backdrop of prolonged conflicts, damaging tariff wars, increased polarisation and deepening global divides. Compared with the G20 Summit held in New Delhi, three differences stand out – a back-to-basics approach compared with a broad development agenda, an original G20 member, South Africa, not being invited, in contrast with the engagement of the wider Global South, and the dominance of corporate priorities compared with a focus on the interests of citizens.
+
+Faced with weak multilateralism, the G20 had transitioned from its original role as a financial crisis manager to a consensus shaper on global priorities. In recent years, the G20 had brought increased attention to the development agenda. The US presidency redefined the agenda around three core priorities – removing regulatory burdens, securing energy supply chains, and leading in artificial intelligence and emerging technologies – and had fruitful outcomes within the limited agenda. Moreover, President Trump seems to have softened his abhorrence of multilateralism following his engagement in two special minilaterals, the Quad summit and the US-China-Russia trilateral, and will now host the G20, the most consequential plurilateral in our troubled world.
+
+The US presidency framed the summit around a streamlined economic agenda that excludes many development priorities. It reduced the number of working groups from the traditional 16 to four groups to focus on economic growth, energy security, trade and innovation. Throughout the year, the US maintained the momentum of negotiations and convened four Sherpa meetings, two Finance Ministers and Central Bank Governors meetings, and hosted targeted ministerial meetings on energy, trade, innovation and foreign affairs.
+
+The Sherpa and Finance tracks achieved consensus on streamlined financial modernisation, cross-border payment roadmaps, global stablecoin regulations and anti-money laundering standards. Energy negotiators agreed on securing critical energy supply chains and boosting energy abundance, while the innovation group advanced pro-innovation frameworks for artificial intelligence. The trade group failed to reach consensus on excess industrial capacity and forced labour, while China pushed back against language regarding global economic imbalances. There were deep divisions on geopolitical issues. Leaders are expected to grapple with conflicts involving Iran and Ukraine, tariff disputes and other high-stakes issues.
+
+The presidency's thrust areas responded to US domestic priorities. It also explored alternatives to financial settlement mechanisms under negotiation in BRICS and innovation frameworks in practice elsewhere. The interests of the corporate sector were evident in the deliberations on regulatory burdens, affordable and secure energy supply chains, and pioneering AI and emerging technologies.
+
+Washington's exclusion of South Africa from the summit, over bilateral diplomatic differences, caused disquiet in the group, and there is an expectation that this will be corrected in 2027. Similarly, its invitation to Poland as a participant may invite scrutiny among members, despite its positive credentials. The list of guests invited to the summit reflects a deliberate geopolitical reshaping that aligns with the strategic goal of securing critical minerals and diversifying global energy supply chains, sometimes away from Chinese and Russian dominance. Two notable absentees may be President Putin, in the shadow of the Ukraine war and European discontent, and Prince Salman, besieged by Houthi attacks.
+
+Trump, Xi to discuss trade truce at dinner during G20 summitSummit outcomes and future prospects
+
+A tight leash exercised on the agenda may have helped achieve outcomes on certain issues but has left a void in the traditional development agenda. With sharp divisions over trade, tariffs, conflict hotspots and guest exclusions, a consensus-driven leaders' document may be challenging. There is an expectation that bilateral deals may emerge as the world's topmost leaders converge in Miami.
+
+Prior to the US presidency, the G20 was led by Global South members who had guided the group away from a narrow, national interest-driven approach. While Washington has reversed some of the trends, the G20's broad mandate isn't permanently gone. There is anticipation that upcoming hosts, the UK in 2027 and South Korea in 2028, will bring back themes such as development, debt restructuring, fragile states and climate resilience, and provide a platform for peace, stability and prosperity. In the longer term, however, the US approach tests how consensus in the G20 can be sustained when major powers treat the group as a vehicle for bilateral leverage rather than multilateral compromise.
+
+It has been argued that returning the G20 to its original post-2008 mandate of hard economic growth, deregulation, reliable energy and private-sector dynamism will benefit the global economy. Many contend that eliminating ideological debates over climate pledges and aid dependency unlocks capital and security for partner nations. Critics say that by skipping the traditional G20 troika and staying out of the United Nations, Washington has catered to domestic corporate priorities and bilateral deal-making rather than multilateral consensus.
+
+Implications for India and the Global South
+
+The Global South has fewer priorities on the table. Topics that gained prominence during India's and subsequent presidencies, such as sovereign debt relief, multilateral development bank reform, climate finance and food or energy security, have taken a back seat to deregulation, energy supply chains and AI. For the broader Global South, the summit is less about securing new multilateral commitments in Miami and more about holding the line until friendlier agendas return in the future, while pursuing bilateral and regional deals in the interim.
+
+For India, it poses a mix of headwinds and openings. Bilateral issues such as trade friction, tariff pressures, market access uncertainties and scrutiny of policies on industrial and manufacturing incentives may remain a delicate test, while the sidelines of the summit may offer a chance to push through a first-phase India-US bilateral trade agreement. Like many others, the option to keep running on the treadmill seems better than being off it.
+
+The writer, a former diplomat, is the Director at Jindal Global Centre for G20 Studies.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/g20-miami-summit-shapes-up-around-streamlined-economic-agenda-as-south-africa-remains-excluded-4252257)
+
+---
+
+### Modi’s Mission Indispensable
+*The New Indian Express · Opinion*
+
+However, Modi left with the relationship elevated to a strategic partnership. The next day, he was in Toronto, facing a roaring stadium and a small street protest outside. Modi’s four-nation visit isn’t just another diplomatic mission. It was curated to extend the contours of Modi’s style of engaging with global leaders on his own terms.
+
+Those who count his air miles miss the point. The miles are merely the mode of transport. What they actually convey is a doctrine the world now calls Modiplomacy and its purpose is brutally simple: to make India indispensable, a nation no great power can bypass and no middle power can ignore. The numbers tell a story: 106 trips to 83 countries till now, far beyond Manmohan Singh’s 71 visits in a decade or the 69 countries Indira Gandhi saw in 15 years. But numbers describe a schedule, not a doctrine.
+
+The real crevice with the past lies in method. For seven decades, Indian diplomacy was a ritual of protocol. The Prime Minister arrived, read a prepared text, signed a joint statement and left the relationship to foreign office mandarins. Nehru addressed the world as its conscience, Indira as its coldest realist, Manmohan Singh as a scholar fluent in communiqués.
+
+None of them made diplomacy personal. Modi has. He does not call on governments. He courts leaders and then he courts their voters. That is the essence of Modiplomacy.
+
+Actually, Modiplomacy stands on four pillars. The first is the personal touch. He calls presidents by their first names and embraces them on the tarmac. He walked Xi Jinping along the Sabarmati, sat beside Shinzo Abe at a Ganga aarti and flew kites with Benjamin Netanyahu in Ahmedabad. Diplomats schooled in reserve dismissed it as theatre. It is cold calculation. Modi’s diplomatic doctrine is purely transactional. He feels when the decisions that matter are made by a handful of leaders on the telephone, a bond forged on a long walk can unlock in an evening what ministries chase for years.
+
+The second pillar is the most audacious. It’s the most effective instrument to use the diaspora as an instrument of influence. Every rising power cultivates its people abroad. What sets Modi apart is how openly he does it. China works in the shadows through a united front apparatus of donors, business associations and community bodies that cultivates politicians quietly. Israel works through institutions. Its supporters build influence the patient way, through professional lobbies, think tanks, campaign finance and policy expertise. Neither needs a stadium to make its point. Nor did Modi’s illustrious predecessors. Nehru and Indira Gandhi commanded deep affection among Indians abroad and could have filled any hall in London or Nairobi.
+
+In contrast, Modi prefers the stadium and offers no apology for it. Madison Square Garden in New York, Wembley in Lonon, Sydney Olympic Park and NRG Stadium in Houston. Each rally was a census of political muscle staged on another nation’s soil. The message to the host government was unmistakable. Here are tens of thousands of your voters, donors and entrepreneurs, and they are listening to me.
+
+When Donald Trump walked onto the stage at Howdy Modi in Houston and Anthony Albanese hailed his guest as “the boss” in Sydney, both were courting votes as much as a visitor. Toronto last Friday laid bare both the power and the price of this method. More than 20,000 people packed the Rogers Centre and roared back his refrain. Outside, Sikhs for Justice mounted protests and an Indian flag was torn; inside, protesters unfurled Khalistan flags while Modi spoke on without missing a beat.
+
+Canada’s political class flinched. Prime Minister Mark Carney stayed away, calling it a “separate event”. Ontario’s NDP leader demanded he keep his distance, and Premier Doug Ford declined to attend. Modi knew all this and came anyway because the crowd is the argument: no Canadian government can afford to ignore more than a million voters of Indian origin.
+
+The third pillar is his unique identity. Earlier, Prime Ministers spoke for India in the apologetic vocabulary of a developing nation. Modi speaks for a civilisation. He took yoga to the United Nations, opened a Hindu temple in Abu Dhabi and gifts the Gita where others offer silverware. Soft power in his hands is not decoration. It is a claim to rank.
+
+The fourth pillar is transaction, where style hardens into substance. Modiplomacy is ruthlessly unsentimental about results: a trade agreement with the European Union after two decades of stalemate, pacts with Britain and Oman, Gulf partnerships that now span investment, defence and food security and a uranium deal with the very Canada that had expelled India’s diplomats.
+
+The travel routes confirm the method. He was the first Indian Prime Minister to make a bilateral visit to Israel and went to Ramallah a year later. He went to Kyiv weeks after embracing Vladimir Putin in Moscow. He was the first to visit Slovakia and the Czech Republic, and ended silences of 43 years in Norway, half a century in Guyana and four decades in New Zealand. This is multi-alignment in action: buy Russian oil, sit in the Quad, sign with Europe, speak for the Global South and keep every line to every capital warm.
+
+The critics are entitled to question the huge money spent on his foreign jaunts. The visits since 2021 have cost Rs 557.51 crore. Warm embraces in Washington did not prevent the tariff threats of 2025. And the diaspora card cuts both ways: a stadium that cheers in Toronto also hardens suspicion in Ottawa, and turns every Indian Canadian into a subject of someone else’s security debate. These are arguments for sharper judgements, not for staying at home.
+
+The larger narrative lies ahead. India is on course to become the world’s third largest economy. The order of the coming decades will be shaped by leaders in small rooms, not by institutions in grand halls. Nations that are merely admired will be courted. Nations that are needed will be heeded.
+
+Modiplomacy is a wager that India can be the second kind and that its sharpest asset is neither its army nor its market, but more than 30 million people of Indian origin scattered across the world’s democracies, each one a vote, a voice and a lever. History will not judge Modiplomacy by the air miles he earned and the international borders he crossed. It will judge it by how many doors open when India knocks and how many decisions the world can no longer take without her.
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/pc/2026/Dec/12/modis-mission-indispensable)
+
+---
+
+### Data centre rush amid unpaid power bills
+*The New Indian Express · Opinion*
+
+Updated on: 12 Dec 2026, 6:58 pm4 min readCopiedIndia’s states are running a two-way race, and both laps are fuelled by cheap power. Voters get free units. In Punjab, which gives 300 a month, the SAD-BJP alliance promises 5,000 units a year. Karnataka and Telangana give 200 units and Bihar 125. Data centres wooed by the states get subsidies: Rs 1 a unit for 20 years in Gujarat, for 15 years in Andhra Pradesh, for 10 in Telangana, and Rs 2 a unit in Madhya Pradesh.
+
+One is called welfare, the other investment promotion. It is a distinction without a difference. The state pays for both, through a discom that cannot pay its own bills. The habit is old. Punjab made farm power free in 1997; its farm subsidy has grown from Rs 605 crore that year to about Rs 10,000 crore. CAG reports that across states in 2024-25, power was the largest component of subsidies, aggregating Rs 1.90 lakh crore. Indeed, the 16th Finance Commission says the magnitude of subsidies is “greatly understated” as a large part is “off‑budget”.
+
+In February 2015, this column asked: “Can sellers survive without paying customers?” It proposed a national discom to give consumers a choice of supplier and warned of the fiscal perils of free-power regime. Nearly 12 years on, the political class persists with an extend-and-pretend approach, where losses are rebadged and debts refinanced. Mao held that political power grows out of the barrel of a gun. In India, it also flows down the electricity pole.
+
+Amid the freebies, India is witnessing a megawatt boom. Fuelling the boom are a 7-plus-percent economic growth and the rush for data centres. Moody’s Ratings, in its December 10 assessment, expected electricity demand to grow 6-7 percent a year through 2030 and data centre consumption to rise about fivefold. Gujarat, Uttar Pradesh, Andhra Pradesh and Odisha alone are chasing more than Rs 14 lakh crore of data centre investment and over 15 GW of capacity. It is estimated Google, Microsoft, Amazon, Reliance and Adani, among others, have earmarked over $200 billion.
+
+The surge in demand comes even as unpaid bills and losses rise. Discoms buy power from generators before selling to consumers. On February 5, the power ministry told the Lok Sabha that discoms carried accumulated losses of Rs 6,47,210 crore and borrowings of Rs 7,26,378 crore, on which the interest runs to Rs 77,653 crore a year. The primary buyer is broke.
+
+Six states—Andhra Pradesh, Madhya Pradesh, Maharashtra, Rajasthan, Tamil Nadu and Uttar Pradesh—consume 48 percent of the country’s electricity, and carry 69 percent of discom losses and 66 percent of their debt. The hall of infamy is unchanged: Rajasthan, Tamil Nadu and Uttar Pradesh, named in this column in 2015, still lead with over Rs 3.1 lakh crore of accumulated losses.
+
+Then there is the charge that never gets paid. Losses from leakage, theft and unpaid bills were at 15.04 percent in 2024-25, the ministry told the Lok Sabha. Of every 100 units a discom buys, 15 earn nothing. Worse, 19 discoms took more than 120 days to collect their dues, held up in part by government departments and slow subsidy payments. The state is often a customer that does not pay.
+
+Reforms are stuck between draft and veto. The numbers make the case for competition: in 2024-25, private discoms earned profits while state-owned ones, which handle 93 percent of distribution, lost thousands of crores. The Electricity (Amendment) Bill, 2025 would let licencees share networks and require cost-reflective tariffs. In January, power minister M L Khattar said it would come in the Budget session. Ten days later, his junior minister told the Lok Sabha it was “under consultation”. Two sessions have passed since.
+
+The existing law allows a second licencee in a discom’s area but is shackled by politics. On a Monday this October, Haryana's regulator licensed Eleven Power to compete in Gurugram and Nuh. The next Monday, the state government halted parallel licences statewide. Competition lasted a week. Tata Power withdrew its bid for 19 districts in Karnataka in July after the Chief Minister directed state power utilities to file objections. Bids for areas that make up half of MSEDCL’s sales in Maharashtra are still pending. In Andhra Pradesh and Uttar Pradesh, application proposals for distribution licences to data centres have sparked public ire.
+
+Meanwhile, the bailout buzz is back. In late 2025, the Centre worked on a package of over Rs 1 lakh crore; a group of ministers chaired by the power minister pegged the discoms’ unsustainable debt at Rs 2,74,120 crore. It would be the fourth rescue in 15 years—after restructuring in 2012, UDAY in 2015 when states took over Rs 2.3 lakh crore of discom debt, and a Rs 1.35-lakh-crore liquidity package in 2020.
+
+Fiscal pressure is forcing states to rearrange ledgers. Earlier this month, the Maharashtra government wrote off Rs 32,679 crore of farm dues against government securities to clean its books before it filed a draft red herring prospectus for MSEDCL’s IPO. Telangana has created a farm-only discom. The 16th Finance Commission observed that privatisation is “the first-best solution”. That said, the ministry told Parliament that privatising state discoms is outside its purview.
+
+Adam Smith held in The Wealth of Nations that “consumption is the sole end and purpose of all production”. India has kept the consumption and dropped the bill. Politicians pay voters in free units and investors in cheap ones. The promises sit in budgets, the losses on balance sheets. The saga plays in a loop: losses mount, generators wait, lenders refinance, the Centre rides to the rescue and taxpayers bear the cost. Each bailout resets the meter. None rewires the circuit.
+
+In 2015, this column asked whether sellers can survive without paying customers. Politics has since answered with a fait accompli: evidently they can, as long as the taxpayer keeps paying.
+
+Author of The Gated Republic, Aadhaar: A Biometric History of India’s 12 Digit Revolution, and Accidental India
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Dec/12/data-centre-rush-amid-unpaid-power-bills)
+
+---
 
 ## 12 December 2026
 
@@ -31,6 +179,87 @@ These questions are relevant, especially as the ECI in general and the Chief Ele
 Pertinently, in the Constituent Assembly, several members favoured provincial (State)-based, decentralised election commissions. H.V. Pataskar, a member from Bombay, moved an amendment to the draft Constitution on July 29, 1947, proposing independent election commissions (or tribunals) in the provinces as well. Subsequently, on June 15, 1949, he reiterated: “It would be difficult for one commission sitting in Delhi or somewhere else to supervise elections all over India.” He argued that commissions in the provinces, appointed by Governors who were to be elected and not nominated, could be quite independent. He opposed the Centre alone having the power to conduct elections to provincial legislatures, which he felt was a deviation from “the principles of federation”. Kuladhar Chaliha, a member from Assam, also opposed B.R. Ambedkar’s proposal for a centralised Election Commission and argued: “You seem to think that all the best qualities are possessed by people here in the Centre. But the provinces charge you with taking too much power and reducing them to a municipal body without any initiative left in them.” Pandit H.N. Kunzru, from the United Provinces, was of the view that provincial governments should not be deprived of the power to prepare electoral rolls and conduct elections.
 
 [Read full article](https://www.thehindu.com/opinion/lead/decentralising-the-eci-a-case-for-electoral-federalism/article71805304.ece)
+
+---
+
+### As 2026 Fades, What Twists Will Colour 2027?
+*Deccan Chronicle · Opinion*
+
+In a fortnight it’ll be 2027, with 2026 fading to black. Would you hold on to any of its hue and cry, or throw shade on it ALL?
+
+Silver and gold, silver and gold, trills a famous Christmas carol at this time of year, as the Northern Hemisphere pines for something even more seasonally precious; a white winter. But global warming put paid to that a while ago, and snow only falls at freakish times of late — like April! We might get a frosting roundabout January if we’re lucky, but rarely deep enough for the light-hearted snowball skirmishes of yore. Why even bother, appears to be the prevailing feeling, when we’re all constantly in conflict, spilling over from social media onto the streets of Paris, Delhi and everywhere in between!
+
+If a pure-as-driven-snow start to 2027 is therefore impossible, an azure one isn’t; yet, why would we want to be blue?! Feeling blue signifies the advent of melancholy, and this annum piled that on in plenty. Laid low this year by the loss of loved ones and other insurmountable obstacles, the trauma has been universal. There were, however, out-of-the-blue successes too, which were doubly delightful for how surprising they proved.
+
+In fact, in this year’s dying months, blue marked an uptick in mood. The US saw a ‘Bluenami’ or wave of Democratic Party wins that’s set to elevate the tone of their politics. Nithya Raman, Scott Colom and Abdul El-Sayed (this ‘habibi’ is red-hot and blue), amongst other improbable victors, are beacons of hope not just to their compatriots, buckling under a cost-of-living crisis, but a planet riven by American warmongering, punishing tariffs and relentless bullying tactics. Yet, shaped by the same system, can they be the heralds of a heave towards the bigger-hearted politics the world requires as a whole?
+
+Not just blue, by virtue of their party’s chosen palette, but green in their younger-than-the-average-politician age range, they’re the high-profile counterparts of the youthful agitators who’ve taken their nations, be it India or Serbia or France, by the scruff of their necks to shake them up in a fashion that bodes well for the future. And if green indicates inexperience, it’s also the colour of efflorescence, of growth and synchronicity with nature, which is precisely what we need right now.
+
+Might there be blue skies on the horizon after all? The heavy pollution and resulting granite-like smog weighing cities down in the winter — Delhi springs to mind — would seem to suggest otherwise. Across the border, the Chinese might even be worse off, donning masks year-round. More alarmingly, as ecological disasters escalate (the Nepal floods ratcheting up the devastation), COP 31, tasked to halt climate change, twiddled its thumbs and then collapsed.Fortunately, the natural world recovers in spite of us sometimes, and this year witnessed endangered creatures making a comeback, from the Blue Iguana to the Red Kite, with the occasional new species surfacing, e.g. a Colombian waterlily so massive it can be spied from space (like Prince William’s shining pate at Mumbai’s starry Earthshot Prize night), to rekindle flickers of optimism.You know what else was brilliant? In the UK, some abused women saw red, spoke up about their harrowing experiences, and certain powerful and predatory men were caught red-handed. Okay, not exactly red-handed, since a lot of Hollywood celeb Russell Brand’s crimes, and bestselling children’s author David Walliams’ exploitative behaviour, had played out over decades, but as the first was slammed up for rape and the second, cancelled and disgraced, a comeuppance of sorts has indeed taken place.
+
+With Walliams following me on Twitter out of the blue a decade ago, I’ve a snatch of a story about him of my own. While the blue tick implied it was definitely him, I wondered at the time if his team had him following every fellow HarperCollins author. Aware as I am now of his use of social media to size up and approach women, I think I was gathered in his net as well, till another gander at my picture convinced him I wasn’t worth the hassle (pulchritudinal deficits can pay off too, you see)! Jeffrey Archer did the same, but since one mustn’t ‘speak ill of the dead’, let’s put it down to his pursuit of publishing excellence!
+
+Sporting fortunes coloured this year similarly, with our boys in cricketing blue decidedly off their game. Outwitted in limited-overs contests by a very green (in every sense) Ireland, and then, England in the same breath, the Indian team seemed anything but in the pink of health. If that blighted the summer, something brown and scratchy came back to haunt another cricketing behemoth in the twilight of this annum, when recently retired Aussie batsman Khawaja exhumed a prematurely buried scandal, and Sandpapergate was reanimated. Like Frankenstein’s monster.
+
+The Azzurri, in the meantime, to the disappointment of Italy’s denizens, failed to qualify for the World Cup in the Americas, where a flailing, fisticuffing,...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/as-2026-fades-what-twists-will-colour-2027-2013356)
+
+---
+
+### More Seats, Fewer Sittings: Democracy Diminished
+*Deccan Chronicle · Opinion*
+
+Parliament has voted to enlarge the Lok Sabha from 543 members to some 815, yet that House will sit for barely 60 days this year. A legislature that swells in number while shrinking in time serves the executive, not the citizen.
+
+As the Treasury benches extol the virtues of a Lok Sabha enlarged by half under a ceiling raised to 850, an awkward question arises: seated to do what? The Constitution (One Hundred and Thirty-second Amendment) Bill cleared the Lok Sabha on December 1 by 363 votes to 166 and the Rajya Sabha two days later by 177 to 65; five state legislatures ratified it on a single day.
+
+The numbers are instructive. The first Lok Sabha sat for an average of 135 days a year. The 17th managed 55, with 274 sittings in all, the fewest of any House to complete its term. Parliament last crossed 100 sittings in 1988. In 2026 the Lok Sabha will have met on 60 days, and that includes a Winter Session of seven sittings, the shortest since 2004.
+
+The Monsoon Session was a parody of a sitting legislature. Convened on July 20, adjourned on August 13, recalled on November 30 and prorogued only on December 4, it ran for 137 days on the calendar. The Lok Sabha met on 22 of them and functioned for 39 hours and 45 minutes. Of 360 starred questions admitted, four were answered orally. A House kept in suspended animation for three months, revived when the government needs it, is not in session. It is on call.
+
+The Constitution prescribes no minimum number of sittings. Article 85 asks only that six months not intervene between two sessions. The calendar thus belongs to the very executive that Parliament exists to hold to account. In 2002 the National Commission to Review the Working of the Constitution recommended a floor of 120 days for the Lok Sabha and 100 for the Rajya Sabha. Private members’ bills seeking 100 and 120 sittings have since been introduced in the Rajya Sabha; they remain just that.
+
+Legislating suffers as a result. In the 17th Lok Sabha, only 16 per cent of bills went to committees, 58% passed within two weeks, and 35% had under an hour of debate. Around 80% of the Budget passed without discussion, and the House elected no Deputy Speaker for the first time. The delimitation amendment fared no better. Introduced in the Lok Sabha on November 30, it was passed there the next day; by December 3 the Rajya Sabha had done likewise, rejecting by voice vote the Opposition’s plea for a select committee.
+
+How, then, will a House of 815 function? Arithmetic is unforgiving. Divide this monsoon’s 39 hours and 45 minutes among 815 members and each gets under three minutes. Questions are allotted by ballot, and a larger House shortens every member’s odds of being heard. What does expand is the executive. The ceiling on the Council of Ministers, pegged at 15 per cent of the Lok Sabha, is set to rise from 81 to 122. The Rajya Sabha, frozen at 245, will slip from a ratio of 1:2.2 to 1:3.3, diluting the federal chamber’s weight in a joint sitting. More members, more ministers, fewer days: that is the anatomy of an electoral college, not a legislature. The new chamber was built to seat 888. The furniture is ready; the calendar is not.
+
+The contrast with other democracies is humbling. The House of Commons, with 650 members, has averaged 163 sitting days a session since 1999-2000.
+
+Canada’s parliamentary calendar provides for about 135. Japan’s Diet holds an ordinary session of 150 days; France permits each chamber up to 120 sitting days. Even Pakistan, hardly a byword for parliamentary supremacy, commands its National Assembly to meet for no fewer than 130 working days a year. India, which styles itself the mother of democracy, makes do with 60.
+
+The closer parallel is China. Its National People’s Congress, 2,977 deputies strong, is required by the Constitution to meet once a year. Its 2026 session ran from March 5 to March 12, eight days in which it approved the 15th Five Year Plan, the budget and three laws, the Plan by 2,758 votes to 1. Lawmaking otherwise belongs to a Standing Committee of 175, which sat for 24 days in 2025 and enacted all six of the year’s new laws while the full Congress amended one. A House of 2,977 that sits for eight days and a House of 815 that sits for 60 rest on the same premise: members are there to be counted, and the work is done elsewhere, by fewer people, on the executive’s timetable.
+
+Nowhere is this deficit more dangerous than where Parliament’s power is most plenary. Under Article 3, Parliament may by ordinary law form a new state, enlarge or diminish an existing one, and alter its boundaries or its name.
+
+The affected state is merely asked for its views, which, as the Supreme Court held in Babulal Parate, Parliament need not accept.
+
+In August 2019, the Jammu and Kashmir Reorganisation Bill turned a state into two Union Territories in two days across the Rajya Sabha and Lok Sabha, with the Supreme Court later upholding Ladakh’s creation while leaving open whether Parliament may...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/more-seats-fewer-sittings-democracy-diminished-2013322)
+
+---
+
+### The Tragedy of Sharad Pawar, Politics’ Own ‘Mr Chameleon’
+*Deccan Chronicle · Opinion*
+
+The sobriquet “Mr Chameleon of Indian politics” fits Sharad Pawar squarely, especially after his NCP-SP’s dramatic U-turn on the controversial Delimitation Bill, which seeks to drastically alter Indian democracy. By siding with the ruling NDA on this contentious measure, the ailing octogenarian leader has raised the white flag as a leader of consequence and become another Tom, Dick and Harry before Narendra Modi and Amit Shah. His darling daughter Supriya Sule might have poured venom on the Congress, especially Rahul Gandhi, while declaring support for the measure, but Mr Pawar’s guru, the late Yashwantrao Chavan, might be rueing it in heaven and saying, “Sharad, tumhara chukyach (Sharad, you have been wrong).”
+
+On the other hand, the BJP, which spared no effort in painting Mr Pawar black when he was genuinely a Maratha strongman, will now hail him to the skies for parting ways with the grand old party. Yet this praise will only be temporary. The Prime Minister is known for dumping deadwood into the Margdarshak Mandal and has not spared even his own guru. The real question regarding Mr Pawar, long known as a shrewd politician, is why he could not have acted differently to maintain his stature. What caused such a tearing hurry to capitulate? Sometimes, even diehard leaders must make decisions of conscience regardless of immediate consequences; some battles must be lost to win the war. Mr Pawar has failed to do so, choosing instead to become another Nitish Kumar — dubbed ‘Paltu Ram’ by detractors for frequent somersaults to stay in power — or Haryana CM Bhajan Lal, who defected to the Congress with his entire Cabinet in 1980 after Indira Gandhi’s return to power.
+
+Nitish was unceremoniously eased out as Bihar chief minister not long ago by an aggressive BJP, and it is unrealistic to think Mr Modi and Mr Shah will deal with Mr Pawar, his followers, or his daughter much differently. For now, it will be all “milk and honey”, but slowly and surely the saffron party will return to its old ways of cutting allies down to size. The BJP wants to clear the field in Maharashtra, its most prized possession after Uttar Pradesh. Right or wrong, talk is that Mr Pawar did not agree to support the measure when the PM called him and then entered Gautam Adani to push the case. This perception is even more damaging for him and his crisis-ridden party.
+
+Mr Pawar now faces a double whammy: he has lost the goodwill earned over six decades as a wily fighter, and he faces strong counter-currents at home from both the Opposition and his own ranks. People have misgivings about a political chameleon who ultimately meets his Waterloo. A virtual rebellion by his grandnephew Rohit Pawar against aligning with the BJP is gaining strength amid growing trolling of Supriya, whose Lok Sabha speech is being mocked by detractors and party workers alike. Though Rohit has quit all party posts, he has dismissed talk of resigning from the party. Meanwhile, Amar Kale, one of the NCP-SP’s MPs in the Lok Sabha, defied the party whip to vote with the Opposition after his pleas for a conscience vote fell on deaf ears.
+
+The Opposition’s chorus is that those who sided with the BJP in the ‘murder of democracy’ are traitors who must be dealt with as such. Congress and Shiv Sena (UBT) leaders insist that since Mr Pawar was sent to the Rajya Sabha by the combined Opposition, he has betrayed their cause by going with the BJP. Staunch detractors even allege the veteran leader planned the operation to the T while deliberately keeping himself confined to a hospital so he would not have to answer questions.
+
+What the NCP-SP is witnessing is a deep tragedy: a veteran who no longer has the will or strength to win battles or forge reliable alliances as his past catches up with him. Credibility counts, and it is in short supply. Mr Pawar had appeared helpless since the parting of ways by the late Ajit Pawar, and the utter defeat of the Opposition Maha Vikas Aghadi in the Assembly polls two years ago weakened him further.
+
+In mythological folktales, a king’s life and power depended on the wellbeing of his pet parrot, which he guarded with all his might. For Mr Pawar, Supriya is that Achilles’ heel, and he seems willing to go to any length for her political future, despite critics noting she has yet to cut her teeth in politics. For those who still view him as a Maratha strongman, Mr Pawar’s debacle is like the fourth battle of Panipat. For others, a leader who once held huge potential is getting exposed at the fag-end of his career. As a political commentator put it, “Pawar Saheb would like to see his daughter become chief minister, and that’s why all of this happened. Well, it looks like Maharashtra will now get a woman chief minister… I think it could happen on Pawar Saheb’s birthday, December 12.”
+
+While one must keep one’s fingers crossed, the tragedy for the veteran is that he will now have to hold the hand of a Prime Minister who once hailed him as the mentor whose...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/the-tragedy-of-sharad-pawar-politics-own-mr-chameleon-2013336)
 
 ---
 
@@ -21851,170 +22080,6 @@ The writer is the author of The Silent Syndicate: How Big Finance is Destroying 
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/from-kerala-pappadam-rules-to-old-monk-scrutiny-when-routine-food-and-drug-enforcement-morphs-into-a-crusade-4145319)
-
----
-
-## 13 September 2026
-
-### DC Edit | Many More BRICS in Global South Wall
-*Deccan Chronicle · Editorial*
-
-India played the perfect host to the summit of Brics that is assuming rising relevance in the current scenario of a world of conflicted geopolitics. All the internal contradictions in a grouping of nations that has in its ranks a victim as well as perpetrator of one of two major wars which are on today were smoothed over in another show of Prime Minister Narendra Modi’s personalised style of diplomacy. The signing of the joint declaration of 11 nations and 10 partner countries is to be viewed as a triumph of diplomacy even as BRICS has matured after 20 years into a forum that commands a fair share of economic and political clout and has learnt how to use it without having necessarily to step on the toes of any super economic or military power. The document may not have gone far enough to condemn unequivocally the wars that are impacting the world economy, particularly nations that are dependent on a free flow of oil and gas and goods and commodities through the regular sea routes to the east. But that could be because Russia is one of the key members, and Mr Vladimir Putin was attending his first BRICS summit since Russia invaded Ukraine in 2022.
-
-With China, India and Russia in the grouping, the forum could let out what may appear to be a rant against the world order still dominated by the West in most decision-making processes, besides the whimsical and unilateral ordering of tariffs, sanctions and other tools used to dominate the global order as the occupant of the White House is attempting to do.
-
-Mr Donald Trump was very much the elephant in the room as the two-day summit brought out a declaration that said so much about what is wrong with the world order today and why the Global South should feel so offended by it. And yet the world needs the US, too, if only for its economic clout, if not for its military prowess that seems to have had some doubts clouding it after its war with Iran in which it seems to have had no compunction about bombing sites containing material for nuclear fuel. Given the trappings of drama in a summit of so many world leaders, including the Secretary-General of the United Nations in the open session, and a grand dinner whose menu did not embody the diverse flavours of a truly international cuisine, India may still have managed it well enough. It may not, however, have done enough to sort its own relationship with China where a fundamental difference of opinion still exists on whether advancing all round ties should get precedence over peace and tranquility at the LAC. The other major point over which India may not have progressed as much as it would have liked to is the trade deficit with various members of the bloc which are still in negative territory. The nation may have to pay the price for playing host to Brics at a particularly fraught time globally, which might have come at the cost of looking after its own trade interests.
-
-Balancing the import-export books is going to be a challenging task which will have to be tackled progressively by following up on what may be promised in bilateral meetings. The fact is India has emerged with its image enhanced in a world that is getting more multipolar by the day but so much remains to be done internally for the strength of the economy to be reflected in welfare and jobs for many more people when the pop and fizzle of grand summits fade.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-many-more-brics-in-global-south-wall-1987254)
-
----
-
-### DC Edit | Should Tata Sons Go Public?
-*Deccan Chronicle · Editorial*
-
-The Reserve Bank of India’s decision to reject Tata Sons’ proposal to surrender its NBFC licence and obtain a waiver from the public listing requirement upholds the principle of equality in the country and strengthens the Central bank’s image of professionalism and impartiality.Tata Sons is a private limited company in which an 81.6 per cent stake is owned by charitable trusts collectively called Tata Trusts, while the remaining 18.4 per cent is held by the Shapoorji Pallonji Group. Despite being guided by charitable principles, Tata Sons is the country’s largest business conglomerate, as it is the promoter of over 100 companies, including 26 publicly listed entities.Tata Sons is divided over the listing, with the heavily indebted SP Group backing the proposal and Tata Trusts opposing it. The principal opponent of the proposal is Noel Tata, the chairman of Tata Trusts, who believes that a listing would subject Tata Sons to market pressure to prioritise profits and valuation, contrary to the foundational principles of Tata Trusts.The RBI’s stand is entirely fair, as large groups such as Tata Sons, with assets worth Rs 2 lakh crore and an estimated valuation of around Rs 10 lakh crore, must open themselves to public scrutiny. Similarly, Noel Tata’s argument is also plausible. Tata Trusts has an impeccable record of supporting India’s scientific community, while Tata Sons, under Ratan Tata, took long-term and risky bets — neither of these approaches is likely to find favour with the markets.If Tata Sons accepts the RBI’s order, it will have to comply with SEBI’s listing rules. The rules make it mandatory to dilute at least a 2.5 per cent stake, worth Rs 25,000 crore, immediately. It must dilute a 15 per cent stake within five years and a 25 per cent stake within 10 years. Tata Sons, therefore, has only two options — either comply with the RBI’s regulations or challenge its order in court.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-should-tata-sons-go-public-1987266)
-
----
-
-### Anita Anand | Gen Z questioning elders, and not just tradition… So is it a new era for India?
-*Deccan Chronicle · Opinion*
-
-Recently, there has been increased pushback against accepted norms and customs in India.An example is the birth and growth of the Cockroach Janta Party (CJP). During the June-July protests in New Delhi this year, young people demanded accountability from the Central government for cancelling the medical entrance exams following a leak of the question papers.One of the fallouts of these protests has been the extensive mainstream and social media coverage focused on women’s behaviour, including bad language, usually the prerogative of men.In a widely circulated social media video, a 15-year-old girl used expletives that shocked the Prime Minister, prompting harassment and relentless trolling. She was forced to go on social media to apologise for calling the Prime Minister such names. He forgave her, saying she was a child and that it was the elders’ responsibility to guide their children and show them “the right path”.For weeks, Prime Minister Modi and his ministers remained silent, particularly on the protesters’ demand that the education minister resign over the leaked papers. The government responded with force, beating and water-spraying the protesters, and then followed up by harassing and trolling them.The youth movement, spearheaded by the CJP, is also a pushback against decades of social norms and traditions in which young people are patronised by older adults across almost every sphere of life, beginning with the family. Age-old sayings such as “elders, such as parents and grandparents, teachers and those in authority, know best” have been questioned by individuals and groups. But at this point in history, it’s a movement.Young people, minorities, women and those who are disenfranchised are fed up with being told they don’t know better. And it’s not only in urban areas.Recently, a Haryana khap panchayat decreed that young women’s phones should be smashed (note: not men’s), that live-in and same-sex relationships are not right, and that if people do not abide by these, they will be barred from living in their villages.Khap panchayats are community councils formed on the basis of shared lineage (gotra) or geographic proximity. They lack legal legitimacy but operate with implicit support from political figures and local law enforcement. They focus on preserving “community honour” by rigidly enforcing social norms, particularly regarding marriage, inter-caste relationships, and women’s roles in society. The khap panchayats have been criticised for their archaic, anti-women, anti-caste and reactionary stands.But this time, the challenge to their diktats has come from within the villages, from Gen Z on social media, who strongly object, stating that the personal choices of consenting adults trump community custom. The khap panchayat defended its diktat, saying it was a suggestion that parents should control their children and show them the right path. But children, who are technically and otherwise adults, don’t want to be controlled anymore.Protests and questioning of social conventions and politics are not new in India. However, with the advent of social media and technological advances that enable faster information sharing, protest and critique have taken on a new dimension. They are also more strategic, as the CJP movement has shown, in targeting incompetence in education and government.Social norms are essential to the functioning of a society, providing individuals with unwritten rules of conduct that guide behaviour across varied institutions, such as the family, workplace, religious and political contexts. But these norms are not static; they evolve over time, shaped by new economic, cultural and technological realities, and the old norms have to be challenged.Challenging age-old norms is essential to achieving greater inclusivity, equality and acceptance of diverse identities and realities. Pushing boundaries and initiating discussions that lead to positive social change are vital.The evolution of social norms is evident, particularly in the widening intergenerational gap, which has deepened over the past few decades. India’s development path, marked by colonial legacies, post-Independence nation-building, the 1991 liberalisation reforms, and the digital revolution, has produced stark generational contrasts.Those born before the 1970s grew up in a society dominated by joint families, caste hierarchies, and patriarchal traditions. Those who came after, especially Millennials and Gen Z, were raised amid transnational media, urban mobility, and neoliberal reforms, making them more receptive to individual choice, gender equality and alternative family structures, and more inclined to question traditional norms. This comes from critical thinking.Critical thinking, essential in education, is unfortunately not a dominant factor in Indian school and college education because it isn’t emphasised in government-designed curricula. The primary aim has been and remains to obtain a degree, at whatever cost, to ...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/anita-anand-gen-z-questioning-elders-and-not-just-tradition-so-is-it-a-new-era-for-india-1987290)
-
----
-
-### Sanjaya Baru | How Trump Has Fuelled the Resurgence of BRICS
-*Deccan Chronicle · Opinion*
-
-This column is being written even as the New Delhi Brics Summit is still in progress. The likely language of the joint statement to be issued by Summit leaders has been revealed in the joint statement issued by BRICS finance ministers at their meeting in Mumbai on September 10. Under the theme “Building for Resilience, Innovation, Cooperation and Sustainability”, the statement categorically stated, “We continue to have serious concerns with the unilateral imposition of trade and finance-related actions, including the raising of tariffs and non-tariff measures, which distort trade and are inconsistent with World Trade Organisation (WTO) rules.” Reiterating support for an open, transparent, inclusive, non-discriminatory and rules-based multilateral trading system, the Brics finance ministers decided to explore the potential for cross-border payments in local currencies. President Donald Trump has breathed new life into BRICS.BRICS began as Brics — Brazil, Russia, India and China — a group of ‘emerging economies’ as they were dubbed by the American firm Goldman Sachs, that coined the term. Russian President Vladimir Putin immediately picked up the formulation and took the first step. A meeting of BRIC finance ministers met on the sidelines of the United Nations General Assembly in 2006. There was no proximate reason that year for such a gathering. India was in the midst of a lovefest with the United States, Russia was in fact a member of the Group of Eight (G-8), and China and Brazil were coasting along without any serious concerns. The US itself was still focused on a war in West Asia.Then came the trans-Atlantic financial crisis of 2008-09. The United States took the initiative to convene a meeting of the Group of Twenty (G-20), an informal grouping of the finance ministers of 20 key economies formed in the aftermath of the Asian financial crisis of 1997-98, at the heads of government level. The initiative for a G-20 Summit meeting was taken by President Nicolas Sarkozy of France who convinced President George Bush that US convene a meeting to deal with the financial crisis.The US toyed with the idea of expanding G-8 to G-9 by inviting China to the high table, recognising China’s potential role to help it steer out of the financial crisis. Both Presidents Bush and Sarkozy felt the creation of a G-9 may upset other developing economies, especially India, and so decided to elevate the G-20 finance ministers’ group into a heads-of-government group. While Brazil, China and India welcomed the idea they soon realised that the G-8 remained in place even as a G-20 was formed. Russia was invited to join G-7 in 1997 in the western hope that it would remain a supplicant. It was evicted in 2014 when it invaded Crimea.It was President Putin who took the initiative to convene a Bric leaders’ summit on the sidelines of a G20 meeting he was hosting in 2009. South Africa was invited to join at the second BRIC summit in China and thus Bric became Brics. It was still a talk shop articulating the concerns of emerging economies in the context of the fallout of the trans-Atlantic financial crisis. The US and the European Union were focused almost entirely on graduating out of the crisis and discovered that they would not be able to do so without China’s help.China’s global relevance came to the fore when it became key to the resolution of the 2008-09 financial crisis. US Treasury Secretary Frank Paulson desperately reached out to his Chinese counterpart to make sure that China would not dump the large stock of US treasuries it was holding. China decided to play ball and help stabilise the dollar even as the euro was going through convulsions. The 2008-09 financial crisis marked the beginning of the decline of Europe and the rise of China in the global economy.When BRICS met in New Delhi in March 2012, the finance ministry, which remained the convening ministry for the group and was then headed by Pranab Mukherjee, came up with the idea of setting up a BRICS bank that was named as the BRICS New Development Bank (NDB). As soon as the idea of a fund-based institution was created the group realised that the national income of one member was more than the combined national income of the other four. China happily welcomed an Indian initiative proposing that NDB be located in China but offered to make its first chairman an Indian.Those who today draw attention to China’s so-called ‘dominance’ within BRICS forget that in most such plurilateral groupings there has always been a ‘dominant’ member. The US has always dominated G-7 imposing its will on other six member economies. It dominates international financial institutions with its dollar power. When the US found Japan emerging as the second biggest economy and Japanese exports into the US market threatened American firms it forced Japan, and along with it, Germany and others, to accept a depreciation of the US dollar against their currencies through what was called the Plaza Accord...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/sanjaya-baru-how-trump-has-fuelled-the-resurgence-of-brics-1987285)
-
----
-
-### CCTV footage in police stations: Should it be a sarkari secret?
-*Deccan Herald · Opinion*
-
-Last week, a reputable journalist commented with cautious optimism on the recent crop of bold judgments and the emanation of brave noises from the judges’ corner, which are not accommodating of the ruling establishment’s partisan interests. He cites examples: the Allahabad High Court’s rebuke of a District Magistrate for illegally detaining a young woman activist under the draconian National Security Act (NSA) and its order to recover the Rs 5 lakh compensation awarded to her from the former’s salary; the Punjab and Haryana High Court Chief Justice’s remarks about the importance of the rule of law; the Chief Justice of India’s verbal support for the expression of popular dissent in a peaceful manner.
-
-However, has the ‘judicial worm turned’ perceptibly to protect people’s right to know? Earlier this month, another bench of the Allahabad High Court upheld the State Information Commission’s decision to deny a citizen access to CCTV footage recorded at a local police station. The court approved the government’s claim that the footage has sensitive contents barred from disclosure under Section 8(1)(g) of the RTI Act. This exemption clause was crafted only to prevent endangerment of a person’s life or physical safety or disclosure of the identity of intelligence informants. Nothing in the court’s order indicates that the judges examined the footage themselves to ascertain the truth. The court ruled that CCTV footage may be provided only to a competent court or a human rights commission (HRC), and only if a requester files a complaint about police behaviour with either of them.
-
-‘Darkfield Police Station’ in Whitefield area: Karnataka HC raps Whitefield police for repeated illegal arrests The installation of CCTV cameras in various parts of a police station, except washrooms, and the preservation of the recordings for up to 18 months has become mandatory as a preventive measure against custodial torture. In December 2020, a three-judge bench of the Supreme Court issued detailed directions for this purpose in the Paramvir Singh Saini case. Last September, a prominent Hindi-language daily reported several custodial deaths in Rajasthan within less than a year, and the police’s alleged denial of CCTV footage to the victims’ families under RTI. Within a few days, an alert apex court initiated suo motu proceedings to ascertain compliance with its 2020 directions. Discussions are on between the court-appointed amicus curiae and the central and state governments on the manner of funding available to implement these directions and for creating a public dashboard that will disclose, in real time, which CCTV camera has died in which police station.
-
-Interestingly, three days ago, the Karnataka Information Commission reportedly imposed penalties in the Rs 15,000-25,000 range on three police officers for failing to act on its earlier direction to supply CCTV footage to an RTI applicant. The Kalaburagi-based Information Commissioner also recommended the initiation of disciplinary action against them.
-
-In 2024, I collaborated with City Core Group – a community-level collective of human rights activists in Mumbai, mostly comprising women – to ascertain the status of compliance with the apex court’s directions. They walked into 33 of the 91 police stations without seeking any official permission, telling the police that those are public offices and that they have every right to ascertain compliance with court directions issued for their benefit. They also successfully obtained CCTV footage covering the duration of their presence in the stations from five of them, through RTI.
-
-These contrasting realities beg the question: should CCTV camera footage become a sarkari secret, accessible only to courts and HRCs? Section 33(2) of Kerala’s 2011 Police Act states: “No Police Officer shall prevent any member of the public from lawfully making any audio or video or electronic record of any Police action or activity carried out in a public or private place.” Since 2022, the Bombay High Court has ruled more than once that a citizen cannot be prosecuted under the 1923 Official Secrets Act for recording his/her interactions with the police using a mobile phone, because a police station is not a notified ‘prohibited area’. If this is increasingly becoming the standard for police-public interactions, there is no reason why CCTV footage recorded by the police themselves should be denied to those who ask, unless the disclosure causes harm to any of the public interests protected by the RTI Act.
-
-Readers might ask: how will CCTV cameras help when torture or extra-judicial killings occur in the field? Is it time to make body cameras an essential part of the outfits of our law enforcement personnel?
-
-The writer wakes up every morning thinking someone somewhere is hiding something.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-Write to us at: theprism@deccanherald.co.in
-
-[Read full article](https://www.deccanherald.com/opinion/cctv-footage-in-police-stations-should-it-be-a-sarkari-secret-4144602)
-
----
-
-### Persons of forest, prisoners of men: How orangutans turn up in India
-*Deccan Herald · Opinion*
-
-In December 2014, as a graduate student, I was trekking through the humid forests of Borneo to the limestone caves of Gomantong. Through my fogged-up glasses, I could see the outline of a primate high up in the canopy. Through my binoculars, I could see a pair of infant orangutans playing on the branches. The mothers were taking a siesta in two different trees. They threw a lazy glance at me and went back to sleep. The young ones were as playful as human children. One of them got curious, broke off a twig and swung it at me. Then, it moved directly overhead and emptied its bladder. Reading the signs of disapproval, I stepped back. Eventually, the mothers awoke, and the young went to suckle before moving out of sight. Seeing them on a hot tropical afternoon, the 3% difference in our DNA felt made-up.
-
-Today, orangutans are in the news in India and for all the wrong reasons. Five baby orangutans were sighted in Odisha. Their native range is the tropical lowland forests of Malaysia and Indonesia, and their presence is an unmistakable case of illegal wildlife trade. Orangutans are among the long list of endangered and exotic species showing up in India. We share nearly 97% of our DNA with them and are one of their closest living relatives. Yet, it was not this kinship that led to the smuggling of the infant orangutans but likely the vanity of possessing a private menagerie of exotic animals.
-
-Relaxed to anxious to playful: Rescued baby orangutans show range of emotions at Odisha zooEvery few days, exotic wildlife ranging from birds to reptiles is seized when being brought into the country or Indian wildlife being smuggled out. Reports have detailed the seizure of kangaroos across the country, including in Bengaluru, where one animal unfortunately died in transit. Only a few months ago, a movie star stoked online debates and prompted authorities to investigate after posting a video of himself with a Lar gibbon, an endangered lesser ape from Southeast Asia. All of this points to rampant wildlife trade.
-
-The orangutans – ‘Orang Hutans’ in Bahasa, which translates to “persons of the forest” – spend their time on treetops, feeding on fruits, leaves, bark, or flowers. They rest for the night in temporary shelters made of leaves. Mothers care for them for several years and typically give birth to a young one every 8-10 years. Across their native range, they are threatened by the destruction of primary rainforests. Forest land is cleared for illegal logging, conversion to oil palm, as well as for mining and infrastructure projects. Poaching, wildlife trade, hunting for meat, and traditional medicine make things worse. The five infants were likely snatched from their protective mothers and transported for several days in cramped and inhumane conditions. The mothers were likely killed, as they are not the kind to simply part with their infants.
-
-Trafficking is unethical and inhumane, causing unjustifiable trauma to the animal. India has been a party to the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES) since 1976, placing all three orangutan species under Appendix I to strictly ban commercial trade. CITES rules are enforced by the Ministry of Environment, Forests, and Climate Change (MoEFCC) through the Wildlife Crime Control Bureau (WCCB). This statutory body operates on a meagre annual budget of around Rs 13 crore and with a little over 100 staff, resulting in poor intelligence-gathering and action.
-
-At our ports, evaluating the revenue from smuggled live animals is hard. Seizing the shipment comes with logistical challenges of safety, quarantine, feeding, and care. Added to this is the burden of keeping abreast of the CITES lists. Yet, our alert customs officers regularly seize such shipments, exposing a thriving illegal wildlife trade.
-
-The CITES rules mandate that seized wildlife must be repatriated to the country of origin. Incarcerating these five infants for the rest of their lives in a zoo or a privately owned rescue centre is a dead end. They must be sent back to their native range, where the animals can learn the ways of the forest in a semi-wild setting. That’s their best chance of survival.
-
-In 2024, I was back in Gomantong. We stumbled into a family of three orangutans. The baby was clinging to its mother, and the male was on the ground foraging. For a moment, I got close to themother. She stopped foraging, yanked a branch down, and protected her child from my sight. The mothers of the five orangutans must have done so, too; only the men had guns instead of a camera. We owe the orphan infants and their fast-declining habitats the same, fierce protective instinct their mothers died trying to give them.
-
-The writer is an ecologist and believes there is profound wisdom to be found in paying attention to the overlooked and the mundane.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-Write to us at: theprism@deccanherald.co.in
-
-[Read full article](https://www.deccanherald.com/opinion/persons-of-forest-prisoners-of-men-how-orangutans-turn-up-in-india-4144588)
-
----
-
-### Modi mix of huglomacy and booklomacy
-*The New Indian Express · Opinion*
-
-Books have seldom altered the arc of treaties. Interests write the fine print, not verses. Yet Modi has demonstrated that objects made in Indian village workshops and printed in Indian languages can carry scholarship into foreign palaces. Indira Gandhi first sent handicrafts abroad decades ago, guided by protocol officers working quietly. Modi has made the ritual public and personal, choreographing each handover so that the photograph becomes part of the visit’s memory for posterity.
-
-The choices of books as gifts trace a clear timeline and motivation. In December 2024 in Moscow, Modi gave Putin a Russian translation of the Bhagavad Gita, invoking St Petersburg’s old appetite for Sanskrit thought. In Bishkek in 2019,he presented Kyrgyz President Sadyr Japarov,the late economist’s Bibek Debroy’s 10-volume English Mahabharata, an epic of statecraft placed beside Kyrgyzstan’s own Manas cycle.In 2023, during his Washington visit, Modi gave President Joe Biden a first edition of The Ten Principal Upanishads, translated by Purohit Swami and W B Yeats, because Yeats himself had once been captivated by these Vedic texts.
-
-To Elon Musk’s family, he offered a set of books which included Tagore’s Crescent Moon, R K Narayan’s stories of ordinary Indian life, and an illustrated Panchatantra. Modi expanded his literary gifting to include much more history and Indian diversity. Devotional and scientific texts followed a similar pattern. Slovak parliamentarians received the Charaka Samhita and Sushruta Samhita, ancient treatises on the body. Kazakhstan’s then-president Nursultan Nazarbayev was given a set representing India’s plural faiths: the Guru Granth Sahib, Jain and Buddhist manuscripts, and a Persian-language Ramayana.
-
-Even the craft gifts followed the same chronology and character. At the 2022 G20 in Bali, Biden received Kangra miniature paintings in the shringar, or romantic, style; Britain’s Rishi Sunak received Mata ni Pachedi, sacred cloth painted by Gujarat’s Waghri community; Australia’s Anthony Albanese received a Pithora ritual painting from Rathwa artisans; and Italy’s Giorgia Meloni received double-ikat Patan Patola silk in a Sadeli mosaic box. At the 2022 G7 summit, Modi gave Biden a gulabi meenakari brooch and cufflinks, pink enamelwork on Varanasi silver; he gave Germany’s Olaf Scholz a nickel-coated Marodi brass vessel from Moradabad; and he gave France’s Emmanuel Macron attar perfume flasks wrapped in Lucknow zardozi embroidery and stitched in French tricolour threads. During the 2023 American State visit, Biden received a sandalwood chest from Jaipur containing a silver Ganesha idol and ceremonial items from Punjab, Jharkhand and Uttarakhand, while First Lady Jill Biden received a lab-grown green diamond set in Kashmiri papier-mâché.
-
-Since Modi is a compulsive idea-smith, he added regional variety during a few visits. Meloni received Assam’s golden Muga silk; Dutch officials received Jaipur blue pottery; Norwegians received Odisha silver filigree boats; Iceland’s Prime Minister received a replica of Tenzing Norgay’s 1953 Everest ice axe; and the UAE received Kesar mangoes and Manipur’s black Chak-hao rice. Canada’s Mark Carney received a Bihari brass Bodhi tree, and Mexico’s president received a Warli tribal drawing from Maharashtra.
-
-Each object mapped India’s regions onto its diplomacy. Other global leaders give gifts to visiting dignitaries as well. But the grammar of the gesture differs sharply from Modi’s. American presidents typically give gifts drawn from home: a pair of cowboy boots, a leather-bound biography of Lincoln, a piece of American crystal, or a framed photograph signed by the President. These gifts are simple, mass-producible and largely interchangeable from one visit to the next. British royal protocol favours a similar understatement. A gift from the sovereign is typically a signed photograph in a silver frame. The object is deliberately modest, so the relationship, not the item, carries the weight.
-
-Chinese State visits favour matched pairs and porcelain instead. These gifts are chosen by protocol committees for their symmetry. They are rarely explained afterward, since the State speaks rather than the leader. Gulf monarchs favour extravagance, measured in carats and horses. Their gifts signal abundance rather than making an argument.
-
-Modi’s method inverts this discretion entirely. Where other statecraft treats the gift as incidental, he treats it as both a statement and a message. He and his aides pick up gifts with enough specificity that they invoke curiosity and debate. A silver-framed photograph conveys hardly anything. But a Russian Thirukkural or an English Mahabharata provokes the recipient, with everyone watching, to sit with an idea for a moment.
-
-Modi’s gifts are built around the guests’ own biography—Yeats for Upanishad, the Manas epic for the Mahabharata, a mountaineering memory for the ice axe. Where other traditions bury the exchange in archival footnotes, Modi amplifies for massive visibility, ensuring the object’s afterlife is public rather than curatorial. He has created a new style of diplomacy. In this style, the gift is not a courtesy; it is the message itself.
-
-Earlier leaders treated cultural gifts as decoration. Modi treats them as strategy. He uses handicrafts and ancient texts to project a picture of India. This is a picture of a civilisation older than the modern State. It is also a picture that, in Modi’s telling, will outlast the modern State. Each book he gives carries more than literary value. A Thirukkural or a Mahabharata also carries a quiet political message. That message is rooted in cultural nationalism. It is wrapped inside the language of normal diplomatic protocol.
-
-The hug offers warmth in the moment. The gift offers a longer-lasting claim. That claim is that Indian heritage is not confined to the past. It is a living force in the present. Modi wants world leaders to hold this idea in their hands, not just hear about it in a speech. By fusing golden tradition with strategy so precisely, he has changed what a diplomatic gift can do. It now dictates a worldview.
-
-[Read full article](https://www.newindianexpress.com/opinion/columns/pc/2026/Sep/12/modi-mix-of-huglomacy-and-booklomacy)
-
----
-
-### From Trump to Yogi: Populist right turns left
-*The New Indian Express · Opinion*
-
-Updated on: 12 Sep 2026, 6:57 pm4 min readCopiedWhen in doubt, turn left. The old trick to exit from a maze is now the go-to hack of the political right. From Washington to London to Lucknow, parties that built their identity on conservatism, free markets and small government are the ones expanding the State’s role and writing out cheques. They call the payouts dividends, income support, enterprise capital—anything but welfare.
-
-On Wednesday, US President Donald J Trump promised to “issue a dividend to every adult citizen in the US for $5,000—if Republicans hold both chambers of Congress in November”. No details on the funding mechanism. No legislative draft—just a figure and a condition. Roughly 14,000 km away, in Lucknow, UP Chief Minister Yogi Adityanath announced the rollout of a scheme entitling one crore women Rs 1 lakh credit without interest under the Mahila Udyami Credit Yojana.
-
-Trump and Yogi are not an odd couple. Earlier this week, Reform UK chief Nigel Farage promised Britons tax-free personal allowance to £15,000 and a £250 cut in energy bills. He also proposed to launch a Britannia Card that billionaires can buy at £250,000 for a 10-year residency permit. It would guarantee no tax on foreign income and the card fees will be used to pay low-income British workers £600 to £1,000 a year.
-
-Same week, different hemispheres, different currencies, different promises, similar vocabulary—dividend in one capital, capital in the other and tax cut in the third. The same instinct: the State as benefactor, arriving with a cheque, a credit card and a rebate coupon as the electorate gears up to decide who will take charge of the till.
-
-In Europe, the ultra-right is rail-roading traditional parties with leftist policies. French far-right leader Marine Le Pen has promised to reverse Emmanuel Macron’s pension reforms. Poland’s budget deficit reached 7.3 percent of GDP in 2025, more than double the EU average of 3.1 percent. Yet the country’s Law and Justice (PiS) party, which ruled Poland till 2023, lowered the retirement age, expanded universal child benefit and added pension benefits loading costs on the exchequer.
-
-In Germany, the rising popularity of AfD owes a major share of its success to welfare chauvinism. It has argued against immigration and pointed out that a large portion of Germany’s Bürgergeld (citizen allowance) goes to foreign nationals burdening the working class. Effectively, it doesn’t fight welfare but wants to control who gets it.
-
-In Italy, Georgia Meloni’s government is running welfare nationalism inside fiscal discipline. Deploying identity clause for sops, it has offered a €1,000 tax-free bonus for every child born or adopted, and allowance for working mothers.
-
-The idea of democratisation of cost and personalisation of power is not new. Otto Von Bismarck, who introduced Europe’s first social insurance, accident insurance and old age pensions, apparently said those who are dependent on government pension are far easier to handle than those who have no such prospect. It is believed Bismarck even invented government-run retirement. Mussolini broadened dependence by ramping up public employment over a decade, apparently to put intellectuals on the public payroll so that they would have incentives to praise him endlessly.
-
-Political promises are akin to the retail trade’s buy-now-pay-later schemes. The costs manifest first in cost of capital and then in the balance sheets of governments. Trump, for instance, may have skipped past the arithmetic of his promise but the consequence manifests soon enough. The $5,000 ‘Trump Dividend’, as DJT calls it, will cost the US government over $1.2 trillion—and the gift transfer of $5,000 at current interest rates will eventually cost Americans $8,000.
-
-By Friday, the bond markets rang the alarm as yields went up—the 10-year at 4.97 percent and the 30-year at 5.35 percent, the consumer price index is up and the market is betting on an interest rate hike by the US Federal Reserve next week.
-
-The BJP-led NDA has repeatedly campaigned against the promise of “freebies” by opposition parties. In 2014, the party promised fiscal discipline and efficient allocation of resources. In 2026, the government of India runs the world’s largest welfare programmes—free food covering over 81 crore people, rural employment dole, health insurance and farmer income support. BJP-ruled states have patented the concept of cash transfers as Ladli Behna or Ladki Bahin schemes for women voters.
-
-Worldwide, government debt has climbed over $111 trillion. More than 3.4 billion people live in countries spending more on interest than on health or education. The price of political sops is visible on the books of India’s central and state governments, too. The Union government’s gross borrowings for 2026-27 are at Rs 17.20 lakh crore, or Rs 4,712 crore a day. The interest cost: Rs 14.03 lakh crore or Rs 3,846 crore a day.
-
-RBI data shows outstanding liabilities of all states amounts to Rs 104.28 lakh crore. The liabilities of Adityanath-ruled Uttar Pradesh are Rs 8.83 lakh crore. The Devendra Fadnavis-led BJP government of Maharashtra has outstanding liabilities of over Rs 9.37 lakh crore. Tamil Nadu, now under superstar Joseph Vijay, tops the rank at Rs 10.42 lakh crore. The context is critical. The upending of familiar economic models—thanks to ageing demography, climate change and accelerated retrenchment of human interface by technology—demands a new social contract between the State and the citizen.
-
-Frédéric Bastiat—French economist and legislator, and someone who knew how the trick looks from inside—framed it succinctly in 1848: “The State is the great fictitious entity by which everybody endeavours to live at the expense of everyone else.” What has changed is not the fiction. It is who has learned to tell it best. When in doubt, the political right no longer turns right. It turns left, hands out cheques and leaves the mess to whoever inherits the maze.
-
-[Read full article](https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Sep/12/from-trump-to-yogi-populist-right-turns-left)
 
 ---
 
