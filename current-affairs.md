@@ -1,3 +1,351 @@
+## 13 December 2026
+
+### MoRTH proposes EV battery Aadhaar rollout in 2028 despite Siam opposition
+*Business Standard · business*
+
+The draft notification proposes a three-phase rollout of the battery identification system, including electric three-wheelers, despite SIAM seeking a postponement until 2034.
+
+[Read full article](https://www.business-standard.com/industry/news/morth-proposes-ev-battery-aadhaar-rollout-in-2028-despite-siam-opposition-126121300664_1.html)
+
+---
+
+### Before 2026 ends: 7 major insurance rule changes every policyholder must know- Motor rules, penalties, and more | Mint
+*Garvit Bhirani · economy*
+
+Insurance policyholders in India are set to see changes in how policies are sold, priced and serviced, with the Insurance Regulatory and Development Authority of India (IRDAI) introducing a series of reforms in 2026. From stronger action against mis-selling and a dedicated fund to help recover unclaimed insurance money to changes in motor insurance structures and cybersecurity requirements, the measures seek to improve transparency and accountability across the sector.
+
+The reforms also cover how insurance agents and intermediaries are regulated, how customer information is protected and how insurers interact with policy buyers. Some provisions have already taken effect, while others have specified implementation dates or remain at the proposal stage.
+
+## 7 major IRDAI-
+
+## 1\. Four-part motor insurance structure from December 15
+
+IRDAI has directed general insurers to divide private car and two-wheeler insurance policies into four separate sections under a circular issued on November 2, 2026.
+
+These include mandatory third-party liability cover, optional occupant or pillion-rider liability cover, personal accident cover and optional own-damage protection. Personal accident cover will be mandatory for individual owner-drivers and optional for others.
+
+Insurers must also use standardised policy wording, provide a Customer Information Sheet (CIS) and disclose the price of each section separately. The new framework is scheduled to take effect on December 15, 2026, allowing prospective buyers to compare individual coverage components more easily.
+
+## 2\. Foreign investment limit in insurers rises to 100%
+
+The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025, came into effect on February 5, 2026, raising the foreign direct investment (FDI) limit in Indian insurance companies from 74% to 100%.
+
+The legislation also reduced the minimum net owned fund requirement for foreign reinsurers from ₹5,000 crore to ₹1,000 crore.
+
+The changes are intended to attract more foreign capital, encourage participation in the insurance market and support greater insurance penetration. For customers, increased investment could support competition and the availability of insurance products, although it does not guarantee lower premiums.
+
+## 3\. Dedicated fund to improve policyholder protection
+
+IRDAI operationalised the Policyholders' Education and Protection Fund (PEPF) through regulations approved in July 2026.
+
+The fund is designed to promote insurance awareness, strengthen grievance redressal mechanisms and facilitate the tracing and recovery of unclaimed insurance money.
+
+It will also support technology-led improvements in policyholder services and other initiatives aimed at protecting insurance customers.
+
+The initiative creates a dedicated institutional mechanism for policyholder education and protection rather than relying solely on general regulatory initiatives.
+
+## 4\. Higher penalties and recovery of wrongful gains from mis-selling
+
+The amendments to insurance laws have strengthened IRDAI's powers to act against insurers and intermediaries involved in regulatory violations, including mis-selling.
+
+The maximum penalty under Section 102 of the Insurance Act, 1938, has increased from ₹1 crore to ₹10 crore. The amended framework also empowers IRDAI to recover wrongful gains made by insurers and intermediaries through disgorgement.
+
+Additionally, insurers and entities using unregistered intermediaries can face penalties of up to ₹1 crore.
+
+The changes are intended to discourage unfair insurance-selling practices and make companies and intermediaries more accountable for violations.
+
+## 5\. Insurance intermediaries move to perpetual registration
+
+Insurance intermediaries, including brokers and other regulated distribution entities, have moved to a perpetual registration framework supported by an annual fee instead of periodic licence renewals.
+
+Another important change concerns the identification of insurance sellers. IRDAI's July 2026 amendments require the authorised salesperson and their functional ID to be tagged to every intermediated insurance proposal and policy.
+
+This requirement is scheduled to begin on January 1, 2027. It will create a clearer accountability trail, making it easier to identify the person responsible for selling a policy if a customer raises concerns about incorrect information or mis-selling.
+
+## 6\. Tighter cybersecurity requirements for insurance companies
+
+IRDAI introduced revised Information and Cyber Security Guidelines on April 6, 2026, with requirements applicable from FY 2026-27.
+
+The guidelines mandate quarterly reviews by security risk committees and external penetration testing every six months for internet-facing systems. They also require insurers to close audit gaps within 12 months and align their data protection practices with the Digital Personal Data Protection Act, 2023.
+
+The measures are relevant to policyholders because insurers collect and process sensitive information, including medical records, financial details and Know Your Customer (KYC) documents.
+
+Stronger cybersecurity oversight is intended to reduce data security risks and improve the protection of customer information.
+
+## 7\. IRDAI steps up action against dark patterns
+
+IRDAI has also taken steps to address dark patterns in digital insurance distribution.
+
+On April 2, the regulator directed insurers to comply with the Central Consumer Protection Authority's (CCPA) guidelines on dark patterns. Later, on September 23, it proposed an explicit prohibition on such practices in a consultation paper on insurance distribution.
+
+Dark patterns are deceptive website or app design techniques that manipulate users into making choices they might not otherwise make. These could include misleading pricing displays, unwanted add-ons, confusing cancellation processes or interfaces that push customers towards particular products.
+
+The move seeks to make digital insurance purchases more transparent. However, the proposed explicit prohibition should not be confused with a finalised regulation.
+
+## What these changes mean for policyholders
+
+The seven developments cover different stages of the insurance process, from purchasing a policy and identifying its seller to protecting personal information and resolving complaints.
+
+While the motor insurance changes scheduled for December 15 will affect how customers compare coverage, the seller-tagging requirement from January 1, 2027, is aimed at improving accountability in insurance distribution.
+
+The expanded regulatory powers, dedicated policyholder protection fund and cybersecurity requirements also seek to address concerns around mis-selling, unclaimed money, grievance redressal and data security.
+
+However, not all the measures provide an immediate financial benefit to customers. Some are sector-wide reforms, while others are intended to strengthen regulatory oversight and consumer protection over time.
+
+---
+
+### UP leads States in SASCI funds with over ₹8,900 crore
+*Shishir Sinha · business*
+
+SASCI aims to help States and Union Territories boost capital expenditure and promote key reforms. The scheme provides 100 per cent centrally funded, 50-year interest-free loans | Photo Credit: ANI
+
+Uttar Pradesh has secured the highest amount among all States under the Special Assistance to States for Capital Investment (SASCI) scheme, according to data up to December 10. Meanwhile, the Centre has released over half of the available funds under the scheme.
+
+## More reforms, more money
+
+According to data accessed by _businessline_, UP received over ₹8,900 crore between April 1 and December 10, followed by Bihar with over ₹7,900 crore and Assam with around ₹6,000 crore. Of the ₹2 lakh crore allocated to the scheme in the Union Budget for FY27, the Finance Ministry has notified States that ₹1.75 lakh crore is currently available, with the remaining held as a buffer.
+
+And of the available funds, ₹1 lakh crore is “tied” to the completion of specific reforms, while ₹70,000 crore remains “untied” for general capital expenditure. Another ₹5,000 crore has been provided for approved projects under construction, including unity malls, police housing, children’s and adolescent libraries and digital infrastructure, the development of iconic tourist centres in global centres and construction of working women’s hostels. This means States getting a higher amount also initiated various reform measures during the current fiscal year.
+
+## Two new conditions
+
+For the current fiscal, the Centre has added two new conditions for States to access tied funds under the scheme: implementing “Right of Way” (RoW) rules for the telecom sector and linking farmer IDs on agristack to fertilizer usage. According to officials, while ROW rules already exist, States need to notify and implement them to ensure their agencies comply. The RoW framework provides a standardised mechanism to expedite approvals and facilitate the deployment of telecom infrastructure while protecting public assets. The Centre notified these rules in 2024, and they took effect on January 1, 2025.
+
+The second new reform aims to improve farmer databases and support systems. The goal is also to strengthen data maintenance, ensuring that support systems — such as fertilizer subsidies — are more targeted and effective. AgriStack is a federated Digital Public Infrastructure (DPI) where data ownership rests with the States. It includes three key registries maintained by State governments or Union Territories: geo-referenced village maps, crop sown registry, and the farmers registry. Using this platform will help eliminate duplicate beneficiaries and enhance subsidy monitoring.
+
+Other reforms include incentives for achieving capital expenditure targets, strengthening public finance IT infrastructure in States, and mining sector reforms. Livestock sector reforms, efficiency in financial management, special development assistance for the hill States and compressed biogas reforms beside others.
+
+SASCI aims to help States and Union Territories boost capital expenditure and promote key reforms. The scheme provides 100 per cent centrally funded, 50-year interest-free loans. Previous allocations include ₹1.30 lakh crore in FY24 and ₹1.5 lakh crore in both FY25 and FY26. Funds for a financial year need to be used for new and ongoing capital projects apart from settlement of capital bill in ongoing projects. Incentives are made available on a first-come, first-served basis.
+
+Published on December 13, 2026
+
+---
+
+### A Canadian mortgage lender took ownership of a property but kept collecting money from the borrowers; an Ontario judge ruled that taking the property had satisfied the debt and ordered the lender to return the money
+*TOI World Desk · politics*
+
+An Ontario mortgage lender took ownership of a property and kept collecting money from the borrowers. A judge has now ordered the lender to return those funds after ruling that the property transfer had already paid off the full mortgage debt.
+
+The ruling came from the Ontario Superior Court of Justice in Plaha v. C&C Nestco Corporation, 2026 ONSC 6968. The court found that the lender could not keep collecting the debt after taking the property in full payment of the mortgage and a default judgment. The court also ruled that the borrowers were free of their money obligations. It ordered the lender to give back money collected through garnishments and release money it held during collection steps.
+
+The decision appeared among the Ontario Superior Court of Justice's recent rulings on December 10, 2026.
+
+## **How the mortgage dispute developed**
+
+The case involved C&C Nestco Corporation, which lent the money for a mortgage. The fight was over collecting a private mortgage after the borrower missed payments. Based on the court's summary of the decision, the lender got a default judgment and then took ownership of the mortgaged property. The main legal question was whether moving the property to the lender worked like a foreclosure, and whether that wiped out the mortgage debt.
+
+This difference mattered because the lender kept chasing the borrowers for money even after taking the property. The borrowers pushed back against the lender keeping those payments and asked the court for help.
+
+## **Why the transfer mattered under Ontario law**
+
+A big question before the court was what happens legally when a mortgage lender moves a mortgaged property to itself. Ontario's Mortgages Act lists the powers lenders have after a borrower misses payments. Those powers include selling the mortgaged land, as long as the lender follows the legal rules for a sale. The court's decision also looked at section 24.1 of the Act and the settled legal rule that a lender cannot simply sell a property to itself using its power of sale. The ruling pointed to Income Trust Co. v. Watson, a case about limits on lenders taking properties through their own power of sale.
+
+The difference between a power of sale and foreclosure stood at the center of the case. A lender using a power of sale must follow the rules for selling the property. The lender cannot act like an outside buyer in a deal where it is also the seller. In this case, though, the court found that the lender took the property in full payment of the mortgage and the default judgment.
+
+Because of that, the borrowers no longer owed the remaining obligations.
+
+## **Court rejects further recovery of mortgage debt**
+
+The court also looked at whether the lender could keep chasing money after the mortgage debt was treated as paid off. It ruled that the borrowers were fully released from their obligations. That meant the lender could not keep using the earlier default judgment to collect more money from them. The ruling specifically covered money collected through garnishments. Garnishment is a legal step that lets a creditor take money a debtor is owed through third parties.
+
+The judge ordered the lender to pay back the money it got through those collection steps. The lender also had to release funds it held during the collection process. The court treated the default judgment and the mortgage as fully paid off after its foreclosure finding. As a result, the lender had no right to keep money collected for a debt that was already wiped out.
+
+## **Limitation period argument also considered**
+
+Another issue in the case was the deadline for the borrowers to bring their claim. The lender argued a defense under Ontario's Limitations Act, 2002. That law sets time limits for starting legal claims. The law uses a discoverability rule.
+
+Under this rule, the clock usually starts when a person knew, or reasonably should have known, the key facts behind the claim. The court looked at when the borrowers learned they had a claim against the lender. Its decision pointed to when the borrowers got the discharge statement and to the lender's duty to account for what it did with the property.
+
+The judge decided the borrowers discovered the claim when they received the discharge statement.
+
+Because of that, the time-limit defense failed.
+
+## **Summary judgment granted**
+
+The Ontario Superior Court of Justice also decided whether the case needed a full trial. It used Rule 20.04(2)(a) of Ontario's Rules of Civil Procedure
+
+. That rule lets a judge decide a case without a full trial when there is no real issue that needs one. The court found that the written records and mostly agreed-upon facts were enough to decide the issues. So it granted summary judgment instead of sending the parties to a full trial.
+
+The decision covered the borrowers' release from the mortgage debt, the lender's right to keep collected money, and the time limit to bring the claim.
+
+The court did not award extra money for the gap between the property's value and the debt owed. It found that the expert proof available could not show the property's fair market value at that time without relying on extreme assumptions. So the borrowers got relief on the debt and the money taken during collection, but no extra payout for the property's claimed value above the debt. The ruling, released on December 10, 2026, is listed as Plaha v. C&C Nestco Corporation, 2026 ONSC 6968, on the Ontario Superior Court of Justice's list of recent decisions.
+
+---
+
+### iQOO 16 And iQOO 16s Camera, Battery And Other Key Specifications Leaked Ahead of India Launch
+*Waquar Haider · technology*
+
+iQOO is all set to launch its next generation smartphones in India on 7th January, 2027. iQOO 16 will target the premium segment, while iQOO 16s will target the mid-range segment. The company has already confirmed that the standard model will be equipped with a flagship Snapdragon 8 Elite series processor built on a 2nm process. The iQOO 16s will be powered by a Snapdragon 8s series chipset. iQOO has shared more details about the Indian variants of its upcoming phone, including camera hardware, battery capacities and software update commitments.
+
+## iQOO 16 and iQOO 16s Camera and Other Specifications
+
+Hardware information about both the devices is available on their respective official product pages. According to the company's provided information, the iQOO 16 smartphone will have a triple camera module at the back. This will consist of a 50 megapixels primary camera, a 50 megapixels ultra-wide camera and a 50 megapixels periscope telephoto camera that supports up to 3x optical zoom.
+
+> For the minds that look beyond the horizon and build what others can only imagine. Get ready for the iQOO 16, launching on 7th January 2027. #iQOO16 #BuiltForBuilders https://t.co/S0reQYEERg
+> 
+> — iQOO India (@IqooInd) December 13, 2026
+
+Similarly, iQOO 16s smartphone will also have a triple camera module with a slightly lower resolution for the ultra-wide camera. The phone will have the same 50 megapixels primary camera and 50 megapixels periscope telephoto camera as the standard version of the device but an 8 megapixels ultra-wide camera.
+
+iQOO claims that the main camera of the iQOO 16 is capable of capturing 79 per cent more light. The device will also come with CIPA 5.5 image stabilisation and a 1/1.13-inch sensor.
+
+Further, iQOO has also shared the details regarding the thermal management and battery of the flagship smartphone. The iQOO 16 smartphone will have a huge battery of 8,100mAh with vapour chamber cooling technology having a heat dissipation area of 8,500 sq mm.
+
+Both the devices will be powered by OriginOS 7 based on Android 17. iQOO will ensure five years of software updates and seven years of security updates for both of the smartphones.
+
+## iQOO 16 and iQOO 16s India Launch Date, Chipset and Colours
+
+Both iQOO 16 and iQOO 16s are set to launch in India on January 7, 2027. Both of these smartphones are set to be launched by Amazon in India.
+
+iQOO 16 will be using the Snapdragon 8 Elite Extreme Gen 6 chip, with clock speed that can go up to 5.01 GHz. The iQOO 16s will be using Qualcomm’s latest chipset, the Snapdragon 8s Gen 4. Furthermore, iQOO 16s has a thickness of 7.99 mm confirmed.
+
+Talking about the colour variants, there are two variants of iQOO 16 and two variants of iQOO 16s. The iQOO 16 comes with Alpha and Matrix variants. While iQOO 16s come with Sigma and Vector variants.
+
+**Also See: GTA 6 Multiplayer Launch Could Be Delayed Until After Summer 2027, Report Suggests**
+
+---
+
+### India-Canada CEPA opens avenues for wider cooperation in critical minerals
+*Business Standard · business*
+
+Beyond securing raw material supplies, the trade pact could help India acquire stakes in Canadian mineral assets, access exploration financing and build processing capabilities
+
+[Read full article](https://www.business-standard.com/economy/news/india-canada-cepa-opens-avenues-for-wider-cooperation-in-critical-minerals-126121300642_1.html)
+
+---
+
+### Data analytics business key to HGS growth, says CEO Venkatesh Korla
+*Business Standard · business*
+
+Hinduja Global Solutions is looking to expand its higher-margin data and technology business as AI-led productivity gains put revenue pressure on its traditional contact centre operations.
+
+[Read full article](https://www.business-standard.com/companies/news/data-analytics-business-key-to-hgs-growth-says-ceo-venkatesh-korla-126121300643_1.html)
+
+---
+
+### US mother shoots 2-year-old daughter in head as brother hands her loaded gun; both charged
+*Gokul Ankari · politics*
+
+Ruth Lopez Vargas, 27, and Jario Lopez Vargas, 36, were charged with unlawfully placing a child at risk/Image: Anderson County Detention Center
+
+A South Carolina mother accidentally shot her 2-year-old daughter in the head when a loaded gun went off as her uncle handed it to her.The incident occurred around 6.30 pm on Thursday at a home in Anderson, South Carolina.
+
+Ruth Lopez Vargas, 27, was taking the firearm from her uncle, Jario Lopez Vargas, 36, when it discharged, the New York Post reported citing Anderson County Sheriff's Office.The bullet struck the toddler in the head, prompting an emergency medical response. She was first taken to AnMed Medical Center before being airlifted to Greenville Memorial Hospital, located around 30 miles away.The child remained in stable condition, but authorities said her recovery would take considerable time. "The road to recovery will be a lengthy one," the sheriff's office said.Following the incident, both Ruth and Jario were arrested and charged with unlawfully placing a child at risk.The two were booked into the Anderson County Detention Center and were awaiting a bond hearing.
+
+---
+
+### India's first integrated rare-earth magnet plant to be opened on Monday
+*Business Standard · business*
+
+Built with an investment of ₹250 crore, Midwest Energy's facility is expected to begin commercial sales in January 2027, helping India reduce its dependence on imported magnets
+
+[Read full article](https://www.business-standard.com/industry/news/india-s-first-integrated-rare-earth-magnet-plant-to-be-opened-on-monday-126121300635_1.html)
+
+---
+
+### Prime Minister Modi attends G20 summit in Miami focusing on growth and technology
+*India Today Video Desk · general*
+
+Prime Minister Narendra Modi participates in the G20 Summit in Miami addressing inclusive growth, energy security, technology and Global South priorities. Bilateral talks with US President Donald Trump are planned, but no immediate trade deal announcement is expected.
+
+[Read full article](https://www.indiatoday.in/world/video/prime-minister-narendra-modi-participates-in-g20-summit-in-miami-ytvd-3060454-2026-12-13)
+
+---
+
+### India sees sharp rise in year-end airfares; domestic fares up 56%, international rise 31%
+*Rohit Vaid · business*
+
+The increase follows steep fare escalation during the festive season, when peak-day one-way tickets on some domestic routes, including those to Patna, touched ₹35,000.
+
+India’s year-end holiday travel season is shaping up to be an expensive one, with average domestic one-way airfares rising about 56 per cent over the corresponding period last year, according to travel platform Wego.
+
+The increase follows steep fare escalation during the festive season, when peak-day one-way tickets on some domestic routes, including those to Patna, touched ₹35,000.
+
+According to Bernard Corraya, General Manager–India, Wego, the platform’s data for trips departing between November 15 and December 31, 2026, showed average domestic one-way fares at around ₹8,700. Average international one-way fares rose about 31 per cent to around ₹22,600.
+
+“India’s year-end peak is shaping up to be a high-fare season,” Corraya said.
+
+The sharpest increases have been recorded on some of the country’s busiest metro routes. Delhi–Bengaluru one-way fares averaged around ₹11,000, against about ₹6,400 during the corresponding period last year, an increase of approximately 72 per cent.
+
+Besides, Delhi–Mumbai fares climbed to around ₹8,400 from roughly ₹5,000, a rise of about 68 per cent.
+
+Fares on Kolkata–Bengaluru, Kolkata–Mumbai and Delhi–Goa were around 60 per cent higher. However, routes serving religious and tier-two destinations, such as Mumbai–Varanasi, recorded smaller increases.
+
+The latest figures extend the pattern of elevated holiday fares highlighted in _businessline_’s earlier festive-season report, which drew on data from Wego and Cleartrip.
+
+At the time, Cleartrip data showed one-way fares from Delhi, Mumbai and Bengaluru to Goa at ₹12,000–22,000 for travel between December 20 and 24, against usual fares of around ₹4,000–6,500. For December 28–31, peak non-stop one-way fares reached ₹18,000–35,000 or more.
+
+Those figures reflected fares on specific routes and peak dates, while Wego’s latest averages cover the broader November 15–December 31 departure window.
+
+Meanwhile, Wego’s search trends point to changes in how Indian travellers are planning their holidays.
+
+International journeys accounted for around six in ten flight searches from India for the period, up from 55 per cent last year. However, leisure destinations such as Thailand, Vietnam and Malaysia accounted for a smaller share of searches.
+
+According to Corraya, domestic travellers were becoming more price-conscious and were booking slightly closer to departure. He also indicated that fares could rise further as the holidays approach.
+
+“For anyone still planning a year-end trip, flexibility matters most,” he said, adding that comparing nearby travel dates, airports and airlines could help travellers find better value.
+
+Published on December 13, 2026
+
+---
+
+### ‘Brought back to face justice’: Shah on 2 narco-traffickers deported from Thailand
+*Vivek Dubey · general*
+
+They have been brought back to India to face legal proceedings, Shah said
+
+Two wanted narco-traffickers, who had been hiding in Thailand since 2024, have been deported to India after Indian agencies revoked their passports and secured INTERPOL Red Notices against them, Union home minister Amit Shah said on Sunday.The accused, identified as Musthafa Panikkarakath and Muhammad Rayees Keettukandy, were allegedly involved in smuggling 11.672 kg of hydroponic weed through Nepal to Goa. They have been brought back to India to face legal proceedings, Shah said.In a post on X, the home minister said the deportation was part of the Centre's efforts to achieve a drug-free India by December 31, 2029."India brings fugitive narco-traffickers back to face justice.
+
+Under the mission for a drug-free India by 31 December 2029, our agencies secured the deportation of wanted narco-offenders Musthafa Panikkarakath and Muhammad Rayees Keettukandy from Thailand," Shah wrote.
+
+He said the two accused had been evading Indian agencies from Thailand since 2024. Their passports were revoked and INTERPOL Red Notices were issued to facilitate their return to India.The development comes amid the Centre's intensified efforts to dismantle international drug trafficking networks and bring fugitives operating from abroad to justice.
+
+The Ministry of Home Affairs' Vision Document on Narcotics Control for 2026-2029 focuses on breaking entire drug trafficking networks through intelligence-led investigations and coordinated action involving central agencies, state police and anti-narcotics task forces.
+
+The strategy also seeks to target the financiers, handlers and facilitators operating behind organised trafficking syndicates, alongside their international connections.As part of efforts to strengthen international law enforcement cooperation, the government launched BHARATPOL in January 2025. The platform, introduced by Shah, connects the Central Bureau of Investigation (CBI), state police headquarters and district police headquarters with INTERPOL to improve coordination in investigations involving fugitives abroad.According to the home ministry, more than 1,400 units of central and state agencies have been connected through the platform to facilitate information-sharing and cooperation.The Centre has set December 31, 2029, as its target for achieving a drug-free India, with its approach focusing on disrupting transnational narcotics networks as well as strengthening prevention and rehabilitation efforts.
+
+---
+
+### Evening news wrap: Sanjay Jha takes over as JD(U) chief; Pak tunnel detected along J&K border and more
+*Pranjal Pandey · general*
+
+Sanjay Jha takes over as JD(U) chief; Pak tunnel detected along J&K border.
+
+-   Sanjay Jha has taken over as JD(U) national president, succeeding Nitish Kumar.
+-   Security forces have detected a 150-metre cross-border tunnel in Jammu and Kashmir's Samba district following an infiltration attempt, raising fresh security concerns along the International Border.
+-   DMK chief MK Stalin has hit back at Rahul Gandhi over the Congress leader's allegations of betrayal over delimitation.
+-   Rohit Sharma and Virat Kohli have both scored centuries as India piled up a big total against Sri Lanka in the first ODI of the series.
+-   PM Modi's first Canada visit in 11 years has produced 20 agreements and initiatives aimed at rebuilding bilateral ties across trade, defence, energy and technology.
+
+Here are top stories of the day:
+
+##### Sanjay Jha to take over as JD(U) chief, succeed ex-Bihar CM Nitish Kumar
+
+Sanjay Jha has taken over as the Janata Dal (United)'s national president after Nitish Kumar stepped down from the post. The transition marks a significant organisational change in the party, with Jha taking charge following Kumar's proposal of his name for the position. Read full story
+
+##### 150-metre cross-border tunnel detected in J&K's Samba after infiltration bid
+
+Security forces have detected a 150-metre-long cross-border tunnel in Jammu and Kashmir's Samba district following an infiltration attempt along the International Border. The discovery has renewed concerns over the use of underground routes to facilitate infiltration into the region. Read full story
+
+##### 'Rahul is a broken record': DMK chief Stalin hits back after Congress's 'betrayal' charge
+
+DMK president and Tamil Nadu chief minister MK Stalin has hit back at Rahul Gandhi after the Congress leader accused the DMK of betrayal.
+
+Stalin accused Rahul of repeatedly making allegations against his party instead of acknowledging its position on delimitation, adding another strain to the relationship between the INDIA bloc partners. Read full story
+
+##### IND vs SL: Rohit Sharma follows Virat Kohli with a hundred as India eye big total
+
+Rohit Sharma and Virat Kohli struck centuries in the first ODI against Sri Lanka as India crossed the 300-run mark. The match also offers India an opportunity to assess their batting combinations, particularly the No.
+
+4 position, as the team begins building towards the 2027 ODI World Cup. Read full story
+
+##### From $50 bn trade to nuclear energy: After 11 years, PM Modi's Canada visit delivers 20 outcomes to rebuild ties
+
+India and Canada have announced 20 outcomes aimed at rebuilding bilateral relations during Narendra Modi's first visit to the country in 11 years. The agreements and initiatives span trade, defence, security, energy, nuclear technology, space and education, with negotiations on a Comprehensive Economic Partnership Agreement also concluded. Read full story
+
+
+---
+
 ## 12 December 2026
 
 ### Data centres to account for 1/3rd of power demand in Mumbai, Hyderabad, Chennai by 2030: Moody’s Ratings
