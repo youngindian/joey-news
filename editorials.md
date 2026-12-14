@@ -1,10 +1,351 @@
 # Editorials
 
-_Last updated: 2026-12-13 14:53 UTC_
+_Last updated: 2026-12-14 16:12 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
 
+## 14 December 2026
+
+### New road map: on delimitation assent
+*The Hindu · Editorial*
+
+The delimitation legislative package that was passed by Parliament in the first week of December became law after President Droupadi Murmu gave her assent on December 12. It was notified in the Gazette the same day. The Constitution (132nd Amendment) Bill, 2026, is now the Constitution (107th Amendment) Act, 2026. The President also gave her assent to the Delimitation (Second) Act, 2026, and the Union Territories Laws (Amendment) Second Act, 2026. A new Delimitation Commission, which is expected to be announced soon, will have the mandate to redraw the map of Lok Sabha and Assembly constituencies and reserve 33% of them for women, apart from the existing reservations. The BJP-led Centre has taken up delimitation as the most central and critical aspect of its strategy. The constitutional amendment has provisions affecting federalism, such as State representation in Parliament, and, under Article 368(2), required ratification by at least half of India’s 28 State legislatures. The ratification process was initiated by Parliament on December 3, and the threshold of 14 States was reached by December 11, 2026. The Centre has explained this hurry as a necessary measure to kick into motion the mandatory representation for women that was approved in 2023 but tied to the next delimitation.
+
+Critics see the breakneck speed of the process as a BJP scheme to manipulate the electoral process. The political compromise to garner the two-thirds majority for the constitutional amendment involved a minimum, uniform 50% expansion of the Lok Sabha and State Assemblies, with each State gaining at least 50% more seats than its current strength in the Lok Sabha. This arrangement retains the current proportionate strength of States in the Lok Sabha, and the Constitution now locks this arrangement in place for 25 years, until 2051. While it accommodates federalist principles in a mathematical sense, it also raises serious concerns regarding its actual implementation and functioning in the future. India’s election administration is facing a crisis of trust. The Election Commission of India’s arbitrary decisions often reflect the ruling party’s political agenda and convenience. The SIR exercise has cast a long shadow over its neutrality and professionalism. It is against this disturbing backdrop that the next step in the remaking of the representative mechanism is going to unfold. The Centre has the power to constitute the Delimitation Commission. The composition and methods of the incoming Commission will have long-term consequences for democracy. At this moment, there is nothing more than the wisdom and the democratic spirit of the ruling dispensation that would keep the electoral processes free and fair. The Centre must display plenty of both.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/new-road-map-on-delimitation-assent/article71810963.ece)
+
+---
+
+### Ports in a storm: on Sagarmala 2.0
+*The Hindu · Editorial*
+
+The second phase of the ‘Sagarmala’ scheme, to develop India’s ports as centres of economic activity, differs substantially from what the National Sagarmala Apex Committee had outlined in 2025. The approved amount, of ₹8,872.85 crore over 10 years, is 78% lower and the Union Cabinet’s announcement does not specify total investments to be mobilised. The reduction is not explained by the omission of shipbuilding: months after the Cabinet approved a ₹69,725 crore package in September 2025 to that end, the Union Shipping Ministry had still pegged the financial support required for Sagarmala 2.0 at ₹85,482 crore. Since Sagarmala 1.0, launched in 2015, port efficiency has improved but the economic geography has barely changed. The scheme’s original sin was a gap between means and ends. The Centre wanted to create infrastructure and increase private investments but without adequately establishing how doing so would increase industrialisation. Its emphasis on aggregate investments and physical capacity obscured the costs of building facilities whose capacity exceeded demand — India’s ports operated at 59% utilisation in 2025-26 — and dispossessing fishing communities, such as in Vizhinjam, Keralam.
+
+Phase two does not inspire confidence about resolving these issues. The Ministry will select projects competitively, which could favour extensively industrialised States such as Gujarat, while having to arrange matching financing could disadvantage those fiscally constrained such as Tamil Nadu and Keralam. Financial assistance is also conditional on States undertaking Ministry-specified reforms. Since non-major ports are in the Concurrent List and handle half of maritime cargo, the Centre could thus influence State administration. In 2016, the Centre had envisaged Sagarmala creating 40 lakh direct jobs, but even a decade later, it speaks in terms of the potential. That port mechanisation will also reduce labour requirements leaves industrialisation to generate most jobs. Yet, in August, the Ministry said that no project had been sanctioned to receive financial assistance under the scheme’s industrialisation thrust. The second phase also envisages five industrial clusters to be developed with the Bharat Audyogik Vikas Yojna (BHAVYA) and the City Economic Region programme, yet BHAVYA faces friction beyond the Ministry’s ability to mitigate, including high rail freight tariffs and State regulations. Together with retaining its predecessor’s emphasis on infrastructure targets without mechanisms to ensure commensurate public returns, 2.0 portends another decade of subsidising supply without addressing the determinants of demand. In fact, the goal to double waterways’ share in domestic freight by 2025 has already been postponed to 2047.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/ports-in-a-storm-on-sagarmala-20/article71810950.ece)
+
+---
+
+### Made in India, powered by foreign defence technology
+*The Hindu · Opinion*
+
+On December 6, 2026 Indian defence company IG Defence, announced having conducted advanced flight tests of its KAL kamikaze drone, in Rajasthan on December 5, marking a step towards indigenous defence technology. The 1,000-km-range loitering munition uses visual odometry-based navigation, enabling it to operate without GPS when satellite signals are degraded or unavailable. This is significant as the Russia-Ukraine war has highlighted the vulnerability of GPS-based systems to spoofing of United States-controlled navigation systems. The key issue in modern warfare is not merely access to technology, but control over it.
+
+At the 11th edition of the India Defence Conclave in New Delhi (December 1-2, 2026), technology sovereignty emerged as central to achieving genuine defence self-reliance. While India is scaling up its domestic production and is setting up manufacturing bases in India for weapon platforms bought from foreign vendors, the crucial question is how much technology it actually owns and controls, rather than depends on foreign vendors for. This calls for a fresh approach to the debate on defence self-reliance.
+
+Currently, India’s drive towards self-reliance is often measured by the number of weapons, platforms and systems manufactured within the country and the amount of foreign exchange saved. The entry of private industry, foreign manufacturers establishing production facilities and the increasing share of indigenous equipment in the armed forces are important indicators of this progress. However, they tell only half the story. The more fundamental question is not where a weapon system is manufactured, but who controls the technology that makes it work. An Indian-assembled fighter may still rely on a foreign supplier for its engines, avionics and software, while a domestically made missile may use imported chips, sensors and propulsion systems. Even Indian-branded combat platforms may depend on foreign vendors for upgrades, maintenance and modifications.
+
+India faces a strategic dilemma: it cannot yet meet all its defence needs independently, nor can it compromise on security by relying on imported platforms with foreign-controlled technologies. While technological sovereignty must remain the ultimate goal, dependence on foreign technology is an unavoidable short-term necessity.
+
+India must therefore find a pragmatic balance between these competing imperatives. The objective should be to progressively move from being a buyer and assembler of foreign technology to becoming a designer, developer, manufacturer and, ultimately, a controller of critical defence technologies.
+
+[Read full article](https://www.thehindu.com/opinion/lead/made-in-india-powered-by-foreign-defence-technology/article71811528.ece)
+
+---
+
+### DC Edit | BJP’s Electoral Challenges Go Far Beyond Hindutva
+*Deccan Chronicle · Editorial*
+
+The BJP’s forthcoming two-day National Executive meeting on December 19-20 is more than an organisational formality. Coming after the reconstitution of its 95-member National Executive Committee, it will be the first major opportunity for party president Nitin Nabin to assert his authority and leadership in a party built on organisational discipline, ideological commitment, election management, and political acumen. For him, the challenge will be to maintain the balance and prepare the party for the crucial and high-stakes electoral battles ahead. Composition of the new panel blends the old and new. It brings together senior leaders while making room for younger faces and leaders who have crossed over from other political outfits, branded as “turncoats” by their rivals. The induction of former AAP leaders Raghav Chadha and Harbhajan Singh and former Congress leader Arvinder Singh Lovely reflects the BJP’s expanding outreach, particularly in poll-bound Punjab. The inclusion of Shreyasi Singh, Saina Nehwal, Babita Phogat and Mithun Chakraborty signals an attempt to leverage sporting and cinematic personalities to broaden its appeal beyond traditional political constituencies.
+
+Even as the party made room for fresh faces, Prime Minister Narendra Modi, Amit Shah, Rajnath Singh, Nitin Gadkari and party patriarchs L.K. Advani and Murli Manohar Joshi continue to provide the party's organisational backbone. Yet, the omissions are equally telling. The omission of former Union ministers Ravi Shankar Prasad, Prakash Javadekar and Mukhtar Abbas Naqvi signals a changing pecking order within the BJP, where past stature no longer guarantees a place in the inner circle.
+
+Beyond organisational restructuring, the national executive will focus on Assembly elections in Uttar Pradesh, Punjab, Uttarakhand, Goa and Manipur in early 2027, followed by Himachal Pradesh and Gujarat. Despite being in power in most of these states, the BJP faces a tough electoral battle, particularly in Punjab, notwithstanding its much-hyped alliance with the Akali Dal. While Yogi Adityanath banks on Hindutva and incumbency to retain power, Samajwadi Party leader Akhilesh Yadav is snapping at his heels. In Uttarakhand, anti-incumbency and growing local discontent could test Pushkar Singh Dhami’s ability to retain power for the BJP.
+
+Therefore, beyond catchy slogans and Hindutva-laced rhetoric, the National Executive will be focusing on the hard electoral battles ahead. The two-day meeting is expected to examine state-level weaknesses, organisational preparedness, candidate selection and the effectiveness of the party’s outreach among young voters. The BJP hopes to reap electoral dividends from the women’s reservation legislation, with the Prime Minister and party leaders trumpeting it as a landmark achievement while portraying the Opposition as “nari-birodhi”. Though the National Executive meeting is projected as an opportunity for Nitin Nabin to demonstrate his electoral acumen, the party’s formidable election machinery and strategy will remain firmly under Amit Shah’s control.
+
+All eyes will be on the Prime Minister’s address to the National Executive, which is expected to set the party’s political and organisational tone ahead of the Assembly elections. Finally, the reconstitution of the National Executive after five years raises some uncomfortable questions about the BJP’s organisational priorities and the state of its second-rung leadership. Has the party become so dependent on Narendra Modi’s personal appeal that the cultivation and projection of leaders beyond him have taken a back seat?
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-bjps-electoral-challenges-go-far-beyond-hindutva-2013872)
+
+---
+
+### All I Want Is An End To Iran War, No Masterstrokes & Peace in 2027
+*Deccan Chronicle · Opinion*
+
+As 2026 closes, I thought I should write about what I want to happen in 2027. Not what I think will happen, because I can no more predict the future accurately than anyone else, and in fact my efforts at this might even be considered poorer than average. But what I want to happen, which might be a more useful exercise.
+
+In February, a few weeks from now, the American-Israeli war on Iran will be a year old. The American military is funded till March 19, at which point the Democrats can pressure Mr Trump to end the war. I hope that they do it because it is what voters have asked them to do through the clear results of their midterms last month. Ending the war at this point means ending the blockade and bringing the aircraft carriers home. Will the Democrats do it? It is unclear, because inertia and vested interests, particularly in the military industrial complex, are usually more powerful than the forces of sanity. But no harm in hoping. As a corollary to this, it would be a fine thing also if America ended its feud with Iran on the economic front and end its sanctions.
+
+The adventure that Trump and Netanyahu began on February 28 by assassinating Iran’s leader has drifted away from the original plot. Saudi Arabia has been sucked into it through a second front against Yemen and what has happened there is alarming. The stability of the flow of energy is one thing, but Indians have a key interest that America and Israel do not. We have one crore Indians working in the Gulf, including more than 25 lakh in Saudi Arabia alone. Any threat of a collapse of these states or of their economies affects us directly. It was in our interest for this adventure not to have been begun by Trump and Netanyahu and in our interest for it to end now.
+
+How likely do I think this will be? I think it is possible that the Iran war concludes in 2027, given the trajectory over the last few months, but about the other front I do not know. This is because both sides might see it as existential and the Saudis in particular have an internal political dynamic that is opaque.
+
+A related hope is that Israel under its new government behaves more humanely towards the Palestinians that they have kept control over. On the one hand, this is likely to happen given the extraordinary shift in public opinion against Israel globally, but especially in America. But on the other hand, the bigotry is so deeply entrenched that the best that can be hoped for is that Israel only lessen its torture.
+
+Elsewhere in the world, one is hearing increasing murmurs that 2027 will be the year when technology becomes frighteningly advanced and begins to slip out of the control of humans. One reason is the apparently enormous advancement made by the large language models that are referred to as AI. The other reason is that this advance is happening at the same time as there are active war fronts around the world. Meaning that advanced, autonomous and lethal technologies are being deployed with no real information about whether they are generally safe. I read somewhere that at the cusp of the Manhattan Project, American scientists worried that the first test of the atomic bomb would set the atmosphere on fire. With AI, we have that sort of
+
+And this is even before we get into the weeds about how it can potentially wreak havoc on commerce and jobs. It is both exciting (if one wants to see new things happen) and scary (if one wants stability rather than radical and uncertain change).
+
+The one thing that seems clear about 2027 is that China will continue to march along. It will add 2,000 km of high-speed rail next year, which will be four times the amount we have been trying to build for the last decade. And it will do so using its own technology. It will add another trillion dollars of trade surplus to the trillion it added this year and the last.
+
+It will likely make further advancement to breaking the Boeing-Airbus duopoly on commercial jets, in reusable rockets and of course electric vehicles. There will also be other things too many to list here. But its record over the last 30 years is clear. How it will relate to its neighbours once it has absolute dominance over them not only in economic terms, which it already does, but also in technology and military terms, is something to consider.
+
+For India, I want peace and prosperity. I also want stability and a pause, if not an end, to masterstrokes. Institutions that have been built over decades and are unusual in the developing world should not be meddled with. I am referring to parliamentary democracy and the Election Commission but we could be talking about other things too. Too much is at stake and there is too much to lose by casually taking a bulldozer to these structures.
+
+Anyway, as I said, this is my hope and not my prediction. I will report back to you at the end of 2027 on how the year went as well as how many of my hopes were met or dashed. But you will, of course, by then also already know.
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/all-i-want-is-an-end-to-iran-war-no-masterstrokes-peace-in-2027-2013857)
+
+---
+
+### L’affaire Huang Shows US Too Loves A Winner
+*Deccan Chronicle · Opinion*
+
+Jensen Huang, CEO of Nvidia, resigned on November 12 in the wake of news reports that high-capacity Nvidia chips, banned for export to China, were finding their way there through buyers in Asean countries or because the compute capacity created by these chips was being leased to Chinese customers — including military users.
+
+Mr Huang also had an affair with Alice Huang — a Chinese national and the employee of a Chinese chips importer in Singapore, suspected of passing chips through to China. He had another affair with a female employee within Nvidia. Under the circumstances, Mr Huang shrewdly did the next best thing — he resigned voluntarily from the company he had built over 30 years.
+
+Nvidia was the most valuable company in the world. But it immediately fell after the scandal broke, to second place below Apple (market valuation of US$ 5.4 trillion). Despite the initial fall, it recovered after President Trump advised the company’s board to rehire Mr Huang. Its market value is larger than the nominal GDP of all economies barring the US and China and it rivals Germany.
+
+Nvidia did not view embargoed chips reaching China circuitously as a “material” national security problem. They focused on the letter of the law, rather than its spirit. This narrow lens only requires ensuring that the first buyer of their chips was not embargoed. None apparently were. But not all buyers were end users and passed on the chips to embargoed users
+
+Nvidia and Mr Huang are indivisible. This much is clear from two events. First, Nvidia’s share price fell by 25 per cent on his resignation with a substantive recovery ten days later, when he returned as CEO. Second, President Trump’s hunch is that Nvidia loses sans Huang, as does America.
+
+Mr Huang has openly disagreed with the policy of imposing an embargo on exporting Nvidia high-capacity chips to China. He argues that denial of such chips simply spurs China to quickly cover the narrow lead the US has — within a year. Perfect reasoning from the short-term business point of view. But it ignores China’s determination to brook no cross-border dependencies. It plans to
+
+spend US$ 3 trillion over the next five years on “six sectors” including AI infrastructure, despite its weak economy.
+
+If Mr Huang’s counterintuitive logic on export embargoes never enthused President Trump, why then take the risk of violating national security guidelines? Possibly, the Trump administration’s random walk style administration might have led Nvidia to misread informal signalling from insiders and ignore the end-to-end flow of chips.
+
+How tough is such tracking? Journalists and industry analysts trace the end use of chips from publicly available trade, ship loading and unloading data. Nvidia could have done the same. More likely, the hubris of proximity to power overrode caution and national security suffered, even after August 22, 2026, when America introduced the trade embargo.
+
+So, did the US state department make a mistake, as claimed by Mr Huang in his defence before the House and Senate committees, by not issuing a “defensive intelligence briefing,” warning him that associating with Alice Huang had serious national security implications? Yes, because Mr Huang is a person of importance who was unmindful of national security.
+
+Nevertheless, the absence of a warning is not a sufficient defence strategy. It does, however, suggest that the state department never considered Alice Huang — a citizen of China — a major security threat. Once President Trump opted to publicly endorse the return of Mr Huang to the Nvidia board, it naturally has had a chilling effect on any serious follow-up by the state department.
+
+All the cards are now with President Trump. Even if the US government has evidence that undermines Mr Huang’s testimony before the House and the Senate committees, at best, it might trigger a charge of perjury. This sounds scary. But the risk is nominal.
+
+Such cases have taken a long time to conclude because the burden of proof to establish the “intention to circumvent the laws” is set extremely high. Convictions are few. In some cases, the POTUS of the day exonerated some offenders completely. Despite the seriousness of the charge, so long as Mr Huang can achieve dizzying increases in his company’s and shareholder wealth, too many fortunes will remain at stake, to justify pulling the plug.
+
+Nvidia is a stellar achiever. It is likely to continue to lead tech stock valuations well into the next administration, starting January 2029. Neither party — Republican nor Democrat — can ignore the economic smarts Mr Huang brings to the tech table. Tech generates eight to 11 per cent of American GDP. Nvidia has a chokehold on high-value chips globally, at least till 2030.
+
+Mr Huang’s unique Taiwan and Southeast Asia-based ecosystem might collapse in future. But he is ahead in the game. He has already created a chip manufacturing hub in Phoenix, in which his Taiwan suppliers have invested, bringing their...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/laffaire-huang-shows-us-too-loves-a-winner-2013849)
+
+---
+
+### An uneven balance at Thiruparankundram
+*Deccan Herald · Editorial*
+
+The Supreme Court did well to allow the holding of the urs and santhanakoodu festivals at the Sikandar Badusha Dargah on Thiruparankundram hill in Madurai, in response to a petition filed by the Dargah management.
+
+Recent incidents surrounding the lighting of the Karthigai Deepam on the hill became controversial and raised concerns about the holding of the urs and other functions there. While the court gave the festival the green signal, it was unfortunate that it did not allow the ceremonial flag-hoisting on a tree near the stone pillar where it had permitted Hindu groups to light the lamp last month. The flag has been traditionally hoisted on the tree as a sign of the beginning of the urs. The court stipulated that the flag be hoisted inside the Dargah and not on the tree as in the past.
+
+Supreme Court allows Thiruparankundram Dargah to hold Urs, bars flag-hoisting at disputed treeThe Dargah authorities were disappointed with the court’s order. There were public protests too. The objections to the flag-hoisting and the demand to light the lamp from the deepathoon have been seen as part of an effort by Hindu groups to turn Thiruparankundram into a communal flashpoint. The court’s denial of permission for hoisting the flag from the tree was unfortunate. It effectively denied the continuation of a practise that has existed for more than a century simply because a group objected to it. It is noteworthy that the court allowed the Hindu side’s demand to light the lamp from the deepathoon, though its right to do so has not been proved.
+
+In both instances, the court accommodated the Hindu side’s demands before adjudicating their merits. The party challenging long-standing practises benefited from the court’s orders in both cases. The court allowed the Central Reserve Police Force (CRPF) to control the crowd during the festival, which will continue till December 27, despite complaints from the Dargah authorities about the force’s conduct. The court also reaffirmed the restrictions imposed by the Madras High Court on animal sacrifice and meat on the hill.
+
+Thiruparankundram has been a symbol of religious and communal amity. It is home to Hindu, Muslim, and Jain traditions which have existed in harmony. The people of the town have cultivated tolerance and respect for all religions. The demands by Hindu groups are intended to turn the hill into the ‘Ayodhya of the South’, and a political battleground. The usual tactic of creating a dispute where none existed and dividing the people through it is being employed in Thiruparankundram too.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/an-uneven-balance-at-thiruparankundram-4252963)
+
+---
+
+### Fatal cost of a flawed operation
+*Deccan Herald · Editorial*
+
+The death of Pencil Kore, a 25-year-old wild tusker, during a capture-and-relocation operation is indefensible and deeply disturbing. Captured in a coffee estate in Belur taluk on December 11 under Operation Gaja, he died while being transported to Bandipur.
+
+Reports indicate that he had been darted during an earlier failed attempt, tranquilised again, suffered a leg injury, and had to be lifted by a crane after he could not stand. While the precise cause of death awaits confirmation, responsibility for the decisions that led to this tragedy must be fixed at the highest levels. Operation Gaja was launched after two recent human deaths in Hassan, and mounting pressure to address crop losses and dangerous encounters.
+
+The grief and fear of affected communities cannot be dismissed. Karnataka has recorded nearly 200 human deaths in human-elephant conflict since 2021. But urgency cannot justify indiscriminate capture or attempts to drive elephants elsewhere. The operation was flawed from the outset: poor planning, no convincing scientific basis for relocation, and insufficient consultation with local communities and elected representatives in receiving areas. Protests in Chikkamagaluru highlighted the danger of merely exporting conflict rather than resolving it.
+
+Forest department successfully captures two wild tuskers responsible for fatal attacks in Hassan's Belur talukPencil Kore was not identified as an elephant responsible for the recent fatal attacks. A similar attempt to capture Bheema, another harmless elephant, was abandoned after public protests. On what basis were these elephants selected? Did political pressure overwhelm ecological judgement? Responsibility for this tragedy and the wider mismanagement of Operation Gaja rests with the political and senior administrative leadership, not field personnel carrying out orders under difficult conditions. Forest Minister Ramalinga Reddy, Principal Chief Conservator of Forests B P Ravi, PCCF (Wildlife) Kumar Pushkar, Additional PCCF (Project Elephant) Manoj Rajan, and Hassan CCF V Yedukondalu must explain the decisions that led to this tragedy. A departmental inquiry alone cannot inspire confidence; independent wildlife scientists must be included.
+
+What makes this failure particularly indefensible is that the solutions are already known. The Union government's Regional Action Plan for Comprehensive Understanding and Management of Human-Elephant Conflict in South India (2026) identifies habitat fragmentation, transport infrastructure, power lines, and expanding human settlements as major drivers of conflict. It recommends habitat restoration, corridor protection, conflict-risk mapping, early-warning systems, and community participation. With Operation Gaja suspended, the government must implement these measures and devise a long-term strategy. Meanwhile, monitoring elephant movements and alerting residents must replace knee-jerk capture drives. Politically driven captures will neither save human lives nor protect elephants; they will only perpetuate the conflict.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/fatal-cost-of-a-flawed-operation-4252962)
+
+---
+
+### Australian cricket struggles to confront truth about Sandpapergate
+*Deccan Herald · Opinion*
+
+The sands of time appear to have stood still when it comes to the ball-tampering scandal that shook Australian cricket more than eight years ago. It was arguably the biggest controversy to hit cricket since the match-fixing scandals, not because ball-tampering was remotely comparable to match-fixing in terms of seriousness, but because Cricket Australia (CA), embarrassed by the episode, responded with extraordinary severity.
+
+In its effort to convince the world that it had zero tolerance for unfair practices and to claim the moral high ground, CA went into overdrive. It singled out three players: team vice-captain David Warner, the alleged mastermind; captain Steve Smith, who shirked his responsibility; and batter Cameron Bancroft, the man assigned the dirty job of using sandpaper to alter the condition of the ball.
+
+All three were subjected to prolonged public humiliation. Warner and Smith were handed 12-month bans and stripped of their leadership roles, while Bancroft received a nine-month ban and three demerit points.
+
+Bancroft has never played for Australia again. Warner was barred from holding a senior leadership position until his retirement, while Smith earned some redemption when he was allowed to lead the side in the absence of a regular captain.
+
+'We forget that there are people who are at heart of these'| Tim Paine says reignited sandpapergate' harms gameAlthough Warner was given an opportunity to prolong his international career after serving his ban, and Smith remains an integral part of Australia’s Test side, there has always been a sense that the trio were more sinned against than sinning.
+
+Let’s first look at the maximum punishment prescribed for ball-tampering under the International Cricket Council (ICC)’s Code of Conduct. Before 2018, when the scandal came to light, the maximum penalty was a one-Test ban.
+
+The ICC handed Smith a one-Test ban and fined him 100% of his match fee. Cameron Bancroft was fined 75% of his match fee for using sandpaper to alter the condition of the ball. Mind you, Warner was never penalised by the ICC because he was neither the captain nor the player who physically tampered with the ball.
+
+In a major shake-up, Tim Paine succeeded Smith as Australian captain, but it was only after Pat Cummins took the reins in 2021 that the Australian team got back on track. The right-arm quick led Australia to the 2023 World Test Championship title, defeating India in the final, and retained the Ashes in England later that year.
+
+He also ended India’s two-series winning streak Down Under with a 3-1 verdict in 2024-2025, while leading Australia to significant overseas series victories in Pakistan and New Zealand.
+
+Appointed ODI captain in October 2022 as well, the New South Welshman marshalled Australia to the 2023 ODI World Cup title. All this success restored the aura that had been missing around Australia until one of Cummins’ former teammates and friends, Usman Khawaja, decided to throw a spanner in the works.
+
+His memoir, Sabr, has reopened what appeared to be a closed chapter in Australian cricket. It has not only stirred old wounds but also brought to the surface simmering anger and discontent among those who felt they alone had to bear the consequences of a conspiracy hatched by the entire team.
+
+Khawaja argues that instead of Smith, Warner, and Bancroft shouldering all the blame and facing the consequences, the entire team should have shared responsibility. Unsurprisingly, Warner and Bancroft have backed Khawaja’s claims, while Smith has maintained an intriguing silence.
+
+Pacers Cummins and Mitchell Starc have disputed Khawaja’s revelations, which have called into question the joint statement issued in 2021 by the four-member bowling group, with Josh Hazlewood and Nathan Lyon being the other two members. Their central assertion was, “We did not know a foreign substance was taken onto the field to alter the condition of the ball until we saw the images on the big screen at Newlands.”
+
+The statement was hardly convincing even at the time. The suggestion that the bowlers remained completely unaware of what was happening, despite benefiting from the extraordinary reverse swing, raises legitimate questions. Khawaja’s account has only added to those doubts.
+
+That said, Khawaja’s claims at this point do not place him on a higher pedestal than his former teammates. He remained silent until his Australian career was over and, despite his virtue-signalling, cannot escape accusations of seeking to monetise an unfortunate episode. The former opener has every right to tell his story, but the timing of it cannot
+
+dodge some harsh questions.
+
+For now, Cricket Australia has ruled out any further investigation, and perhaps that was the right call, as reopening the investigation would have served little purpose after eight years. But that does not mean the questions surrounding the sordid saga have been answered to everyone’s satisfaction. The jeering of Cummins in Perth, Bancroft’s home city, by a section of the crowd during the first Test against New Zealand certainly reflected that sentiment.
+
+The three players who bore the brunt of the sanctions deserve closure, as do their families, who had to endure the humiliation of public scrutiny and a media trial.
+
+More importantly, Australian cricket must acknowledge that it may have been too eager to sacrifice three players to protect its reputation. Otherwise, the sense of injustice will linger, and Sandpapergate will remain a chapter Australian cricket cannot easily put behind it.
+
+[Read full article](https://www.deccanherald.com/opinion/australian-cricket-struggles-to-confront-truth-about-sandpapergate-4252987)
+
+---
+
+### For graceful ageing: Why India must ensure dignity, security and active living for its elderly
+*Deccan Herald · Opinion*
+
+India today stands at the cusp of demographic transition. While it remains relatively young, with a median age of 28 years, the share of elderly citizens is expanding. By 2031, nearly 19.4 crore people will be aged 60 years and above, and by 2050, one in every five Indians will be elderly. This demographic change has been driven by falling birth rates, improved nutrition, effective containment of infectious diseases and better healthcare facilities. This shift raises urgent questions: will ageing be seen as a burden, or can India nurture conditions for graceful ageing, where people living longer live with dignity, security, and active participation?
+
+Graceful ageing is not just about adding years to life but about adding life to years and ensuring that the elderly remain healthy, financially secure, socially engaged, and respected members of society. Globally, ageing has been recognised as an opportunity. The Vienna International Plan of Action (1982) urged governments to integrate older persons into national development strategies. Two decades later, the Madrid International Plan of Action (2002) called for building ‘societies for all ages’, stressing participation, health, and security for the elderly. These priorities align with the SDGs, which place healthy ageing at the heart of universal health coverage, poverty reduction, and reducing inequalities.
+
+Ageing is often framed in terms of decline, concerns about dependency ratios, rising healthcare costs, and reduced productivity. Yet, longer lives are a testament to human progress. In 1947, life expectancy in India was only 32 years; today it is about 70. These extra decades of
+
+life should be seen as an opportunity to reimagine the role of the elderly in families, communities, and India’s development.
+
+A gender lens on ageing in IndiaOlder Indians already contribute in ways that are often overlooked. Data from the Longitudinal Ageing Study in India (LASI) shows that 36% of senior citizens continue to engage in economic activity mainly in farming, artisanal work, small trade, and caregiving. In urban households, grandparents provide childcare support, enabling younger parents to pursue work. In rural areas, elders remain custodians of agricultural practices and local traditions. Their accumulated wisdom and experience form a social capital that strengthens intergenerational bonds.
+
+To make ageing graceful, India must strengthen three interconnected pillars: healthcare, economic security, and empowerment.
+
+LASI found that over 70% of India’s elderly live with at least one chronic health condition. Mental health concerns are equally pressing. Yet, geriatric care remains limited. The National Programme for Health Care of the Elderly resulted in the creation of some geriatric wards and outreach services, but coverage remains patchy, especially in rural areas. Strengthening primary health centres with geriatric services, expanding preventive care, and investing in mental health support are critical steps. Telemedicine and mobile health units can also extend services to underserved regions.
+
+Economic security is equally urgent. Most of India’s workforce has spent their lives in the informal sector, without pensions or retirement savings. The National Social Assistance Programme provides some support, but pension amounts remain inadequate. Expanding pension coverage, raising benefit levels, and creating senior-friendly financial products and insurance schemes are necessary to ensure independence and dignity in old age.
+
+Empowerment must guide India’s approach to improving the lives of its elderly. Existing policies have largely focused on welfare and protection. While important, these must evolve toward active ageing. Senior citizens should be seen not as passive recipients of care but as participants in national development. Flexible work arrangements, community centres, volunteer networks, and lifelong learning programmes can help older persons remain engaged. Technology too can play a transformative role if designed to be age-friendly.
+
+International frameworks provide useful direction. The Madrid Plan of Action identified three priorities: linking older persons with development, advancing their health and well-being, and ensuring enabling environments. These principles resonate strongly with India’s needs today.
+
+Respect for elders has long been a cornerstone of Indian social life. Yet, changing social values have made way for ageism and eldery ill-treatment. These must be actively challenged. The country needs to recognise that ageing is not just about decline but about continued contribution. As the SDGs remind us, development must leave no one behind, including the elderly.
+
+The writer is a research assistant at the Indian Council of Social Science Research, New Delhi.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/for-graceful-ageing-why-india-must-ensure-dignity-security-and-active-living-for-its-elderly-4252986)
+
+---
+
+### The birds are wired, but can they be steered?
+*Deccan Herald · Opinion*
+
+As militaries around the world increasingly turn to drones as tools of war, a Russian neurotechnology startup says it has souped up the original autonomous flying machine — the pigeon.
+
+Neiry, a company with ties to the Russian government, recently began taking orders for an aerial photography service that uses what it calls “biodrone pigeons.” These pigeons, the company says, have electrodes implanted in their brains that enable operators to steer the birds remotely by stimulating the animals’ desire to fly in a particular direction.
+
+The company says the cybernetic birds are fitted with cameras on their chests, which allow them to capture high-resolution images of the ground below them as they fly, including infrastructure like power lines, pipelines and gas distribution hubs.
+
+Unlike conventional drones, the company says, its pigeons don’t require charging or airspace permits, can automatically navigate obstacles and can fly where aircraft are prohibited.
+
+Videos of the pigeons in action show them moving left, right and in a circle, in a small indoor space. Neiry says the birds’ actions are in response to operators’ commands, but the company has yet to detail the workings of its technology in any publicly released documents.
+
+Bengaluru: BJP MLA seeks ban on feeding pigeons in public parksScientists unaffiliated with the company, however, are deeply sceptical about Neiry’s claims.
+
+Onur Güntürkün, a professor of biopsychology at Ruhr University Bochum in Germany, has studied pigeon brains for more than three decades. When asked if he felt that current technology was up to the task of manipulating pigeons into performing such complex tasks as aerial photography, his answer was a definitive “no.”
+
+“This is the thinking of remote-control planes and toys, where you have a toggle switch where you can push to the left, to the right, or up or down,” he said. “And that’s simply not how the brain works.”
+
+Güntürkün said that scientists are only at the “very beginning” of understanding how bird brains really work when it comes to spatial orientation.
+
+“The brain is not organized in a simple coordinate system of left and right and up or down,” he added.
+
+This is not to say that sending a signal into an animal’s brain via an electrode won’t have an effect. Computer interfaces that send signals into the brain of a human or animal to prompt a particular response are real. As far back as the 1960s, a scientist made front-page news by remotely stopping a charging bull equipped with a brain implant.
+
+Stimulating an animal’s brain can affect its flight or walking pattern, Güntürkün said. This is because an electrode will induce current somewhere in an axonal tract, a bundle of nerve fibres that carries signals between brain regions, including those involved in movement.
+
+But, Güntürkün said, reproducing these effects reliably is quite a different matter, and scientists cannot yet consistently control what happens after stimulation well enough to produce a series of specified movements.
+
+Verner Bingman, a professor of psychology and neuroscience at Bowling Green State University, said that some elements of what Neiry is describing are “certainly doable” but that “what they’re selling, I think, goes beyond what they’re actually capable of doing.”
+
+“It’s not that they are firing neurons that are going to make the right wing flap faster than the left wing, or that they are going to make the bird bank and go right. It’s not acting on the movement system itself,” Bingman said.
+
+He believes that Neiry’s team may have chosen not to show the degree to which the birds have been trained through conditioning, which probably took place behind the scenes.
+
+Neiry is one of Russia’s best-funded science startups and says it has raised about 840 million rubles (roughly $10 million) so far. Investors include Voskhod, a venture fund set up by Interros, the holding company of Vladimir Potanin, one of Russia’s richest people. And a fund attached to a major Russian state technology program, the National Technology Initiative, is also an investor.
+
+A spokesperson for Neiry said many aspects of the system’s technical implementation were trade secrets but were based on work by Chinese researchers.
+
+The company denied that the pigeons had undergone any behavioural training to learn how to respond to stimulation. It said that the birds’ responses were prompted only by neurostimulation
+
+and that results were observable just one day after implantation.
+
+When asked for photos of the birds outfitted with the company’s tech, Neiry provided an image that according to a New York Times analysis was generated using artificial intelligence.
+
+Neiry acknowledged that controlling a bird’s movements as precisely as a pilot steers a first-person-view, or FPV, drone was most likely unattainable. But it added that “such precision is not required for most of the intended use cases of our technology.” Despite the current limitations, Güntürkün believes that controlling birds in the way Neiry claims it can will one day be possible but that this will first require scientists to crack the science of avian navigation and motivation systems.
+
+“We can already motivate an animal to run across the city, to the church, to get something and bring it back,” he said. “We can condition an animal to do this by behavioural means.
+
+“Can I do that just by pushing buttons in my remote-control system?” he asked. “I would not say it’s impossible, but it will certainly take longer than my life expectancy.”
+
+Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.
+
+[Read full article](https://www.deccanherald.com/opinion/the-birds-are-wired-but-can-they-be-steered-4252989)
+
+---
+
 ## 13 December 2026
+
+### DC Edit | At Last, A Decision On Cross-voting MLAs
+*Deccan Chronicle · Editorial*
+
+Two silent features mark the decision of Tamil Nadu Speaker J.C.D. Prabhakar to reject the petition of AIADMK general secretary Edappadi K. Palaniswami seeking disqualification of four members of the Legislative Assembly who disobeyed the party whip to vote against the confidence motion moved by chief minister C. Joseph Vijay in May this year. The first is that the Speaker has come out with a decision in a reasonable time. And the second, like most presiding officers of legislatures, the Tamil Nadu Assembly Speaker also gave his own interpretation of the law and saved the legislators from disqualification.
+
+Most Speakers choose not to decide the disqualification petitions when parties petition them against their rebel members. The Lok Sabha Speaker has not yet come out with a decision on the disqualification petition of Trinamul Congress filed in June this year. The Speakers in several other state Assemblies, including Maharashtra and West Bengal, have also been sitting on similar petitions. Courts have already expressed their displeasure in the long-delayed decisions but to no avail. The Tamil Nadu Speaker was no doubt prodded by the high court but has come out with a decision, which is a welcome change.
+
+The law as it stands today gives legislators no power to decide by themselves on a vote in the house; they either obey it or lose their membership. The Tamil Nadu Speaker has decided that the issue of the four MLAs is an internal party matter, and hence he has no opinion on it. He also reasoned that the party sought action against only these four MLAs who later quit the party but decided to forgive the other 21 MLAs who defied the whip. He found no evidence that the person who issued the whip was authorised to do so, and was also not sure if the party whip was properly communicated to the legislators. It was a mere difference of opinion that resulted in the defiance of the whip, according to the Speaker.
+
+India has experimented with the anti-defection law for decades, but it has hardly proved to be of use. The Tamil Nadu Speaker’s decision has proved the same point, again.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-at-last-a-decision-on-cross-voting-mlas-2013610)
+
+---
+
+### A River Treaty Drowned In India-Bangladesh Mistrust
+*Deccan Chronicle · Opinion*
+
+Water will not stop flowing downstream to Bangladesh after the Ganga Water Treaty lapsed on Saturday, December 12. But India will no longer be bound by the dry-season sharing formulas for ensuring minimum water flows. Since the dry season begins in January and ends in May — the consequences of the Tarique Rahman government avoiding talks for renewal of the treaty with India, should be felt fairly soon.
+
+The Ganga Water Treaty per se is not the main problem in India-Bangladesh relations. It has, however, become embroiled in the broader downward spiralling of India-Bangladesh relations. In this case, the Bangladesh Nationalist Party (BNP) government seems to be deliberately turning a bilateral technical dispute into an issue of sovereignty, and a signal of strategic unease with India.
+
+This agenda is reflected in Bangladesh’s political and diplomatic vocabulary regarding the Ganga Water Treaty.
+
+Even while it was still awaiting renegotiation, Bangladesh’s minister of state for foreign affairs issued a joint statement with Pakistan’s minister for climate change in Dubai. The joint statement expressed concern about “weaponisation of transboundary resources”, including unilateral withdrawal and diversion of river waters by upstream countries; and agreed to coordinate positions on the issue in regional and multilateral forums. While India was not named explicitly, the implications were clear in view of the unilateral suspension of the Indus Water Treaty (IWT) by India. Here was Dhaka committing to develop a common diplomatic position with Islamabad on a subject on which Pakistan has an ongoing dispute with India.
+
+Dhaka seemed to completely ignore the context in which the IWT was suspended — the Pahalgam terrorist attack on innocent tourists for which India held Pakistan responsible. Bangladesh had little justification for using the same vocabulary to sort out its water sharing agreements with India since India has made no equivalent accusations of trans-boundary terrorism against Bangladesh nor has there been any talk of ‘punishing’ its eastern neighbour.
+
+Further, while the IWT, which was mediated by the World Bank, the water treaty with Bangladesh is a bilaterally agreed one. Article VII of the treaty provides only for a three-stage process for resolving difficulties — by referring it to the Joint Committee, the Joint Rivers Commission and, if these fail, then holding bilateral discussions.
+
+The Ganga water treaty does not allow for any third party or compulsory arbitration unlike the IWT. So, Bangladesh’s position on seeking international arbitration does not follow its terms. Dhaka could not have made its provocative statements against India without piggy-backing on the IWT and making a joint statement with Pakistan.
+
+While it can be nobody’s case that Bangladesh, born out of a bloody conflict with Pakistan, should remain permanently hostile to it, recent diplomatic moves go much beyond historical reconciliation. Bangladesh’s exploration of defence cooperation such as the supply of J-17 Thunder fighter jets jointly manufactured by Pakistan and China; buying the PAC MFI-395 Super Mushshak trainer aircraft manufactured by Pakistan Aeronautical Complex; and training and broader military cooperation are far in excess of what would be considered reconciliatory moves.
+
+Significantly, Bangladesh has announced its intention to join the Makkah Mutual Defence Pact, which would mean entering into a defence commitment jointly with Pakistan, Türkiye and Saudi Arabia. If this came about, it would qualitatively transform Delhi’s strategic relationship with Dhaka. However, this is not a done deal but only a professed intention and none of the Makkah Pact partners have formally invited Bangladesh to join.
+
+Nevertheless, Bangladesh foreign policy seems to be pursuing strategic reorientation. Its recent pronouncements suggest that it wants to engage with certain countries in a manner that would make it invested in their rivalry with India. Adopting Pakistan’s diplomatic language on transboundary river waters with India, segues with moves to intensify defence engagement with it, and attempting to join mutually binding international defence pacts with Pakistan. This goes beyond autonomy in foreign relations as it would align Bangladesh with countries that have ongoing disputes with India.
+
+Such actions and statements by the Tarique Rehman government have reinforced the Indian establishment’s pre-existing apprehensions — that the BNP will always be inimical to India.
+
+On its part, although India claims that it has tried to negotiate a new relationship with the BNP government — it wants to largely preserve the strategic benefits of the Hasina era even when she is no longer there. Dhaka’s mistrust of India also grows from the fact that India not only continues to shelter her but seems to facilitate her political activities.
+
+This creates the impression that while India seeks a new relationship with the Rehman government in Dhaka it ...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/a-river-treaty-drowned-in-india-bangladesh-mistrust-2013601)
+
+---
 
 ### AI am the walrus: Why unreadable human power matters more than secret bot chatter
 *Deccan Herald · Opinion*
@@ -21950,136 +22291,6 @@ K P Nayar has extensively covered West Asia and reported from Washington as a fo
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/brics-2026-india-must-be-wary-of-chinas-and-russias-push-for-global-governance-4146528)
-
----
-
-## 14 September 2026
-
-### A rising graph: On the doping culture in Indian sports
-*The Hindu · Editorial*
-
-At least 13 doping positives in the run-up to the recent Commonwealth Games and the upcoming Asian Games have again put India in an embarrassing spotlight. For a country that has been notoriously leading the global doping charts for three consecutive years, the spate of positive results across disciplines including athletics, weightlifting, wrestling, wushu and judo, has not only brought shame but has also robbed India of some berths in these prestigious events. The dope-tainted names have forced authorities to pull them out of the Aichi-Nagoya Asian Games squad. More such names are expected to trickle out in the coming weeks. Lucrative cash incentives for Asian Games medallists are a major factor driving athletes and coaches to take shortcuts, risking their health and reputation, as well as the country’s pride. While the spike in dope-positive results ahead of major multi-sport events is not new, the jump this time is a cause for concern. The matter getting raised during the World Anti-Doping Agency (WADA) workshops in Delhi, the Athletics Integrity Unit (AIU) downgrading India due to an extremely high risk of doping, and an international agency recently conducting surprise tests in Bhubaneswar and Bengaluru indicate the seriousness of the issue.
-
-Even though National Sports Federations have been expressing concern, it cannot be said that they are strict to the core to curb the menace. Despite being seriously understaffed, the National Anti-Doping Agency (NADA), which shoulders the primary anti-doping responsibility in India, has significantly increased the number of tests and raids based on intelligence gathering. But it needs to do more in a vast and populous country to discourage doping. Besides, NADA needs to get out of the government’s control to function truly independently in order to enhance its effectiveness. Proper implementation of the National Anti-Doping (Amendment) Act, 2025, to give more powers to NADA and its allied bodies, is another requirement. With dope testing becoming costlier and NADA needing more staff, the government can bolster the fight against doping by increasing the overall budget allocation, which was reduced in the current budget. The other challenge is to cut the supply line, as India has become a hub for the trade in banned substances sourced from different countries. An Indian serving a jail term in Kenya for illegally importing performance-enhancing drugs stands as proof of this. As India prepares for the 2030 Commonwealth Games and hopes to host the Olympics in the future, it needs to act resolutely to weed out a deep-rooted doping culture in Indian sports.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/a-rising-graph-on-the-doping-culture-in-indian-sports/article71463445.ece)
-
----
-
-### Building consensus: On the 18th BRICS Summit, the New Delhi Declaration
-*The Hindu · Editorial*
-
-Reaffirming the importance of reformed multilateralism in a world riven with unilateral actions by superpowers emerged as a binding theme of the 18th BRICS Summit and the New Delhi Declaration. The Summit’s success could be measured by three main parameters — the participation of members at the highest levels, the importance given to intra-BRICS trade cooperation mechanisms and the consensus achieved by Indian negotiators in forging a joint statement in a time of war. The government should be commended for ensuring that Iran and the UAE, two rivals in the West Asian conflict, used the occasion for their highest-level bilateral meeting since the war began. The New Delhi Declaration, which was issued despite scepticism about all the differences within the grouping, presented the BRICS as a formidable front in its 20th year. Among the BRICS members, the position of Saudi Arabia, which has yet to formally join the group, remains ambiguous, as Foreign Minister Faisal bin Farhan Al Saud arrived after the main session where the joint statement was adopted on Saturday. For the other members, however, the consensus was clear on issues of global importance. The declaration made a call for the reform of the Security Council and support for a greater role for Brazil and India while recommending new initiatives for global governance. It condemned western sanctions and tariffs and resolved to improve intra-BRICS trade and transact more in local currencies. It also condemned unilateral wars, without criticising any member. While the statement omitted references to the U.S.-Israel attacks on Iran, the assassination of Iran’s Supreme Leader Ali Khamenei, and of Iran’s retaliatory attacks on its neighbours, especially the UAE, it is understood that this was due to a last-moment compromise effected between the two countries so as to forge the agreed text. It also took an exceptionally strong position on Israel’s actions in Palestine and Lebanon.
-
-India’s fourth BRICS chairship has given ballast to its reputation as a Global South balancer with easy access to both sides of a divided world, while delivering bilateral benefits. Prime Minister Narendra Modi’s close attention to Iran’s President Masoud Pezeshkian would have gone some way in assuaging hurt feelings, when New Delhi appeared to be tilting towards the U.S. and Israel in the war. Mr. Modi’s meeting with Chinese President Xi Jinping also afforded the two countries a chance to reaffirm their political will to normalise ties. And his meeting with important leaders from the ASEAN grouping and African nations paid much-needed attention to India’s ties with them. This BRICS Summit will be remembered for a moment of solidarity among countries that have many differences but are together in desiring a shift in traditional power equations to one more driven by their emerging economies.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/building-consensus-on-the-18th-brics-summit-the-new-delhi-declaration/article71463787.ece)
-
----
-
-### Terror’s changing face, India’s counter-terror strategy
-*The Hindu · Opinion*
-
-The terror attack carried out by al-Qaeda on the Twin Towers in New York on September 11, 2001 was neither the first major terrorist attack in the world nor the first against the United States. But it fundamentally changed how terrorism would be fought in the decades that followed.
-
-Over the past 25 years, the global security landscape, including that of India, has changed irreversibly. The forms of terrorism have evolved, the instruments used to perpetrate terror have changed, and so too have the strategies adopted by countries around the world to counter terrorism.
-
-We no longer hear of large terror groups operating under ruthless terrorist leaders such as al-Qaeda founder Osama bin Laden or Abu Bakr al-Baghdadi, who led the Islamic State and called for the establishment of an Islamic Caliphate. Instead, terror groups have morphed into smaller, more autonomous entities. Lone-wolf attacks are becoming the norm, while technologies such as drones, cyber capabilities, and even artificial intelligence are being used not only by terror groups but also by nations combating terrorism.
-
-From an Indian standpoint, 9/11 certainly helped bring greater attention to India’s concerns over cross-border terrorism, particularly in Kashmir. However, it was not until the 26/11 Mumbai terror attacks (November 2008) that the world truly stood in solidarity with India and acknowledged its fight against cross-border terrorism. Over the years, India’s strategy towards terrorism has evolved — from a passive strategy of merely warning Pakistan but not punishing it, to a bold and active strategy that classifies any act of terrorism backed by support from across the border as an ‘act of war’.
-
-The starting years saw a passive responseAlthough cross-border terror commenced in Kashmir in early 1990s, the first major terror attack did not come from the Kashmir Valley. The assassination of former Prime Minister Rajiv Gandhi by the Liberation Tigers of Tamil Eelam terror group of Sri Lanka on May 21, 1991 in Sriperumbudur, Tamil Nadu shook the nation.
-
-With no clearly defined counter-terror strategy and a rapidly expanding terror network in Kashmir, India found itself stretched. The March 1993 Mumbai serial blasts, which killed over 250 people in 13 coordinated blasts across the city, and the synchronised blasts across Coimbatore city (Tamil Nadu) in February 1998 exposed the inadequacies of India’s internal security mechanisms to detect and fight terror inside the country.
-
-However, the direct role of Pakistan was first exposed with the hijack of Indian Airlines flight IC-814, on December 24, 1999. Under tremendous public pressure and with very few options, India agreed to release dreaded Pakistan-based terrorists such as Ahmed Omar Sheikh and Masood Azhar in exchange for more than 160 civilian hostages. The attack on India’s Parliament in New Delhi by the Pakistan-based Jaish-e-Mohammed (JeM) terrorist group on December 13, 2001 outraged India and led to a large-scale military mobilisation under ‘Operation Parakram’. With India and Pakistan having acquired nuclear weapons, the threat of escalation grew, prompting the international community to rush in to cool tempers. After almost two years of a tense standoff, the military disengagement took place without any direct punishment on Pakistan. The 26/11 Mumbai terror attacks — widely considered India’s 9/11 moment — also did not lead to any military action against Pakistan.
-
-There were other terror attacks too, such as the 2002 Akshardham Temple attack, the 2006 Varanasi serial bomb blasts, and the 2010 German Bakery blast in Pune. Delhi, too, was not left untouched by terror. Even before the Parliament attack, an Army garrison within the Red Fort was targeted on December 22, 2000 by Lashkar-e-Taiba (LeT) terrorists, resulting in the deaths of three soldiers. In October 2005, over 60 people were killed in serial blasts that rocked popular Delhi markets, including Sarojini Nagar and Paharganj. Again, in September 2008, months before the 26/11 Mumbai attacks, multiple blasts rocked commercial areas of Delhi, including Connaught Place, Greater Kailash, and Karol Bagh. On September 7, 2011, a briefcase bomb exploded outside the Delhi High Court, killing 15 people. The attack was claimed by Harkat-ul-Jihad Islami (HUJI), a terror group affiliated with al-Qaeda and largely based in Pakistan. In all these cases, and many others, India chose not to respond directly and decisively, even after conclusive proof of Pakistan’s direct support for these attacks. How and when, then, did India change its strategy?
-
-Taking the fight across the borderIt was after a change of government at the Centre in May 2014, and its resolve not to let terror go unpunished, that India changed its strategy towards cross-border terrorism. The terror attack on September 18, 2016 by Jaish-e-Mohammed (JeM) terrorists on an Army camp in Uri, Kashmir, led to the first cross-border surgical strikes (September 28-29). The strikes not only sent a strong message but also served as a clear statement of intent. Soon thereafter, following the terror attack on a Central Reserve Police Force convoy in Pulwama, Kashmir, on February 14, 2019, the Indian Air Force (IAF) launched strikes on a JeM terror camp in Balakot. This marked the first time that the IAF had crossed into Pakistani airspace to carry out a strike against a terror target.
-
-However, it was the terror attack in Pahalgam on April 22, 2025 that outraged the nation like never before. Prime Minister Narendra Modi, who was on a visit to Saudi Arabia, returned to India and soon after, the Indian armed forces launched Operation Sindoor on May 6-7, hitting the heart of the Pakistan-based terror network. In a matter of 96 hours, the leaders and headquarters of the terror networks (LeT and JeM) were destroyed and Pakistani military assets were pulverised.
-
-Where India stands on terror nowIndia has come a long way since the menace of cross-border terrorism took root in Kashmir in the early 1990s. From a passive and reactive policy, India has emerged as a leading voice in the global fight against terrorism. Soon after Operation Sindoor, India declared three clear intentions — first, that the era of restraint and patience is over, and Pakistan will have to pay a direct and heavy price for any terror attack in the future. Second, that any future act of cross-border terrorism emanating from Pakistan will be treated as an ‘act of war’. Third, that Pakistani nuclear blackmail will no longer be a restraining factor.
-
-India also unveiled ‘PRAHAAR’, its first comprehensive National Counter-Terrorism Policy and Strategy, on February 23, 2026. The policy provides a national counter-terrorism framework for preventing and responding to terrorist activities and radicalisation through coordinated “whole-of-government” and “whole-of-society” approaches.
-
-Although the number of terror-related incidents in Kashmir has declined drastically, the possibility of a few terrorists infiltrating across the Line of Control (LoC) and evading intelligence and security agencies remains. The answer lies in a four-fold strategy. First, continue to hunt down and eliminate the remnants of the terror network in the country, particularly in Kashmir. Second, take pre-emptive military action against any potential terror threat building across the LoC, including at terrorist launch pads. With years of experience and a deeply embedded intelligence network, this is possible. Third, undertake an exhaustive de-radicalisation programme across the country that not only motivates young people to join the mainstream but also makes the prospect of joining or supporting a terror outfit unattractive and prohibitively costly. Fourth, take all necessary steps to cut off terror financing, in close coordination with friendly countries.
-
-Twenty-five years after 9/11, the threat of terrorism across the globe has not been eliminated but has instead morphed into new forms. At the Shanghai Cooperation Organisation Summit in Bishkek on September 1, Mr. Modi called out the double standards on terrorism and said, “We must send a strong message to countries that use terrorism as an instrument of policy and provide safe haven and support to terrorists that terrorism can never be a strategic asset for anyone.” At the 18th BRICS Summit in New Delhi, an exclusive paragraph on the Pahalgam terror attack was included in the Delhi Declaration, clearly underscoring the growing global consensus on combating terrorism.
-
-Rajeev Agarwal is a retired colonel, Senior Research Consultant at CRF, Delhi and the author of the book, Between Tehran and Tel Aviv: Gaza’s Story of Unending War
-
-[Read full article](https://www.thehindu.com/opinion/lead/terrors-changing-face-indias-counter-terror-strategy/article71464144.ece)
-
----
-
-### Bengaluru: Reclaim surplus land for public amenities
-*Deccan Herald · Editorial*
-
-Bengaluru may soon welcome yet another concrete jungle, with a 44-acre parcel belonging to the Indian Telephone Industries (ITI) in K R Puram set to be auctioned to private developers. The National Land Monetisation Corporation has put the property, located along Old Madras Road and NH-75, up for e-auction with a reserve price of Rs 1,685.4 crore. ITI has already sold another 21 acres to the Central GST Department for Rs 914.31 crore. The proposed sale has triggered a row, with Chief Minister D K Shivakumar denouncing it as a “misuse of resources”. The erstwhile Mysore state allotted the land to ITI in 1948, either free or at concessional rates, for the express purpose of establishing manufacturing facilities and generating employment. While the Centre’s asset-monetisation policy seeks to unlock surplus land held by loss-making public undertakings, not every parcel should be liquidated merely because it commands high real-estate value.
-
-The Revenue Department rightly argues that land granted for a defined public purpose cannot be converted into a private commercial asset without the state’s consent. The government has initiated steps to reclaim the property and warned prospective buyers against participating in the auction while its title and marketability remain in dispute. There is also a contention over the inclusion of kharab land – land unfit for cultivation – adjoining the property that the state claims ownership of. Though the auction deadline has been extended, the dispute is far from resolved. The experience with Hindustan Machine Tools (HMT) should serve as a cautionary tale. The state has claimed that more than 430 acres held by HMT were originally forest land that was never legally de-notified. Portions were later transferred to private developers, who built apartment complexes, leaving homeowners mired in legal uncertainty. The ITI property must not suffer a similar fate.
-
-Persons of forest, prisoners of men: How orangutans turn up in IndiaThis parcel is particularly valuable because Bengaluru desperately needs open spaces and public amenities. A city already struggling with congestion, flooding, pollution, and inadequate civic infrastructure cannot afford to see every large tract converted into soulless sprawl. Instead, the property could be developed as a major urban park or a mixed-use facility serving the city’s long-term public needs, while preserving its value for future generations. The government should urgently seek a judicial stay to prevent irreversible alienation, as was done in the HMT case. Public land, once concretised, can never be reclaimed. The government must act decisively now, before another valuable piece of Bengaluru is lost forever.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/bengaluru-reclaim-surplus-land-for-public-amenities-4145324)
-
----
-
-### Forest rights and consent of convenience
-*Deccan Herald · Editorial*
-
-The official memorandum issued recently by the Ministry of Tribal Affairs (MoTA) stating there was no provision under the Forest Rights Act (FRA) to seek the gram sabhas’ consent for diverting forest land undermines the law and violates one of its fundamental principles. At the centre of the currently followed procedure, which requires the consent of all the relevant gram sabhas for sanctioning a development project, is an assured safeguard for local livelihoods, community land rights, and cultural identity. This stipulation ensures that the proposed project does not harm the region’s environment or ecology, impacting the lives of forest-dependent communities who mostly belong to tribal groups. Crucially, the provision for the gram sabhas’ consent signifies representation of these communities. This is democratic decision-making on an issue that directly affects their lives.
-
-A dilution of this requirement for consent would deprive the communities of their legal protection and enable the State and its agencies to commence development projects in forested and tribal areas against the wishes and interests of the people living there. It originates from a parliamentary committee’s proposal for project clearances that do not require the endorsement of all relevant gram sabhas. Citing logistical difficulties in securing consent across the gram sabhas, the committee sought to lower the consent threshold to 70-75%, which it called a "qualified super-majority”. It was claimed that the full-consent requirement delayed projects, at times for years. However, lowering the threshold opens procedures to manipulation – clearance could now be secured by ensuring the consent of gram sabhas that represent villages not directly impacted by the project. The villages most affected by the development could end up in the minority, and thus, their genuine objections could be overruled. Though the FRA does not clearly stipulate the requirement for permission from all gram sabhas, it aligns with the spirit of the law. Interpreting the law any other way defeats its intent.
-
-Persons of forest, prisoners of men: How orangutans turn up in IndiaTribal rights organisations and Opposition parties have criticised MoTA’s move to distance itself from the issue – saying it falls outside the ministry’s purview – and demanded a withdrawal of the memorandum. The organisations contend that the ministry’s position favours big corporations. Questioning the argument against consent-related delays, they have noted that protracted official procedures also contribute to the pendency. Instead of diluting environmental laws and tribal rights, the government must strengthen them. It cannot let enforcement slip when these protections are under severe pressure on multiple fronts.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/forest-rights-and-consent-of-convenience-4145323)
-
----
-
-### From Kerala pappadam to Old Monk: When routine food and drug enforcement morphs into a crusade
-*Deccan Herald · Opinion*
-
-The Kerala pappadam has always been different. It puffs up in boiling oil, forming bubbles on its surface and turning crisp within a minute, unlike other varieties. That bubbly texture makes it a special dish in a Kerala sadhya.
-
-Not any more, perhaps. If the Food Safety and Standards Authority of India (FSSAI) has its way, this distinctive pappadam could become a thing of the past. The agency has stipulated that, irrespective of where they originate, pappadams should not have a moisture content exceeding 15% to ensure a good shelf life. That could stop Kerala pappadams from puffing up and forming their characteristic bubbles.
-
-Across the country, the state Food and Drug Administrations (FDAs) appear to have gone into overdrive. In Maharashtra, this renewed enforcement has acquired a face and a name: Tukaram Mundhe, the state FDA commissioner. Since taking charge in May, Mundhe has turned food and drug safety enforcement into a highly visible public campaign. Reuters reported in August that he had led more than 3,000 raids, ranging from street vendors and ordinary eateries to luxury restaurants and major chains. The campaign has resulted in licence suspensions and made Mundhe something of a folk hero among consumers frustrated by years of lax enforcement.
-
-Persons of forest, prisoners of men: How orangutans turn up in IndiaMundhe’s surprise catch was Old Monk. His team questioned whether the famous Indian rum met the regulatory definition of rum and acted against its sale following an inspection of the manufacturer’s Khopoli plant. The issue has now reached the Bombay High Court, where FSSAI has argued that some variants cannot be sold as rum because, according to its submission, the product uses neutral spirits and rum-flavouring rather than meeting the regulatory characteristics of rum.
-
-That has disappointed millions of Old Monk drinkers, who may now feel they were being sold something as rum that did not meet the regulatory definition of rum. It could even lead to consumer complaints from customers who have diligently retained their bills of purchase.
-
-Maharashtra is now beginning to look less like an isolated enforcement story and more like a model other states are following.
-
-In Karnataka, the first targets were not obscure roadside stalls. In August, the state Food Safety and Drug Administration sent 30 teams into 26 three-star and five-star hotels in Bengaluru. They found expired food, fungus-affected vegetables, improperly stored meat, and other violations. More than 500 kg of food was seized or destroyed.
-
-Then, the regulator moved into the new frontier of food retail: warehouses. Two Amazon facilities in Bengaluru were raided after an investigation uncovered expired and mislabelled food products. Reports suggested that food items worth about Rs 60 lakh were seized, besides medicines stored without a valid licence. Amazon has said it is reviewing the findings. Last week, a special police team arrested a pharmacy owner in Bengaluru in connection with the supply of counterfeit drugs.
-
-The symbolism is hard to miss. The regulator is no longer standing at the end of the food chain, waiting for a consumer complaint. It is moving upstream, into the warehouses and distribution systems through which millions of consumers now receive what they eat.
-
-Incidents that emerged from Gujarat early this year provided an uglier picture of why such enforcement matters. In February, investigators in Sabarkantha uncovered a unit allegedly manufacturing synthetic milk by mixing water with milk powder, oils, caustic soda, detergent powder, and urea. The operation was reportedly supplying spurious milk and buttermilk to villages for years. It was not an isolated episode. In August, 7,150 litres of suspected adulterated milk, along with 120 kg of vanaspati and 15 kg of milk powder allegedly being used in the preparation of synthetic milk, were uncovered.
-
-What prompted the urgency?
-
-The recent cough-syrup tragedies may have finally woken up the sleeping tiger, beginning to change how FDAs function over the past year. In 2025, more than 20 children in Madhya Pradesh died after consuming contaminated Coldrif syrup. Laboratory analysis found extremely high levels of diethylene glycol, a toxic solvent.
-
-The horror is that we have seen this before. In 2022, contaminated cough syrups manufactured in Haryana were linked to the deaths of children in The Gambia. A United States Centers for Disease Control and Prevention investigation subsequently concluded that medications contaminated with diethylene glycol or ethylene glycol imported into The Gambia had caused the cluster of acute kidney injuries. The World Health Organization had earlier identified unacceptable levels of the toxic contaminants in four India-made syrups. These alarms should have been enough to make the phrase “drug quality control” synonymous with public-health emergency. But they did not.
-
-What is significant about the ongoing state FDA actions is that the regulators are willing to enter territory that was once regarded as too commercially sensitive to touch. But the question is: where were the regulators so far? The Food Safety and Standards Act is not new. The Drugs and Cosmetics Act is not new. The powers of inspection, sampling, seizure, suspension, and prosecution are not new. Therefore, we should ask a fundamental question: why had ordinary enforcement become so unusual that the enforcer himself became the news?
-
-A regulator should not become a hero merely because he or she conducts the inspections they were appointed to conduct. We should not celebrate an FDA commissioner as a crusader for doing what the institution is bound to do.
-
-The State is supposed to stand between the consumer and the market when the consumer cannot possibly know what is inside the product being sold to them. Food safety is not a bureaucratic formality. Drug quality is not an industry compliance issue. They are public-health functions.
-
-The writer is the author of The Silent Syndicate: How Big Finance is Destroying India’s Healthcare.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/from-kerala-pappadam-rules-to-old-monk-scrutiny-when-routine-food-and-drug-enforcement-morphs-into-a-crusade-4145319)
 
 ---
 
