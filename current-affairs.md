@@ -1,3 +1,428 @@
+## 14 December 2026
+
+### Neighbours allegedly cleared 7,000 sq ft of woodland and excavated a road on another family's property; Bermuda court orders removal of encroaching structures
+*TOI World Desk · world*
+
+A property dispute between neighbours in Paget, Bermuda, has resulted in a Supreme Court ruling that found one homeowner responsible for removing trees and vegetation from adjoining land and excavating a roadway without permission.
+
+The case was brought by Samuel Andrew Banks, owner of Gatewood at 17 Inglewood Lane, against his neighbours Simon Storey and Deirdre Storey, who own Long House at 13 Inglewood Lane. The court found that Simon Storey had removed or arranged the removal of trees from a woodland reserve on Banks’ property, while also finding that construction carried out by the defendants encroached onto the land. The judgment ordered the removal of the encroaching construction and awarded Banks damages, with the amount of some compensation to be determined separately.
+
+## How the dispute between the neighbours began
+
+Banks said he became aware in June 2021 that work had been carried out on his property without his permission. His claims included the removal of mature trees and other vegetation, the excavation of a roadway and landscaping work that altered the woodland area.The properties, Gatewood and Long House, share a boundary. The disputed woodland reserve straddled that boundary, with part of the area belonging to each property.
+
+The defendants argued that the work was connected to clearing damage caused by Hurricanes Fay and Gonzalo in 2014. Storey said fallen trees and debris had created safety concerns and that he had undertaken maintenance and replanting work on his property.
+
+## Court rejects hurricane damage explanation
+
+Chief Justice Larry Mussenden considered witness testimony, expert evidence, photographs, satellite images and landscaping records. The court accepted that the hurricanes had caused some damage to trees in the area but did not accept that they alone explained the removal of vegetation from Banks’ land.The judgment noted that satellite images taken shortly after the hurricanes did not show a significant reduction in the number of trees in the disputed woodland area. Images from 2015, however, showed the development of the excavated roadway and the clearance of trees.The judge found that Storey had removed, or caused to be removed, a wide range of trees in the woodland reserve. The court held that this amounted to trespass, nuisance and conversion of the vegetation.
+
+It also rejected Storey’s account that the trees had been removed solely because they were damaged by the storms.
+
+## Survey evidence put the cleared area at 6,000 to 7,000 square feet
+
+The judgment records that Banks’ lawyer relied on survey evidence estimating the affected woodland area at approximately 6,000 to 7,000 square feet. This figure should be understood as an estimate presented through the survey evidence, rather than an exact measurement independently established by the court.The court also considered evidence from a horticultural expert, who said the removal would have involved a combination of machinery and manpower. The expert explained that creating a roadway would have required vegetation to be removed and the ground compacted, damaging the woodland environment.The court found the defendants liable in connection with the removal of trees and vegetation from the portion of the reserve on Banks’ property.
+
+## Court orders removal of encroaching construction
+
+The dispute also involved construction that extended beyond the Storeys’ property boundary and onto Gatewood. The defendants admitted that the construction encroached on Banks’ land.The court awarded Banks damages for the construction trespass and granted a mandatory injunction requiring the defendants to remove the construction where it crossed onto his property. The order also allowed them to enter Gatewood for the limited purpose of carrying out the removal, without that access itself giving rise to a fresh trespass claim.The judgment separately dealt with the excavated western access roadway. The court found that the defendants had trespassed by creating it on Gatewood. The roadway had been backfilled by December 31, 2023, and the court awarded Banks damages in relation to the backfill materials deposited there.
+
+## Restoration costs and other claims
+
+The court also addressed the cost of restoring the damaged woodland. It awarded Banks an indemnity for the reasonable costs of implementing a Conservation Management Plan covering specified areas of the reserve.
+
+The judgment discussed restoration costs estimated at approximately $1.2 million, subject to adjustments and exclusions, and said the parties would be heard on the reduced costs of an amended plan.The judgment was not entirely one-sided. The court also considered claims brought by the Storeys concerning alleged encroachments by Banks, including utility cables and a boundary fence. It granted the defendants some limited relief in relation to Banks’ own encroachments.
+
+## Removal order stayed pending appeal
+
+Although the Supreme Court ordered the Storeys to remove the construction encroaching on Gatewood, that part of the order was subsequently put on hold. The Storeys filed a notice of appeal on June 2, 2026, and Chief Justice Mussenden granted a stay of execution on August 18, pending the appeal's determination. He said removing the construction before the appeal was decided could result in wasted costs if the Storeys succeeded.
+
+The court also stayed the proceedings to determine the amount of damages. The stay did not overturn the original findings of liability; it paused enforcement of the removal order and the damages proceedings while the appeal remained unresolved.
+
+---
+
+### Modi-Trump meeting: Why may India-US trade deal remain unsigned, what is holding it up?
+*Pramode Mallik · general*
+
+All eyes are set on the meeting between PM Narendra Modi and US President Donald Trump on the sidelines of the G-20 Summit in Miami. What may happen? Will the India-US Bilateral Trade Agreement be signed?
+
+Donald Trump with Narendra Modi at White House. (File Image: @PMOIndia)
+
+Will the officials from India and the US sign a trade deal in the presence of  Prime Minister Narendra Modi and President Donald Trump on the sidelines of the G-20 Summit? Diplomatic activity has increased, and the commerce ministry mandarins of the two countries are working hard. However, analysts believe the India-US Bilateral Trade Agreement (BTA) is unlikely to be signed during this visit. 
+
+## **India-US Bilateral Trade Agreement**
+
+Commerce Minister Piyush Goel and External Affairs Minister S Jaishankar have claimed many times that almost all issues have been resolved; only a few stumbling blocks are yet to be removed before the deal is signed. Despite tall claims from both sides, the trade agreement will not be signed on the sidelines of the G-20 Summit.
+
+Though top officials and diplomats on both sides are tight-lipped, it seems that opening India's farm sector is a complicated and difficult-to-resolve issue. While Washington insists that New Delhi must open its big agricultural sector, New Delhi has refused. The US wants to sell its wheat, soybeans, canola oil, cotton, meat, and dairy products to India. 
+
+> PM @narendramodi met German Chancellor Friedrich Merz on the sidelines of the G20 Summit in Miami. The two leaders discussed an ambitious roadmap for the next decade of the India-Germany Strategic Partnership, with a focus on trade, investment, advanced manufacturing, semiconductors and critical minerals. They also agreed to deepen cooperation in defence co-development and co-production. @bundeskanzler
+> 
+> — PMO India (@PMOIndia) December 14, 2026
+
+##  **India-US trade negotiations**
+
+The significance of the issue can be gauged by a few of the points:
+
+-   US soybean oil exports to India reached about $213 million in 2025. 
+-   India has not yet allowed imports of whole soybeans, which face strict restrictions. 
+-   There are separate rules governing genetically modified crops. 
+-   India imported 16.9 million tonnes of edible oil worth $19.5 billion in 2025–26. It includes palm, soybean, and sunflower. 
+-   Washington wants to export canola oil in a big way. 
+-   India imported about 1.1 million tonnes of raw cotton, worth $1.9 billion in Financial Year 2025. 
+-   However, US cotton exports to India stood at about $389 million during this period.
+-   Washington asserts that India must buy more cotton to narrow the trade gap.
+-   India is the world's biggest producer of dairy products and protects its market. 
+-   However, US dairy exports to India stood at $90 million in FY 2025.
+-   Washington wants to sell more dairy products to India. 
+
+## **India-US trade deal**
+
+Analysts believe that, keeping in mind the agriculture lobby and the forthcoming Punjab Assembly Election, the BJP-led Narendra Modi government will not budge on opening its farm sector. Though PM Modi promised to double the income of farmers a few years back, the lot of farmers has not changed. With increasing input costs and decreasing margins, farmers' condition has worsened. It is believed that India would not succumb to US pressure. 
+
+> WATCH | United States | Prime Minister Narendra Modi receives a warm welcome from the members of the Indian diaspora as he arrives at a hotel in Miami. PM Modi will attend the 21st G20 Leaders’ Summit
+> 
+> Adopting a carrot-and-stick policy, the Donald Trump Administration has clarified that it would put India under 17% basic tariffs if the BTA is signed; otherwise, it will have to pay the tariffs of 25%. A base tariff of 25% may expose India to a disadvantage vis-à-vis countries like Indonesia and Vietnam. However, it will be better placed compared to China. 
+> 
+> ## **Modi-Trump meeting**
+> 
+> PM Modi will meet Trump on December 15, 2026, in Miami on the sidelines of the G-20 Summit. Hosted by the US president, the 21st G20 Leaders' Summit on December 14 and 15 will have three sessions on growth and deregulation, energy abundance, and innovation.  Foreign Secretary Vikram Misri told reporters that PM Modi would attend all these sessions. He added, "I can assure you that we are more or less in a round-the-clock negotiation mode right now. But I would also say that most of the negotiation has been completed; the final few details are left to be done."
+
+---
+
+### ‘Check History’: Amit Shah defends ‘Kathmulla’ remark, cites Nehru-Era Parliamentary translation
+*ET Online · business*
+
+Union Home Minister Amit Shah on Monday targeted the Congress and Samajwadi Party (SP) over their alleged praise of Pakistan’s founder Muhammad Ali Jinnah, while defending his use of the term “kathmulla” during a recent parliamentary debate. Addressing the BJP’s Vijay Sankalp Sammelan in Agra, Shah said people in Uttar Pradesh would not forgive those who sought to glorify Jinnah, whom he blamed for the Partition of India. Indianews updates  
+“Jinnah divided Bharat Mata into three parts. If the Congress and SP see a great leader in him, then keep your faith to yourself. The country’s people are not with you,” he said.  
+Referring to a Congress leader’s remark, “Jinnah ko naman”, during Rahul Gandhi’s recent rally in Mathura, Shah said Jinnah had no place in Uttar Pradesh or India.
+
+---
+
+### India-US trade pact nears finish line, signing may take 2-3 months: Commerce Secretary
+*India Today Business Desk · general*
+
+India and the US are close to finalising the first phase of their trade agreement, but the deal is unlikely to be signed immediately. Commerce Secretary Rajesh Agrawal said negotiations are in the final stages, but both countries will have to wait for the outcome of ongoing US trade investigations before signing the agreement.
+
+"We are very close on the India-US trade deal and negotiations on the legal agreement are in process based on the agreed broad framework," Agrawal said on Monday. However, he added that the signing could take another two to three months.
+
+His remarks come amid expectations of a possible announcement on the trade pact during Prime Minister Narendra Modi's meeting with US President Donald Trump on the sidelines of the G20 Summit in Miami.
+
+### INDIA-US TRADE DEAL NEARLY READY, BUT SIGNING TO TAKE TIME
+
+Agrawal said most issues have been resolved and negotiations are now focused on the legal agreement. However, the final signing will depend on the outcome of the US Section 301 investigations.
+
+The US has launched two such investigations, including one 
+
+"This process takes two to three months. So, I assume signing of the deal will be linked around those kinds of timeframes," Agrawal said.
+
+He added that India wants the findings of the investigations to be included in the final agreement. The US proceedings are quasi-judicial in nature, which means the outcome cannot be decided in advance.
+
+"We have to wait for the outcome there and then maybe plug in the final deal and sign it," he said.
+
+### US TARIFF INVESTIGATIONS HOLD UP FINAL AGREEMENT
+
+The trade negotiations have also been affected by changes in the US tariff framework. The broad framework for the agreement was announced in February and agreed upon by both countries.
+
+However, the US Supreme Court later struck down the Trump administration's country-specific reciprocal tariffs, which had formed the basis of the negotiations.
+
+Agrawal said the absence of those tariffs has raised questions about the underlying basis of the proposed trade agreement.
+
+Following the court's decision, the US initiated investigations into forced labour and excess capacity under Section 301.
+
+The US has imposed tariffs on Indian goods under the forced labour probe and proposed additional duties following the excess capacity investigation. These tariffs could be lowered if the two countries reach a trade agreement.
+
+Agrawal said the outcome of these investigations would influence the final terms of the pact. He added that the agreement would have to factor in their findings before it could be signed and implemented.
+
+India and the US have been negotiating the Bilateral Trade Agreement (BTA) since March 2025. Both sides finalised the framework for an interim agreement in February this year.
+
+Commerce and Industry Minister Piyush Goyal is accompanying Prime Minister Narendra Modi on his US visit, amid expectations of an announcement on the substantial completion of the first phase of the trade agreement.
+
+Earlier this month, chief negotiators from both countries held discussions on the pact. On December 8, Goyal had said negotiations on the finer details were in their final stages and expressed confidence that the agreement would benefit Indian industry.
+
+Agrawal said the broad framework agreed upon by both sides remains the basis for negotiations. The legal agreement is now being worked out, but the final signing and implementation will depend on the US investigations.
+
+On the possibility of an announcement during the Modi-Trump meeting, he said India and the US were very close to an agreement, but made it clear that an announcement would not mean the deal had been formally signed.
+
+\- Ends
+
+With inputs from PTI and ANI
+
+---
+
+### UltraTech Cement to invest ₹13,800 crore for production capacity expansion
+*Reuters · business*
+
+##### CRUDEOIL   7,178.00
+
++ 32.00
+
+##### SILVER   151,481.00
+
+ -2,143.00
+
+##### CRUDEOIL   7,178.00
+
++ 32.00
+
+##### CRUDEOIL   7,178.00
+
++ 32.00
+
+1.  Home 
+2.  Companies 
+
+## The expansion will ⁠include new cement plants and additions to existing facilities ​across the ‌country
+
+Updated - December 14, 2026 at 07:36 PM.
+
+‌UltraTech Cement said its ⁠board approved an investment of ₹13,779 crore ($1.49 billion) ‌to add 30 million tonnes ‌per annum (mtpa) of ‌cement production ⁠capacity. | Photo Credit: AMIT DAVE
+
+‌UltraTech Cement said ​on Monday its ⁠board approved an investment of ₹13,779 crore ($1.49 billion) ‌to add 30 million tonnes ‌per annum (mtpa) of ‌cement production ⁠capacity.
+
+The expansion will ⁠include new cement plants and additions to existing facilities ​across the ‌country, with the additional capacity to be commissioned in phases ‌between fiscal year ​2029 and fiscal year 2031, the company ⁠said in a press release.
+
+The investment ‌builds on 32.8 mtpa of capacity already under development, which is scheduled to come online by ‌fiscal year 2028.
+
+Once both expansions ​are completed, UltraTech's grey cement capacity in ⁠India will rise to ⁠267.5 mtpa from 204.7 mtpa currently.
+
+Published on December 14, 2026
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+---
+
+### Air India's new flagship jet has flat beds and privacy doors
+*ET Online · business*
+
+Air India is bringing a premium long-haul flying experience with its new flagship aircraft, featuring business-class flat beds and privacy doors. The upgraded cabin focuses on passenger comfort, personal space and luxury. Take a closer look at the aircraft's modern interiors and discover what travel...
+
+[Read full article](https://economictimes.indiatimes.com/news/short-videos/air-indias-new-flagship-jet-has-flat-beds-and-privacy-doors/videoshow/136731158.cms)
+
+---
+
+### BJP harps on gains, oppn counts its pains: 5 ways delimitation could impact 2027 UP polls
+*Priyanka Mukherjee · regional, india*
+
+5 ways delimitation could shape UP elections 2027
+
+The government won the numbers battle over delimitation in Parliament, but the battle over the narrative is far from over. Though delimitation will not come into effect before the 2027 Uttar Pradesh assembly elections, it is already setting the agenda for the high-stakes contest.
+
+From how many seats UP should get in Parliament to how new constituency boundaries could affect Dalits and Muslims, the arguments that played out during the delimitation debate are set to dominate the election campaign as well.The passage of the delimitation bills in Parliament has already exposed the fault lines within the INDIA bloc. While a united opposition had defeated the government's attempt to push through the legislation in April, the Congress found some of its key allies, including the DMK and NCP(SP), backing the government when the bills were brought back in November.While the BJP has highlighted how UP's Lok Sabha representation will increase from 80 to 120 seats, Samajwadi Party chief Akhilesh Yadav has argued that the state stands to be the biggest loser. His argument is that given UP's population, the state would have got far more seats had delimitation been based on fresh Census figures.
+
+How different delimitation scenarios could alter UP's Lok Sabha results using the same 2024 votes.
+
+The debate has also given the BJP an opportunity to make women's representation a key election issue while questioning the SP's commitment to women's empowerment and social justice.
+
+Meanwhile, the delimitation vote has put Asaduddin Owaisi and Chandrashekhar Azad, who recently joined hands to bring Dalit and Muslim voters together, in a tight spot. Both leaders may have a tough time explaining their conduct during the parliamentary vote to their core supporters.So, while the delimitation bills have been passed, the debate is far from over. Parties in Uttar Pradesh will now have to explain to voters not just what the state stands to gain or lose from the exercise, but also why they took the positions they did in Parliament.Here are five ways the delimitation debate could shape the 2027 Uttar Pradesh assembly elections.
+
+## **SP, Congress play hardball over seat-sharing**
+
+Though the SP and the Congress stood together against the delimitation bills, the debate in Parliament brought some of the bitterness between the two allies to the fore.Referring to the DMK's decision to support the legislation, Akhilesh took a dig at the Congress, suggesting that had the party known how to maintain friendships, the opposition could have been in power.
+
+He later clarified that a true friend was someone who pointed out shortcomings and stressed the need for sacrifices to keep an alliance together.
+
+With seat-sharing talks underway, both parties are now hardening their positions.While the Congress has threatened to contest independently if the SP does not respond to its proposal by December 17, Akhilesh has dismissed the ultimatum, saying, "There is no deadline.
+
+In politics, deadlines are always pushed."The SP has gone ahead with announcing candidates, while the Congress has accused its ally of violating "alliance dharma". Leaders from both parties have also publicly questioned each other's contribution to their electoral success in 2024.Akhilesh's remarks during the delimitation debate and the subsequent public exchanges reflect the SP's insistence that the Congress acknowledge its position as the bigger party in UP.
+
+With both parties flexing their muscles, the bitterness could make it harder for them to reach a compromise.
+
+## **Owaisi faces fresh questions over his 'B-team' tag**
+
+One of the biggest challenges for Asaduddin Owaisi in successive elections has been to counter the allegation that the AIMIM indirectly helps the BJP by splitting Muslim votes. His decision to abstain from the delimitation vote has given the Congress and the SP fresh ammunition ahead of the UP elections.Only days before the vote, Owaisi had joined hands with Chandrashekhar Azad to launch the Samajik Parivartan Morcha, seeking to emerge as an alternative for Dalit and Muslim voters in UP.
+
+AIMIM's seat tally and vote share in assembly elections across Maharashtra, Uttar Pradesh and Bihar.
+
+Owaisi had himself warned in Parliament that delimitation could further reduce Muslim representation. Yet, when the bill was put to vote, he chose to abstain.Congress MP Imran Pratapgarhi accused Owaisi of helping the BJP, alleging that what was earlier an undeclared alliance had now become an open one. The decision also triggered discontent within the AIMIM's UP unit, with state general secretary Pawan Rao resigning from his post.Owaisi defended his decision, saying abstention was his constitutional right, and questioned why the Congress was targeting him instead of its own allies who broke ranks.Still, as the AIMIM tries to chip away at the SP's hold over Muslim voters in UP, Owaisi could face an uncomfortable question on the campaign trail: why didn't he vote against a legislation that he himself believes could weaken Muslim representation in Parliament?
+
+## **Chandrashekhar's disputed vote and the question of Dalit representation**
+
+Like Owaisi, Chandrashekhar Azad could face questions during the UP election campaign, though the circumstances surrounding his vote were different.The Nagina MP maintained that he had voted against the delimitation legislation, but parliamentary records showed that he had not voted in three divisions. He disputed the records and sought an inquiry.The controversy led to a public exchange with the Congress, with Chandrashekhar hitting back at Rahul Gandhi over questions raised about his commitment to protecting the Constitution. He alleged that Rahul was singling him out because he was a Dalit.
+
+The SP, too, questioned Chandrashekhar's stand, with senior party leader Azam Khan asking him to reconsider his position.With Chandrashekhar and Owaisi seeking to challenge Akhilesh's PDA (Pichhda, Dalit, Alpsankhyak) coalition, both leaders may have to explain their conduct during the delimitation vote to the very communities whose support they are seeking in UP.
+
+## **BJP, SP trade blows over what UP stands to gain or lose**
+
+The BJP and the SP are presenting two very different pictures of what delimitation means for Uttar Pradesh.While the BJP is highlighting the increase in UP's Lok Sabha seats from 80 to 120 and assembly seats from 403 to around 600, Akhilesh has accused the government of denying the state its rightful share of seats by not taking its current population into account."The very state that made them, the state that allowed him to become the Prime Minister that very state has been betrayed!" Akhilesh said, accusing the BJP of compromising UP's representation to get the bills passed.
+
+The SP chief has also alleged that the BJP would redraw constituencies to suit its own interests.
+
+SP chief Akhilesh Yadav argues that Uttar Pradesh stands to lose the most from the delimitation exercise.
+
+The BJP, meanwhile, has repeatedly used the opposition's stand on delimitation to question its commitment to UP's interests."The laws passed in Parliament will greatly benefit Uttar Pradesh, but we have seen how the Samajwadi Party opposed them," PM Modi said.The Prime Minister also accused the SP of wanting Uttar Pradesh to be divided because it could not win elections in the state in its present form.
+
+Union home minister Amit Shah explained that the constitutional ceiling of 500 assembly seats had been raised to 650 to accommodate the increase in UP's assembly strength without dividing the state.Taking the debate from Parliament to the UP assembly on December 12, chief minister Yogi Adityanath questioned why the SP was opposing legislation that would increase the state's representation and ensure more women in elected bodies.Interestingly, the delimitation debate has also exposed chinks within the Samajwadi Party.Two of its MPs, Neeraj Maurya and Rambhual Nishad, defied the party whip by skipping the crucial Lok Sabha vote. Days later, SP's Chandpur MLA Swami Omvesh broke ranks with the party and supported the legislation in the UP assembly, drawing praise from Yogi.Akhilesh has since accused the BJP of trying to poach SP leaders and asked his party members to record calls from BJP leaders inviting them to switch sides.
+
+## Women's reservation
+
+Women's empowerment was at the core of the BJP's pitch for the delimitation legislation, even though Parliament had passed the women's reservation bill three years ago, in 2023. Throughout the debate, the BJP accused the SP and the Congress of denying women their rights by opposing legislation that would ensure greater representation of women in Parliament and state assemblies.The SP and the Congress, however, maintained that their opposition was not to women's reservation but to linking its implementation with delimitation.
+
+Both parties questioned why the government could not implement the 33% reservation provided for under the 2023 law without increasing the existing strength of Parliament and state assemblies.
+
+If Uttar Pradesh’s seats in the Lok Sabha increase from 80 to 120, 40 seats will be reserved for women. On the one hand, initiatives are being taken to increase women’s political participation. At the same time, on the other hand, efforts are being made to make them economically self-reliant through schemes such as the CM Kamal Yojana.
+
+Uttar Pradesh chief minister, Yogi Adityanath
+
+In Uttar Pradesh, the BJP has highlighted how the legislation would pave the way for the state to have 40 women MPs and around 200 women MLAs. Akhilesh, meanwhile, has demanded 50% reservation for women, with adequate representation for those from backward, Dalit and Muslim communities.With the UP elections approaching, Akhilesh has now challenged the BJP on the distribution of tickets."We will give more women candidates than the BJP," the SP chief said."If you had to do delimitation, why hide behind women's reservation? You could have brought delimitation as a separate bill ... They were more interested in delimitation than women's reservation," he added.The competition for women voters in UP, however, goes well beyond reservation.
+
+The Yogi Adityanath government recently announced the CM KAMAL Yojana, under which over three crore women are set to receive Rs 10,000 each in the first phase. It has also rolled out the Rani Lakshmibai Scooty Scheme for meritorious girl students.
+
+The SP, meanwhile, has promised annual financial assistance of Rs 40,000 for elderly women if voted to power. The Congress had made women central to its 2022 UP campaign with Priyanka Gandhi Vadra's 'Ladki hoon, lad sakti hoon' slogan, promising 40% of election tickets to women.There is a reason why parties are going all out to woo women voters. Women have consistently recorded higher voter turnout than men in UP assembly elections since 2012.With women's reservation unlikely to come into effect before the 2027 polls, how many women the parties actually field, and from which constituencies, could become as important a talking point as their welfare promises.The delimitation debate may have ended in Parliament, but the arguments over who gets represented, whose interests have been protected and who stood with whom are far from settled.Uttar Pradesh is now set to become the first major electoral test of delimitation politics. The state will vote on the old electoral map in 2027, but it will do so amid a fierce debate over the one that is yet to be drawn.
+
+---
+
+### Kanpur man steals women's undergarments from neighbour's rooftop, act caught on CCTV
+*India Today Trending Desk · general*
+
+A Kanpur family was left shocked after CCTV footage showed a neighbour sneaking onto their rooftop and stealing women's undergarments. The family had been trying to figure out who was behind the repeated incidents before checking the rooftop cameras and identifying the man.
+
+The incident came to light in the Gujaini area, where a mother-in-law and daughter-in-law had noticed their undergarments going missing from the rooftop, where they would hang them out to dry after bathing. The family had been dealing with the incidents for several days and was initially unable to identify the person responsible.
+
+The situation took a disturbing turn when the missing garments began reappearing on the terrace after allegedly being subjected to obscene acts. The daughter-in-law eventually told her husband about what had been happening.
+
+When the undergarments went missing again on Saturday, the family checked the CCTV footage installed on the rooftop. The recording allegedly showed a neighbourhood resident, identified as Anshu, entering the terrace, taking the garments and later throwing them back.
+
+Watch the video here:
+
+The husband and the women confronted the man after identifying him in the footage. However, he allegedly became aggressive and attempted to pick a fight.
+
+The mother-in-law subsequently lodged a complaint at Gujaini police station, while her son handed over the CCTV footage to the police. The family has also asked investigators to examine the accused's mobile phone to check whether he had recorded any videos of the women.
+
+Gujaini police station in-charge Arvind Pathak said a complaint had been received and the CCTV footage would be examined. He added that when police went to question the accused, they found his house locked, as he had left. The police will investigate the matter and take appropriate legal action.
+
+_**(With inputs from Ranjay Singh)**_
+
+\- Ends
+
+---
+
+### Youth, art & new perspectives: The Student Biennale reflects the future of Indian art
+*Shivika Manchanda · regional*
+
+The framework positions art as a vital mode of learning through four themes: reflection, rejuvenation, renewal, and resilience.
+
+Rooted in the Upanishadic philosophy of Tat Tvam Asi (You Are That), ceramist Rahul Kumar’s curatorial vision for the Student Biennale explores the bond between the self and the world.
+
+The framework positions art as a vital mode of learning through four themes: reflection, rejuvenation, renewal, and resilience. Departing from traditional exhibitions that prioritise finished perfection, the initiative’s selection process looks beyond technical accomplishment alone. Instead, curators have placed significant value on the depth of thought and underlying ideas driving each piece, carving out vital space for experimentation and works-in-progress that are still actively evolving.
+
+Shefali Varma
+
+Guided by Shefali Varma, chairperson of the Ardee Foundation, the initiative seeks to nurture meaningful cultural engagement among youth. Explaining the concept behind the living wall project, Rahul shared, “Across the 108 days of the exhibition, college art students from across NCR will organically paint this wall with no rules, no plan, and no right or wrong. It’s a collective project where the students won’t even meet each other – each new batch will simply walk in, make sense of what’s been left behind, and add to it.
+
+By the end of the Biennale, what they create will stand as art for tomorrow.”
+
+Rahul Kumar and Jayasri Burman
+
+‘We want people who feel deeply and have the courage to express those thoughts’For the Student Biennale, which showcases works by 108 students, the selection process began with an open call that received entries from across the country. Rahul Kumar says he was conscious that the participants were students pursuing BFA or MFA courses and did not expect every work to be fully resolved.
+
+“I was not looking for completely resolved works or fully evolved artistic practices. I was more interested in seeing whether they were thinking, whether they were beginning to explore and express deeper ideas.
+
+We want people who feel deeply and have the courage to express those thoughts and put them out there. A command over the medium and the process is important, but that was not my primary consideration.”He shares, “A line that hesitates, a colour not yet resolved, a question left deliberately open...
+
+I see these as signs of thinking in progress, and they deserve to be taken just as seriously.”
+
+The framework positions art as a vital mode of learning through four themes: reflection, rejuvenation, renewal, and resilience.
+
+‘Hope more people in India become aware of our art institutions and make art a part of their plans’
+
+For Shefali Varma, the initiative also addresses the gap between art education and the professional art world. Having spent 25 years in education, she says she has seen how young artists often struggle to find opportunities and connections after graduating.
+
+She shares, “These students are the future of Indian art. We do not have to wait to see what Indian art will look like in 20 years. This may not be at the same level of maturity that their work will reach two decades from now, but these young artists will become something in 20 years.
+
+” Adding that she hopes one day all city biennales can be connected, Shefali said, “When you land in a country abroad, visiting MoMA, the Guggenheim or Tate is often on your list. Here in India, people are not necessarily putting the NGMA or Lalit Kala Akademi on their list of places to visit. I hope more and more people become aware of these institutions and begin to include art in their travel plans.”
+
+---
+
+### Lower soyabean arrivals drag meal output down in Oct-Nov
+*BL Bengaluru Bureau · business*
+
+Soybean arrivals in the first two months of oil year 2026-27, starting October, were down by 9 per cent. | Photo Credit: SHASHI SHEKHAR KASHYAP
+
+Soybean arrivals in the first two months of oil year 2026-27, starting October, were down by 9 per cent at 30 lakh tonnes (lt) against 33 lakh tonnes (lt) a year ago.
+
+As a result, soybean meal production was down 7.23 per cent at at 15.01 lt over 16.18 lt a year ago, as per the latest supply and demand estimates released by the Soyabean Processors Association of India (SOPA).
+
+Soyabean crushing was down at 19 lt during Oct-Nov this oil year against 20.50 lt a year ago.
+
+Offtake of soyabean meal by the domestic food and feed segment was up during the first two months, while the exports were down.
+
+## Feed offtake up
+
+Feed sector offtake was up 6.97 per cent at 11.5 lt against 10.75 lt a year ago. Similarly, the food sector offtake was up at 1.55 lt (1.50 lt in same period last year). Exports were down 32.6 per cent at 2.25 lt (3.34 lt).
+
+SOPA has estimated a soyabean output at 107.93 lt for the oil year 2026-27, down 2.1 per cent against 110.26 lt. Imports of soyabean for the oil year 2026-27 were at 5 lakh tonnes against 11.87 lt a year ago.
+
+Soyabean prices are hovering above ₹7,000 per quintal, up from ₹6200 levels in early October across various mandis on strong buying interest. Soyabean prices are hovering up by about a fourth over the minimum support price lvels of ₹5708 per quintal.
+
+Published on December 14, 2026
+
+---
+
+### SC gives Centre 48 hours to block websites allegedly promoting suicide methods
+*Rajeev Singh · regional, india*
+
+The order follows concerns raised by a National Task Force (NTF). (Generative image)
+
+The Supreme Court on Monday directed the Centre to take down five websites allegedly promoting discussions on suicide methods within two days, after being informed that the platforms were exposing vulnerable students to content encouraging self-harm.A bench of Justices JB Pardiwala and R Mahadevan was told that the websites allegedly attracted students experiencing mental distress and provided space for discussions about ways to die. The judges asked the government to ensure their removal, though the names of the websites were not disclosed in court.The order follows concerns raised by a National Task Force (NTF), which had flagged an anonymous online forum allegedly hosting discussions on suicide and providing information about obtaining substances, assisted suicide and voluntary euthanasia.On November 30, the court had sought responses from the Centre, the Central Bureau of Investigation, the Delhi Police Commissioner and the Delhi government on the risks posed by such platforms and the unregulated online sale of sodium nitrite, a chemical allegedly promoted on the forum as a means of suicide.The NTF told the court that posts in which users expressed suicidal intentions had allegedly received encouragement from other members instead of being met with efforts to prevent self-harm.
+
+Although the forum reportedly has a separate section where members try to help people move away from suicidal thoughts, the task force said this did not sufficiently address the risks created by the wider circulation of content promoting suicide.The NTF has sought directions to block access in India to the forum and other websites carrying similar material. It has also asked the court to ensure that mirror websites cannot continue operating and that internet service providers, hosting companies, search engines and other online intermediaries take steps to restrict access.The task force has separately raised concerns about the sale of sodium nitrite through online retail platforms. It told the court that it had found an online listing offering the chemical without requiring buyers to verify their age or identity, produce a licence or disclose the intended use. The listing also allegedly lacked appropriate hazard warnings.Among the safeguards proposed by the NTF are stricter regulation of online and retail sales, mandatory verification of government-issued identity documents, recording the purpose of purchases, proper hazard labelling and warnings, and maintenance of stock records by sellers.The bench also extended the deadline for the task force to submit its final report to January 31, 2027. It directed the Ministry of Education to release Rs 5 lakh to meet the body's operational and functioning expenses.The NTF was established following a Supreme Court judgment on March 24, 2025, to examine the causes of student suicides and recommend changes to make educational institutions safer and more supportive.
+
+The court had expressed concern in September over the death by suicide of a 31-year-old research scholar at the Indian Institute of Technology (IIT) Delhi on August 22."We read in the newspapers about one more unfortunate incident of suicide. We hope the directions passed by us were followed," the bench had observed.Senior advocate Aparna Bhat, representing the NTF and assisting the court as amicus curiae, had informed the bench that a task force team visited IIT Delhi on August 27 to examine the circumstances surrounding the scholar's death.After speaking to students, faculty members and administrative staff, the team found that the scholar had been experiencing mental health issues.
+
+---
+
+### Trump hosts G20 leaders in Florida, eyes trade deals with India, Vietnam
+*Business Standard · business*
+
+Trump is trying to foster a feeling of goodwill at the summit, which will include a visit from Chinese President Xi Jinping and an appearance by Russian President Vladimir Putin via video call
+
+[Read full article](https://www.business-standard.com/world-news/trump-hosts-g20-leaders-in-florida-eyes-trade-deals-with-india-vietnam-126121401182_1.html)
+
+---
+
+### Govt banks stare at huge provisioning burden after SC pension ruling
+*Business Standard · business*
+
+Public sector banks face a sizeable one-time pension liability and higher recurring expenditure following the Supreme Court ruling, with implications for profitability and capital
+
+[Read full article](https://www.business-standard.com/industry/banking/govt-banks-stare-at-huge-provisioning-burden-after-sc-pension-ruling-126121401177_1.html)
+
+---
+
+### 'We don't look at name, status or brand': FDA's Tukaram Mundhe on Restaurant crackdown
+*ET Online · business*
+
+The Maharashtra FDA has suspended the licences of 25 food businesses in Mumbai, according to the FDA.They include Torii, the Khar restaurant owned by actor Shah Rukh Khan and Gauri Khan.The FDA said Blinkit, BigBasket and Subway outlets were also among them.The action followed inspections on Decembe...
+
+[Read full article](https://economictimes.indiatimes.com/news/india/we-dont-look-at-name-status-or-brand-fdas-tukaram-mundhe-on-restaurant-crackdown/videoshow/136730817.cms)
+
+---
+
+### Deeply worrisome: Govt as 2 Indians go missing after ship attack in Hormuz
+*India Today News Desk · general*
+
+India on Monday condemned the continuing attacks on commercial vessels in the region, calling them "deeply worrisome", a day after two Indian sailors went missing and three others were injured in a reported attack on a UAE-flagged vessel off the coast of Oman.
+
+The vessel, MSV Emirates 5, was carrying 11 Indian crew members when it reportedly came under attack near Khasab on Sunday (December 13).
+
+Six crew members were rescued safely, while the three injured sailors are undergoing treatment at a hospital in Khasab and are out of danger, the Ministry of External Affairs (MEA) said in a statement.
+
+"The continuing incidents of attacks on commercial shipping in the region are deeply worrisome and are condemnable," the ministry said.
+
+Calling for an end to attacks on commercial vessels and civilian infrastructure, India also sought the immediate restoration of unhindered maritime trade in the region.
+
+"The targeting of commercial shipping and civilian infrastructure in the region must end, and free and unimpeded navigation and commerce through the international waterways in the region, in keeping with international law, must be restored at the earliest," the MEA said.
+
+The ministry said the Indian Embassy in Muscat was in close touch with Omani authorities and the crew members and was extending all possible assistance. The MEA did not specify the nature of the attack or who was behind it.
+
+\- Ends
+
+
+---
+
 ## 13 December 2026
 
 ### MoRTH proposes EV battery Aadhaar rollout in 2028 despite Siam opposition
