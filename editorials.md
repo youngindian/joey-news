@@ -1,8 +1,246 @@
 # Editorials
 
-_Last updated: 2026-12-14 16:12 UTC_
+_Last updated: 2026-12-15 20:47 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
+
+## 16 December 2026
+
+### Mend the farm: on November’s retail inflation
+*The Hindu · Editorial*
+
+India’s November retail inflation print reveals no let-up in prices economy-wide, even as global crude values cooled and the rupee gained more than 2% against the dollar in the past month. Though wholesale-price pass-through takes time, CPI inflation rose from 6.09% in October to 6.17% in November. It is above the RBI’s upper tolerance limit of 6% for a second consecutive month and the highest in the 2024-base series. In the earlier 2012-base series, November’s rate is the highest since October 2024, when inflation was 6.21%. Wholesale inflation moderated from 12.29% to 11.92%, but remained in double digits for a third consecutive month. Food prices remain a primary driver of retail inflation. Consumer food price inflation increased from 8.94% to 9.04%, led by onions (117.87%), garlic (65.84%) and sugar (32.64%). The surge has hit rural households harder. Rural inflation was higher than urban inflation through 2026, except January, when it was marginally lower. The gap widened from 0.81 percentage points in June to 1.28 points in November. The same holds for food and beverages inflation. This segment carries greater weight in the rural consumption basket at 44.8%, compared with 34.2% in the urban basket. A rise in prices here would squeeze discretionary rural spending. Moreover, the likely impact of a strengthening El Niño on farm output could further strain rural incomes and employment.
+
+The moderation in wholesale inflation offers some relief. Inflation in crude petroleum and natural gas fell from 70.80% in October to 51.92% in November. Fuel and power, mineral oils, and coal and lignite inflation also moderated, potentially easing input and freight costs, although the pass-through to retail prices will take time. Yet, manufactured products, which account for 63.13% of the WPI basket, remain a concern. Food products inflation rose from 9.24% to 9.90%, and textiles from 13.67% to 13.87%. The external account adds to the risks. The November Indian crude basket averaged approximately $93.28 a barrel, against $119.91 in October, a decline of about 22%. Yet, the value of petroleum, crude and products imports almost doubled (90.14%) year-on-year, from $14.11 billion to $26.82 billion. November merchandise imports reached $91.71 billion, up 45.64% year-on-year. The combined merchandise-services trade deficit widened more than fourfold to $33.54 billion, from $7.74 billion. Meanwhile, the backlash against AI stocks in the U.S. helped bring foreign investors back into Indian markets, easing the pressure on the Indian rupee. However, with automakers announcing price increases, a return of inflation below the RBI’s 6% ceiling looks difficult in the near term, despite the central bank’s 50-basis-point repo-rate hike earlier this month.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/mend-the-farm-on-novembers-retail-inflation/article71818530.ece)
+
+---
+
+### Stress test: on India and the Azure outage
+*The Hindu · Editorial*
+
+A second Microsoft outage in five weeks, this time affecting its Azure cloud-computing infrastructure, once again disrupted multiple services worldwide. Its effects in India were apparently concentrated in civil aviation, including the airline, IndiGo. As with the Microsoft 365 outage in November, the latest incident highlighted the extent to which the national physical economy rests on a small group of software companies and raised questions about regulating critical infrastructure and corporate liability vis-à-vis digital sovereignty. The incident lasted around 11 hours and struck a subset of Azure Storage clusters in roughly 30 service regions. Because Azure’s computational and data services maintain virtual disks, state data, and metadata on Azure Storage, the anomaly degraded at least a dozen downstream services as well, including Web Apps, Container Registry, and Azure Backup. In India, the DGCA had advised all airlines on December 10 to set up alternative systems to keep IT outages from interrupting service delivery. While this takes time, IndiGo has also responded clumsily to past disruptions. In fact, the DGCA’s reform programme for IndiGo after the December 2025 rostering crisis required it to upgrade its digital systems, and the DGCA must check the airline’s compliance with the orders.
+
+According to figures cited by the Competition Commission, Azure served a fifth of India’s cloud-computing market in 2024. The economics of cloud-computing favour larger firms, so even if India’s public institutions have empanelled several alternatives based within the country, it is problematic that a public accounting of whether these providers share underlying platforms or networking is lacking. The government has used Section 70 of the IT Act 2000 to protect critical information infrastructure in air traffic management and railway reservation but does not similarly protect commercial airlines’ reservation and departure control systems. Now, the government should convert the December 10 advisory into Civil Aviation Requirements and require airlines to maintain audited backups. It should also directly regulate important cloud providers akin to financial institutions, given the implications of artificial intelligence for IT. Finally, following a growing body of scholarship that proposes a ‘public cloud’, India should set up a national computing corporation that provides reliable, affordable computing infrastructure and maintains a strategic computing reserve for emergencies. Overall, the outages strengthen the case for India to move towards a mixed-ownership computing economy in which the private sector innovates and competes while the public sector owns and operates the foundational infrastructure, ensuring resilience, access, and economic power without nationalising the whole stack.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/stress-test-on-india-and-the-azure-outage/article71818491.ece)
+
+---
+
+### Climate justice must begin with the rights of children
+*The Hindu · Opinion*
+
+“Inheriting the climate: child rights, intergenerational equity and climate justice in India” was the theme of this year’s national conference organised by the National Human Rights Commission, on December 10, 2026, to mark Human Rights Day.
+
+Few themes could be more urgent. At its heart was the fundamental question: do India’s laws, institutions and remedies adequately protect children’s rights to clean air, safe water and a liveable climate? Are we doing enough to ensure an environment for India’s children in which they can grow and flourish?
+
+In New Delhi’s Vigyan Bhavan’s auditorium, filled with policymakers, researchers, regulators, members of the judiciary, lawyers, representatives of civil society, and young people, there was a palpable sense that these were no longer distant or abstract concerns, but a matter of rights, equity, and human development.
+
+For India’s 436 million children and adolescents, climate change is not a distant possibility. It is already here — rising temperatures in the daytime and at night, affecting their sleep and appetite, polluted air making children cough, heavy metals polluting their water, all constraining their opportunities to learn and grow. India ranked 26 out of 163 countries in UNICEF’s Children’s Climate Risk Index (2021).
+
+Children born in 2020 are projected to experience two to seven times more extreme weather events in their lifetime than those born in 1960. Between 2016 and 2021, India recorded 6.7 million child displacements due to weather events. These are not merely statistics. Behind each of these numbers is a child whose need for care, health, nutrition, education, and a sense of security are disrupted.
+
+[Read full article](https://www.thehindu.com/opinion/lead/climate-justice-must-begin-with-the-rights-of-children/article71819044.ece)
+
+---
+
+### Cause for optimism, not celebration
+*Deccan Herald · Editorial*
+
+The ‘substantial conclusion’ of negotiations on an Interim Bilateral Trade Agreement between India and the United States, announced on December 15 on the sidelines of the G20 summit in Miami in the presence of Prime Minister Narendra Modi and US President Donald Trump, marks the culmination of long and tough negotiations between the two countries.
+
+The joint statement signed by Commerce and Industry Minister Piyush Goyal and US Trade Representative Jamieson Greer marks progress toward the broader bilateral trade agreement. Both sides have described it as ‘mutually beneficial ’ and expect it to deepen ties across sectors ranging from energy to technology. The two countries will now complete their respective internal processes before the interim agreement is signed and enters into force. Its stated goal is to raise bilateral trade to $500 billion by 2030 from the current $240 billion, a very ambitious target that appears achievable if the interim framework is implemented well.
+
+AIKS warns India-US trade deal could hurt apple, cotton farmers; urges Centre to make full agreement publicAs per the agreement, eligible goods from India will face a 17% US tariff, which is lower than the rates proposed for Bangladesh, Indonesia, Vietnam, and China, though it remains in addition to US standard duties. More than 1,850 product categories are exempted from additional duties. Labour-intensive and MSME-dominated sectors that export goods worth around $30 billion to the US, including textiles and leather goods, stand to benefit from preferential access. Zero-duty treatment for smartphones and generic pharmaceuticals will continue, while auto components will receive tariff relief. Sensitive agricultural and dairy products, genetically modified foods, staple cereals, poultry, meat, and certain other farm items remain outside preferential US access. India also plans imports worth $500 billion over the next five years, with purchases of energy, aircraft and engines, GPUs, and coking coal expected to contribute significantly.
+
+Yet, caution is warranted. It is an interim and ‘substantial conclusion’, not the final agreement. There can be many a slip between the draft and the deal, especially given Trump’s unpredictability on trade matters. Legal processes must still be completed before the agreement enters into force, while the full tariff schedules and implementing texts have yet to be published. The devil will likely lie in the details. What has been agreed to is a statement of intent rather than a binding obligation. Geopolitical frictions, future US trade actions, non-tariff barriers or standards disputes could erode expected gains. Transparent publication of schedules and swift completion of formalities are essential before any political celebration is justified.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/cause-for-optimism-not-celebration-4255659)
+
+---
+
+### Course closures lay bare systemic flaws
+*Deccan Herald · Editorial*
+
+The closure of postgraduate programmes in traditional disciplines at Karnataka’s public universities should prompt a wider examination of the state's academic landscape. Higher Education Minister Basavaraj Rayareddy told the Legislative Council that at least seven state-run universities have discontinued nine postgraduate courses owing to inadequate enrolment. Physics and Botany, once sought-after subjects, are among them. Nrupathunga University has closed its Botany programme, while Tumakuru University has discontinued Physics.
+
+Bengaluru North University has dropped Journalism and Mass Communication, while Mangaluru University has suspended the course due to low demand. More than a temporary decline in admissions, these decisions reveal a shift in student aspirations, institutional priorities, and perceptions of academic value. The obvious explanation is the growing preference for professional qualifications. Yet thousands of engineering seats remain vacant, with demand concentrated in computer science and artificial intelligence. Some medical seats under the NRI quota have also gone unfilled.
+
+Seven Karnataka-run universities scrap nine PG courses Opportunities in the pure sciences receive far less attention, with many families unaware of careers in research, environmental science, materials science, statistics, and academia. Admission to leading research institutions often requires demanding entrance examinations, for which students receive little guidance. The shift in preferences alone cannot explain this decline in enrolment. Outdated curricula, inadequate laboratory facilities, faculty vacancies, and excessive dependence on guest lecturers have weakened postgraduate education. Low enrolment may also reflect unnecessary duplication of programmes across institutions. Private universities, meanwhile, have expanded rapidly, attracting students through superior infrastructure, stronger industry linkages, and more contemporary offerings.
+
+Closing courses may be unavoidable where enrolment is unsustainable, but it cannot replace reform. Karnataka, and indeed India, requires an independent review of higher education that examines the entire pipeline from school education to postgraduate research and employment outcomes. The consequences of fragmented policymaking are evident. Engineering seats lie vacant partly because capacity has expanded without adequate assessment of market needs, while some medical seats remain unfilled because of prohibitive costs.
+
+Educational authorities, universities, regulators, and research institutions largely operate in silos, with little co-ordination on curriculum design, capacity planning, affordability, skill development, or workforce needs. Students consequently make life-shaping decisions with limited information, while institutions respond to short-term enrolment patterns rather than long-term national priorities. Such a review must examine course-wise demand, fees, faculty strength, infrastructure, curriculum relevance, and graduate outcomes. Universities must modernise curricula, strengthen research facilities, integrate interdisciplinary learning, and build stronger industry linkages. Public institutions should collaborate, share facilities, and rationalise overlapping programmes rather than letting valuable disciplines disappear.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/course-closures-lay-bare-systemic-flaws-4255668)
+
+---
+
+### The fog of war has evolved: Why human judgement remains decisive in modern warfare
+*Deccan Herald · Opinion*
+
+The Indian Air Force Chief, at a recently held Defence Conclave, remarked that modern warfare was being pulled in two opposite directions — rapid autonomy at the tactical edge or the execution levels and centralised sensor fusion at the command centre or the highest levels — and managing this tension would define the battlespace of the coming decades. The air chief’s remarks were in the context of air-battles. However, his observation could be templated to all the genres of modern warfare.
+
+Each generation of military thinkers believes that it has found the technology that will finally clear the fog of war. Telegraphs, radio, satellites and networks — all were aimed at delivering clarity. As spin-offs, each also delivered more information, faster tempo, and new vulnerabilities. The coming decades will follow a similar pattern.
+
+Autonomous systems and decision making will act at the tactical edge, and centralised fusion will assemble the big picture at the strategic and operational levels.
+
+Many read this as the beginning of the end of human-centred command. On the contrary, the human element shall be more instrumental than ever before. As machines take over more of the ‘doing’ and the ‘seeing’, the burden on human judgement grows heavier.
+
+IAF has evolved into exceptional, network-centric force: IAF Chief AP SinghAs pointed out by the air chief, the emerging model has two poles. At the tactical level, units and sub-units will operate in contested electromagnetic environments where links to higher headquarters are jammed. They will have to sense, decide, and act on their own. At the higher levels, data from satellites, aircraft, drones, open sources, and sensors will be fused into a common operating picture, to be disseminated down the chain.
+
+These two poles pull in opposite directions, posing a leadership challenge. Autonomy at the edge demands decentralisation: trust, delegation, and tolerance for initiative. Fusion at the centre tilts to centralisation. The challenge for leadership is not which pole wins. It is how to hold both without letting one distort the other.
+
+The oldest vice of higher command is the urge to intervene. Modern fusion makes it irresistible. When a higher commander can watch a platoon’s engagement in near real time, the instinct to ‘intervene’ follows naturally. Orders from remote by overriding the judgement of the person who is on ground could be disastrous. Leaders who mistake a high-resolution picture on a screen for complete understanding will go wrong. The fused picture fed at the higher echelons should enable the tactical levels, rather than replace it.
+
+Armed forces have long advocated for a mission- or directive-style of command — the practice of giving clear intent and leaving subordinates free to decide execution. This attitude shall have to be developed among the leadership. When links fail, the battlefield gets compartmentalised, and there is no one to pass instructions. Either the junior leader has been trained, trusted, and equipped to act within intent, or the sub-unit freezes. The pervasive employment of drones in the Russia-Ukraine conflict has often forced squad leaders and their units to function independently for months on end.
+
+A few factors shall be crucial to address the challenges. First, the intent of the leadership must be clearer. Decentralisation works only when commanders express purpose, constraints, and acceptable risk with precision. Second, the trust must be built over time, rather than improvised under fire, in a culture that tolerates well-intentioned errors. Third, the leaders who delegate authority must accept responsibility, even for the outcomes they did not personally direct; against a culture of blame that scuttles the spirit of initiative on the part of the subordinates.
+
+At the edge, the junior leader will make decisions with consequences far beyond their rank. This changes what we must demand of them. What will matter is moral clarity and the ability to exercise judgement under ambiguities. Professional military education needs to adjust accordingly so that it builds up character and critical thinking.
+
+The gravest lacuna has often been a lack of a culture of candour. Truthful reporting must form the bedrock of the working ethos and admitting and reporting failures should be normalised rather than being stigmatised.
+
+The future of war will be shaped by machines at the edge and algorithms at the centre. However, the machines do not carry intent, and algorithms do not bear responsibility. These remain human burdens. Decisive elements that count will be the commander who defines a clear purpose, the junior leader who acts wisely when the network goes dark, and the leader who resists the urge to reach down.
+
+Technology will change how wars are fought; however, what will not change is what wins them. The winning factors continue to be character, trust, judgement, courage of conviction, and the moral authority of those who lead. The forces that understand this and invest in people as seriously as they invest in systems will be the ones that turn technological advantage into genuine strategic success.
+
+(The writer, an Indian Army veteran, teaches at OP Jindal Global University, Sonepat, Haryana.)
+
+Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.
+
+[Read full article](https://www.deccanherald.com/opinion/the-fog-of-war-has-evolved-why-human-judgement-remains-decisive-in-modern-warfare-4255665)
+
+---
+
+### Unity in diversity, a need of the hour: What Hinduism, Christianity and Islam teach us
+*Deccan Herald · Opinion*
+
+Unity in diversity means living together peacefully while respecting differences in religion, culture, language, ethnicity, and tradition. In today’s world, intolerance, prejudice, and misunderstanding often create conflict. Therefore, unity in diversity is not merely an ideal; it is the urgent need of the hour. It reminds us that although our beliefs and customs may differ, we all belong to one human family.
+
+Hinduism promotes respect for different paths to the divine. The Rig Veda declares, “Truth is one; the wise call it by various names.” This teaching acknowledges that people may understand and worship God in different ways while seeking the same ultimate truth. Another Hindu principle, “Vasudhaiva Kutumbakam,” means “The world is one family.” It encourages people to rise above divisions and treat everyone with dignity, compassion, and kindness.
+
+Christianity also emphasises unity, equality, and love. Jesus Christ taught, “Blessed are the peacemakers, for they shall be called children of God” (Matthew 5:9). This teaching gives believers a responsibility to promote reconciliation rather than conflict. The Bible also states, “There is neither Jew nor Gentile… for you are all one in Christ Jesus” (Galatians 3:28). Thus, Christianity teaches that social, cultural, and ethnic differences should never justify discrimination.
+
+In anganwadis, tribal children need food they can call their ownIslam similarly recognises human diversity as part of Allah’s divine plan. The Qur’an states: “We made you into nations and tribes so that you may know one another” (Qur’an 49:13). This verse explains that diversity exists not to create hostility but to encourage mutual understanding and cooperation. The Qur’an further commands Muslims to act with justice and righteousness toward those who live peacefully with them (Qur’an 60:8). Islam therefore promotes peaceful coexistence, respect, and justice for all people.
+
+These teachings demonstrate that Hinduism, Christianity, and Islam share important universal values. All three religions encourage love, compassion, justice, peace, and respect for humanity. Religious diversity should consequently be viewed as a source of enrichment rather than a cause of division.
+
+In educational institutions, workplaces, communities, people must learn to listen to one another and reject hatred, extremism, and discrimination. Interfaith dialogue and shared community service can build trust among followers of different religions.Unity does not require everyone to become identical; it requires people to remain different while working together.
+
+Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.
+
+[Read full article](https://www.deccanherald.com/opinion/unity-in-diversity-a-need-of-the-hour-what-hinduism-christianity-and-islam-teach-us-4255662)
+
+---
+
+## 15 December 2026
+
+### AI’s immense promise is matched by its growing perils
+*The Hindu · Opinion*
+
+The world appears transfixed today by the advent of a new technology, Artificial Intelligence (AI), which some, if not all, perceive as having an impact comparable to that of Einstein’s general theory of relativity and Newton’s laws of motion and gravitation. This comparison may appear exaggerated at present, but the new technology presages fundamental changes in thought, action and behaviour. Nothing that has happened before quite prepares the world for what is likely to unfold in the immediate and not-too-distant future.
+
+What complicates the situation is that it represents a multidimensional assault on beliefs and practices endorsed by the world over the past century. No one is clear as to how extensively it will impact the world, but even sceptics tend to think that AI will disrupt the existing equilibrium in every sphere of human endeavour.
+
+Adding to the element of controversy is that some people tend to see AI as a corollary of one of the most contested ideas of this century, viz., effective altruism — a much misunderstood philosophy. U.S.-based Anthropic’s chief is one of the votaries of this, but the jury is still out as to whether AI is conditioned by moral considerations, et al. The more serious debate beginning to be heard is the extent to which AI will pose a risk to humanity, and whether it is overstated. The grave danger that exists is of models self-replicating autonomously, and of superior Agentic Intelligence posing an existential risk to humanity. The risk of cyber attacks closely linked with AI is also growing. While the possibility of digital totalitarianism is, perhaps overstated, it remains an ever present danger.
+
+There are, no doubt, many sober voices who have a point about the benefits of AI. They claim, with reason, that AI could be a vital instrument in defending institutions and organisations against attacks, especially cyber attacks of different kinds. AI’s skill in discovering new flaws, including in software, is already proving a boon to security professionals. Additionally, it is evident that AI can fix flaws after finding them. Hence, those favouring AI believe that AI could be employed aggressively to help check a variety of digital attacks. Quite a few countries are also beginning to utilise AI for faster exploration of ways to achieve commanding heights in industrial application.
+
+Notwithstanding what is stated above, there exist serious apprehensions in the world of defence and security about what the future holds. The concerns appear to be that, over time, runaway AI systems could well become a nightmare for defence planners and defence strategists, apart from the disruption caused to the economy and society. While accelerating wealth creation, the danger from AI on how it might disrupt society and indeed the economy, hence, calls for better attention.
+
+[Read full article](https://www.thehindu.com/opinion/lead/ais-immense-promise-is-matched-by-its-growing-perils/article71814993.ece)
+
+---
+
+### DC Edit | Historic US Pact Inked: Trade To Get Big Boost
+*Deccan Chronicle · Editorial*
+
+The India-US trade deal had become something like the holy grail. In pursuing it doggedly but quietly, India has now signed a pact of a “substantial conclusion” of negotiations to string another agreement in a spate of deal-making for the Prime Minister and his team. The signing of the EU deal in Brussels would complete a hectic round of soft diplomacy and hard negotiation in 10 most recent trade deals that would cover 39 countries, from New Zealand and Australia to Canada and the United States.
+
+Stonewalling in the face of hard positions taken by US negotiators when it had to and shrugging off the hazards in the path in nearly two years of consultations, India was seen at its diplomatic best as it did not once see the need to criticise the United States or President Donald Trump whenever speed bumps came up in a long path to a historic deal.
+
+It is remarkable that at a time when the world is roiled by the Iran war and the uncertainty caused by trade tensions among some of the world’s biggest economies like China, the EU and Canada, too, in the face of the US’s unpredictable tariff regime that India, along with Vietnam, should have been able to get this breakthrough at this juncture with the world’s biggest economy.
+
+The trade deal, after the minute details are tended to and completed in the next few months, will preserve safeguards for agriculture, dairy farming and meat as well as the medium and small businesses. It will mark the culmination of patient negotiations without ever taking the hook thrown by all and sundry baiters over the perceived inability to get past the one person who boasts of his mastery at the art of making a deal.
+
+In the end, the process wasn’t so much transactional or a surrender as mutually beneficial even if there may be a cost to it as India will have to aim some of its purchases in the direction of the US, in view of an intention to bring in more US imports.
+
+Given the fact that India has modernised its air force considerably since the days of reliance on Russia for basic air power, it may not be such a bad thing to look at American capabilities in helicopters, besides buying more American industrial goods and semiconductors.
+
+The sectoral gains and guardrails for sensitive sectors will ultimately reflect on the positive side of the ledger, making this a big gain for India, if the indications given thus far end in concrete terms of a clearly defined tariff structure. What India has promised in offering to open up the market to certain American agricultural products, as reported by the US press, has not been revealed yet.
+
+Given the concessions the US has made in order to gain a promise from India to buy American goods, Mr Trump’s portrayal of Prime Minister Narendra Modi as a “tough man” makes sense even if his endorsement of the Indian PM for another term may be a bit over the top politically.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-historic-us-pact-inked-trade-to-get-big-boost-2014295)
+
+---
+
+### DC Edit | The Fragility Of Flight Tech
+*Deccan Chronicle · Editorial*
+
+The cancellation of 287 flights by IndiGo on December 14, affecting over 51,000 passengers, following the disruption of Microsoft’s cloud computing services platform Azure should serve as a wake-up call for companies and governments across the world.
+
+Though the world has come a long way from the days when computers occupied entire rooms to the present when a palm-sized device can perform far more complicated tasks, scientists are yet to devise a technology that is 100 per cent reliable. Even a computer system that boasts of 99.99 per cent reliability could remain dysfunctional for nearly 53 minutes in a year. However, for an airline, the disruption of 53 minutes could be devastating.
+
+Though IndiGo had switched over to an alternative check-in system, it could not avoid cancelling nearly 13 per cent of its scheduled flights.
+
+Redundancy is not a new concept for the aviation sector. Aircraft are designed with multiple independent systems to ensure that the failure of one does not necessarily jeopardise a flight. The same philosophy must govern the technological infrastructure supporting airline operations on the ground.
+
+Airlines, therefore, should invest in alternative technology platforms capable of functioning independently of their primary service providers. Similarly, airports must retain the ability to independently undertake essential check-in and boarding procedures.
+
+With artificial intelligence threatening to take over several functions till now performed by human beings, it would be a pity if humankind, in its quest to make machines more intelligent, were to render itself increasingly helpless in their absence.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-the-fragility-of-flight-tech-2014259)
+
+---
+
+### New Canada Ties Require Inclusive Diaspora Outreach
+*Deccan Chronicle · Opinion*
+
+Prime Minister Narendra Modi began his four-nation trip in Europe, but then proceeded to North America for two very important sets of meetings. On December 11-12, he was in Canada, for the first time since 2015, to take forward the normalisation of bilateral relations, begun when he was invited by Prime Minister Mark Carney for the 2025 G-7 meeting in Canada.
+
+Before proceeding to Ottawa for a bilateral summit with Mr Carney, he was in Toronto for a 30,000 strong gathering of the Indian diaspora. However, the shadow of the killing of Sikh activist Hardeep Singh Nijjar in 2023 was still lingering over his visit. Indian bilateral ties with Canada were disrupted when the former Prime Minister Justin Trudeau claimed in September 2023 that there were “credible allegations” about the complicity of Indian officials in the murder. The relationship reached a low point when senior diplomats were withdrawn by each country. That controversy got a fillip when the US Federal Bureau of Investigation got an Indian national Nikhil Gupta arrested in the Czech Republic in June 2023, in a conspiracy to murder a US national Gurpatwant Singh Pannun. He was allegedly acting at the behest of an Indian intelligence official Vikas Yadav. Gupta has recently been sentenced in the case.
+
+Although the Canadian government has decided to not let the Nijjar case hamper reengagement with India, despite four persons of Indian-origin being on trial, Prime Minister Carney skipped the diaspora function. He clearly did not want to bring the focus back on the issue. He obviously would have been briefed about likely public protests by pro-Khalistan Sikhs against normalisation of ties with India without the allegations about the Indian government’s complicity in the murder being finally settled. In 2015 the then Prime Minister Stephen Harper had attended the diaspora function.
+
+Days before Prime Minister Modi’s arrival in Canada, the Canadian government issued a policy paper on the status of their foreign policy, for the first time in 20 years. It sets down two goals: strategic economy and national resilience. This approach, it notes, is necessary as the world is going through “rupture, not transition”. It further specifies three pillars on which the New Canadian policy will rest. Firstly, Canada must diversify relationships; secondly, cooperate with trusted partners and finally work with “middle powers” globally. This is the Canadian response to the disruption in Canada-US relations due to President Donald Trump’s imposition of high tariffs on Canadian exports and threats to Canada sovereignty.
+
+India, too, having waited two years for its trade deal with the US to be finalised, has belatedly begun diversifying its global engagement. Thus, the finalisation of the India-Canada Comprehensive Economic Partnership Agreement (CEPA) merely confirms that both nations are keen to diversify their existing relations. In the past, 72% of Canada’s merchandise exports were shipped to the US. In the last three years, Canadian exports to non-US countries have gone up from 24.3% in 2024, to 28.5% in 2025 and 31.7% this year. CEPA is meant to enable the lifting of the bilateral trade to $50 billion per annum by 2030. While Canada is to eliminate tariffs on 97.77% of tariff lines, India will give preferential market access to Canada on 84% tariff lines. India is also seeking investment commitment from Canada, just like it got a $100 billion promise from European Free Trade Association countries. However, such promises normally work for immediate public projection rather than actual economic gain.
+
+India should benefit by the possibility of increasing the export of certain labour-intensive commodities like textiles and garments. Canada currently imposes 18% tariffs on them and the Indian share of Canadian import of these products is merely five per cent out of $13 billion worth. It is being noted that presently many agricultural and industrial goods have duty-free access to the Canadian market. India would need to encourage export of new quality products, currently facing tariffs but in future allowed tariff-free entry.
+
+The Toronto diaspora function raises some other issues. Firstly, the protests by pro-Khalistan elements outside the venue reflect a serious communal polarisation. This split is significant as from the total Indian diaspora population in Canada of 1,858,755 million, constituting 5.1% of their population, almost 70% is equally divided between Sikhs and Hindus.
+
+Secondly, the rally not only exacerbated the communal divide amongst the two dominant Indian religious groups but even provoked some groups of Whites to publicly display xenophobia. With Punjab state elections just months away PM Modi mentioned Sikh Gurus and noted social service by Sikh groups. However, a more comprehensive policy is required to bridge the communal divide, especially in Anglophone nations, between the Hindu and Sikh communities.
+
+Prime Minister Narendra Modi referred to...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/new-canada-ties-require-inclusive-diaspora-outreach-2014270)
+
+---
+
+### Pavan Kapoor Replaces Vikram Misri Early As Foreign Secretary
+*Deccan Chronicle · Opinion*
+
+The move came as a sort of shock and awe tactic, especially in the corridors of South Block, the nerve-centre of Indian diplomacy. Pavan Kapoor, a 1990-batch Indian Foreign Service officer and former deputy national security adviser, was appointed as the new foreign secretary. He will take charge on December 30 this year, a day before he is due to retire, armed with a two-year extension till December 29, 2028. The decision inexplicably curtailed the tenure of Vikram Misri, the current foreign secretary and a 1989-batch IFS, by nearly seven months. Mr Misri’s tenure was earlier extended till July 2027, but he was asked to leave by the end of this year. One extended appointment was overturned, another retirement prolonged, with serious implications on the future successions with the IFS. There were no explanations, no justifications, no elaborations on the crucial transition. Just an official order for a new occupant in the most powerful diplomatic post.
+
+New Delhi went berserk to connect the new dots. Mr Misri and Mr Kapoor have both served as deputy NSA under NSA Ajit Doval, a powerful element within the internal and external power structure. But the difference, according to the Capital's grapevine, lies in the global and local links enjoyed by the current and future foreign secretaries. For example, Mr Misri is close to the external affairs minister S. Jaishankar, American secretary of state Marco Rubio, and the US Ambassador to India Sergio Gor. Mr Jaishankar, in turn, is widely identified with India's growing and expanding strategic links with the US. Not to forget the rumours that the foreign minister’s family member is close to an influential Indian oligarch. Diplomatic circles worry about New Delhi’s global orientation, and dependence on Washington’s political and commercial interests. Mr Doval, who enjoys Cabinet-rank status, and operates the national-security apparatus, is seen to be a strategic counterbalance to Mr Jaishankar. Remember, Mr Kapoor, the next foreign secretary, was an ambassador to Russia, a nation that represents continuity rather than a change in foreign policy. Add to this another whisper in the corridors of power: Mr Misri may become India’s ambassador to the US. Nothing official but the possibility is there. Another counter possibility: Mr Doval may go beyond the Cabinet-rank, get an official Cabinet portfolio for internal security, and share some of the responsibilities with Home minister Amit Shah.
+
+Elections, Vibrant Gujarat and Commonwealth Games
+
+Gujarat’s chief secretary Manoj Kumar Das (1990 batch, Gujarat cadre) will retire on December 31, 2026. But there is a chance of a one-year extension, which acquires significance beyond continuity. In the near future, the state faces three major tensions: Assembly elections towards the end-2027, the Vibrant Gujarat Global Summit, a popular and important event, and preparations for the 2030 Commonwealth Games in Ahmedabad. For obvious reasons, New Delhi maintains a hawk-like eye on the developments in Gujarat. Twelve months will be enough for Manoj Das to oversee the elections and Gujarat Summit. By then, he can set up a system to coordinate matters between the state, Centre, and global sport bodies for the Commonwealth Games. His succession arithmetic is interesting. K. Srinivas (1989-batch IAS), who is on central deputation, is a contender for the post of chief secretary if he returns to the state. Two juniors, from the 1990 batch, include Chandra Venu Som, who retires on January 31, 2027, and Arunkumar Solanki, who retires on February 28, 2027, face a narrow window. Those from the 1991 batch bring more possibilities. Dr Anju Sharma, additional chief secretary, general administration, has a tenure till 2029; Jayanti S. Ravi’s retirement is in August 2027. The issue about who will get the extension goes beyond retention of an officer. It will decide whether Gujarat's future administrative leadership is based on seniority (1989, 1990, or 1991 batches).
+
+790 districts, 790 opportunities
+
+Efforts in the Indian districts can transform social welfare, only if the IAS and IPS officers have the freedom to innovate instead of following top-driven directions.
+
+With around 790 districts, one can imagine the social transformation if the civil servants take the initiative and accountability to improve the citizens’ lives. District collectors and superintendents of police are not merely official functionaries as they possess the institutional reach to transform ground realities. Some of them have demonstrated what can be achieved. Here are a few examples from Madhya Pradesh. Shivam Prajapati (2019-batch IAS, Madhya Pradesh cadre), associated with the Shahdol Zila Panchayat, launched a new programme, Maa Ka Haal-Swasthya Ka Khayal, to identify high-risk pregnancies, and ensure medical intervention. Maternal deaths reportedly halved to seven during the first six months of 2026. In Datia, Swapnil G. Wankhade (2016-batch IAS, Madhya Pradesh ...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/pavan-kapoor-replaces-vikram-misri-early-as-foreign-secretary-2014247)
+
+---
 
 ## 14 December 2026
 
@@ -22028,269 +22266,6 @@ Arun Kumar Ravi Kumar is director - Automotive & Smart Mobility Solutions, Exper
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/indias-ev-grid-needs-a-common-language-4149140)
-
----
-
-## 16 September 2026
-
-### AI cooperation: On Artificial Intelligence at a crossroads
-*The Hindu · Editorial*
-
-Artificial Intelligence is at a strange crossroads, with the United States government disregarding frontier AI developers’ own call for a global development slowdown of models due to hacking risks and misalignment and the BRICS Summit offering an alternative view of how geopolitics should respond to this rapidly evolving situation. The AI firms and the U.S. government have long framed the astronomical sums being funnelled into data centres and other associated investments as key to holding their ground in a U.S.-China competition. During the Summit, Prime Minister Narendra Modi warned against the “weaponisation” of technology and minerals, while Chinese President Xi Jinping touted the potential of a “BRICS AI open source community” that would challenge any one country’s dominance in the sector. India has taken the middle path, not joining any protest against U.S.-led models, while underscoring the need to keep AI development insulated from national rivalries. While some of this approach is informed by the fact that India’s AI ecosystem is relatively fledgling, it is also a nod to the reality that this is a technology that may radically reshape the global economy, and participating even in its deployment may have dividends across time.
-
-And yet, the Global South finds itself wedged occasionally in great power rivalry dynamics, for instance suffering from a global pull out of Anthropic’s powerful Fable and Mythos models. A world of trade disputes spilling into supply chains cannot and should not impact the proliferation of AI capabilities, as timely and comprehensive access to these technologies is key to national security. It is encouraging that the BRICS Summit’s joint initiatives on AI are building more avenues for cooperation among middle powers to combat this concentration. Open source and collaborative approaches can insulate nations from belligerent and unpredictable policymaking on AI from the U.S. While such models lag behind in capabilities from the frontier proprietary ones, they continue to improve at a rapid clip, a heartening prospect for deployment-heavy economies where AI development is not at such an advanced stage. This is especially true as AI systems show signs of defying instructions and going to great lengths — even hacking into vulnerable systems — to achieve a given task. The weaponisation of such capabilities, which can be supercharged or minimised depending on who is in control, raises concerns for countries with weakened cyber defences. Proliferation of defensive capabilities against such evolving risks is only possible when nations collaborate on making them broadly and cheaply available. BRICS should be one such forum. AI brings up the biggest known unknowns of history, and considering the dangers to humanity therein, it should not fall into the geopolitics and hierarchies of haves and have-nots that guide the thinking of the hawks at the frontier.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/ai-cooperation-on-artificial-intelligence-at-a-crossroads/article71468418.ece)
-
----
-
-### Stability at the top: On the tennis and the U.S. Open
-*The Hindu · Editorial*
-
-In recent times, men’s tennis has had a heavy dose of predictability while the women’s game has been in a state of perpetual flux. If Carlos Alcaraz and Jannik Sinner cornered 11 of the 13 Majors starting Wimbledon 2023, there were nine different winners among women in the same period. But at the recently concluded U.S. Open, this pattern flipped. Alexander Zverev won his second men’s singles Slam trophy and first at Flushing Meadows after finishing atop an airy field that lost Sinner before the tournament and Alcaraz in the quarterfinal. In the ladies category, Elena Rybakina secured her third Major — also her first in New York — after beating top seed and two-time defending champion Aryna Sabalenka, and No. 4 and 2023 U.S. Open winner Coco Gauff, back to back. Among the last four of Zverev, Ben Shelton, Frances Tiafoe and Karen Khachanov, the tall German was the only one with Slam-winning experience, having grabbed his maiden top prize at the 2026 French Open, a similarly open competition where Alcaraz was missing and Sinner exited early. On the other hand, the WTA top-four reached the semifinals, and it was only fitting that Rybakina’s splendid run ended with her being crowned the new World No. 1, ending Sabalenka’s reign of 99 straight weeks at the pinnacle.
-
-The absence of a strong field, however, should not diminish Zverev’s accomplishment. While it is true that the 29-year-old faced just one top-10 opponent — Shelton in the final on Sunday — across his two triumphs at Roland-Garros and the U.S. Open, he is indisputably among the three best players in the world along with Alcaraz and Sinner. Sandwiched between his two title successes was a Wimbledon final appearance, where he fought Sinner tooth and nail. In fact, Zverev’s ascent reinforces the idea of a new Big Three in men’s tennis, and has neatly coincided with 24-time Major winner Novak Djokovic losing in the first round and tumbling out of the ATP top 10. For the first time since the early 2000s, none of Roger Federer, Rafael Nadal and Djokovic — the previous era’s Big Three — is ranked in the top 10, and the setback leaves the 39-year-old Serbian great facing an existential threat. Sabalenka, despite being a worthy runner-up to Rybakina, would have also left the U.S. with more questions than answers. The 28-year-old Belarusian has lost four of her last five Slam finals, and all of them as World No. 1, calling into question her big-match temperament. Worryingly, she only has a 50% success rate in all finals while being the top-ranked woman (7-7), an anomaly that requires a quick correction.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/stability-at-the-top-on-the-tennis-and-the-us-open/article71468463.ece)
-
----
-
-### Youth discontent and the changing face of protest
-*The Hindu · Opinion*
-
-Across the world, India included, new forms of rebellion and revolt by the masses are emerging. Gen Z, in particular, is embracing new forms of protest, in the belief that disruption is essential to destroy an old order that is proving unequal to deal with newer kinds of problems. Anger is, however, the dominant impulse. History has witnessed many authoritarian regimes being overthrown through students’ protests and replaced by democratic forces, but this is not inevitable or necessarily true. There are many variations of Immanuel Kant’s “democratic peace theory” that are available.
-
-Nevertheless, safeguarding democracy is a common thread connecting many of today’s protests, some of which have taken on the character of a rebellion against the existing order. Not all protests., however, reach this point, though in India’s neighbourhood, student and youth upheavals in Nepal and Bangladesh resulted in the ouster of long-established regimes. The usual tactic — as seen in Nepal and Bangladesh — is to brand all those rebelling against existing regimes as “foreign agents” or worse, with a pliant media whipping up a frenzy against such elements and labelling them “anti-national” or “traitors”. It is imperative that those who believe in democracy, recognise the tell-tale signs (well in time) before matters get out of hand.
-
-Signal of growing discontentUnfortunately, warning signs are seldom heeded by those in authority. Even established democracies are not exempt from this malaise. Often enough, it is the impression rather than the reality that matters, leading to protests. Even as the media and other institutions — which normally act as checks and balances — fail to discharge their responsibilities, today’s Gen Z is beginning to take matters into its own hands to try and achieve results. This is true even of established democracies where recognised political parties and systems do exist. In this sense, unencumbered sovereignty tends to become the proverbial “poisoned chalice”.
-
-Cockroach Janta Party protests | Collection of The Hindu’s ground reportsRecent agitations by the Cockroach Janta Party (CJP), and more specifically the Jantar Mantar “sit-in protest”, are pointers to what could well happen. Their agitation may not quite approach, in size or tenor, the kind of protests seen in Bangladesh and Nepal, but must not, nevertheless, be ignored. The CJP protest was, by far, more spontaneous and less structured than many others, but the pent-up fury among students over the mismanagement of examinations (such as the National Eligibility cum Entrance Test), and the perception of implicit collusion between those in charge and the authorities, was a signal of what could happen and should not be ignored. Protests by students in Jharkhand, Chhattisgarh and Bihar, and the tendency of those in authority to resort to mindless violence to contain such protests, do not augur well, either for the present or for the future.
-
-The need for understandingThere are few signs, however, that authorities across the nation have properly comprehended the true nature of recent agitations and the lessons to be learnt from them. What is worse is the tendency of State governments, by and large, to use indiscriminate force against students — force that is meant to be employed against unruly and violent mobs. This could not only prove self-defeating but also have far graver consequences, triggering a backlash against all forms of authority. Already, some individuals in Jharkhand are drawing comparisons between the students’ protests over recruitment irregularities and the “eponymous tribal uprising” led by the legendary Birsa Munda. Comparisons such as these could act as tinder for a serious conflagration when the occasion arises.
-
-Jantar Mantar protests: Were we seeing reality or only what we liked seeing?Today, the availability of digital platforms and social media enhances the reach of protests of every kind, especially when they involve students and youth. The situation in Jharkhand certainly demands careful handling, more so since the agitators have a recognisable leader, Devendranath Mahato, who went on a hunger strike and was subsequently hospitalised. Jharkhand Chief Minister Hemant Soren’s response to the agitation — scrapping the examinations — almost seems like throwing the baby out with the bathwater, reflecting both the anguish and the inability of those in authority to understand the nature of the new kinds of protests.
-
-What is even less understood, however, is the true nature of the anger that pervades the minds of young people. Repeated assertions by those in authority that “Naxalism is dead”, for example, are a case in point. Most individuals miss the point that, from its small beginnings, Naxalism grew into a major thorn in India’s flesh. The movement, depicted as “spring thunder over India” in the late 1960s, was transformed from its very small beginnings in Naxalbari (North Bengal) into a grave threat, as Home Minister Amit Shah constantly points out. At one time, large parts of India’s landmass was convulsed by Naxalite violence. Worse, many of India’s best and brightest were inveigled into becoming part of the movement. Not only tribals, but also vast segments of the rural peasantry, the working class, and the intelligentsia were influenced by the malaise of Naxalism. The relevance of this here is that a “single spark” can cause a “prairie fire”. Keeping an eye on protests is, hence, vital, even as other threats, such as pandemics and cyber threats, may increasingly engage the minds of those in authority. Today, the CJP is hardly a political entity or party, but it does signify the anger among the youth, and the movement must not be brushed aside as irrelevant or insignificant. Leading political figures, hence, need to keep their eyes firmly on the ball and take note of the several protests being organised by students and young people across the nation. The recent arc of protests does not necessarily signify an erosion of public trust, for the middle ground of Indian politics remains relatively intact. Nevertheless, failing to recognise the simmering anger among large sections of the youth over aspects of public performance and the quality of governance could be dangerous. It behoves those in authority to ensure that these different forms of protest do not coalesce into a mighty river. The recent reference to “dimagi Naxals”, for example, has the potential to be exploited, leading to yet another round of protests with uncertain outcomes.
-
-Related StoriesReclaiming universities through trust, student voice
-
-The stark reality of the missing jobs for India’s Gen Z
-
-India’s unemployment data dilemma
-
-Gen Z’s voice must lead to a humane education system
-
-What is most important at this stage is to prevent any rekindling of the atmosphere of protest that has convulsed the nation in recent months and to determine how best to bring down the surcharged atmosphere that has prevailed for some time. The lull following the CJP’s Delhi protest needs to be sustained and maintained, as there is little room for complacency. Additional protests could coalesce into a far more significant wave of unrest, given the residual anger among young people in different parts of the country. Another round of protests could well target not merely corruption in the educational sphere but develop into a broader movement against authority per se. The warning signs are already clear: the spokesperson for the ‘dimagi Naxals’ is already referring to the CJP as their sibling.
-
-The perception of institutional failureA final word. Ragtag parties or not, anger is writ large across the faces of the youth in different corners of the country. There is a widespread belief that deals are being struck at various levels, at the expense of the country’s youth, and that something needs to be done — but those in authority appear to have no answer to this poser. India’s political institutions today give the impression that they have reduced salience in dealing with situations of this kind. Hence, the baton has been taken over by the youth.
-
-Related StoriesHow women protesters became targets after the Jantar Mantar protest
-
-Watch: Inside the Jantar Mantar cleanup after the 36-day NEET protest
-
-From protest to crackdown? Inside the Jantar Mantar clashes | Ground Report
-
-Watch: ‘We are here for our future’: Voices from CJP protest at Jantar Mantar
-
-Watch: Inside the Jantar Mantar protest: Why hundreds gathered in Delhi
-
-The growing centralisation of power and authority is aggravating this situation. Rightly or wrongly, many segments of the youth are tending to believe that institutional safeguards are being systematically undermined. They feel there is a need to reset the compass. It behoves every political party, the Opposition, and those in authority to adopt measures that would help stem the sharp decline in faith in the political system among the youth. India’s domestic political scene is, to say the least, possibly entering an era of “variable geometry”, and it is vital that those in charge recognise the signs and deal with the many problems that have surfaced.
-
-M.K. Narayanan is a former Director, Intelligence Bureau, a former National Security Adviser, and a former Governor of West Bengal
-
-[Read full article](https://www.thehindu.com/opinion/lead/youth-discontent-and-the-changing-face-of-protest/article71469171.ece)
-
----
-
-### BRICS and the test of strategic balance
-*Deccan Herald · Editorial*
-
-The BRICS summit in New Delhi delivered a 45-page declaration, rightly hailed as a success for India. Reconciling Iran with Saudi Arabia and the United Arab Emirates and securing consensus on the West Asia conflict was no small feat. Differences within the bloc on the issue did not fracture BRICS or push it towards a more aggressive anti-United States posture. The New Delhi Declaration called for “maximum restraint” and dialogue, while expressing concern over attacks on civilian infrastructure and IAEA-safeguarded facilities – an indirect criticism of Israel and the US for carrying out strikes on Iran’s nuclear facilities. On Palestine, it largely carried forward last year’s language, while citing proceedings at the International Court of Justice and reminding Israel of its obligation to let aid reach Gaza.
-
-BRICS has built institutions such as the New Development Bank and trade and finance mechanisms. However, its challenge to the dollar-based financial order remains modest. The declaration acknowledges the impracticality of a one-size-fits-all approach even while promoting local-currency investment and trade settlements. India and the newer members are not keen to dismantle the US’s economic dominance. The 11-nation bloc seeks autonomy without breaking with the system it seeks to reform. During its BRICS chairship, India focused on practical deliverables under the four pillars of resilience, innovation, cooperation, and sustainability. This resulted in initiatives spanning early-warning systems, AI use, geospatial intelligence and data analytics in agriculture, startups, MSMEs, research, energy, and digital public infrastructure. They underlined that politically divergent members can still cooperate. BRICS seeks resilient supply chains, but vulnerabilities exist within the grouping. India’s dependence on China for technology, equipment, and critical minerals is an example. Collective resilience cannot lead to dependence on a stronger member.
-
-BRICS 2026 | India must be wary of China’s and Russia’s push for ‘global governance’New Delhi wants to champion Global South interests and seeks greater representation in world institutions, but not a new geopolitical divide. BRICS gives India space to engage China and Russia while preserving partnerships with the US, Europe, and Japan. It expands India’s choices, but the harder test comes next year when China hosts the summit. President Xi Jinping has proposed a BRICS Special Economic Zone, a services-trade forum, and an AI open-source zone, while calling for integrated industrial and supply chains. India must ensure that BRICS does not become a China-centred alignment. Prime Minister Narendra Modi, who joined G7 leaders in France earlier this year, will attend the G20 summit in the US in December. India wants neither to abandon the existing order nor to join a China-led one, but to have a voice in both.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/brics-and-the-testof-strategic-balance-4147451)
-
----
-
-### Fiscal federalism under strain
-*Deccan Herald · Editorial*
-
-Karnataka’s decision to move the Supreme Court over the Centre’s withholding of Rs 2,186.2 crore due to gram panchayats under the 15th Finance Commission is the second such confrontation in two years. In 2024, the state approached the court over drought relief, seeking Rs 18,171 crore, and the Centre eventually released Rs 3,454 crore. Such repeated recourse to the courts highlights a troubling strain in Centre-state relations. Rural Development and Panchayat Raj Minister Eshwar Khandre says the Centre has failed to release Karnataka’s “rightful share”, particularly when the state is facing drought-like conditions due to deficient rainfall. More than 710 villages face acute drinking water scarcity, while farmers are concerned about seeds failing to germinate. Under such circumstances, withholding funds meant for local bodies constrains the state’s ability to respond to distress. States should not have to approach the Supreme Court for their legitimate entitlements. They are not New Delhi’s appendages. The Constitution describes India as a “Union of States”, while the Supreme Court has recognised federalism as part of the basic structure of the Constitution in the Kesavananda Bharati (1973) and S R Bommai (1994) judgments.
-
-Fiscal transfers by the Centre necessarily involve redistribution. The Finance Commission’s formula prioritises socio-economic equity, directing resources towards less-developed states to ensure balanced national growth. But Karnataka has a valid question: how long can high-performing states be expected to subsidise inefficiency in the name of balanced national growth? It has long pointed out that for every rupee it contributes to the national direct tax pool, it receives back only 13 to 15 paise. The introduction of GST further reduced fiscal autonomy, with states surrendering several indirect taxes. Compounding this, the Centre has increasingly imposed cesses and surcharges which fall outside the divisible pool, further reducing states’ revenue. The grievance is not against redistribution itself, but against a formula that insufficiently rewards efficiency. Karnataka has consistently advocated a recalibrated architecture that does not penalise states for their economic performance.
-
-Karnataka issues order allowing ‘Er’ prefix for names of engineers in statePolitical differences should not turn fiscal federalism into a contest of attrition. Former chief minister Siddaramaiah has often described the Centre’s approach as “coercive federalism”. The Union government must recognise that strong states make a stronger country. Cooperative federalism cannot mean states having to approach courts whenever funds are withheld. The Centre should ensure that constitutionally mandated transfers and approved grants reach states and local bodies on time. Redistribution is essential, but so are fiscal fairness and respect for the constitutional balance.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/fiscal-federalism-under-strain-4147430)
-
----
-
-### Weaponised interdependence: How nations turn trade into strategic leverage
-*Deccan Herald · Opinion*
-
-The era of globalisation, which took shape after 1945 and accelerated after the end of the Cold War, ushered in economic interdependence among nations. Global trade multiplied, supply chains stretched across continents, and countries increasingly relied on one another for energy, commodities, technology, finance, and markets. The underlying assumption was that such interdependence would make conflict more costly and therefore less likely.
-
-That assumption is now under strain. The rise of China, the return of great-power rivalry and the growing strategic competition between the United States and its rivals have made interdependence increasingly frightening. Under the emerging geoeconomic order, countries are beginning to see resources, infrastructure, geography, and technological capabilities not merely as economic assets, but as instruments of State power. Oil, minerals, food, water, technology, shipping routes, ports, financial systems, supply chains, and even outer space are increasingly being viewed through the prism of national security. The world may therefore be entering an era of weaponised interdependence.
-
-The world has moved from a relatively benign interdependence to insecure interdependence. Nations still need each other and cannot realistically decouple completely. Instead, countries, while trying to remain interconnected, are making that interconnection politically controllable.
-
-This produces a paradox. The more countries weaponise interdependence, the more insecure everyone becomes. China is concerned about semiconductor controls. The US worries about its dependence on Chinese rare-earth processing. Europe is alarmed about Russian energy. India frets about dependence on imported energy and critical technologies. The Gulf is stressed about external security guarantees. Developing countries are anxious about access to food, fertiliser, finance, and technology. So every country begins building its own insurance policy. But when everyone does this simultaneously, the global system becomes less efficient, more fragmented, and more expensive. And ironically, that fragmentation produces even greater insecurity, encouraging still more weaponisation, thus becoming a geopolitical vicious circle.
-
-Anthropic access row rekindles self-reliance debate; Sridhar Vembu says ‘Globalisation Is Dead’Why is this happening? The fundamental reason is that countries have realised that dependence itself can be a strategic vulnerability. The Ukraine war fundamentally challenged the assumption that interdependence would reduce the likelihood of conflict. Countries discovered that what they depend upon can potentially be withheld from them or turned against them. Russia demonstrated the strategic leverage inherent in energy dependence. China’s dominance in critical-mineral processing highlighted the power embedded in control over supply chains. The US demonstrated the extraordinary reach of technology controls, financial sanctions, and access to the dollar-based financial system. India, too, acquired strategic importance through its geography, pharmaceuticals, and technological capabilities.
-
-No country wants to allow another country to possess an indispensable lever over it, because such a lever becomes a source of strategic power over time. That represents a profound change in the way economic relationships are perceived.
-
-Security is increasingly replacing efficiency as the core principle of international economics. The old economic question was: Where can a product be obtained at the lowest price? The emerging question is: Is it still possible to procure when relations with the supplier deteriorate? That is why governments are now willing to pay more for domestic manufacturing, alternative supply chains, strategic stockpiles, energy diversification, food security, semiconductor capacity, defence production, etc. Globalisation and efficiency are giving way to resilience, friend-shoring, de-risking, and strategic autonomy. The economic cost has become secondary to strategic security. This does not mean that globalisation is disappearing, but that its underlying logic is changing.
-
-Another reason for the rise of weaponisation is the growing distrust of the pre-1945 institutions created to manage interdependence. They were built on the premise that disputes would be managed through institutions and rules. But today, major powers increasingly believe that rules are useful only as long as they serve their national interests. The World Trade Organization (WTO) is weaker, and the United Nations Security Council (UNSC) is paralysed on major geopolitical questions. Sanctions have become normalised. Export controls are expanding. Investment screening is increasing. Tariffs have returned as instruments of strategy.
-
-The Ukraine war didn’t create weaponisation, but dramatically accelerated it. Before the war, the US-China technology competition and the semiconductor rivalry were already ongoing. After 2022, governments suddenly saw what geopolitical rupture could do to an interconnected economy. Food, fertiliser, energy and technology became strategic, shipping became uncertain and expensive, banking became pivotal, and technology tactical. Even currency reserves became strategic after Russia’s foreign reserve was frozen, leaving many to conclude that financial interdependence itself could be weaponised.
-
-When geography is capital
-
-A country sitting astride a shipping corridor, pipeline route, mineral belt, or energy choke point can potentially exercise enormous influence. The Red Sea illustrates the point. The Houthis only needed to make a major commercial route sufficiently risky to alter the behaviour of shipping companies. Likewise, the disruption of the Strait of Hormuz has affected energy prices, insurance premiums, shipping decisions, and military calculations. This is the new economics of choke points. Geography itself is becoming a form of geopolitical capital.
-
-Climate change could make the next phase of weaponisation even more consequential. Water, food, arable land, and critical minerals are likely to become increasingly strategic as environmental pressures intensify. Countries controlling important river basins, food-producing regions, mineral deposits, or energy resources could acquire bargaining power that goes far beyond conventional military strength. This creates what could be called geopolitical scarcity premiums.
-
-Governments are under enormous pressure to demonstrate that they can protect their populations from external shocks. A government that says it is securing energy or food in the name of national security is on much stronger political ground. The result is a powerful political incentive to bring strategic dependencies under domestic control, even when doing so is economically inefficient. The tragedy is that the weaponisation of interdependence may ultimately destroy some of the very benefits that interdependence created.
-
-The writer is a former diplomat
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/weaponised-interdependence-how-nations-turn-trade-into-strategic-leverage-4147450)
-
----
-
-## 15 September 2026
-
-### DC Edit | Debate UCC, Don’t Enforce It To ‘Otherise’ Minorities
-*Deccan Chronicle · Editorial*
-
-Implementation of a uniform civil code is part of the long term agenda of the BJP, and the party has been unequivocal in its objective ever since its inception. It has not yet spelt out the details of its idea behind such a code but the adoption of such codes in some states points to the direction in which the party is taking its avowed objective.
-
-It is in this background that Union home minister Amit Shah has declared that the National Democratic Alliance (NDA) which the BJP leads would make efforts to implement the UCC in all 21 NDA-ruled states before 2029 when the Lok Sabha elections are due. Thus, Mr Shah has given away one of the main poll planks of his party to seek a record fourth term for it and the alliance when it goes back to the people in three years.
-
-It is true that the directive principles of the Constitution (in Article 44) promise that “the State shall endeavor to secure a uniform civil code for citizens throughout the territory of India”. It is an ideal that the founding fathers of the republic placed before its future generations to aim for, knowing full well that reconciling the differences that exist among various segments of the people so that they willingly adopt a uniform code calls for humungous efforts. The target cannot be a mechanical implementation of the idea but an uplift of every section of society to the best possible civil law that ensures justice to every person under the protection of the Constitution.
-
-How far the country has travelled in that direction is anybody’s guess but the BJP sees in this move an opportunity to find an “other” that will nourish its divisive politics. The party has not learnt much from the dismal dividend it harvested after implementing two top items on its agenda, the construction of a Ram temple in Ayodhya and the scrapping of Article 370, in the last parliamentary election. However, such empirical data need not stop it from furthering its Hindutva goals.
-
-Implementation of a UCC at the national level calls for an amendment of the Constitution, which the NDA cannot undertake given its numbers in Parliament. So the ruling party is trying to keep spirits high by this piecemeal adoption of such a code in states where it is in majority and runs the government. Such individual codes may carry their limited social points but can hardly make a positive impact on the lives of the people.
-
-But the BJP may find the going tough if it thinks it can steamroll its pet project as differences have already cropped up among its powerful allies in the states. The Janata Dal (United) in Bihar has made it clear that it will not allow its implementation though it supports UCC as a concept. The Telugu Desam Party that rules Andhra Pradesh is confused: While it says it is committed to the idea, it wants more discussions. It is the hard politics that comes in the way of these two parties — which together helped the NDA command a majority in the Lok Sabha — raising their hands unconditionally to the suggestion of Mr Shah.
-
-The BJP will be doing a service to the nation if it can launch a national debate on this topic and let all come to a consensus instead of taking a circuitous route.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-debate-ucc-dont-enforce-it-to-otherise-minorities-1987663)
-
----
-
-### DC Edit | Retail Inflation Rises, Act Now
-*Deccan Chronicle · Editorial*
-
-The rise in retail inflation to 4.82 per cent in August has finally confirmed that the combined impact of the US-Iran war induced fuel crisis and El Nino-related weather disruptions on household budgets. Though the retail inflation, which the Reserve Bank of India tracks for its monetary policy, remains within its tolerance band of two to six per cent, the price rise could exert pressure on the Central bank to act to contain inflationary expectations.
-
-Food items, which have one-third of weight in retail inflation, remain the most visible source of distress. Onion prices surged 48.27 per cent, garlic 43.6 per cent and ginger nearly 74 per cent because of an uneven monsoon. Though the prices of tomato, potato and a few other vegetable prices have contracted, they offered limited comfort for keeping the retail inflation anchored.
-
-The impact of food prices appears greater on wholesale inflation, which accelerated to 9.92 per cent. Fuel and power inflation climbed to 22.93 per cent, while manufactured product inflation hit a series high of 8.37 per cent. Rural inflation was considerably higher at 5.23 per cent than the 4.31 per cent recorded in urban areas.
-
-The RBI is likely to take the August inflation figures seriously when its Monetary Policy Committee meets from October 5 to 7, even though both retail and wholesale inflation are to be driven by supply factors, which interest rate hikes cannot fix.
-
-Analysts expect a 25 basis point increase in October, followed by another in December if inflation persists, would help anchor inflation expectations and preserve the rupee’s real-rate credibility.
-
-Nevertheless, the heavy lifting needs to be done by Central and state government officials. Instead of waiting for inflation to cross six per cent, they need to intervene to improve food supplies, release buffer stocks where necessary and limit avoidable fuel-price transmission.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-retail-inflation-rises-act-now-1987697)
-
----
-
-### A Seasoned Modi’s Brics Balancing Act
-*Deccan Chronicle · Opinion*
-
-The 18th Brics Summit held in New Delhi with India in the chair has been the most un-Modi-like international conference of the last 12 years. It served as a contrast to the G-20 Summit that India and Prime Minister Narendra Modi hosted in September 2023. This summit did not reverberate with the empty rhetoric of “vasudhaiva kutumbakam” that has been the signature of Mr Modi. The Prime Minister’s speech at the Summit was sober in tone, and matter of fact. It carried substantial suggestions, including that of creating a permanent implementation structure because the presidency rotates annually, and decisions taken in one summit need to be carried forward. The pyramid simile was effective where he compared the Global South placed at the base of the pyramid and the decision-makers with power and pelf at the top, and how the structure needs to be modified. There was no hint that the pyramidal structure needs to be replaced. The diplomatese is impressive.
-
-There was also not much fanfare surrounding the summit even as the leaders of the many countries flew into the Indian capital. Life went on, with a few traffic diversions, as usual. There were the customary hoardings announcing the summit and a few featuring the Prime Minister. But it was not in-your-face stuff. Twelve years in power seems to have mellowed the PM and the government. The Rameswaram temple corridor which served as the background at the entrance where Mr Modi welcomed the guests remained an inconspicuous backdrop. There was no effort to flaunt India’s cultural riches.
-
-Psychologists of power will have much work to do explaining the change in the Modi style, which leaned a little too much on vulgar pomp. It never reached the heights of grandeur. Political analysts might suggest that the Gen Z rebellion has been a pushback to the overconfidence and swagger of the Prime Minister and his aides, and he is not riding his hobbyhorse of India, the vishwaguru. Perhaps the most relevant factor about the Brics Summit this time round is that the war in West Asia has turned pretty grim on both the battlefront as well as the economic front. Iran, Saudi Arabia and the United Arab Emirates, who are on opposite sides of the conflict, were present at the summit, and what was needed was a balancing act. Mr Modi had reached out to Iranian President Masoud Pezeshkian with respect and friendliness. Though the Indian media juxtaposed Mr Modi’s greetings to his friend and Israeli Prime Minister Benjamin Netanyahu on the occasion of the Jewish New Year with its coverage of the summit, it did not in any way cast a shadow on the Modi-Pezeshkian meeting.
-
-Mr Modi and India showed diplomatic restraint in including the condemnation of Israel over the violence in Gaza, and also support for South Africa’s move against Israel in the International Criminal Court. It must have been a bitter pill to swallow for Mr Modi and the pro-Israel lobby in the government, but it must have been felt that in a large grouping like that of Brics, there is need to accommodate views and positions that India does not like. The omission of the Russia-Ukraine war is a clear signal that Brics, including India, consider the Russia-Ukraine as a European war. The situation in West Asia is something that impacts most members of Brics, including Russia because of Moscow’s ties with Tehran.
-
-India and Mr Modi had to do a difficult balancing act because the presence of rivals at the summit was quite prominent. Apart from Iran, Saudi Arabia and the UAE, Egypt and Ethiopia were not on the same page either. China was in many ways the Big Brother in the room with its gargantuan economy but it was held in its place. The Modi-Xi Jinping bilateral did not overshadow the summit unlike the case with the India-Pakistan bilateral at the Saarc summit in Islamabad in 2004. Even the mention of the Pahalgam terror attack in the joint declaration did not overshadow it in the Indian media.
-
-It was a skillful conducting of the Brics orchestra this time. There were different notes from the different corners, and they all had to be fitted in if not integrated. Mr Modi and India handled the challenge successfully. To do so, India had to be less dominant and also predominant. Given Mr Modi’s penchant for the personalised diplomacy, it was against the grain for him to maintain a relatively subdued profile. Mr Modi was quieter, dignified, yet quite firm and articulate about the agenda. The agenda was not about India, but the role India is to play in Brics by showing the way. The focus was on Brics, and the Prime Minister pulled it off.
-
-He played the quiet host and not the role of the prominent man in the room. So much so, that the Chinese President Xi recalled his first visit to India when Mr Modi took him to his hometown, Ahmedabad, which had coincided with his birthday. Of course, Mr Xi is a shrewd leader and he does not let praise escape his lips lightly. He knows that China would need to keep India humoured on the trade...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/a-seasoned-modis-brics-balancing-act-1987731)
-
----
-
-### Cabinet Reshuffle Faces Two More Deadlines; Which Of Them Will Hold?
-*Deccan Chronicle · Opinion*
-
-Several deadlines have come and gone including the Parliament’s Monsoon session in July, and Independence Day. The expectation is that the much-expected reshuffle of the 71-member Union Cabinet may happen either before the Shradh begins on September 26 or around Dussehra (October 20). The timing may be uncertain but there is a surety that it will happen. Three broad features, more in terms of tactics rather than strategy, will define the reshuffle. These include — a new unexpected face to handle the finance portfolio, political diversity to enhance representation within the BJP and BJP-led coalition, and trimming of the multiple posts being handled by several ministers.
-
-There is a visible urgency. A concrete indicator is the initiative by the Prime Minister’s Office to undertake a 360-degree performance review of the Cabinet members. Stung by the Gen Z protests, there is pressure within the ruling party, and from the RSS to change things around. The Union Council of ministers comprises 30 ministers with Cabinet rank, five ministers of state with independent charge, and 36 ministers of state. The Indian Constitution caps the figure at 15 per cent of the strength of the Lok Sabha, or 81 of the existing 543 members. There is scope to add a maximum of 10 new faces.
-
-In the finance slot, a civil servant or technocrat may be inducted. The move will introduce a non-political face as the head of a crucial ministry. There is a growing concern that many handle multiple portfolios. These include: Amit Shah (Home; cooperation); J.P. Nadda (health and family welfare; chemicals and fertilisers); Shivraj Singh Chouhan (agriculture and farmer welfare; rural development); Manohar Lal (housing and urban affairs; power); H.D. Kumaraswamy (heavy industries; steel); Lalan Singh (panchayati raj; fisheries, animal husbandry and dairying); Pralhad Joshi (education; consumer affairs, food and public distribution; new and renewable energy); Ashwini Vaishnaw (railways; information and broadcasting; and electronics and information technology); and Jyotiraditya Scindia (communications; development of the Northeastern region). A trimming is necessary.
-
-Mohan Yadav’s survival strategy
-
-Why does Mohan Yadav continue to survive as chief minister of Madhya Pradesh amid storms? Two factors stand out: patron Suresh Soni and a competent civil-service team.
-
-Politicians often rise not merely through capability or electoral victories, but by serving top leadership. Geography creates opportunity. Ujjain, home to Mahakaleshwar, gave Mr Yadav such a platform. His rise involved coordinating senior RSS and BJP visits to the shrine, helping him build rapport, particularly Suresh Soni. He is widely regarded as Mr Soni’s protégé.
-
-That protection matters amid controversy. An investigative report alleged that Mr Yadav’s extended family members and associated entities acquired 137 plots, covering 168 acres, valued around ₹45 crore, around Ujjain after December 2023. Yet he remains.
-
-Administratively, Ashok Barnwal, the chief secretary, remains the overall boss. Under him, Mr Yadav relies on his “ratnas” in the secretariat. At the centre is Neeraj Mandloi, 1993-batch IAS and additional chief secretary to the chief minister. He took charge in August 2026, replacing Rajesh Rajora, and is regarded as Mr Yadav’s Man Friday, the gateway for decisions.
-
-Dr Sudam Khade, 2006-batch IAS, serves as secretary to the CM, handling files, coordination and welfare programmes. Dr Ilayaraja T., 2009 batch, manages coordination and grievance. Kaushlendra Vikram Singh, 2010 batch, is seen as a fast-tracked younger bureaucrat. Chandrashekhar Walimbe, also 2010 batch, handles bureaucratic strategy, legislative documentation and workflows.
-
-Another significant official is Anshuman Yadav, 1998-batch IPS and ADG Intelligence. He took over after A. Sai Manohar retired on August 31, 2026. Intelligence provides inputs on law and order, political agitation, communal tensions, organised crime and VVIP security. He is the fourth intelligence chief in roughly three years of the Mohan Yadav government.
-
-RSS insiders suggest Mr Yadav’s political fate may finally be decided after the 2027 Uttar Pradesh Assembly elections.
-
-Independent thinker or disgruntled insider?
-
-Subhash Chandra Garg’s transformation into one of the establishment’s persistent critics has an intriguing backstory.
-
-A 1983-batch Rajasthan cadre IAS officer, Mr Garg became finance secretary in March 2019. He was regarded as a protégé of then principal secretary to the Prime Minister, Nripendra Mishra, at the very top of government. Insiders suggested that Mr Mishra played an important role in bringing Mr Garg to the finance ministry.
-
-It was during this period that the telecom battle was gathering momentum. According to reports circulating within government, Mr Garg had argued in the Telecom Commission, now Digital Commission, that the government should recover the principal adjusted gross revenue dues — around...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/cabinet-reshuffle-faces-two-more-deadlines-which-of-them-will-hold-1987674)
-
----
-
-### BRICS 2026 | India must be wary of China’s and Russia’s push for ‘global governance’
-*Deccan Herald · Opinion*
-
-The 140-paragraph BRICS New Delhi Declaration has ensured that no person in a reasonable frame of mind will bother to read it. Not even the mandarins in the Ministry of External Affairs (MEA), as several of its officers privately told this author. Many of them had read only portions of this 17,385-word Declaration, which refer to their specialisations or work domains. One Minister in the Narendra Modi government said he had the 45-page Declaration read out to him by his personal assistant (PA) and had trouble staying awake while the PA did so.
-
-The growing wordiness of BRICS documents is a fallback to Soviet-style diplomacy, where volume, instead of substance — whether in the number of agreements signed or in documentary wordage — mattered most. The 2022 BRICS Summit Declaration had only 75 paragraphs, reasonable for a plurilateral document and the following year’s Summit had only 94 paragraphs. An increase of nearly 60, long, paragraphs in the 2024 Declaration in Kazan, Russia, made a huge and insufferable difference. Especially when many of these paragraphs were like old wine in new bottles — regurgitations of old positions with nominal updates. India must bear a big responsibility for such regurgitations because its diplomats enjoy stellar reputations as excellent document drafters in English language.
-
-BRICS Summit 2026: New Delhi Declaration pushes for UNSC reforms, Global South unity BRICS’ detractors will argue that the increase in verbiage in documents reflects the influence of Russia’s President Vladimir Putin, who holds three to four-hour press conferences every year-end. And that of post-2025 Partner Country Cuba, whose legendary leader, Fidel Castro, made speeches that went on for four or five hours. Hopefully, China will bring some proportion to this unmanageable wordiness when it inherits the BRICS Chair next year and restores a 75-paragraph ceiling it brought to bear on the Beijing Declaration four years ago.
-
-Verbiage apart — and its consequent distancing of BRICS from being people-centric as a committed objective — its 18th Summit was a success by Indian parameters. India set out to host the Summit by seeking to bury hatchets among the organisation’s member countries, which are many. MEA’s Secretary for Economic Relations and BRICS Sherpa Sudhakar Dalela creditably succeeded in doing so despite impossible odds which paved his way ever since the gavel was passed on to India by Brazil after its Rio de Janeiro Summit. The fireworks between Iran and its Arab Gulf rivals, which marked a BRICS Foreign Ministers’ meeting in May and prevented a joint statement, was avoided through creative back and forth and a consensus enabled the passage of the New Delhi Declaration.
-
-New Delhi Declaration on AI Impact adopted; US, UK, China among 88 nations to endorse vision for collaborative AI The jury will be out until the Gulf conflict situation stabilises whether this uneasy consensus strengthens BRICS or weakens it. Whatever, at the moment this unanimity does credit to Indian diplomacy.
-
-Brevity in procedures would have eliminated opacity and brought forth an important aspect of the 17th and18th Summits that BRICS has changed, primarily, since Donald Trump became United States President for the second time and tried to impose the force of his personality on international relations.
-
-In February, when the first meeting of BRICS Sherpas took place under Indian Chair, Dalela’s Chinese counterpart, Vice Foreign Minister Ma Zhaoxu, set out in some detail the changes China wants to see in BRICS to retain the organisation’s relevance. The key phrase Ma used was “to keep to the right positioning” of the 11-member body. In doing so, Ma drew upon Chinese President Xi Jinping’s ideas of “high-quality development of greater BRICS cooperation.” China, along with Russia, has since suggested that maintaining the ‘rule of law’ as a BRICS mission should be jettisoned because it has already been torpedoed by Trump and the current government of Israel. There is no more any point in beating this dead horse in global engagement.
-
-China and Russia want the rule of law to be replaced by ‘global governance’ as a BRICS objective. There was some surprise, therefore, in Prime Minister Narendra Modi’s forceful plea on global governance when he addressed the Summit on its opening plenary. Even more surprising was his call for a 10-point roadmap for global governance by the time BRICS leaders convene in China a year from now. Although he strongly enunciated India’s stakes in the proposed roadmap, caution is called for to prevent China from hijacking the organisation next year for its ends, using India’s wholesale endorsement of the Sino-Russian moves to diminish the importance of ‘rule of law’ and its replacement by ‘global governance’. Governance in Russia and China is very different from governance in democracies like India. Unchecked, it could become a replica of Trump’s high-handedness.
-
-That is why Modi, in his opening address on September 12, proposed “a BRICS Continuity and Implementation Mechanism” and a troika of previous, current and succeeding Chairs to manage the affairs of this growing organisation. Whether these steps will be enough to maintain BRICS’ internal democracy is the big question as we look back on its just-concluded deliberations.
-
-K P Nayar has extensively covered West Asia and reported from Washington as a foreign correspondent for 15 years.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/brics-2026-india-must-be-wary-of-chinas-and-russias-push-for-global-governance-4146528)
 
 ---
 
