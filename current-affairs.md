@@ -1,3 +1,519 @@
+## 16 December 2026
+
+### AI can now recreate the smell of your beach honeymoon or even a sister’s hug; the experimental device mixes 12 base odours, and volunteers identified its versions of familiar scents about 70% of the time
+*TOI Science Desk · science*
+
+An AI representative image of a volunteer testing the device.
+
+“Nothing awakens a reminiscence like an odor,” Victor Hugo wrote in his novel, Les Misérables. And, rightly so.When it comes to remembering people, places, and more, scent has been something most of us have been quick to catch on to.
+
+With the advancement of artificial intelligence (AI) at lightning speed, with images, words, and sound already being re-created, smell may be next.
+
+News is that a new experimental system has now focused precisely on possibly re-creating scents.According to a MIT Media Lab report by Kathryn Hulick for Science News, the experimental system is made up of a combination of a language model and a device that can be worn over the shoulders. This device is reportedly responsible for recreating a myriad of scents. The study, titled 'AromaGen: Interactive Generation of Rich Olfactory Experiences with Multimodal Language Models', explores an AI-powered, 12-channel wearable olfactory system that uses 12 base odorants to generate different scent compositions.
+
+Its controlled, between-subjects study involved 60 participants, who evaluated AI-generated scents against a benchmark of 50 real-world smells.
+
+### New artificial intelligence experiment system
+
+The findings of the study have come to demonstrate the very possibility of using artificial intelligence to translate descriptions into scents that people can actually perceive. As the researchers explain, their work explores how pretrained multimodal AI, combined with human aroma-composition data, can generate olfactory experiences from natural language.
+
+Awu Chen, a digital artist at the MIT Media Lab, explained that the large language model powering the system has never physically experienced a smell, as per the report. Instead, its knowledge comes from descriptions of different scents included in its training data. The researchers also provided it with information about the 12 base odours available to the device, along with instructions on how to operate the equipment that releases them.In the preliminary testing stages, whenever someone described a particular smell to the AI system, they were able to smell the resulting composition, rate it, and point out anything that seemed different from what they had imagined. This feedback was then collected in a virtual notebook of scent recipes. During the experiments, the AI could refer to these earlier compositions and the feedback received to refine the scents it generated.The idea behind the research, as explained by Paul Liang, is to allow people and AI tools to work together creatively on scents in real time. To explore this, the researchers invited a small group of people familiar with different smells, including a wine expert and a perfume hobbyist, to experiment with the system.One rather fascinating example was that of a participant who wanted to recreate the smell of their beach honeymoon.
+
+The first version was not quite what they had remembered, so they asked for less of the salty seawater and more of a refreshing breeze. After a few rounds of adjustments, the participant reportedly felt that the resulting scent was remarkably close to the memory they had carried with them. Therefore, the model's idea is not to recreate a scent as is, but how it has been remembered.
+
+### What is the connection between scent and memories?
+
+There is perhaps a reason why the idea of recreating a smell is so closely tied to the idea of recreating a memory. In a report by Harvard Medicine Magazine, published in Spring 2024 and titled 'The Connections Between Smell, Memory, and Health', the relationship between scent and memory has been explored through the science of how our brains process different smells.Sandeep Robert Datta, a professor of neurobiology at Harvard Medical School, explained how smell and memory are closely connected, stating that one could think of the original brain as being built around a sense of smell, navigation, and memory. He further explained that this connection is precisely why these structures are so closely linked and why memories associated with particular odours can be so evocative.The science behind this relationship also helps explain why a particular smell can take someone back to a moment they experienced years ago. When odour molecules enter the nose, they interact with receptors that send signals to different parts of the brain, including areas involved in emotion, learning, and memory. The hippocampus, which plays a role in storing and organising memories, is among these areas. This connection can make certain scents powerful in bringing back the emotional associations of an earlier experience.
+
+What memories do is certainly a matter of science, but also a matter of how relationships are formed, the people we meet, the places we visit, and what makes us reminisce about it all. With scent recreation, a whole new body of AI innovation could be tapped into. As much as the real world is built of tangible substances, it is remembered and certainly brought to life with the scents present.
+
+---
+
+### Bengal Coal Mine Blast: 4 More Bodies Found After 48 Hours Of Rescue Efforts, Toll Rises To 5
+*Yimkumla Longkumer · general*
+
+The bodies were located by the National Disaster Response Force (NDRF) beyond the mine's 28th level but have not yet been brought to the surface.
+
+[Read full article](https://www.news18.com/india/bengal-coal-mine-blast-4-more-bodies-found-after-48-hours-of-rescue-efforts-ws-l-10468875.html)
+
+---
+
+### More angry bird than lame duck: UK envoy's Trump remark in leaked memo sparks row
+*India Today World Desk · general*
+
+British Ambassador to the United States Christian Turner described US President Donald Trump as "more 'angry bird' than 'lame duck'" in a briefing note prepared for Prime Minister Andy Burnham ahead of the G20 summit, Reuters reported on Tuesday, citing The Times newspaper.
+
+The phrase was reportedly used to assess Trump's response to the Republicans' losses in the November midterm elections, which resulted in the party losing control of Congress.
+
+According to The Times, the remark appeared in a leaked memo prepared as a briefing for Burnham ahead of the summit.
+
+The document reportedly referred to Trump's decision to appoint hardliner Stephen Miller to one of the most powerful positions in Washington following the Republican setbacks.
+
+"The appointment of Stephen Miller as White House chief of staff reflects a tight inner team that will double down rather than back down. More 'angry bird' than 'lame duck' is the framing," the document said, according to the newspaper.
+
+The phrase was borrowed from an article published by The Economist on November 18, titled "Will Donald Trump be a lame duck — or an Angry Bird?"
+
+### DOWNING STREET BACKS AMBASSADOR
+
+Downing Street said Burnham continued to have confidence in Turner and that the leak would be investigated.
+
+Responding to the report, a spokesperson for the Prime Minister said Britain and the United States shared a longstanding special relationship and described Washington as one of London's closest allies.
+
+"The Prime Minister is focused on working constructively with President Trump to address the shared challenges we face together," the spokesperson said.
+
+The G20 summit carries added diplomatic importance for Burnham, as Britain is due to assume the group's presidency. The British Prime Minister is also seeking to maintain ties with Trump while pursuing a global agreement on AI regulation.
+
+### BRITISH ENVOYS HAVE FACED CONTROVERSIES OVER TRUMP
+
+The latest leak is not the first time Turner's remarks about the US political establishment have attracted attention.
+
+In April, the Financial Times reported comments he made at a private event, where he described it as "extraordinary" that the US political system had failed to hold senior figures, who were friends with the late convicted sex offender Jeffrey Epstein, accountable.
+
+Turner's predecessor, Peter Mandelson, was dismissed by former Prime Minister Keir Starmer after emails revealed the extent of his association with Epstein.
+
+The controversy also recalls the diplomatic row involving former British ambassador Kim Darroch during Trump's first presidential term.
+
+Darroch was forced to resign after leaked diplomatic cables described the US administration as inept. Trump responded by publicly criticising the ambassador and calling him stupid.
+
+\- Ends
+
+With inputs from Reuters
+
+---
+
+### 'One-Size-Fits-All Won't Work': PM Modi Bats For Energy Choices Based On National Needs | News18
+*News · general*
+
+Prime Minister Narendra Modi on Tuesday made a strong case for every country to choose its own energy pathway, saying national circumstances and development priorities must guide decisions on energy security.Addressing the G20 session on Energy Abundance in Miami, PM Modi said energy security was fu...
+
+[Read full article](https://www.news18.com/videos/india/one-size-fits-all-won-t-work-pm-modi-bats-for-energy-choices-based-on-national-needs-news18-10468881.html)
+
+---
+
+### An Illinois man hired a private investigator to follow his former wife, hoping to end his $8,750 monthly payments; despite evidence of holidays with her boyfriend, a court has refused to end the payments
+*TOI World Desk · politics*
+
+An Illinois man who hired a private investigator to watch his ex-wife and record her relationship with another man failed to get an appeals court to end his $8,750 monthly support payments.
+
+Judges ruled that, even with proof of holidays, trips and time spent together, the relationship was not like a marriage in all but name. The Illinois Appellate Court's First District upheld the ruling on December 11, 2026. It found Stuart Yoss had not proved his ex-wife, Cori Yoss, was living with her boyfriend on a steady, marriage-like basis. That means the support payments set in the couple's divorce deal will keep going.
+
+## **Divorce agreement set payments at $8,750 a month**
+
+Stuart and Cori married in 1998 and had three sons, all adults by the time of the appeal. Their marriage ended in September 2018, when a Cook County court approved a divorce money deal ordering Stuart to pay Cori $8,750 a month for 216 months. The deal listed reasons the payments could stop. One was Cori living "with another un
+
+Stuart filed a court request in May 2024 asking to stop the payments from the start of what he called Cori's long-term relationship with Shane Armstrong. Cori said she met Armstrong in 2019 and dated him, but denied they were in a committed relationship or living together like a married couple.
+
+## **Private investigator monitored her movements**
+
+Stuart hired licensed private investigator William Carlson in February 2024. Carlson's agency did two rounds of watching, mostly around Armstrong's apartment building in Lincolnshire and less often at Cori's home in Northbrook.
+
+Investigators watched the spots over several weeks, checking if Cori's car was there early in the morning and late at night. Their reports listed her car at Armstrong's building on several evenings and some mornings.
+
+Carlson also shared social media posts and photos of Cori and Armstrong on trips and outings. Their stops included Hawaii, Denver, Las Vegas, Asheville, Madeira, Iceland and Chicago.The investigator found Armstrong's Lincolnshire address tied to Cori in database searches.
+
+He also pointed to her LinkedIn page, which listed her as full-time chief operating officer of SGA Venture Capital, a firm Armstrong started. Still, Carlson admitted limits in the surveillance. Investigators sometimes got into the building's locked garage by talking residents into letting them in. At least once, he used a story about a lost dog as an excuse.
+
+He also agreed investigators could not prove what happened overnight between late-night checks and morning checks.
+
+They could not rule out that Cori left Armstrong's flat and came back before the next check.
+
+## **Couple travelled together but maintained separate homes**
+
+At trial, Armstrong testified he and Cori took about 12 trips together from 2022 to mid-2024. He usually paid for flights, hotels, meals and other costs, and they mostly shared a hotel room. Some trips were for SGA business and others were personal. Armstrong said Cori went along because she knew the business and helped in talks.
+
+He estimated she saved him at least $100,000 on equipment. Cori worked for SGA as an independent contractor from around February 2023 and held the title of chief operating officer.
+
+She said she handled messages, schedules, vendor setup, equipment talks and daily tasks.The couple, though, said they kept separate homes and money. They had no joint bank accounts, jointly owned land or shared investments. Neither was listed as a beneficiary on the other's will, insurance policies or money accounts.
+
+Armstrong had no key to Cori's house and rarely went there. Cori could enter the garage at his apartment building, yet had no key to his flat. She stayed overnight now and then, but said she usually went back to her own home because she had a dog and Armstrong was allergic to it.
+
+Their family lives were mostly separate too. Armstrong had little to do with Cori's sons and did not go to their graduations. The pair recalled spending just one Thanksgiving and one Hanukkah with each other's families.
+
+## **Court found relationship fell short of marriage**
+
+A five-day trial happened in September 2025. The Cook County court noted the relationship had lasted about six years and the couple spent lots of time together, worked together and travelled a lot. Those facts backed Stuart's case. Yet the court also weighed their separate money and homes, small role in each other's family lives and lack of proof of a lasting future together. It ruled Cori and Armstrong had a close relationship, but it "falls short of a de facto marriage".
+
+The judge also turned down Stuart's claim that SGA was set up so Armstrong could support Cori financially while she kept getting support payments.The court believed proof that Cori did real work for the firm. It noted she took over from another contractor who did similar work and also went on business trips with Armstrong. The trial judge faulted Carlson's proof, calling his testimony "incredible". The worries included how investigators entered the locked garage and why surveillance reports did not name which investigator did checks on certain days.
+
+In the end, the court ruled Stuart did not prove, on the balance of probabilities, that Cori and Armstrong were in a marriage-like relationship.
+
+It refused to end the support payments.
+
+## **Appeals court says trips did not prove a shared life**
+
+Stuart appealed the ruling, arguing the proof showed Cori and Armstrong lived together on a steady, marriage-like basis. He also argued Illinois courts read the law too tightly, letting ex-spouses have marriage-like relationships while keeping their money separate on paper.
+
+The appeals court looked at factors used under Illinois law, including how long the relationship lasted, time spent together, shared activities, money setups, holidays and travel.
+
+It agreed several factors helped Stuart's side. The pair had been involved for years, spent lots of time together and took many trips. Armstrong also paid some of Cori's costs, including meals, petrol, clothes and two school tuition payments for her son.Yet the court said money help by itself did not make a marriage-like partnership. The pair had not pooled their income, shared normal home bills or run their money like a married couple. The judges also weighed the lack of family ties. Armstrong rarely spent time with Cori's sons, and the couple did not often mark holidays together or go to family events as a pair. Both sides also called their relationship shaky. Cori called it "on again, off again" and said they broke up many times.
+
+Armstrong denied he was committed to an exclusive, long-term relationship with her.He also stayed in touch with another ex-girlfriend, Maura DeStefano, whom he dated for about five years. Armstrong testified he talked to her several times a week, gave her about $70,000 since 2022 and could see a future with her. He said he would "probably" marry her if she wanted. The appeals court ruled the proof did not show the deeper commitment, planned permanence and money partnership needed to treat the relationship as a de facto marriage.
+
+It also rejected Stuart's claim that the couple kept their affairs separate on purpose to protect the support payments. The judges said courts can look past surface setups if proof shows they hid a marriage-like relationship, but found the trial court was not convinced that happened here. So the Illinois Appellate Court upheld the Cook County ruling, leaving the $8,750 monthly support duty in place.
+
+---
+
+### Scientists use poop-sniffing dogs to monitor endangered southern resident orcas as salmon declines and reproductive struggles threaten their survival
+*TOI World Desk · politics*
+
+An unusual research team has taken to the waters of the Pacific Northwest to investigate the declining health of Southern Resident killer whales. Equipped with drones, laboratory collection dishes and an 11 year old dog named Eba, scientists are gathering biological samples from these endangered marine mammals.Despite years of protection, the Southern Resident killer whale population has struggled to recover. The lack of fish has made them hunt in the open ocean, which has also made it increasingly difficult for researchers to monitor them.A collaboration between the SeaDoc Society and the San Diego Zoo Wildlife Alliance is helping scientists understand what is happening to these animals, without having to physically handle them.
+
+## Why Southern Resident killer whales are leaving their traditional habitat
+
+For years, the waters around the San Juan Islands served as a reliable summer feeding ground for Southern Resident killer whales. However, the animals no longer visit the area as regularly as they once did.Much of this change can be traced back to the declining availability of Chinook salmon, their primary source of food.Before the colonisation of the Pacific Northwest, Chinook salmon were abundant along the West Coast and could weigh more than 45 kg.
+
+According to researcher Giles, these fish now weigh around 5.66 kg on average.The construction of dams and overfishing following the arrival of American settlers affected salmon populations. Meanwhile, the expansion of cities and ports brought additional problems, including underwater noise from vessels and chemical contamination.Noise from boats has also interfered with the whales' ability to hunt.With fewer fish available, the orcas have increasingly ventured into the open ocean, where collecting research samples becomes considerably more difficult.
+
+## A change in feeding habits opens a window for researchers
+
+Over the past five years, researchers have observed the whales hunting coho and chum salmon in waters just north of Seattle during autumn.Giles now takes her 6.7 metre research boat further south during this season. The team relies on a network of contacts who report whale sightings, allowing researchers to reach the animals while they are still in the vicinity.
+
+## How drones collect biological samples from killer whales
+
+When a whale surfaces to breathe, it releases a spray of droplets through its blowhole.
+
+For researchers, these droplets contain valuable biological information.James Sheppard, a senior scientist and drone pilot with the San Diego Zoo Wildlife Alliance, operates a drone fitted with Petri dishes and microscope slides.The drone initially flies at a higher altitude to locate the animal before descending to a few metres above the water. A whale's spout can reach approximately 1.8 to 3 metres into the air, with a spray roughly as wide as a basketball.Sheppard manoeuvres the drone horizontally through the falling droplets before returning it to the boat. The collected material must be retrieved quickly, as exposure to sunlight and wind can degrade the samples.The drone also carries cameras for recording footage and infrared sensors for measuring the whale's body temperature.Interestingly, the animals rarely react to the equipment. On the few occasions when they notice it, they may turn sideways for a brief look before continuing to swim.
+
+## Eba, the dog trained to sniff out whale poo
+
+Eba, an 11-year-old dog, has a rather unusual responsibility: locating whale faeces in the surrounding waters.Standing at the bow of the boat, she sniffs the air while being held on a lead by Jim Rappold, Giles' husband and research partner.Whenever Eba detects a scent, she alerts the team by whining and pacing around the front of the boat.However, finding the actual sample is not always easy due to shorter horter daylight hours and the unpredictable movements of foraging whales.
+
+## What whale breath and faeces reveal about orca health
+
+Over the years, researchers have gathered hundreds of breath and faecal samples. These are sent to the San Diego Zoo Wildlife Alliance laboratory, where scientists examine their contents for information relating to:
+
+-   Hormones
+-   Bacteria
+-   Fungi
+-   Parasites
+-   DNA
+
+The findings are used to build individual health profiles for the killer whales.Among the more concerning findings has been the discovery of pregnancy complications. By monitoring changes in reproductive hormones, researchers have established that many female Southern Resident killer whales are experiencing miscarriages.Calf mortality is another serious concern, with some mothers having been observed carrying their dead offspring.
+
+## Why another killer whale population is thriving in the same waters
+
+While Southern Resident killer whales face an uncertain future, another group of orcas inhabiting the same waters is experiencing considerably different circumstances.
+
+Known as Bigg's killer whales, these animals primarily feed on marine mammals, including seals, sea lions and porpoises. All three are plentiful in the Salish Sea.According to Giles, some females from this population are producing calves every two years. This is particularly noteworthy given that a killer whale's gestation period alone lasts between 17 and 18 months.
+
+## Restoring salmon populations might help save the remaining orcas
+
+Although authorities have introduced measures to reduce vessel noise, Giles believes that restoring salmon runs remains the most important conservation priority.Salmon that spawn in the Salish Sea can travel as far north as Alaska. Some are caught there before they have a chance to return to the inland waters where Southern Resident killer whales would otherwise feed on them.For Giles, protecting these animals also means preserving their longstanding connection with the Pacific Northwest and with one another."It's our job to turn back the clock," she said.
+
+---
+
+### Kirti Azad plans press meet amid row with Mahua Moitra, vows to expose 'real traitors'
+*India Today News Desk · general*
+
+Trinamool Congress (TMC) MP and former cricketer Kirti Azad has announced a press conference on Thursday, December 17, amid his escalating public dispute with party colleague Mahua Moitra over his voting decision on the delimitation-linked bills in Parliament.
+
+In a post on X, Azad said he would address the allegations against him and reveal what he described as the identity of the "real traitors" in the country, Parliament and the TMC.
+
+"Accompanied by my lawyer, I will hold a press conference at my residence at Pandit Ravi Shankar Shukla Lane, New Delhi 110001, with facts and much more on 17th December at 3 PM," he wrote.
+
+In a video message, Azad said, "The time has come to tell you who are the real traitors of the country, who are the real traitors of the Parliament, and who are the real traitors of TMC."
+
+> Accompanyed by my lawyer, I will hold a press conference at my residence at Pandit Ravi Shankar Shukla lane, New Delhi 110001, with facts and much more. on 17th December at 3 PM. Enough is enough and now I must reveal the true face of my colleague “Gadrni”. Print and electronic media are cordially invited— Kirti Azad (@KirtiAzaad) December 15, 2026
+
+Taking a swipe at his critics, he invoked the story of Shishupal from Hindu mythology, saying he would not continue forgiving those who repeatedly tried to malign him.
+
+"I am not Bhagwan Krishna, who forgave Shishupal a hundred times before using the Sudarshan Chakra against him. I am a human being, not God. Therefore, I will not keep forgiving," he said.
+
+"Enough is enough. Now I must reveal the true face of my colleague," he added.
+
+### KIRTI AZAD-MAHUA MOITRA ROW
+
+The dispute between Azad and Moitra erupted after the TMC MP accused him of voting in favour of the delimitation-linked bills in Parliament.
+
+In a post on X, Moitra said she and party MP Abhishek Banerjee had confronted Azad after noticing that he might not vote against the bills.
+
+A video from the Lok Sabha showed Moitra approaching Banerjee, following which the two MPs walked towards Azad.
+
+Moitra and, subsequently, Abhishek Banerjee alleged that Azad had told them he was under pressure because of a pending chargesheet and the possibility of being sent to prison.
+
+Azad denied being intimidated and maintained that he had neither quit the TMC nor joined another political party. He acknowledged that he had gone against the party whip but said he had taken the decision independently and followed his conscience.
+
+"I have not left the party. I have always respected Didi (Mamata Banerjee)... I still consider myself a member of the Trinamool Congress. If she decides to take action against me, it is entirely justified, as I did not follow the party whip," he said.
+
+\- Ends
+
+---
+
+### All things undisclosed can’t just be black money, rules ITAT - The Economic Times
+*Sugata Ghosh · general*
+
+MUMBAI: India's judicial functionaries are taking a more discerning look at the Black Money law - one of the sternest legislations passed in recent decades.
+
+In three instances since mid November, the Income Tax Appellate Tribunal (ITAT) has ruled in favour of individuals who found themselves in the crosshairs of the tax department over their links to foreign companies and stocks.
+
+In the first case, Amit Dhanukar, who served as a director in UK and British Virgin Islands (BVI) companies without holding shares or earning dividends, was spared a penalty. In another matter, penalties were deleted against Leenus George Koodarapilly, who had worked on projects across several countries and unwittingly failed to disclose shares under an employer's stock plan after returning to India. In the third case, the quasi-judicial authority dismissed the department's appeals against two residents, Siddharth Abhay Choksi and Abhay Sajanlal Chokshi, who were 'authorised signatories' of an HSBC account of a BVI company but held no shares.
+
+All three rulings were delivered by ITAT's Mumbai bench. "The rulings show a clear move towards evidence-based adjudication, insisting on proof of ownership and treating penalties as discretionary, not automatic. This is welcome for taxpayers acting in good faith, but it is no licence to relax disclosure obligations," said Ashish Mehta, partner at law firm Khaitan & Co. The tribunal's rationales, which could comfort many rattled by I-T department's notices, were as follows:
+
+_A directorship, by itself, cannot be equated with an asset or financial interest in a company. A director may have a say in corporate decisions, but that does not amount to ownership of assets._
+
+_Non-disclosure of foreign assets does not automatically empower tax officers to penalise assessees; furthermore, any penalty cannot be disproportionate to the asset value._
+
+_An authorised signatory has no 'beneficial ownership' in a foreign company unless there is evidence of a funding trail._
+
+"The rulings make it clear that tax authorities cannot assume a taxpayer broke Black Money Act (BMA) reporting rules just because they are linked to a foreign company or asset. The department must establish through cogent evidence that a taxpayer held assets or financial interests," said Ashish Karundia, founder of CA firm Ashish Karundia & Co. Earlier, non-disclosure of overseas bank accounts holding up to Rs 5 lakh did not attract a fine. A decision to raise this threshold to Rs 20 lakh became effective from October 1, 2024.
+
+Karundia believes October 1, 2024, is the effective date for all proceedings initiated, or orders passed, on or after that date. In the case of Koodarapilly - whose shares were valued at over ?5 lakh for FY 2016-17 - the tribunal's decision to extend this benefit to even pending appeals is positive development, he said.
+
+As taxpayers consider making declarations under FAST-DS - a one-time compliance initiative - the recent rulings provide useful guidance, Karundia added.
+
+Introduced by a new government that had made bringing back stashed money abroad a key political promise, the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015, took effect on July 1, 2015. The harshest element of the law is that it empowers the I-T department to question undisclosed foreign assets acquired decades ago that are unearthed now.
+
+---
+
+### Virginia IT firm's CFO stabbed to death by 16-year-old son at $2m home during argument; company says, 'We are shocked and deeply saddened'
+*TOI World Desk · politics*
+
+Red River CFO stabbed to death by teen son at their Virginia house during an argument.
+
+A 16-year-old boy in Virginia has been charged with murdering his father, a 45-year-old corporate executive, after allegedly stabbing him during an argument at their $2 million family home.
+
+Michael Sang was found with a stab wound to his upper body at the family's residence in McLean, Fairfax County, on December 12. He was rushed to a local hospital, where he was pronounced dead. The teenager was arrested at the scene and charged with second-degree murder, according to the Fairfax County Police Department. He is being held at the Fairfax County Juvenile Detention Center. Preliminary investigations indicated that Sang and his teenage son had been involved in a verbal argument before the stabbing, police said.
+
+## Who was Michael Sang?
+
+Sang, 45, was the chief financial officer of Red River, a technology company based in Virginia. His death was confirmed by the company, which issued a statement expressing shock and sadness over the loss of its senior executive. "We are shocked and deeply saddened by the tragic passing of our Chief Financial Officer, Mike Sang," Red River said. The company described him as a highly respected leader, valued colleague and friend to many across the organisation.
+
+It also praised his leadership, dedication and contributions, saying his loss was deeply felt throughout the company. Red River said its immediate focus was on supporting employees affected by his death and declined to comment further out of respect for the family's privacy.
+
+## What happened at the Virginia home?
+
+Fairfax County police officers responded to a reported stabbing at a residence in the 700 block of Ridge Drive in McLean at around 10.12 pm on December 12.
+
+They found Sang suffering from an upper-body stab wound and arranged for him to be taken to a nearby hospital, where he later died.Detectives from the department's Major Crimes Bureau investigated the incident and determined preliminarily that Sang had been involved in a verbal dispute with his teenage son before the stabbing. The boy was taken into custody at the house and charged with second-degree murder. He is currently being held at the Fairfax County Juvenile Detention Center under a detention order.
+
+Police have not publicly identified the teenager.The incident shocked residents of the usually quiet McLean neighbourhood, with neighbours expressing disbelief over the tragedy. One neighbour told NBC Washington that she had lived in the area for more than a decade and had never witnessed anything like it. She said she knew the family, although not particularly well, and remembered seeing the mother and a younger child at the school bus stop.
+
+Other residents also expressed shock, pointing to the Christmas decorations outside the family's home as a reminder that the tragedy had unfolded just days before the holiday. Police said victim specialists from the department's Victim Services Division had been assigned to help Sang's family.
+
+---
+
+### BTech Student At Greater Noida's Bennett University Dies After Jumping From Hostel's 7th Floor
+*Yimkumla Longkumer · general*
+
+The deceased, identified as Anant Vats, was pursuing Computer Science and was a resident of Indira Nagar in Bulandshahr, Uttar Pradesh.
+
+[Read full article](https://www.news18.com/india/btech-student-at-greater-noidas-bennett-university-dies-after-jumping-from-hostels-7th-floor-ws-l-10468871.html)
+
+---
+
+### G20 Summit in Miami: PM Modi recasts GDP as 'Growth that Delivers for People' - The Economic Times
+*Dipanjan Roy Chaudhury · general*
+
+### Synopsis
+
+Addressing the opening plenary session of the G20 Leaders' Summit in Miami, Modi recalled that the first G20 Leaders' Summit was held in the US after the 2008 financial crisis, and the group was meeting in the US again at a time when humanity is facing multiple crises. He noted that, in the last two decades, the group has focussed on GDP growth, but now in its new cycle, it must adopt a human-centric approach and make GDP stand for "Growth that Delivers for People".
+
+Sharing India's development experience, the Prime Minister noted that the country had pursued the path of reform as a matter of conviction.
+
+New Delhi: Prime Minister Narendra Modi has proposed three new G20 initiatives: DEEP, FAIR and FAST to create a new human-centric approach to GDP that would benefit the Global South.
+
+Addressing the opening plenary session of the G20 Leaders' Summit in Miami, Modi recalled that the first G20 Leaders' Summit was held in the US after the 2008 financial crisis, and the group was meeting in the US again at a time when humanity is facing multiple crises. He noted that, in the last two decades, the group has focussed on GDP growth, but now in its new cycle, it must adopt a human-centric approach and make GDP stand for "Growth that Delivers for People".
+
+To translate this vision into action, Modi proposed three new G20 initiatives-G20 DEEP (Deregulation Exchange for Enterprise and Prosperity): a global platform for countries to share successful reforms and best practices in deregulation; G20 FAIR (Fair and Accountable International Ratings): Making international credit ratings more transparent and accountable to ensure access to affordable finance, particularly for the Global South and G20 FAST (Fast, Affordable and Secure Transfers): Making cross-border remittances faster, cheaper and more secure.
+
+Sharing India's development experience, the Prime Minister noted that the country had pursued the path of reform as a matter of conviction.
+
+Elaborating on the philosophy of "Minimum Government, Maximum Governance", Modi cited the example of the PM Gati Shakti platform, which has reduced the time taken to prepare project reports from six months to fifteen days. He further stated that, guided by the mantra of "Reform, Perform, Transform", India continues to be the fastest-growing major economy in the world and has successfully lifted 500 million people out of poverty.
+
+He noted that India was ready to share its development experience and to learn from all partners.
+
+On the margins, Modi held a number of pull-asides with leaders including the Presidents of France and Brazil, among others. Notable was his pull-aside meeting with the Azerbaijan President, their second in less than four months amid a repair in bilateral ties that touched a new low during Operation Sindoor in May 2025.
+
+(You can now subscribe to our Economic Times WhatsApp channel )
+
+---
+
+### Ranjan Pai: The risk taker reshaping Manipal's healthcare empire - The Economic Times
+*ET Bureau Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print · general*
+
+### Synopsis
+
+Ranjan Pai restructured family businesses in education and healthcare, expanding Manipal Health into a network of hospitals across India. Manipal Health now operates 50 hospitals with 13,500 beds and reported ₹10,336 crore in revenue during FY26. After acquisition bids failed, Pai bought Columbia Asia's Indian arm and Vikram Hospital, adding facilities and beds.
+
+ETtech
+
+Ranjan Pai restructured family businesses in education and healthcare, expanding Manipal Health into a network of hospitals across India.
+
+The boyish demeanour masks a relentless pursuit of excellence. That's held Ranjan Pai in good stead while he restructured his family's business interests in education and hospitals in line with the global business environment to meet, anticipate and take on new challenges. Deep down, Pai has always been a risk taker, a facet appreciated by the jury, which was equally impressed by his other avatar: That of an intrepid backer of young companies and startups.
+
+"I have seen my grandfather and father run businesses, but it was my US exposure that really opened my eyes to healthcare and other associated businesses like insurance," Pai told ET. "The opportunities were immense."
+
+In just over two decades since Pai became a director at the hospital chain-set up in 1991 by father Ramdas, who started with a leased 600-bed hospital in Bangalore-Manipal Health has expanded into a 50-hospital national network, with over 13,500 beds, consolidated revenues of ₹10,336 crore and net profit of ₹917 crore in FY26.
+
+That growth wasn't prescriptive. Two takeover bids to expand the chain's presence in north India failed just before the Covid pandemic. In 2021, he snapped up the Indian arm of US hospital chain Columbia Asia, adding 12 hospitals to Manipal's portfolio. The purchase of Vikram Hospital shortly thereafter delivered another 200 beds. Pai was never worried about equity dilution. In 2023, as he brought on board Temasek at a $5 billion valuation, his own stake in Manipal fell to 30% while the Singapore investment firm became the majority owner.
+
+Pai's ability to bring major PE and sovereign wealth funds into Indian healthcare, and his success in running Manipal Hospitals for profit and still keep customers satisfied, was "the most difficult thing to do," as one of the jury members put it.
+
+Now, after a record IPO, Manipal Health Enterprises is a ₹1 lakh crore-plus giant, the largest hospital group in the country by beds, underpinning the broader shift toward organised, professionally managed hospital networks in India.
+
+He's also been globalising the family's education business further, beginning with Nepal in the early 1990s. He helped launch a medical school campus in Malaysia in 2000, expanding the franchise later to Dubai and Antigua. That same year, he set up Mauritius-registered Manipal Education & Medical Group with $200,000 in seed capital from savings and borrowings from family and friends.
+
+The foray into health insurance-a JV with US-based Cigna Group-was a natural extension. As was stem cell research.
+
+Diluting his stake also gave him the capital to deleverage the balance sheet and set up one of the most active family offices in the country, backing over 50 young companies with disruptive technological bets.
+
+Team ET
+
+(You can now subscribe to our Economic Times WhatsApp channel )
+
+---
+
+### 'Develop New Sources': PM Modi's Big Push To Secure Critical Mineral Supplies At G20 | News18
+*News · general*
+
+Prime Minister Narendra Modi has called for developing new sources of critical minerals and strengthening cooperation among G20 countries to improve energy security. Addressing the second day of the G20 Summit, PM Modi proposed joint recycling centres in countries of the Global South, along with ini...
+
+[Read full article](https://www.news18.com/videos/india/develop-new-sources-pm-modi-s-big-push-to-secure-critical-mineral-supplies-at-g20-news18-10468873.html)
+
+---
+
+### Disruptions at cloud service providers spur cyber cover demand - The Economic Times
+*Shilpy Sinha · general*
+
+Mumbai: Insurers are beginning to see demand for protection against business losses arising from disruptions at third-party cloud service providers, as companies reassess their exposure to technology failures.
+
+Cloud outages are expected to feature more prominently in cyber insurance policies as businesses seek cover against operational disruptions caused by failures at external technology providers, according to cyber insurance executives.
+
+"We are seeing growing interest in insurance protection against cloud outages and disruptions at third-party service providers," said Najm Bilgrami, head-cyber, Tata AIG. "The CrowdStrike incident in July 2024, along with the recent disruptions involving Microsoft, has made businesses more conscious of the risks arising from their dependence on external technology providers."
+
+A recent Microsoft Azure outage disrupted IndiGo's reservation and check-in systems, exposing the vulnerability of businesses to failures at third-party technology providers, and hence the need for insurance cover against business interruption arising from external service disruptions. "Recently, due to global cloud outage incidents, demand for this cover is increasing across almost all sectors, including IT, Manufacturing, Healthcare, and BFSI," said Amarnath Saxena, chief technical officer - commercial, Bajaj General Insurance. "However, Contingent Business Interruption (CBI) has historically been excluded from cyber policies." The policy may respond to third-party legal liability arising from such incidents.
+
+****Incident-Specific****
+
+However, coverage for the insured's own first-party losses, particularly network interruption and business interruption losses arising from outages at major cloud service providers such as AWS, Microsoft Azure and Google Cloud, would need to be assessed in light of the Critical Infrastructure Exclusion and the specific circumstances of the incident.
+
+ET Bureau
+
+CBI covers losses suffered by a company when a disruption at a third-party supplier or service provider affects its own business operations, even if its internal systems remain functional. With cloud platforms becoming critical to business operations, companies are increasingly seeking clarity on whether outages at these providers fall within the scope of their insurance policies.
+
+However, the scope of coverage and pricing remain uncertain, with only a limited number of specialist providers offering protection against such risks.
+
+Saxena said that with increased demand, smaller sub-limits are available in the market, and as the market grows, capacity will likely grow too. This does come with new challenges and underwriters are adopting new approaches to keep up with the market demands. Contingent Business Interruption is generally offered if the vendor outage is due to a cyber-attack on the vendor.
+
+While critical infrastructure such as the internet or electricity etc are outside the scope of CBI covers as they are generally considered as accumulation events at par with something like war, there is a developing demand for coverage for non-IT vendors too, but coverage is not as easily available or offered for this.
+
+---
+
+### Ujjivan SFB raises FD rates to 8.20%, City Union Bank offers up to 7.80%: Check latest FD rates and tenures | Mint
+*Trisha Bhattacharya · economy*
+
+## Ujjivan Small Finance Bank has raised its highest FD rate to 8.20% for regular customers and 8.70% for senior citizens. City Union Bank has introduced 333, 444 and 555-day deposits, with rates going up to 7.80% for super senior citizens.
+
+Ujjivan SFB FD rate rises to 8.20%; City Union Bank offers up to 7.80%.**(AI generated image )**
+
+People looking to put their savings in fixed deposits (FDs) have two new rate changes to consider. Ujjivan Small Finance Bank has increased interest rates on select deposits, while City Union Bank has introduced three new FD tenures.
+
+The revised rates came into effect on 11 December 2026. Ujjivan SFB now offers up to 8.20% interest per year to regular customers and 8.70% to senior citizens. City Union Bank offers up to 7.35% to regular customers and 7.80% to super senior citizens on select deposits.
+
+According to a report by Business Standard published on 15 December 2026, the changes apply to specific deposit periods. Here is a look at the latest rates.
+
+## Ujjivan SFB increases FD rates
+
+Ujjivan Small Finance Bank has raised its highest interest rate for regular customers from 8.10% to 8.20%. For senior citizens, the highest rate has increased from 8.60% to 8.70%.
+
+The revised rates apply to deposits kept for three years and one day to three years and six months. They are for domestic fixed deposits below ₹3 crore. Eligible senior citizens receive an additional 0.50 percentage points over the regular rate.
+
+For other deposit periods, the bank offers 7.55% for a two-year deposit and 7.25% for deposits of one year to less than two years. Deposits kept for more than three years and six months, up to five years, earn 7.20%.
+
+The bank has also increased the rate on its Platina fixed deposits to 8.30% from 8.20% for the same three-year period. This product is for deposits above ₹1 crore and below ₹3 crore. It does not allow early or partial withdrawals.
+
+## City Union Bank introduces three new FD tenures
+
+City Union Bank has introduced fixed deposits for 333, 444 and 555 days. The interest rate depends on the customer's age.
+
+For a 333-day deposit, regular customers get 7.05% interest per year. Senior citizens receive 7.55%, while super senior citizens get 7.65%.
+
+For a 444-day deposit, the rates are 7.25% for regular customers, 7.50% for senior citizens and 7.80% for super senior citizens.
+
+The 555-day deposit offers 7.35% to regular customers, 7.60% to senior citizens and 7.80% to super senior citizens.
+
+These rates apply to fresh deposits and renewals below ₹3 crore. The highest rate of 7.80% is available only to super senior citizens on the selected tenures.
+
+Customers should check the banks' latest terms before opening or renewing an FD, as interest rates and conditions may change.
+
+### About the Author
+
+Trisha Bhattacharya
+
+Trisha Bhattacharya is a Senior Content Producer at Livemint, with over two years of experience covering entertainment news from India and beyond. She spends her days tracking what’s trending, breaking down pop culture moments, and turning fast-moving entertainment stories into sharp, engaging reads that actually make people want to click — and stay. <br> She holds a Master’s degree in English Literature from Lucknow University, a background that shapes her love for layered narratives, strong voices, and stories that linger long after they’re told. Before joining Livemint, Trisha worked with India Today as an entertainment journalist and film critic. There, she reviewed films, covered industry news, and built a strong foundation in storytelling and cultural analysis. <br> Trisha enjoys working at the intersection of media, culture, and audience interest, always looking for fresh angles and formats. Films, shows, and music are not just her beat but her biggest passion — something that naturally reflects in her writing. Whether it’s cinema, streaming shows, music, or internet trends, she approaches every story with curiosity and intent. <br> Outside the job description, she’s unapologetically passionate about films, shows, and music — sometimes a little too passionate, if you ask her. That enthusiasm often spills into her work, adding personality, urgency, and a touch of chaos that keeps her writing alive. For Trisha, entertainment isn’t just a beat — it’s a language she speaks fluently.
+
+---
+
+### Skye Air to foray into food delivery from March 2027 in Gurugram
+*Business Standard · business*
+
+The company said its trials have demonstrated that drone deliveries can be completed in about seven minutes
+
+[Read full article](https://www.business-standard.com/companies/start-ups/skye-air-to-foray-into-food-delivery-from-march-2027-in-gurugram-126121501213_1.html)
+
+---
+
+### India-US trade deal may lift gem and jewellery exports to $10 bn: GJEPC
+*Business Standard · business*
+
+The US is the world's largest market for studded jewellery, covering diamonds, LGDs and coloured gemstones
+
+[Read full article](https://www.business-standard.com/economy/news/india-us-trade-deal-may-lift-gem-and-jewellery-exports-to-10-bn-gjepc-126121500749_1.html)
+
+---
+
+### A rescued manatee named Stubby lost 70% of her tail paddle in a boat strike and had helped raise 39 orphaned calves over 16 years, helping prepare them for life in the wild
+*TOI Science Desk · politics*
+
+Stubby the manatee may never have had calves of her own, but she has spent years looking after those that have lost their mothers. At Columbus Zoo and Aquarium in Ohio, she had helped raise 39 orphaned calves over 16 years as of May 2026.
+
+Her own journey began with a boat strike that left her with a severely damaged tail, making a return to the wild unlikely. However, she has found an unexpected role within the zoo's rehabilitation programme. From showing young manatees where to find food to comforting frightened newcomers, Stubby has become a familiar maternal figure for animals preparing for life in Florida's waters.
+
+## A boat strike changed Stubby's life in 1995
+
+Long before she became a surrogate mother, Stubby was a manatee in need of rescue herself.She was rescued as an adult in 1995 after a collision with a boat caused her to lose approximately 70% of her tail paddle. Following the incident, she spent a decade at SeaWorld Orlando, living alongside other adult manatees.In 2005, Stubby was transferred to Columbus Zoo and Aquarium as manatee rescue and rehabilitation efforts expanded.The severity of her injuries means she is classified as conditionally non-releasable.
+
+Her condition is reassessed every five years to determine whether returning her to Florida's waters would be possible, although such an outcome remains unlikely.Estimated to be between 30 and 40 years old and weighing more than 2,000 pounds, Stubby has become one of the most recognisable residents of the zoo's Manatee Coast habitat.
+
+## How Stubby became a surrogate mother without any formal training
+
+Stubby's first group of young manatees arrived in 2010 after suffering from cold stress.
+
+Over the years, her interactions with new arrivals developed into something particularly valuable to their rehabilitation.Young manatees generally depend on their mothers during the first two years of life. Besides receiving nourishment, they learn behaviours that will become important when living independently.Orphaned calves miss out on much of this early guidance.According to Columbus Zoo manatee keeper Dan Nellis, Stubby helps newcomers find their way around the aquarium, nudges them towards the surface to breathe and shows them where food is available.She also demonstrates natural feeding behaviours, including grazing on seagrass.Perhaps the most remarkable aspect of her role is that zoo staff have never trained her to care for the youngsters. These behaviours developed naturally through her interactions with the calves.
+
+## An orphaned manatee named Squirrel formed a particularly close bond with Stubby
+
+Among the many calves Stubby has cared for, one named Squirrel attracted considerable attention from zoo visitors in 2020.Squirrel weighed just 66 pounds when she was rescued by the Florida Fish and Wildlife Conservation Commission, and 116 pounds when she arrived in Columbus.The little manatee soon became attached to Stubby, following her around the habitat and even sleeping on her back.Becky Ellsworth, curator of Shores and Aquarium at Columbus Zoo, compared their relationship to that of a mother and calf in their natural surroundings.As Squirrel grew older, however, she became increasingly independent. By the time she left Columbus, she weighed nearly 1,000 pounds and was showing encouraging signs that she could manage on her own.A little over three years after her initial rescue, and following rehabilitation at Miami Seaquarium, Columbus Zoo and SeaWorld Orlando, Squirrel was released at Blue Spring State Park in Florida's Volusia County.
+
+## Two shy young manatees found comfort in Stubby's daily routine
+
+Squirrel's departure made room for other animals requiring rehabilitation. Later companions included two young males, Mr Dobak and Nighthawk, both rescued from Charlotte County in Florida, who arrived in 2023 and have since returned to the state.Initially rather shy, the pair began following Stubby's daily routine. They ate when she ate and rested when she rested, gradually becoming accustomed to their surroundings.The zoo typically accommodates two or three young manatees at a time, although it has previously cared for as many as eight simultaneously. For the animal care team, Stubby's ability to reassure nervous newcomers offers a form of support that human carers cannot fully replicate.In October 2026, three more young females, Celine, Poplin and Gingham, arrived at the zoo from SeaWorld Orlando, according to the Columbus Zoo.
+
+## Why orphaned manatees need specialised rehabilitation before returning to the wild
+
+Manatees encounter several threats in their natural habitats. Collisions with watercraft, disease, cold stress and exposure to harmful algal blooms known as red tides can all leave animals requiring rescue.Such incidents may also separate dependent calves from their mothers.Columbus Zoo and Aquarium participates in the Manatee Rescue and Rehabilitation Partnership (MRP), a collaborative network involving government agencies, private organisations and non-profit groups.The zoo operates as a second stage rehabilitation facility, accommodating rescued animals as they recover and develop the physical strength needed for release.Columbus Zoo and Cincinnati Zoo are the partnership's only facilities outside the south-eastern United States.
+
+Both opened their manatee habitats in 1999, providing additional space for rehabilitation efforts.Once animals are considered ready, they can return to their native Florida waters. The partnership also monitors the health and survival of rehabilitated manatees following their release.
+
+## The rescued manatee that stays behind while her adopted calves return to Florida
+
+Stubby has earned the affectionate nickname 'the Aquatic Queen of Columbus Zoo', reflecting her longstanding presence at Manatee Coast.Unlike many of the young animals she encounters, Stubby is unlikely to experience life in the wild again. Yet her permanent presence at the facility has proved valuable to the conservation of a federally protected species.Zoo staff have observed that as older calves become independent and leave, Stubby readily welcomes the next arrivals.
+
+Taylor Hann, assistant curator of Shores and Aquarium, described her as an animal capable of balancing independence with nurturing behaviour.For visitors to Columbus Zoo, these interactions offer an unusual opportunity to witness wildlife rehabilitation from a different perspective: an injured animal that once needed rescuing is now helping others prepare for their return to the wild.
+
+---
+
+### 'One-Size-Fits-All Won't Work': PM Modi Bats For Energy Choices Based On National Needs At G20
+*Yimkumla Longkumer · general*
+
+PM Modi said energy security was fundamental to global economic growth and innovation, particularly amid growing international uncertainties.
+
+[Read full article](https://www.news18.com/world/pm-modi-bats-for-energy-choices-based-on-national-needs-at-g20-ws-l-10468859.html)
+
+
+---
+
 ## 14 December 2026
 
 ### Neighbours allegedly cleared 7,000 sq ft of woodland and excavated a road on another family's property; Bermuda court orders removal of encroaching structures
