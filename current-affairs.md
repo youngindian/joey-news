@@ -1,5 +1,404 @@
 ## 16 December 2026
 
+### School closings today December 16: Idaho Falls’ Bonneville District 93, 7 other schools shut Wednesday as black ice hits roads; West Michigan snow raises closure concerns - The Economic Times
+*Ritika · general*
+
+School closings: All schools in Bonneville School District 93 will remain closed on Wednesday, December 16, 2026, according to a report in Aktualita.co. The development on school closures came after black ice affected bus routes on Tuesday, leaving some students arriving home as late as 6 p.m. Seven additional schools in the Idaho Falls area have also announced closures for Wednesday.
+
+District 93 has also canceled all school activities, practices and events scheduled before 3 p.m. Mountain Time. In a notice issued Tuesday evening, the district said activities scheduled after 3 p.m. were expected to proceed as planned, weather permitting. Families should check with their respective schools for the latest updates before heading out for afternoon games or practices.
+
+Some isolated lake-effect snow along the lakeshore could lead to an school closing in West Michigan Wednesday, predicts Woodtv. For Wednesday morning, a winter weather advisory is in place for the lakeshore and there are chances that a few few lakeshore communities likely receiving several inches of snow by Wednesday morning (potentially 3+ inches). A round of area-wide light snow is possible Thursday, but closings are unlikely.
+
+## Which Idaho Falls-area schools are closed on Wednesday?
+
+According to the local school closure list, last updated at 9:31 p.m. Mountain Time on Tuesday, December 15, all schools in Bonneville School District 93 will be closed. Seven other schools in the Idaho Falls area have also reported closures for Wednesday:
+
+\- Elevate Academy – Idaho Falls
+
+\- Gem Prep – Idaho Falls
+
+\- Monticello Montessori Public Charter School
+
+\- Snake River Montessori School
+
+\- Taylor’s Crossing Public Charter School
+
+\- Watersprings School
+
+\- White Pine Charter School
+
+> 🚨Emergency School Closure: All Bonneville District 93 schools will be closed Wednesday, December 16, due to hazardous road conditions. School activities are cancelled until 3:00 p.m Wednesday. More info: ➡️ https://t.co/ZUMGc0fJO6@bjsd93#schoolclosure #idaho #idahonews
+> 
+> — Todd Kunz TV (@ToddKunzTV) December 16, 2026
+
+The 3 p.m. activity cutoff applies specifically to Bonneville School District 93. Families whose children attend the seven other schools should refer to their individual school announcements for updates on sports, extracurricular activities and other events. Idaho Falls School District 91 also provides separate school closure announcements, so families should monitor its official updates for any changes.
+
+For the latest updates, District 93 families should check their PowerSchool messages or the district’s official Facebook page. Wednesday’s closure announcement applies only to December 16. Families should look for a separate update to know whether schools will open or remain closed on Thursday, December 17.
+
+Superintendent Scott Woolstenhulme apologized to families for keeping schools open Tuesday. This is because reports suggested that several buses slid off the road or got stuck and that students and staff suffered injuries. “We continue to have significant concerns about neighborhood streets, rural roads, school parking lots, and sidewalks,” Superintendent Scott Woolstenhulme wrote to parents.
+
+On December 15, heavy snow across Michigan and torrential rain in Central Florida have forced widespread delays and closings on Tuesday. More than 40 Michigan districts canceled classes, while Florida counties shut schools and airlines reported thousands of flight delays.
+
+Severe weather across two distinct regions of the United States has triggered widespread delays and closings on Tuesday, December 15, 2026. Overnight snowfall and icy roads forced at least 40 school districts in Michigan to cancel classes. Meanwhile, Torrential rain and flood threats closed countywide school systems in Central Florida.
+
+---
+
+### Maruti Suzuki partners with BPCL to expand after-sales service network across India
+*Auto Today · general*
+
+Maruti Suzuki India Limited has signed a memorandum of understanding (MoU) with Bharat Petroleum Corporation Limited (BPCL) to establish vehicle service touchpoints at select BPCL fuel retail outlets across India. The partnership aims to improve access to after-sales services by leveraging BPCL’s extensive nationwide fuel retail network.
+
+The collaboration comes as vehicle ownership in India continues to grow, increasing the demand for accessible and reliable vehicle maintenance and after-sales support. By setting up service touchpoints at select fuel stations, Maruti Suzuki intends to bring its services closer to customers across urban centres, emerging markets and highway corridors.
+
+Maruti Suzuki currently operates around 6,200 service touchpoints across nearly 3,100 cities and towns in India. The partnership with BPCL is expected to further strengthen its service network and enhance convenience for vehicle owners.
+
+Commenting on the partnership, Hisashi Takeuchi, Managing Director and CEO, Maruti Suzuki India Limited, said BPCL’s extensive presence across the country and its focus on customer service made it a natural partner for the automaker. He added that the collaboration would create more opportunities to improve customer access to quality after-sales support and deliver a better vehicle ownership experience.
+
+Subhankar Sen, Director (Marketing), BPCL, said the collaboration aligns with the company’s efforts to transform its energy stations into mobility and convenience hubs. He highlighted the growing demand for convenient and reliable automotive care, adding that the partnership would combine Maruti Suzuki’s service expertise with BPCL’s nationwide retail footprint to bring automotive services closer to customers.
+
+The MoU marks a step towards integrating automotive after-sales services with fuel retail infrastructure, offering vehicle owners greater convenience while supporting both companies’ efforts to enhance customer experience across India.
+
+****Subscribe to Auto Today Magazine****
+
+\- Ends
+
+---
+
+### A Frenchwoman's mission to clean Kashmir
+*Unknown · general*
+
+A Frenchwomans mission to clean Kashmir
+
+[Read full article](https://www.indiatoday.in/newsmo/short-videos/a-frenchwomans-mission-to-clean-kashmir-3062548-2026-12-16)
+
+---
+
+### Dell XPS 14: Thin on ports, but thick on the charm!
+*Mahananda Bohidar · business*
+
+The 14-inch, 2.8K OLED is the showpiece and supports touch, which feels smooth as butter. Its typical brightness is 400 nits, according to the brand, and it can scale the refresh rate up to 120 Hz to save power
+
+The legacy Dell XPS lineup was once the Windows answer to the MacBook, and the brand is now bringing some of that sass back with the new Dell XPS 14. Well, thin and light usually comes with a catch: a missing port, a smaller battery, and a keyboard that feels like an afterthought. Has the new Dell XPS 14 avoided most of these pitfalls? I used it for a couple of weeks to find out.
+
+## Aesthetics
+
+The Dell XPS 14 looks like a study in restraint. A barely-there XPS logo is etched on the lid, which is CNC-machined aluminium. Built to look like a seamless unibody, even the palm rest barely has any visible lines. At 1.36 kg and just 14.6 mm thin, it sits comfortably in the ultraportable category. The laptop stays steady when I open the hinge with one hand without holding the base down. Graphite, with a matte black finish, is the only colour at launch, with Shimmer promised for later.
+
+The glass haptic touchpad is protected by Gorilla Glass 3, with faint etching demarcating its active-use area. There’s a full-size backlit keyboard with the keys offering 0.8 mm of key travel. The soft rubberised touch of the keyboard feels comfortable to type on, but the zero-lattice keyboard can sometimes lead to typos if you aren’t used to it. The touchpad is expansive for a 14-inch laptop. Tracking was accurate, and clicks were pleasant to execute with the lightest intentional touch.
+
+This is a Copilot+ PC, backed by an NPU rated at 49 to 50 TOPS, according to the brand. That powers on-device AI features such as sharper video calls, better lighting, and noise reduction. The 8 MP, 4K-capable webcam is Windows Hello compliant, so face sign-in is covered, and it is quite snappy to use. In meetings where my video was on, the visuals were clear enough even in rooms where I was backlit. The webcam compensates well for low light, although in general, it tends to smooth over skin texture.
+
+Despite being a high-end laptop, it doesn’t have a physical shutter button for the webcam nor a fingerprint reader for log-ins.
+
+## Display
+
+The 14-inch, 2.8K OLED is the showpiece and supports touch, which feels smooth as butter. Its typical brightness is 400 nits, according to the brand, and it can scale the refresh rate up to 120 Hz to save power. Colours looked crisp on the latest season of Selling Sunset, a reality TV show centred around property agents in Los Angeles who sell luxury properties but are more often than not waylaid by near-toxic, personal drama. The glitzy party, staged luxury houses, high-street fashion pieces, and turquoise water of Venice Beach nearby all pop on the OLED display. Audio is streamed through a concealed 10 W quad-speaker system tuned with Dolby Atmos and Waves MaxxAudio. The dialogues are rendered sharp and clean.
+
+As far as music was concerned, listening to a rendition of _Raag Bagesh_ri by Pandit Rakesh Chaurasia on the flute & Ustad Zakir Hussain on the tablas was very pleasing to the ears. With other tracks such as _Lonely Boy_ by The Black Keys, with its guitar- and percussion-heavy composition, the sound could get a little muddy as I amped up the volume. But for most audio streaming, these were a solid set of speakers.
+
+## Tech specs
+
+The XPS 14 I reviewed comes with an Intel Core Ultra X7 358H and Intel Arc B390 GPU graphics. Dell says casual gaming at 1080p and over 60 fps is possible on this configuration. With 32 GB of RAM and 1 TB of storage, you’ve got on your hands a machine fully capable of executing heavy-duty tasks such as editing 4K video, batch-processing large RAW photo libraries, compiling code, and juggling dozens of browser tabs alongside demanding apps. The 32 GB of RAM gives you plenty of room for multitasking, while 1 TB of storage holds a sizeable collection of projects, footage and games. There is a Dell Optimizer function, though, that lets me switch between quiet, cool, optimised and ultra-performance thermal modes, depending on whether you want silence while writing, editing or reading or speed like with video gaming or editing multimedia content. The laptop runs Windows 11 and comes equipped with Wi-Fi 7 and Bluetooth 6.0.
+
+## Connectivity
+
+Connectivity is where the minimalism bites. On the left side, there are two Thunderbolt 4 ports, and on the right, one more of those alongside a 3.5 mm audio jack. There’s nothing else. No HDMI, no USB-A, no SD card slot. Anyone who still carries a pen drive or presents on a projector will be reaching for a dongle. The USB-C ports, though, can double as Kensington lock slots, a neat touch for anyone who works from cafés and co-working spaces.
+
+## Battery life
+
+The Dell XPS 14 packs in a 70 Wh battery. When I was binge-watching Selling Sunset, a 2-hour marathon saw the battery percentage drop by only 15 per cent. This was at 50 per cent brightness on the slider, which was honestly way brighter than I normally set it to. At about 30 per cent brightness, it always did a good job with visibility even near windows during daylight. When it had 85 per cent charge, Dell Optimizer informed me that I had another 14-15 hours of runtime remaining (given that the brightness continued to be at 30 per cent). If you’re someone who uses a laptop, in general, for less demanding tasks such as writing, editing, or presenting, the charge would remain for a lot longer. The laptop ships with a 100 W USB-C charger, and it takes about 1.5-2 hours to charge the laptop fully from zero.
+
+**Pros:** Excellent OLED display, compact yet sturdy build quality, long-lasting battery
+
+**Cons:** Speakers could have been better, no fingerprint reader, limited port selection
+
+## Verdict
+
+The Dell XPS 14, overall, is a quiet flex: slim, light, beautifully finished and fitted with an OLED screen that makes the multimedia experience fairly captivating. Battery life is comfortably a full day or more, and the touchpad is a delight. The trade-offs are an all-USB-C port layout, no fingerprint reader or webcam shutter at this price, and speakers that might muddy at high volume. At a little over ₹3 lakh for the configuration I tested, it is a laptop for those who buy on design and portability first.
+
+Published on December 16, 2026
+
+---
+
+### Married woman, 53, signs up on matrimonial site, cheats Gujarat man of Rs 7 lakh
+*Brijesh Doshi · general*
+
+A 53-year-old married woman allegedly posed as an unmarried bride on matrimonial platform Shaadi.com, lured a 32-year-old man with promises of marriage and swindled him out of Rs 7.39 lakh before refusing to return the money. The woman, identified as Anjana Soni, has been arrested by the police in Gujarat after being tracked down at a railway station while allegedly preparing to travel to Indore to meet her son, who is lodged in a jail there.
+
+The Dehgam police arrested Soni following an investigation that involved technical surveillance, bank records and human intelligence. Police are now probing whether the accused had targeted other men using a similar matrimonial fraud.
+
+According to the complaint, the fraud took place between July 14 and September 1, when the 32-year-old man from Dehgam came in contact with the woman through Shaadi.com.
+
+Soni allegedly created a fake profile on the matrimonial platform using the name 'Anjana Soni' and subsequently contacted the man through WhatsApp. She allegedly promised to marry him and sought money on different pretexts.
+
+The victim transferred a total of Rs 7,39,343 to her through online transactions. However, the woman did not marry him and allegedly refused to return the money despite repeated requests. This prompted the man to approach the police.
+
+### HOW POLICE TRACKED DOWN THE ACCUSED
+
+Following the complaint, a case was registered at Dehgam police station and an investigation was launched.
+
+During the probe, the police examined bank account details and sought information from Shaadi.com to establish the identity of the woman behind the profile. Her whereabouts could not initially be established.
+
+Investigators subsequently learnt that Soni's son, Himanshu Panchal, was lodged in a jail in Indore, Madhya Pradesh. The police then obtained information from Indore, including details linked to her Aadhaar card, to establish her identity and trace her movements.
+
+Using technical surveillance and human intelligence, the police eventually received information that Soni was planning to travel to Indore from Kalupur railway station to meet her son.
+
+Acting on the tip-off, a police team reached the railway station and apprehended the 53-year-old woman.
+
+### POLICE PROBE WHETHER MORE MEN WERE TARGETED
+
+Soni is originally from Janakpur Society in the Keshav Nagar area of Ahmedabad's Subhash Bridge locality. She had been living in Kanadiya, Indore, in Madhya Pradesh, at the time of the investigation.
+
+The police are now investigating whether the alleged matrimonial fraud involving the Dehgam man was her first such offence or whether she had duped other people using similar tactics.
+
+The case has brought attention to the possibility of matrimonial platforms being misused to target people seeking marriage, with fake profiles and promises of relationships allegedly being used to extract money.
+
+\- Ends
+
+---
+
+### Sheikh Hasina vows to 'reclaim Bangladesh' on Victory Day, says 1971 victory "cannot be erased" amid return plans - The Economic Times
+*ANI Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print · world*
+
+Dhaka: Former Bangladesh Prime Minister Sheikh Hasina on Wednesday renewed her pledge to return to Bangladesh and restore democracy, declaring that the country's historic victory in the 1971 Liberation War "cannot be erased", as she issued a strongly worded statement on Victory Day amid political uncertainty surrounding her possible return from India.
+
+In a statement titled 'Our Victory Cannot Be Erased', Hasina said she remained committed to Bangladesh and its people, asserting that the spirit of resistance and unity that secured independence in 1971 would help the country overcome the forces threatening its freedom.
+
+"On this Victory Day, I renew my pledge to the people of Bangladesh. We will continue our struggle until democracy is restored, the rights of our people are secured and the secular, democratic Bangladesh envisioned by Bangabandhu is reclaimed," she said.
+
+Hasina's statement comes amid continuing speculation over her return to Bangladesh. She had initially intended to return on December 16, coinciding with the country's 55th Victory Day celebrations, subject to certain conditions. However, as those conditions were not met, she has now decided to return to the country on any day by December 31.
+
+The former Prime Minister's proposed return has become a politically sensitive issue, with the Bangladesh government maintaining that she will not be provided travel documents or a passport, citing her status as a death-row convict. Dhaka has also formally sought her extradition from India under the existing extradition treaty.
+
+India, meanwhile, has maintained that extradition and the return of an individual to their own country with travel documents are two different matters.
+
+The statement has also intensified political debate in Bangladesh, with Hasina's proposed return raising concerns over the country's security situation.
+
+In her Victory Day message, Hasina said, "Fifty-five years ago, on 16 December 1971, the people of Bangladesh achieved their final victory over the Pakistoccupation forces after nine months of a bloody Liberation War."
+
+She also accused the Muhammad Yunus-led administration and the subsequent government under Tarique Rahman of systematically undermining the history and values of the Liberation War.
+
+"After assuming power through an unconstitutional process, Muhammad Yunus spoke of pressing a 'reset button'. I believe the meaning of those words has become increasingly clear," she said.
+
+She alleged that the assault on the country's Liberation War legacy, which began under Yunus's administration, had continued under Tarique Rahman's government, formed through what she described as a "staged election".
+
+Hasina also criticised the ban on political activities by the Awami League, the party that led Bangladesh's independence movement, and its exclusion from the February 2026 election, saying the move had deprived millions of Bangladeshis of meaningful political representation.
+
+"In 1971, the Awami League led the Bengali people in their struggle against the Pakistani occupation forces. Against overwhelming odds, the courage and determination of our people secured an independent Bangladesh. I remain convinced that the same spirit of resistance and unity will enable us to overcome the forces now threatening our hard-won freedom," she said.
+
+Referring to the treatment of freedom fighters and the country's Liberation War memorials, she said that since August 5, 2024, Bangladesh had witnessed the "humiliation and persecution" of freedom fighters, destruction of memorials and insults directed at intellectuals killed by Pakistani occupation forces and their collaborators.
+
+"Those who could never reconcile themselves to Pakistan's defeat in 1971 appear determined to diminish the meaning of our victory. They may destroy memorials, insult our freedom fighters and attempt to rewrite history, but they cannot change what happened on 16 December 1971. That victory belongs to the people of Bangladesh. No government can erase it," she said.
+
+The former Prime Minister also expressed gratitude to India for its support during the Liberation War, recalling that India provided shelter to nearly 10 million refugees, supported freedom fighters and sacrificed the lives of its soldiers in the struggle for Bangladesh's independence.
+
+"On this Victory Day, I express my heartfelt gratitude to India and its people, as well as to all our international friends who supported our liberation. Their contribution remains an inseparable part of our history, regardless of the political narratives being promoted today," she said.
+
+Remembering her father, Bangladesh's founding leader Bangabandhu Sheikh Mujibur Rahman, Hasina paid tribute to the three million martyrs, women who endured immense suffering, freedom fighters and national leaders who contributed to the country's independence.
+
+She said the sacrifices of those who fought for independence had secured Bangladesh's right to determine its own destiny, adding that it was the country's responsibility to preserve the nation they had fought for.
+
+"On this Victory Day, I remember my father, Bangabandhu Sheikh Mujibur Rahman, whose lifelong struggle inspired our people to fight for their independence. I pay my deepest respects to the three million martyrs, the women who endured unimaginable suffering, our brave freedom fighters and the national leaders who guided our struggle. Their sacrifices gave us an independent homeland and the right to determine our own destiny. We owe it to them to preserve the Bangladesh for which they gave so much," she said.
+
+"It is therefore deeply painful that, 55 years after our historic victory, the freedom and national identity secured through such extraordinary sacrifice are once again under threat," she added.
+
+Hasina also referred to her personal losses and political struggles, saying she had lost her father, mother, brothers and almost her entire family. She said she had faced imprisonment, persecution and repeated attempts to silence her but remained committed to the country and its people.
+
+"I have faced imprisonment, persecution and repeated attempts to silence me. Yet, through every hardship, I have remained committed to my country and its people. That commitment remains unchanged," she said.
+
+Calling for the restoration of democratic rights, Hasina said the people of Bangladesh wanted freedom from fear, political persecution and injustice, and did not want a country where citizens were targeted for their political beliefs or those who sacrificed for independence were treated with contempt.
+
+"Today, our people seek freedom from fear, political persecution and injustice. They want their democratic rights restored and the dignity of their independence respected. The Bangladesh we fought to establish was never intended to become a country where citizens are persecuted for their political beliefs or where those who sacrificed everything for independence are treated with contempt," she said.
+
+Hasina expressed confidence that the courage and determination demonstrated by the Bengali people in 1971 would help them overcome the present challenges.
+
+"Those who believe they can erase the history of 1971 have misunderstood the people of Bangladesh. We have confronted oppression before, and we have overcome it," she said.
+
+Hasina concluded by pledging to restore democracy, reclaim the dignity of the Liberation War and free Bangladesh from forces she alleged were undermining the foundations of the nation.
+
+"The courage that brought us independence has never disappeared. With the people beside us, we will restore our democracy, reclaim the dignity of our Liberation War and free Bangladesh from those determined to undermine the very foundations of our nation," she said.
+
+"We achieved our independence through the courage and sacrifices of our people. With that same determination, we will reclaim our Bangladesh. This is my pledge on Victory Day," she added, ending her message with "Joy Bangla. Joy Bangabandhu. Long live Bangladesh."
+
+Sheikh Hasina was ousted from power following a student-led uprising in August 2024 and subsequently fled to India. The February 12, 2026 election brought the Bangladesh Nationalist Party (BNP) to power.
+
+Her proposed return on December 16 had attracted considerable attention as Bangladesh marked 55 years of its independence from Pakistan. However, with the conditions she had initially set for her return remaining unmet, she has indicated that she intends to return by December 31.
+
+December 16 holds historic significance for Bangladesh as it marks the formal surrender of Pakistani forces in Dhaka in 1971, bringing an end to the nine-month Liberation War and paving the way for the country's emergence as an independent nation.
+
+On that day in 1971, Lieutenant General Amir Abdullah Khan Niazi, commander of Pakistan's Eastern Command, signed the Instrument of Surrender before Lieutenant General Jagjit Singh Aurora, General Officer Commanding-in-Chief of the Indian Eastern Command and the joint India-Bangladesh forces, in the presence of Mukti Bahini and allied representatives.
+
+Bangladesh observes December 16 as Bijoy Dibosh to commemorate its victory in the Liberation War, while India marks the day as Vijay Diwas to honour the valour and sacrifices of its armed forces in the 1971 war. (ANI)
+
+---
+
+### Scan, Pay And Forget? Small UPI Transactions Could Be Costing You Lakhs
+*Ankita Verma · business*
+
+See how ₹1,100 in daily UPI spends reaches ₹4.01 lakh a year, plus simple weekly habits to track digital payments easily.
+
+[Read full article](https://www.news18.com/photogallery/business/banking-finance/scan-pay-and-forget-small-upi-transactions-could-be-costing-you-lakhs-ws-l-10469526.html)
+
+---
+
+### SpiceJet's saviour? Cow Group plans airline revival, to approach aviation ministry
+*India Today Business Desk · general*
+
+SpiceJet, which has been struggling to keep its operations afloat amid a deepening financial crisis, but might have found its knight in shining armour.
+
+The domestic airline carrier may have found a potential revival partner in Cow Group Inc. The group plans to submit a formal Expression of Interest (EoI) to the airline by December 18 and will also approach the Ministry of Civil Aviation and the Directorate General of Civil Aviation (DGCA) to communicate its interest.
+
+Laxmi Prasad, Founder, Chairman and Chief Capital Architect of Cow Group Inc., announced the plan in a LinkedIn post, saying the group wanted to help revive the struggling airline.
+
+“As previously communicated, with a deep sense of responsibility, conviction and hope, Cow Group shall be submitting its formal Expression of Interest to the SpiceJet Limited by the end of December 17, 2026 (US Pacific Time), corresponding to December 18, 2026 (India Standard Time),” Prasad wrote.
+
+He said the group would also formally communicate its interest to the aviation ministry and the DGCA.
+
+“Our aspiration goes beyond a commercial endeavour. It is our sincere attempt to revive an Indian airline that deserves a new beginning, renewed strength and a glorious future,” he added.
+
+The proposed EoI marks a step forward from Cow Group's earlier expression of interest in participating in SpiceJet's financial and operational restructuring. In a previous LinkedIn post, Prasad had said the group had decided to “actively explore participation” in the airline's restructuring.
+
+“We see immense potential in SpiceJet and look forward to engaging with its leadership with a view to building a financially resilient, operationally sustainable and globally competitive airline,” he had said.
+
+Prasad had also revealed that Cow Group had previously explored the Air India opportunity but voluntarily stepped aside after learning of the Tata Group's serious interest in the airline.
+
+The group has not disclosed the proposed investment amount, the funding structure or the specific terms of its planned EoI. It is also not clear whether it has held formal discussions with SpiceJet's management.
+
+### SPICEJET'S CRISIS DEEPENS
+
+Cow Group's interest comes at a time when SpiceJet is facing serious challenges on both the operational and financial fronts.
+
+The airline has failed to resume scheduled operations, with the suspension extended until at least December 31. Its international winter schedule is being temporarily redistributed among other Indian airlines to ensure passengers are not affected.
+
+SpiceJet had a weekly entitlement of 14,297 seats on the Dubai route. These have been distributed among IndiGo, Akasa Air and the Air India group, according to sources. IndiGo has received nearly 6,500 seats per week, Akasa around 5,500, while the remaining seats have gone to the Air India group.
+
+A high-level meeting has also been called to discuss the redistribution of SpiceJet's domestic winter schedule, with the exercise expected to be taken up airport by airport.
+
+The airline has also suffered a setback in the stock market. Trading in its shares remains suspended on the BSE after it failed to submit pending financial results. The Securities Appellate Tribunal (SAT) rejected its appeal against the trading suspension.
+
+SpiceJet is also dealing with auditor-
+
+Against this backdrop, any potential revival proposal will have to address the airline's immediate funding needs, outstanding obligations and ability to restart operations. Cow Group's proposed EoI is yet to be submitted, and whether it will translate into a concrete investment or restructuring plan remains to be seen.
+
+\- Ends
+
+---
+
+### 'Shocking And Shameful': Congress Hits Out At Punjab Govt Over Kamal Kishore's Murder
+*Anushka Vats · general*
+
+Former Punjab Chief Minister Captain Amarinder Singh also condemned the murder, calling it "absolutely shocking and shameful".
+
+[Read full article](https://www.news18.com/india/shocking-and-shameful-congress-hits-out-at-punjab-govt-over-kamal-kishores-murder-ws-l-10470091.html)
+
+---
+
+### What happens if man rapes a man? Supreme Court seeks Centre response
+*India Today News Desk · general*
+
+The Supreme Court sought the Centre's response on whether there was a need to revise existing criminal laws to deal with cases where a man is sexually assaulted by another man. A bench of Chief Justice of India (CJI) Surya Kant and Justices Joymalya Bagchi and V Mohana said the Bharatiya Nyaya Sanhita (BNS) does not adequately address such situations, according to a report in Live Law.
+
+Section 63 of the BNS defines the offence of rape as acts committed only by a man against a woman. Section 377 of the erstwhile Indian Penal Code (IPC) has been omitted from the BNS, leaving male rape victims without any legal recourse. The top court flagged this during the hearing.
+
+### TOP COURT ASKS CENTRE TO REVISIT LAW
+
+"Section 377 in its original composition in the IPC has been deleted. But how, under the new penal law, do you deal with the offence when a man is subjected to sexual assault by another man?" CJI Kant asked the Centre.
+
+The court was hearing a plea filed by senior lawyer Rishi Malhotra, who sought gender-neutral laws to tackle such sexual offences. During the hearing, Malhotra argued that the presumption that a man cannot be raped was a "complete misnomer".
+
+"Gender-neutral laws are the call of the day. The Law Commission report says that the law has to be gender-neutral. The Canadian and UK laws have been amended," the senior lawyer said.
+
+"Section 63 of the BNS... always presupposes that the victim has to be a woman and the perpetrator a man," he said. The Law Commission report, referred to by Malhotra, had suggested replacing it with "any person".
+
+To this, the CJI said it could be addressed by courts through interpretation of the word 'person' under the BNS. "The courts can always interpret if a man is subjected to any kind of violence by another man," he said.
+
+However, Malhotra maintained that the BNS provision does not mention this.
+
+The bench then asked Solicitor General Tushar Mehta, who represented the Centre, to explain how the law would deal with such a situation. The CJI sought to know whether a new provision was now needed.
+
+"BNS has just been introduced. There will be certain areas where you need to revisit and rework the provisions," Justice Bagchi said.
+
+\- Ends
+
+---
+
+### Nashik Kumbh Mela: Negligence Will Lead To Culpable Homicide Charges, Warns Minister Girish Mahajan
+*Manjiri Joshi · general*
+
+With Nashik set to witness a massive influx of pilgrims, the government will be judged not just by the infrastructure it delivers, but by how safely it executes the work
+
+[Read full article](https://www.news18.com/india/nashik-kumbh-mela-negligence-will-lead-to-culpable-homicide-charges-warns-minister-girish-mahajan-ws-bklr-10469726.html)
+
+---
+
+### ‘Will Definitely Contest’: Siddaramaiah Sparks 2028 Assembly Poll Comeback Buzz With Mysuru Remark
+*Manjiri Joshi · general*
+
+For now, Siddaramaiah has done something politically important: he has moved away from an apparent electoral retirement and reopened the possibility of another contest
+
+[Read full article](https://www.news18.com/india/i-will-definitely-contest-siddaramaiah-sparks-2028-assembly-poll-comeback-buzz-with-mysuru-remark-ws-klrt-10470027.html)
+
+---
+
+### Hindalco and miner Rio Tinto explore aluminium smelting joint venture
+*Reuters · business*
+
+##### CRUDEOIL   7,081.00
+
++ 80.00
+
+##### GOLD   125,290.00
+
+ -1,865.00
+
+##### SILVER   148,203.00
+
+ -3,979.00
+
+##### CRUDEOIL   7,081.00
+
++ 80.00
+
+##### CRUDEOIL   7,081.00
+
++ 80.00
+
+##### GOLD   125,290.00
+
+ -1,865.00
+
+1.  Home 
+2.  Companies 
+
+## Rio Tinto will hold a minority stake in the joint venture, which ⁠will add about 375,000 tonnes per year of primary ​aluminium ‌smelting capacity at the Mahan plant in MP
+
+Updated - December 16, 2026 at 04:52 PM.
+
+| Dec 16
+
+Rio Tinto, the ​world’s second-largest miner, will hold ⁠a minority stake in the proposed joint ‌venture | Photo Credit: cueapi
+
+Hindalco Industries and Australian miner ​Rio Tinto are ‌exploring a joint venture ​to expand ⁠aluminium smelting capacity at Hindalco's Mahan plant in ‌Madhya Pradesh.
+
+The ⁠proposed expansion ⁠will add about 375,000 tonnes per year of primary ​aluminium ‌smelting capacity at the Mahan plant, Hindalco said on Wednesday.
+
+Rio Tinto, the ​world's second-largest miner, will hold ⁠a minority stake in the proposed joint ‌venture and license its smelting technology.
+
+Hindalco will provide manufacturing capabilities and infrastructure.
+
+The companies ‌said they have ​signed a non-binding agreement and that investment, ⁠ownership structure and commercial ⁠terms 
+
+Published on December 16, 2026
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+
+---
+
+## 16 December 2026
+
 ### AI can now recreate the smell of your beach honeymoon or even a sister’s hug; the experimental device mixes 12 base odours, and volunteers identified its versions of familiar scents about 70% of the time
 *TOI Science Desk · science*
 
