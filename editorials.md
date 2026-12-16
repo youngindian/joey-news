@@ -1,6 +1,6 @@
 # Editorials
 
-_Last updated: 2026-12-15 20:47 UTC_
+_Last updated: 2026-12-16 12:47 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
 
@@ -74,6 +74,167 @@ Closing courses may be unavoidable where enrolment is unsustainable, but it cann
 Educational authorities, universities, regulators, and research institutions largely operate in silos, with little co-ordination on curriculum design, capacity planning, affordability, skill development, or workforce needs. Students consequently make life-shaping decisions with limited information, while institutions respond to short-term enrolment patterns rather than long-term national priorities. Such a review must examine course-wise demand, fees, faculty strength, infrastructure, curriculum relevance, and graduate outcomes. Universities must modernise curricula, strengthen research facilities, integrate interdisciplinary learning, and build stronger industry linkages. Public institutions should collaborate, share facilities, and rationalise overlapping programmes rather than letting valuable disciplines disappear.
 
 [Read full article](https://www.deccanherald.com/opinion/editorial/course-closures-lay-bare-systemic-flaws-4255668)
+
+---
+
+### CBSE's board exam reform needs classroom reform too
+*Deccan Herald · Opinion*
+
+Moving board examinations from memorisation to understanding is welcome. But unless teachers, schools, and universities change alongside the examination system, the reform risks remaining a well-intentioned announcement.
+
+Board preparation has long meant reproducing information, remembering model answers, and writing what examiners expect. Recalling a definition has often mattered more than understanding why something works. The CBSE now proposes to change this relationship between learning and assessment.
+
+Year-ender 2026 | A year of crisis in Indian education system: From NEET leak and Minister’s exit to CBSE, NCERT, and UGC rowsAt its 32nd National Conference of Sahodaya School Complexes, scheduled in Jammu on December 17 and 18, the CBSE will place competency-based assessment at the centre of discussions with school principals and educationists. The proposed Class 10 and 12 examinations emphasise conceptual understanding, reasoning, and practical application. This is consistent with the National Education Policy (NEP) 2020's call for critical thinking and analytical ability.
+
+The intention is sound: education must prepare children to explain, apply, and question knowledge, and not simply reproduce a textbook passage.
+
+But India has heard this promise before. In 2023, the CBSE directed schools to include more competency-based and real-life application questions in Class 10 and 12 examinations. In April, it announced a two-level system for Mathematics and Science from Class 9, emphasising reasoning and problem-solving. If moving beyond rote learning has been policy for years, what has prevented it from becoming a classroom reality?
+
+Changing the question paper will not automatically change how children learn.
+
+Consider a teacher in a classroom of 50 students, traditionally expected to complete the syllabus, and prepare children for examinations. Now, that teacher must encourage discussion, develop problem-solving, and recognise different ways of thinking. This requires sustained professional development, classroom support, and time to experiment. A circular cannot provide these.
+
+Evaluation must change, too. A reasoning-based question may have several valid approaches. Evaluators must recognise the quality of a student's thinking rather than compare every answer with a model response. But when thousands of answer sheets must be assessed on tight timelines, standardised answers may still be easier to reward. If marking practices do not change, students will learn that the safest route to marks is still reproducing what is expected.
+
+Educational inequality makes the transition harder. Schools with laboratories, libraries, smaller classrooms, and trained teachers are better placed to introduce inquiry-based learning than understaffed schools. Karnataka, for instance, has reported 8,042 government schools functioning with a single teacher, serving approximately 2.10 lakh students. For a teacher managing several grades and subjects, sustained discussion and individualised learning are enormous challenges. Competency-based examinations cannot be separated from the conditions in which children develop these abilities.
+
+Nor can policymakers ignore coaching and university admissions. Coaching centres can adapt quickly; application-based questions may soon become templates to memorise. As long as admissions rely heavily on percentages, cut-offs, and rankings, families will remain invested in marks, and ask whether new approaches improve examination scores and college prospects.
+
+The reform must, therefore, extend beyond board examination papers to the larger educational ecosystem.
+
+The Jammu conference offers the CBSE an opportunity to address what implementation requires: clear question patterns, sample papers, meaningful teacher training, and transparent assessment guidelines. Evaluators need preparation to assess reasoning, while under-resourced schools need support rather than identical expectations.
+
+Students appearing for upcoming board examinations should not assume an immediate change in the existing pattern until the CBSE issues formal instructions. But the larger conversation cannot wait.
+
+Assessment shapes what teachers teach, parents value, and students consider worth learning. If children are to question, analyse, and apply knowledge, institutions must reward these abilities consistently.
+
+Moving beyond rote learning is worth pursuing. But success will not be determined by a conference circular or a new question paper. It will be determined on an ordinary Monday morning, when a teacher enters a classroom, and a child is encouraged to think differently, ask a difficult question and arrive at an answer in their own way.
+
+That is where the real examination of the CBSE's reform will begin.
+
+Richa Pandey holds a doctorate in education, and is a researcher at the Ravi J Matthai Centre for Educational Innovation, Indian Institute of Management Ahmedabad.
+
+Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.
+
+[Read full article](https://www.deccanherald.com/opinion/cbses-board-exam-reform-needs-classroom-reform-too-4256086)
+
+---
+
+### How Gadi Eisenkot could differ on Iran war approach
+*Deccan Herald · Opinion*
+
+The new Israeli prime minister, Gadi Eisenkot, like his predecessor, believes that a nuclear-armed Iran would threaten Israel’s very existence. But the two diverge significantly on just how to manage that threat.
+
+Benjamin Netanyahu, the longtime Israeli leader ousted by Eisenkot last week, pushed for months to resume the war with Iran and derided diplomatic efforts to contain the country’s nuclear program. He called regime change in Iran the “most important national mission before us.”
+
+Eisenkot, a former military chief of staff, is more cautious about the limits of Israeli military force and open to a negotiated solution, former officials say. He has called President Donald Trump’s 2018 decision to unilaterally withdraw from a nuclear accord with Iran a “strategic mistake.”
+
+Former US and Israeli officials say Eisenkot could still order an assault on Iranian nuclear and missile sites if he deemed it necessary. He has publicly praised last year’s brief Israeli-US military campaign against Iran, which badly damaged the country’s nuclear project.
+
+But he has been more critical of the war Netanyahu launched in February alongside Trump. Weeks before the campaign began, Eisenkot told Israeli broadcaster Channel 12 that he would prefer a diplomatic solution, even if it meant passing up on a “historic opportunity to weaken them.”
+
+“In the current situation, I prefer a good agreement, which means dismantling Iran’s nuclear program and oversight with teeth going forward. It’d be better to get this without war,” he said at the time.
+
+Eisenkot has also baulked at the notion that Israel could bring about regime change in Iran, saying it was “not an achievable goal.” He has said the attempt to bring down the Iranian government involved a “totally sloppy plan.”
+
+Explained | The challenges awaiting Israel's Gadi Eisenkot if he ousts Netanyahu“Eisenkot is not a big believer in regime change — not because he wouldn’t like to see it but because he understands that Israel’s ability to produce it is extremely limited,” said Dennis Ross, a former US Middle East envoy who is now a fellow at the Washington Institute for Near East Policy, a research group.
+
+Now, the conflict with Iran will be one of the first issues on Eisenkot’s desk as prime minister.
+
+Last week, Eisenkot gave a warning to “Israel’s enemies” that was widely seen as directed, at least in part, at Iran. He said on social media that there would be no “grace period” while Netanyahu handed over power to him, promising to “stand firm in defending our national interests.”
+
+Both before and after the Israeli elections in October, Netanyahu pushed to restart the war with Iran. Israel Katz, Netanyahu’s defence minister, argued that Iran was advancing its chemical weapons program, although officials briefed on the intelligence were divided on the urgency of such a threat.
+
+Eisenkot dismissed calls to return to war, saying he did not see “a direct and immediate threat” that necessitated an attack on Iran “in the coming weeks.” At the time of those comments, Eisenkot was still engaged in delicate coalition negotiations to oust Netanyahu, which a major war could have upended.
+
+Clashing views on Iran were on display last week when Eisenkot swore in his government in Israel’s parliament. The new prime minister promised to prevent Iran from gaining “a nuclear capability.” Netanyahu, by contrast, used his speech to lawmakers to call for “finishing the job” by toppling the Iranian leadership.
+
+The war with Iran has been in a stalemate for months after the collapse of a short-lived June ceasefire. US forces are enforcing a naval blockade on Iran and regularly bombard the country’s south, while Iran continues to fire missiles and drones at neighbouring Arab states that host US troops and military facilities.
+
+Although Iran’s nuclear program was set back in the 2025 campaign, officials say Iran still has some 440 kilograms of highly enriched uranium that could form the basis of a weapon. US and Israeli officials, including Eisenkot, say neutralising the stockpile is a top priority.
+
+“Our priority must be to focus on the main objective: to destroy that stockpile, remove it or, at the very least, keep it under strict monitoring,” Eisenkot said in late November.
+
+Iranian officials have long denied seeking nuclear weapons. After the attack by the United States and Israel, however, pressure has increased inside Iran to openly seek a nuclear deterrent.
+
+Iran experts say the odds of diplomatic agreement on the nuclear program are remote. Iran’s leaders have become even more hard-line since the start of the war, when Israel assassinated the longtime supreme leader, Ayatollah Ali Khamenei, on the first day, and they believe they weathered the conflict without making concessions.
+
+The split between Netanyahu and Eisenkot over how to handle the Iranian threat goes back at least to the nuclear deal with Iran, known as the Joint Comprehensive Plan of Action, or JCPOA.
+
+Netanyahu, then prime minister, opposed the accord. He assailed President Barack Obama for backing it. He even went to Washington to speak to a joint session of Congress to urge US lawmakers to vote it down.
+
+As part of the agreement, which was also signed by the other four permanent members of the U.N. Security Council and by the European Union, Iran agreed to restrict much of its nuclear program for at least a decade in exchange for sanctions relief. Netanyahu argued that the deal threw the Iranian government an economic lifeline in exchange for merely postponing its nuclear ambitions.
+
+About a year later, Eisenkot, who was then the military chief of staff, struck a more supportive tone. The nuclear agreement with Iran posed “many risks” for Israel, but “it also presents opportunities,” he told a Tel Aviv, Israel, research institute in January 2016.
+
+The deal rolled back Iran’s nuclear capacity, “dismantles existing capabilities and substantially increases oversight,” Eisenkot told a crowd, adding that Iran had incentives to comply with its terms at least “in its first few years.”
+
+Israel's Benjamin Netanyahu closer to losing power but rival Gadi Eisenkot still faces hurdlesIn 2018, Trump unilaterally tore up the Iran nuclear agreement — which he had labelled “the worst deal ever” — in part at Netanyahu’s urging. The Israeli leader and even many of his political opponents applauded the decision at the time as an achievement for the Jewish state.
+
+Eisenkot was much more critical. Trump’s decision shocked Israel’s security chiefs like “thunder on a clear day,” he said in a 2022 interview with Maariv, a Hebrew-language newspaper. It gave the Iranians legitimacy to press ahead with their nuclear ambitions, Eisenkot said, while removing the oversight mechanism built into the deal.
+
+“Like other Israeli security leaders, he had concerns about the JCPOA and would have preferred a deal with additional restrictions,” Daniel B. Shapiro, who served as US ambassador to Israel under Obama, said of Eisenkot. “But once it happened, he felt that it bought valuable time, and it was a mistake to scrap it without a new agreement to replace it.”
+
+Unlike Netanyahu, Eisenkot would probably “be open to a credible, sophisticated diplomatic process,” Shapiro said.
+
+But this will probably not be Eisenkot’s decision to make. Iran and the Trump administration appear a long way from serious negotiations, analysts say.
+
+Sima Shine, a former senior official at Israel’s Mossad intelligence agency, said: “In many ways, this whole issue is not up to him. If Trump decides that he wants to renew the war, no Israeli prime minister would tell him no.”
+
+“And on the other hand, you have the Iranians, who don’t want to give up anything that would allow for an agreement to go forward,” added Shine, now a researcher at the Institute for National Security Studies, a Tel Aviv-based research group.
+
+Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.
+
+[Read full article](https://www.deccanherald.com/opinion/how-gadi-eisenkot-could-differ-on-iran-war-approach-4255820)
+
+---
+
+### The economic revolution hidden in women’s reservation: How political power can reshape India's economy
+*Deccan Herald · Opinion*
+
+For years, India has asked what it can do to empower women. Perhaps it is time to reverse the question: What can women do for India when they are empowered to govern?
+
+The distinction is fundamental. The former positions women as beneficiaries of development; the latter recognises them as architects of development. The Nari Shakti Vandan Adhiniyam offers an institutional opportunity to make this transition.
+
+With Parliament passing the Constitution (132nd Amendment) Bill, 2026 and ratification by Assembies underway, the path towards implementing women’s reservation has become clearer. While public discourse has largely centred on delimitation and legislative representation, the economic implications deserve equal attention. Reserving one-third of seats in the Lok Sabha and Assemblies for women could reshape India’s development priorities and resource allocation.
+
+'Our resolve to empower Nari Shakti remains unshaken': PM Modi on 33% reservation for women in Lok Sabha, State AssembliesConventional discourse on women’s empowerment assumes that education, employment, and financial independence create pathways to political empowerment. The Adhiniyam invites us to examine this relationship in reverse. Can political empowerment catalyse economic independence and social transformation?
+
+From an economic perspective, gender inequality stems not merely from unequal access to resources but also from unequal participation in decisions concerning their allocation.
+
+India’s experience with grassroots democracy offers valuable insights. A landmark 2004 study by Raghabendra Chattopadhyay and Esther Duflo examined 265 village councils in Rajasthan and West Bengal. It found that women’s political leadership influenced public investment priorities, particularly toward infrastructure that addressed women’s expressed needs.
+
+A drinking water facility closer to home may seem like a routine infrastructure investment. For a woman who spends hours collecting water, it can expand economic freedom. Similarly, safe public transport can improve access to education, workplaces, and markets. Political representation can thus influence not merely public expenditure but also the distribution of economic opportunities.
+
+According to the Periodic Labour Force Survey 2025, released in March, the female labour force participation rate among individuals aged 15 years and above, measured under the usual status approach, stood at 40%, compared with 79.1% for males. This gender gap of 39.1 percentage points remains substantial. Moreover, participation alone does not guarantee adequate earnings, employment security or financial autonomy.
+
+Part of the explanation lies outside the labour market. India’s Time Use Survey 2024 reveals that among people aged six years and above who do unpaid domestic work, females spend an average of 289 minutes daily, compared with 88 minutes for males. This unequal distribution of unpaid work contributes to a largely invisible form of economic deprivation known as time poverty.
+
+The economic dividend of political empowerment also extends across generations. A 2012 study by Beaman et al., covering 495 Indian villages, found that sustained exposure to women political leaders narrowed gender gaps in adolescents’ and their parents’ aspirations and improved girls’ educational attainment.
+
+The visibility of women in positions of authority can challenge entrenched social norms. Changing aspirations can influence educational investments, occupational choices, and human capital formation, potentially interrupting the intergenerational transmission of gender inequality.
+
+The developmental dividends extend to public health outcomes. A study by Sonia Bhalotra and Irma Clots-Figueras estimated that a 10-percentage-point increase in women’s representation in Assemblies reduced neonatal mortality by 2.1 percentage points.
+
+Women’s empowerment cannot come at the cost of federal inequality However, these benefits cannot be taken for granted. Numerical representation does not automatically translate into substantive decision-making authority. Experiences of proxy representation in grassroots institutions demonstrate how formal political authority can co-exist with informal patriarchal control.
+
+The challenge lies in ensuring women’s meaningful participation in legislative debates, parliamentary committees, budgetary discussions, and policy formulation, while recognising their diverse economic realities across caste, class, and geographical regions.
+
+Equally important is ensuring that women’s political participation is not confined to matters traditionally associated with gender. Their contributions to taxation, industrial policy, technological innovation, financial regulation, and infrastructure development are equally significant. Genuine empowerment entails the ability to influence the entire economic agenda.
+
+The developmental outcomes of the Adhiniyam must eventually be assessed through indicators extending beyond legislative representation, including employment quality, financial autonomy, ownership of productive assets and participation in economic decision-making.
+
+For decades, India’s approach to women’s empowerment has largely focused on integrating women into existing economic and institutional structures. The Adhiniyam offers a different possibility by enabling women to help reshape those structures.
+
+Its economic significance will lie not merely in how many women enter legislative institutions, but in how their participation expands the economic freedoms of millions of women outside them.
+
+India’s development challenge is not simply to empower women to participate in the economy. It is also to empower them to shape the economy in which they participate.
+
+(The writer is the Executive Director, Centre for Economics, Law and Public Policy, National Law University, Jodhpur)
+
+Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.
+
+[Read full article](https://www.deccanherald.com/opinion/the-economic-revolution-hidden-in-womens-reservation-how-political-power-can-reshape-indias-economy-4255669)
 
 ---
 
