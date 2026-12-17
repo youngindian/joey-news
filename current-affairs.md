@@ -1,3 +1,527 @@
+## 17 December 2026
+
+### When Cracked Pipes Stalled The World's Biggest Fusion Experiment, A Gujarat Factory Ran Three Shifts To Fix Them, Making Them Into The Company Big Science Calls On
+*Diksha Yadav · politics*
+
+Cryogenic tanks built in Vadodara and shipped from Kandla now feed launches for ISRO, SpaceX, and India's rocket startups.
+
+-   _A Vadodara cryogenics company spent 16 years on the world's biggest fusion reactor without earning much from it. But those years bought INOX India the skills and credibility that CERN, SpaceX and India's rocket startups are now paying for._
+
+In 2023, the people building the world's largest fusion reactor asked a cryogenics company in Vadodara to repair the reactor's heat shields, and the company said no.
+
+The reactor is ITER, a name that began as an acronym for International Thermonuclear Experimental Reactor and now stands on its own. Seven members, India among them, are assembling it at Cadarache in southern France to show that fusion, the reaction that powers the sun, can be made to yield far more energy than it consumes. Most of the machine is paid for in kind, with each member building its share of the parts at home and shipping them to France.
+
+Between the vessel where the plasma, hydrogen gas heated to about 150 million°C, will burn and the superconducting magnets that will hold it in place sits a thermal shield made of stainless-steel panels, part of about 4,000 square metres of shielding kept cold by helium gas at -193°C.
+
+The helium runs through thin pipes welded to the back of each panel. In November 2021, ITER's engineers found tiny cracks in some of those pipes which were delivered by South Korea, caused by chlorine that had been left behind during manufacture and had slowly corroded the steel. ITER decided to strip out and replace about 23 km of cooling pipe across its thermal shields.
+
+INOX India, which trades as INOXCVA, had already built cryogenic pipelines for ITER, but it had never repaired anything like this. The schedule was tight, the panels were enormous, and ITER wanted the work done on site in France. "We did not have the skill set," says Vijay Gehani, of the company's Cryo Scientific Division. "This was completely new for us, handling such huge panels."
+
+The two sides' top managements talked again, and INOX made a counter-offer. If ITER sent the panels to India, INOX would repair them at Savli, outside Vadodara, where it had just finished building a new plant. ITER agreed, and the panels began travelling between Provence and Gujarat. INOX ran three shifts, and Gehani says ITER's top management reviewed progress every week, because the repair had become the bottleneck for the entire project. In the summer of 2026, ITER marked the end of the repair programme it had coordinated and INOX had carried out. Its tokamak programme manager, Donato Lioce, said INOX had finished ahead of schedule.
+
+On 3 December, the same company signed a memorandum of understanding (MoU) with the Gujarat government to invest Rs 500 crore at Savli and at its plant in Kandla, in Kutch, with a focus on the space industry. It plans to make fluid servicing systems, equipment for handling cryogenic fluids at launch complexes and rocket-engine test stands, and other ground support equipment. It expects the expansion to create about 1,200 jobs. Deepak Acharya, the company's CEO, signed in Gandhinagar alongside Neha Kumari, mission director of the Gujarat State Electronics Mission (GSEM), in the presence of Chief Minister Bhupendra Patel.
+
+Over 16 years, a single prototype pipeline for ITER has grown into a business that builds for laboratories in Geneva, Darmstadt, and Chicago, and that has given INOX the skills and the standing to win orders from rocket companies.
+
+ITER has already tested INOX's competence, so the bet turns on something the company cannot control, which is whether India's launch industry grows fast enough to buy what INOX has learnt to build. Space already accounts for about half of INOX's record order backlog of Rs 2,268 crore.
+
+In 1992, INOX India opened a factory at Kalol, near Vadodara, to make vacuum-insulated tanks for storing and carrying liquefied gases such as oxygen, nitrogen, and argon. These are cryogenic liquids, kept below about minus 150°C, and a tank that holds them is in effect a giant thermos flask, one steel vessel inside another with a vacuum between them. The company says it now supplies three of every four such tanks sold in India and ranks among the five largest makers in the world.
+
+Science work came early. Mr Acharya recalls INOX supplying its first tank for Japan's semiconductor industry in the late 1990s, and from 1999 the company built the cryogenic propellant and gas servicing systems for the Second Launch Pad of the Indian Space Research Organisation (ISRO) at Sriharikota. The pad was commissioned in May 2005 with a launch of the Polar Satellite Launch Vehicle (PSLV), and it now also handles ISRO's heavier rockets, the Geosynchronous Satellite Launch Vehicle (GSLV) and the Launch Vehicle Mark-3 (LVM3).
+
+The launch pad taught INOX to handle liquid hydrogen and liquid oxygen at the scale a rocket needs. In 2010 it supplied 15-cubic-metre liquid hydrogen tanks to ISRO's launch facility, and in 2014 it built a 40,000-litre road tanker for liquid hydrogen, wrapped in a jacket of liquid nitrogen so that the fuel would not boil away on the 700-km drive from ISRO's production plant to the launch pad. INOX said at the time that only companies from the United States, Russia, and France had built such tanks before.
+
+Liquid helium boils at minus 269°C, about four degrees above absolute zero, and it is the coolant on which the superconducting magnets of fusion reactors and particle accelerators depend, because they lose their electrical resistance only at such temperatures. Moving it without losing it demands insulation so good that the heat leaking into a pipe is counted in fractions of a watt per metre. "From 2010 onwards we started dealing with liquid helium storage and distribution," Gehani tells Swarajya, and the place INOX learnt to do it was ITER.
+
+India's share of ITER is managed by ITER-India, part of the Institute for Plasma Research in Gandhinagar, which comes under the Department of Atomic Energy. Among the parts it was given to deliver were the cryostat, the 30-metre steel vessel that encloses the whole machine, which the engineering conglomerate Larsen & Toubro (L&T) built at Hazira, and the cryolines, the network of vacuum-insulated pipes that carries helium and nitrogen from ITER's refrigeration plant to the magnets and shields.
+
+Gehani says ITER-India went looking for the country's leading cryogenic company and found INOX. INOX's first task, in 2010, was to design a prototype cryoline that packed in every awkward bend, junction, and change of diameter the real network would contain. INOX teamed up with a British firm, A S Scientific Products, which acted as design authority. Gehani says INOX's own engineers did most of the design and the British partner certified it, and the consortium became one of two bidders that ITER-India prequalified for the real thing.
+
+The other was Air Liquide of France, one of the world's largest industrial gas companies. In August 2014, INOX won a contract to design, build, install, and test what ITER calls the Group Y cryolines, and in 2015 a second one for the Group W warm lines, which carry helium gas back to be recovered and reused. ITER split its cryolines between the two firms. INOX's share came to about 4 km of cryolines and 6 km of warm lines, the first cryogenic contribution on such a scale by an Indian company to an international project.
+
+A cryoline is more complicated than the word suggests. Each one bundles up to seven process pipes, every one insulated on its own, inside an outer vacuum jacket up to a metre across. ‘A 10-metre length shrinks by 3 cm when the cold fluid starts to flow, and the design has to allow for that movement,’ says Mr Acharya. Because the lines snake through crowded buildings, INOX had to make about 700 spools, the prefabricated sections that are joined on site, each a different shape. The prototype, installed and tested at ITER-India's laboratory in Gandhinagar in 2016, carried four helium circuits, each leaking less than half a watt of heat per metre.
+
+INOX built the lines at Kalol. The last batch left Vadodara in July 2021, four years after manufacturing began. The company has kept engineers at the ITER site since 2017, and that presence is what turned a supplier into a contractor ITER knew by name.
+
+From about 2020, ITER began giving INOX contracts directly, through the ITER Organization in France, and Gehani says some came on nomination, without a tender. The list he reels off runs to 15 or 20 items. It includes flexible cryolines for the disruption mitigation system, which fires frozen pellets that shatter into the plasma to stop it damaging the machine if it turns unstable, and seven cryostats for the pellet injectors themselves.
+
+The list also includes vessels for ITER's hydrogen mitigation system, which INOX says were the first built in India to ESPN (équipements sous pression nucléaires), France's regulation for nuclear pressure equipment, and which needed a 55-metre coil formed in one piece without a single weld. And it includes 9,000 m of prefabricated piping for the reactor's cooling-water system.
+
+The thermal-shield repair was the hardest of these jobs. ITER weighed making new panels against repairing the old ones and chose repair for most of them, because new manufacture would have taken a year or more just to procure and form the material. The shields arrived at Savli, where INOX built a dedicated clean room about 22 m long and 17 m wide. Its workers cut away the old cooling pipes, machined a channel 100 mm wide and 2 mm deep along each pipe's path to remove the corroded metal, polished the surface, welded on new pipe, and leak-tested each panel with helium inside a vacuum chamber.
+
+After all that cutting and welding, each panel had to be measured in a temperature-controlled room to prove it still had its original shape before it could go back to France. Gehani says INOX ended up repairing seven or eight of the nine sectors of the vacuum vessel's shield.
+
+The repair work on the Korean pipes also gave ITER room for a test. It forced a pause of two to three years on the project, and ITER used the time to cold-test some of its giant magnets at minus 269°C, a test that had not been in its original plan. INOX built the test bench's cryogenic plumbing between 2023 and 2025, about 150 m of cryolines with auxiliary systems and a valve box, the junction where the cold helium is metered and routed, and the cold test succeeded.
+
+Because the repair had forced ITER's members to redraw the project's schedule, Gehani says, the question at every fusion meeting was who was doing it. "That's where INOX's name spread," he says.
+
+After the vacuum vessel shields, ITER gave INOX the repair of the cryostat thermal shield on nomination. That job covers 237 panels and, by Gehani's count, about 11 km of new cooling pipe, and part of it is being done on site in France, where work began in January 2026 and is due to finish early in 2027. When Finance Minister, Nirmala Sitharaman, toured ITER in July 2026, ITER's account of the visit named INOX as the contractor refurbishing both shields.
+
+In late November, Mr Acharya told Swarajya that INOX had just won another ITER contract, for about 1.5 km of piping to carry radioactive heavy water, where even a small leak cannot be tolerated.
+
+ITER Project, France.
+
+Cryolines by INOXCVA for ITER project.
+
+INOX team working on cryolines for ITER project.
+
+ITER's magnet cold test facility in France, where giant superconducting coils are tested at minus 269°C before they go into the machine. INOX built the facility's cryogenic plumbing.
+
+The thermal shield INOX repaired sits between the plasma, heated to about 150 million degrees Celsius, and magnets kept at minus 269°C.
+
+Each ITER cryoline carries up to seven process pipes inside a vacuum jacket up to a metre across. A 10-metre length shrinks by 3 cm when the cold fluid starts to flow, so the design has to allow for that movement.
+
+**The Laboratories That Came Calling**
+
+ITER's engineers move between projects, and they talk. "Your work speaks," Gehani says. When someone at another laboratory asks for a cryogenic supplier, he says, "ITER is giving the best feedback about INOX." The orders that followed came from Germany, Britain, and Switzerland, and all because of their contribution to the ITER project.
+
+The German order arrived by way of Poland. The Facility for Antiproton and Ion Research (FAIR), under construction at Darmstadt, is an accelerator complex that will produce intense beams of heavy ions for nuclear physics. One of its parts, the Superconducting Fragment Separator (Super-FRS), sorts the exotic nuclei those beams create and uses 63 superconducting magnets.
+
+The system that feeds those magnets with helium is part of Poland's in-kind contribution to FAIR, coordinated by Wrocław University of Science and Technology. India is also a FAIR partner, but Gehani says its in-kind share did not cover cryogenics, so INOX's contacts in the field pointed it to the Polish tender, and it won in 2023.
+
+The GSI Helmholtz Centre for Heavy Ion Research, the German laboratory building FAIR, lists INOX, together with the Polish firm Kriosystem, as suppliers for two branches of the Super-FRS cryogenic system. INOX's records show the first branch delivered and installed and a second consisting of 12 feed boxes, 12 jumper connections, and 12 transfer lines, with more boxes under way for FAIR's main accelerator ring. Gehani calls the largest of them the biggest valve box INOX has ever made.
+
+The British work came through UK Research and Innovation (UKRI), the government's research funder, which has hired INOX to make thermal shields, vacuum vessels, and support structures for cryomodules it is building for the Proton Improvement Plan-II (PIP-II). PIP-II is an upgrade to the proton accelerator at the Fermi National Accelerator Laboratory (Fermilab), near Chicago, that will produce intense beams for neutrino research, and a cryomodule is a long insulated vessel that holds an accelerator's superconducting cavities in a bath of liquid helium.
+
+One of those vessels, which _Swarajya_ saw at Savli during a site visit, is about 10 m long and 1.5 m across.. Gehani says every weld on it bends it slightly, so welders must stop between passes to let the heat dissipate, and the flanges, the rims where it bolts to other equipment, are machined after assembly so that the shield inside stays straight to within microns. INOX now has to slide a shield almost as long into that vessel through a narrow opening, on a stiffened trolley it is building for the purpose, and it is due to demonstrate the manoeuvre to the customer in January. "Nothing is easy in scientific work," Gehani says.
+
+The UK Atomic Energy Authority (UKAEA) bought a stainless-steel pressure assembly and hoses for the cryogenic pumps that hold the vacuum in the Mega Ampere Spherical Tokamak (MAST) Upgrade, its fusion experiment at Culham. And CERN, the European Organization for Nuclear Research near Geneva, which had already bought 127 vacuum vessels from INOX, placed what INOX called a large order for cryogenic modules in May 2026.
+
+INOX's records describe 44 modules for the lines that will carry helium as cold as minus 271°C to new magnets in the Large Hadron Collider, the 27-km ring in which the Higgs boson was found. The magnets belong to a high-luminosity upgrade that will greatly increase the number of particle collisions the machine produces, and the modules are due for delivery through 2027.
+
+The division that began with one ITER contract now has more than 200 people, about 40 of them design engineers, in a company of roughly 2,000. Gehani thinks the bigger change is in how they work. "The team has been trained to work with scientists and physicists," he says. "So we have come to know what they think."
+
+ITER's repairs called for orbital welding, in which a programmed machine carries the welding arc around a fixed pipe, and INOX's welders qualified to ITER's standards.
+
+Mr Acharya says that record helped INOX win orbital-welding work at Dholera, where Tata Electronics is building the chip fab. ‘Even contractors working at ITER now ask INOX to send its orbital welders, welders and fitters to France’, Gehani says, with evident pleasure.
+
+Mr Acharya, who is also former president of the Indian Institute of Welding, says the company has put more than 500 welders through its training centre in four years and hired about 300 of them.
+
+Cryogenic liquids begin at about minus 150°C. INOX works across the whole range, from LNG tanks at minus 162°C to helium lines for CERN's magnets at minus 271°C, about two degrees above absolute zero.
+
+INOX engineers check a repaired ITER thermal shield panel, with its new cooling pipes welded along the surface. Each panel had to be measured to prove it had kept its original shape before it could go back to France.
+
+One set of ITER's vacuum vessel thermal shield panels, which wrap a sector of the reactor's vacuum vessel. The raised lines across the steel are the cooling pipes that carry helium gas at minus 193°C to keep the shield cold.
+
+Cryogenic equipment from INOX installed at FAIR, the accelerator complex under construction in Darmstadt, Germany. It was supplied under Poland's in-kind contribution, which Wrocław University of Science and Technology coordinates, and the upright vessels feed helium to the superconducting magnets of the Super-FRS.
+
+INOX India CEO Deepak Acharya and MD Siddharth Jain at SemiOrbit, ITM Baroda, where INOX trains its welders for orbital welding.
+
+INOX welders on an orbital welding job. The company's welders qualified to ITER's standards during the shield repairs, a record that helped it win similar work at the chip fab Tata Electronics is building in Dholera.
+
+**Science, Submarines, Space, And Startups**
+
+INOX's Indian customers read like a directory of the country's science establishment. Besides the launch pad and the hydrogen tanks, it has built a thermal vacuum chamber 6.5 m across, which recreates the cold and vacuum of space for testing satellites, for ISRO's Space Applications Centre in Ahmedabad, along with run tanks that feed propellant to engines during test firings at the ISRO Propulsion Complex in Mahendragiri.
+
+INOX has also taken its helium work into medicine. Every magnetic resonance imaging (MRI) scanner is built around a superconducting magnet that must sit in liquid helium, and all such magnets in use in India are imported. Under the Indigenous Magnetic Resonance Imaging (IMRI) project, funded by the Ministry of Electronics and Information Technology (MeitY), the Inter-University Accelerator Centre (IUAC) in Delhi was given the job of building the 1.5-tesla superconducting magnet and the helium vessel, or cryostat, that keeps it cold. IUAC is an autonomous research centre under the University Grants Commission, and a 1.5-tesla magnet is roughly 30,000 times as strong as the Earth's magnetic field.
+
+INOX built that cryostat at Vadodara and completed it in April 2023. It is a zero-boil-off design, which captures the helium that evaporates and turns it back into liquid so that none is lost, and INOX describes it as India's first indigenously designed cryostat of its kind. The magnet has since been ramped up to its full 1.5 tesla.
+
+INOX has also made a cryostat for testing superconducting accelerator cavities at the Raja Ramanna Centre for Advanced Technology (RRCAT) in Indore, an accelerator and laser laboratory of the Department of Atomic Energy.
+
+The most sensitive order came from the navy's submarine programme. The Naval Materials Research Laboratory (NMRL) at Ambernath, part of the Defence Research and Development Organisation (DRDO), has developed an air-independent propulsion (AIP) system that lets a diesel-electric submarine stay underwater far longer by running on fuel cells. The system makes its hydrogen on board, but it has to carry its oxygen, and it carries it as liquid. For the land-based test version, INOX built a tank holding 29 tonnes of liquid oxygen at Kalol for L&T, the programme's lead contractor, and flagged it off in April 2026.
+
+Gehani says the first tank to go to sea is being bought from Air Liquide, because the Kalvari-class submarines that will carry the system are built to a French design, and that INOX hopes to supply the tanks for the rest of the boats if its prototype performs well.
+
+The newest customers are India's private rocket companies, and INOX says it has supplied four of the five leading ones. It is building 60-kilolitre tanks for liquid oxygen, liquid nitrogen, and liquefied natural gas (LNG) for the engine test facility of Skyroot Aerospace, the Hyderabad company building the Vikram series of rockets. It has made a liquid oxygen run tank rated to 200 times atmospheric pressure for the Bengaluru launch startup EtherealX, shipped transport tanks to Agnikul Cosmos of Chennai, and signed an MoU with OmSpace Rocket and Exploration, a startup in Ahmedabad.
+
+Gehani says Skyroot asked INOX to build every piece of its test facility, down to the relief and flare stacks that vent and burn off excess gas, and the safety piping, and INOX pointed the startup to other suppliers for items it could buy more cheaply elsewhere. "We are transparently connecting them to our network of suppliers rather than us sourcing and adding an extra price on it. We want to support our Indian space industry," he says. "That builds some more trust in the ecosystem."
+
+INOX's largest single order came in the July–September quarter of 2026, from what the company calls a global aerospace customer, for subcoolers that chill liquid oxygen and LNG before they go into a rocket. Of the roughly Rs 1,100 crore of space orders in INOX's backlog at the end of September, the company says more than Rs 1,000 crore is one American customer's project for liquid oxygen systems, subcoolers, and storage tanks. In December, Indian news reports named it as SpaceX and said the first two tanks, each about 43 m long and weighing around 400 tonnes, had been shipped from Kandla for the company's Starship programme.
+
+The Rs 500 crore MoU points INOX's ITER-trained skills at exactly this kind of work, the servicing systems of launch complexes and the cryogenic plumbing of engine test stands. It puts the money into Savli, where the ITER panels were repaired, and Kandla, where the rocket tanks are built and shipped. INOX is also chasing ISRO's planned third launch pad and its semi-cryogenic engine test facility. The company is talking to PsiQuantum, an American firm building quantum computers whose light-based machines need cooling only to liquid-helium temperatures, about cryostats for its plants in the United States and Australia.
+
+INOX began working for ITER in 2010 with the design of a prototype cryoline. Orders from laboratories in Germany, Britain, and Switzerland followed, and the same skills now go into launch pads and rocket tanks.
+
+INOX team at work in the Cryo Scientific unit at Savli plant. (PC: Diksha Yadav)
+
+INOX delivers 1.5T MRI Cryostat for IUAC, Delhi.
+
+Vijay Gehani (Right) with Skyroot Aerospace CEO Pawan Kumar Chandana (Centre).
+
+However, the reality is that big science pays little and slowly. In the first seven weeks of the financial year, INOX's cryo-scientific business booked Rs 38 crore of new orders, CERN's large contract included, while in Q2 FY27 (July–September 2026), INOX India booked a record Rs 1,028 crore in total orders, with Rs 792 crore coming from the industrial gas business. INOX India's space-sector backlog stood at roughly Rs 1,100 crore (nearly half of its total Rs 2,268 crore order book). This backlog is overwhelmingly anchored by orders from one foreign customer. India's private launch companies have yet to fly at a rate that would keep an expansion of this size busy. INOX itself describes its strategy as investing ahead of demand.
+
+The ITER years answer a different question, which is whether INOX, an Indian company, can do the quality of work required for the project and deliver on time. Repairing another member's cracked shields under weekly scrutiny, against a schedule the whole project depended on, was a harder test and INOX passed it. The science contracts earn little by themselves. What they bought INOX was more than a decade of supervised practice at the hardest end of cryogenics, and the confidence of customers who check everything.
+
+Mr Acharya puts the point in terms of getting into an Indian Institute of Technology (IIT). "For a private college you can get admission very easily," he says. "But if you want to go to IIT Mumbai, how difficult it is. We are already in IIT Mumbai."
+
+Diksha Yadav is a senior sub editor at Swarajya.
+
+  
+
+## Get Swarajya in your inbox.
+
+* * *
+
+---
+
+### Metro Safety Commissioner Starts Final Checks On Mumbai Metro Lines 5 And 9, Ten Stations Await Clearance
+*Arun Dhital · politics*
+
+The Commissioner of Metro Rail Safety (CMRS) has started its final safety checks on Phase 1 of Mumbai Metro Line 5 and Phase 2 of Metro Line 9.
+
+Once the lines open, Thane, Bhiwandi and Mira-Bhayandar will have metro links with Mumbai.
+
+A CMRS team reached Mumbai on Saturday to examine the two corridors, and the checks are likely to finish this week. Passenger services can begin only after the commissioner issues a safety certificate. Together, the two stretches will add ten stations to the network.
+
+The Mumbai Metropolitan Region Development Authority (MMRDA) has finished construction on Metro 5, while work on the second phase of Metro 9 is nearly complete.
+
+Metro Line 5 runs 11.9 km from Thane to Dhamankar Naka in Bhiwandi and has six stations. A car depot for the corridor is being built on nearly 27 hectares close to the Kasheli toll plaza. The depot could take a few more years to finish, so a temporary pit line has been installed to allow the first phase to run.
+
+Phase 2 of Metro Line 9 has four stations, namely Sai Baba Nagar, Meditya Nagar, Shaheed Bhagat Singh Garden and Subhash Chandra Bose Stadium. The stretch is expected to give Mira-Bhayandar residents easier access to the metro system and onward links to other parts of Mumbai.
+
+The first phase of Line 9, between Dahisar East and Kashigaon, opened to passengers in April 2026. It extends Metro Line 7, which runs from Dahisar East to Gundavali in Andheri East. Together, the two lines improve metro access across the western suburbs and up to Mira-Bhayandar.
+
+**Please click here to add** _**Swarajya**_ **as your preferred and trusted news source on Google**
+
+---
+
+### Asansol Coal Mine Tragedy: Death toll rises to 33, 29 miners feared trapped; who was operating mine?
+*Pramode Mallik · general*
+
+Bodies of 33 coal miners have been found so far in the Asansol coal mine tragedy. Reports suggest 29 more mine workers are still trapped in the coal pit.
+
+Asansol Coal Mine Tragedy.
+
+In what may be called the worst coal mine tragedy of recent times, the death toll in the Asansol coal mine tragedy in West Bengal reached 33 after 15 more bodies were found on Thursday. Reports suggest 29  miners are still trapped in the Chinakuri No. 3 Colliery. A series of blasts triggered the mine accident, and toxic carbon monoxide gas leaked; debris hindered the rescue operation. The coal mine is owned by Coal India's subsidiary Eastern Coalfields Ltd (ECL), but a Jharkhand-based private company, Innovative Mining Projects Private Limited (IMPPL) is operating the mine. 
+
+Rescue teams are continuously monitoring the gas level and ventilation status of the mine. Earlier, the rescue operation was hindered by toxic carbon monoxide gas and debris from the blast. The rescue teams from the army, the SDRF, West Bengal Police, and the fire service department are carrying out the operations. The Indian Air Force and the Singareni Collieries Company Limited (SCCL) have also dispatched their rescue teams. However, with each passing hour, hope for rescuing the trapped miners is growing dimmer. 
+
+ Australian Professor Arnold Dix has also joined. He hit the headlines for his role in the rescue operation after the Silkyara-Barkot Tunnel incident in Uttarakhand in 2023. The ECL authorities have been exploring the possibility of drilling boreholes to assess conditions in inaccessible sections of the mine and deploying advanced gas-monitoring equipment.
+
+---
+
+### India's FY28 growth pegged at 7.2%; RBI may raise rates by up to 50 bps: Axis Bank - The Economic Times
+*ET Online Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print · business*
+
+### Synopsis
+
+Axis Bank projects India’s economy will grow 7.2% in FY28, while inflation eases and interest rates may rise. The bank forecasts 7.5% growth this financial year, with inflation averaging 5% in FY28 after 5.5% in FY27. Price rises could remain near the central bank’s 6% ceiling for three quarters, prompting further monetary tightening.
+
+Agencies
+
+Axis Bank projects India's FY28 GDP growth at 7.2%, while warning that inflation and global rate risks could prompt another 25-50 bps of RBI rate hikes.
+
+India's economy is expected to grow by 7.2% in FY28, even as the Reserve Bank of India (RBI) may raise interest rates by another 25-50 basis points to contain inflation, according to Axis Bank's annual economic outlook for 2027.
+
+The bank has projected economic growth of 7.5% for the current financial year, while average consumer price inflation is expected to ease to 5% in FY28 from an estimated 5.5% in FY27.
+
+Axis Bank said the economy has remained resilient amid global and domestic pressures, supported by strong credit growth and government spending. However, it cautioned that these indicators could be masking weaknesses in consumer confidence and rising inflationary pressures.
+
+The report expects inflation to hover around the RBI's upper tolerance limit of 6% for three quarters before moderating towards 5% in FY28. This could require interest rates to remain above the estimated neutral level of around 6%, with another 25-50 bps of monetary tightening.
+
+The bank also flagged risks from higher global interest rates, which could tighten domestic financial conditions, put pressure on the rupee and increase borrowing costs.
+
+On the growth front, Axis Bank expects economic momentum to sustain through 2027, supported by the 8th Pay Commission, continued lending and stronger merchandise and services exports. However, higher interest rates and the lagged impact of elevated prices could weigh on economic activity.
+
+The report also pointed to signs of weakening consumption, noting that future consumer confidence had fallen to its lowest level since 2023, according to the survey data cited. Spending could come under further pressure if credit growth slows.
+
+On government finances, the bank estimated that the 8th Pay Commission could lead to cumulative payouts of around ₹3.8 lakh crore in FY28 and FY29 under its base-case assumptions.
+
+It expects the Centre's fiscal deficit to remain around 4.5% of GDP in both years, keeping the government's FY31 debt target within reach.
+
+The broader economic outlook, the bank said, will depend on the trajectory of inflation, global interest rates and domestic credit conditions.
+
+**(With ANI inputs)**
+
+(You can now subscribe to our Economic Times WhatsApp channel )
+
+---
+
+### 'Status quo is intolerable': NYPD chief Jessica Tisch calls out repeat offender justice
+*ET Online · business*
+
+The New York City police chief and federal officials announced charges on Wednesday (December 16) against two men accused of separate violent attacks in the city's subway system, as authorities unveiled a new joint initiative targeting repeat offenders. Police Commissioner Jessica Tisch said Alvin Suber was arrested over a November 4 shooting at the Tremont Avenue station in the Bronx and now faces federal weapons and transit violence charges. She said Daniel Evans was arrested in connection with two recent hammer attacks in Midtown Manhattan, including one at the Rockefeller Center subway station, and also faces a federal charge of violence on a mass transportation system.
+
+---
+
+### India's Clean Energy Push: Centre Backs 59 Compressed Biogas Projects, Set To Attract Over Rs 5,000 Crore In Investments
+*Swarajya Staff · politics*
+
+The Centre has granted in-principle approval for capital assistance of Rs 993.25 crore to 59 compressed biogas (CBG) projects across 13 states under the GOBARdhan scheme, with the projects representing an estimated investment of over Rs 5,000 crore.
+
+The projects have a combined eligible production capacity of 805.6 tonnes per day, with the approvals coming within just over two months of the scheme's launch on 1 October 2026, the Ministry of Petroleum and Natural Gas said in a statement on Wednesday (16 December).
+
+Of the 59 projects, 57 involve the establishment of new production facilities, while two involve capacity expansion at existing plants.
+
+Uttar Pradesh accounts for the largest share of the approved production capacity, followed by Punjab, Andhra Pradesh and Karnataka.
+
+The other states covered under the approvals include Bihar, Madhya Pradesh, Odisha, Haryana, Maharashtra, Gujarat, Telangana, Chhattisgarh and Rajasthan.
+
+Projects primarily using agricultural residue as feedstock account for approximately 80 per cent of the production capacity approved in principle.
+
+These facilities are estimated to consume around 21.6 lakh tonnes of agricultural residue annually, providing farmers with an additional source of income while offering an alternative to crop residue burning.
+
+Other feedstocks include cattle dung, Napier grass and press mud, a by-product of sugar manufacturing.
+
+Apart from compressed biogas, the facilities will produce organic manure, supporting the productive utilisation of agricultural and biodegradable waste.
+
+Once operational, the 59 projects are expected to generate approximately 32,000 direct and indirect employment opportunities across plant operations and biomass supply chains, including collection, storage and transportation.
+
+The projects also have the potential to reduce annual carbon dioxide emissions by around 80 lakh tonnes.
+
+The capital assistance has been approved under Component III of the Central Sector Scheme GOBARdhan (Galvanizing Organic Bio-Agro Resources Dhan).
+
+The expansion of domestic compressed biogas production forms part of India's efforts to reduce dependence on imported natural gas, diversify its energy supply and establish commercially viable mechanisms for agricultural waste management.
+
+**Please click here to add** _**Swarajya**_ **as your preferred and trusted news source on Google**
+
+---
+
+### Phone model nephew wanted out of stock, Bhopal man slashes shopkeeper with knife
+*India Today News Desk · general*
+
+A mobile phone dispute in Bhopal turned violent after a man identified as Shafique attacked a shopkeeper with a knife because his nephew could not find the mobile phone he wanted. The attacker aimed at the shopkeeper’s neck, but the latter raised his hand to defend himself and sustained injuries.
+
+The incident, which took place at a mobile phone shop, was captured on CCTV. Police have registered a case of attempt to murder against Shafique and are searching for him.
+
+According to the information, Ashish Singh, 29, who lives in Chitransh Colony on Kolar Road, runs a mobile phone shop named Ajit Electronics.
+
+On December 14, a man identified as Shafique visited the shop with his nephew to buy a mobile phone. His nephew wanted a phone from a particular company, but the model was not available at the shop. Ashish asked them to return the following day.
+
+Shafique and his nephew visited the shop again the next day, but the mobile phone they wanted was still unavailable. This led to an argument between Shafique and Ashish.
+
+The argument escalated into verbal abuse and a physical altercation. Shafique claimed that he had been humiliated in front of his nephew, before suddenly pulling out a knife and attacking the shopkeeper.
+
+### SHOPKEEPER RAISES HAND TO PROTECT HIS NECK
+
+The CCTV footage captured the accused attempting to attack Ashish. Shafique targeted the shopkeeper's neck with the knife, but Ashish raised his hand at the last moment to protect himself.
+
+The knife struck his hand, leaving him injured. He was subsequently taken to hospital for treatment.
+
+Habibganj police have registered a case of attempt to murder against Shafique and are searching for him.
+
+\- Ends
+
+(With Dharmendra Sahu inputs)
+
+---
+
+### UP Minister Sanjay Nishad boycotts Yogi cabinet meet, hits streets over SC reservation
+*Apurwa Amit · general*
+
+Uttar Pradesh Fisheries Minister and Nishad Party chief Sanjay Nishad did not attend the state Cabinet meeting on Thursday. He cited health reasons for his absence, while members of the Nishad community came out on the streets of Lucknow to demand Scheduled Caste reservation.
+
+Uttar Pradesh Fisheries Minister and Nishad Party chief Sanjay Nishad did not attend the state Cabinet meeting on Thursday. He cited health reasons for his absence, while members of the Nishad community came out on the streets of Lucknow to demand Scheduled Caste reservation.
+
+The protest took place at a time when tensions were rising over the demand to include Nishad and other traditional riverine communities in the SC category. Protesters tried to march towards the Uttar Pradesh Legislative Assembly to hold a gherao.
+
+## **Sanjay Nishad skipped UP cabinet meeting** 
+
+As they moved towards the Assembly, protestors tried to break through barricades despite heavy police deployment. Police detained several supporters as the situation became tense.
+
+Reacting to the police action, Sanjay Nishad said, "Let me go to the Vidhan Sabha. This is wrong. We are not terrorists."
+
+> #WATCH | Lucknow, Uttar Pradesh | Amid heavy police deployment, supporters of Uttar Pradesh Minister and Nishad Party chief Sanjay Nishad try to break through police barricades as they walk toward the Uttar Pradesh Legislative Assembly in Lucknow over their demand for Scheduled Caste (SC) reservation for the Nishad/Mallah community.
+> 
+> — ANI (@ANI) December 17, 2026
+
+## **Why is Sanjay Nishad protesting?**
+
+For a long time, the Nishad Party has been demanding reservation benefits for the Nishad community. According to party workers, the government has not kept its promise even after several representations. Workers taking part in the protest said their demand for reservation is old, but their concerns are still being ignored. They said they will not stop the agitation until the government addresses their demands.
+
+Sanjay Nishad had earlier called for a gherao of the Uttar Pradesh Assembly on December 17 and urged members of the Nishad and Rajbhar communities to take part in the protest. He has also raised the matter in the Uttar Pradesh Legislative Assembly, expressing dissatisfaction over the delay in fulfilling the community’s demands. During a party meeting, he reportedly got emotional while speaking to workers and warned that the agitation would be intensified if the reservation issue remained unresolved.
+
+Amid an ongoing row within the Uttar Pradesh NDA over demands to shift the Nishad and allied riverine communities to the Scheduled Caste (SC) category, Samajwadi Party (SP) chief Akhilesh Yadav on Thursday seized the opportunity to pitch his party’s 'PDA' (Pichhda, Dalit, Alpsankhyak) plank, urging members of the community to align with his coalition ahead of the 2027 Assembly elections.
+
+In a pointed post on X, Yadav accused certain leaders of putting on a "showy, contrived display" of championing the community's issues while aligning with the ruling Bharatiya Janata Party (BJP). Though he did not name anyone, the remark was widely seen as a jab at Uttar Pradesh Minister and Nishad Party chief Sanjay Kumar Nishad, who recently softened his stance on the demand after meeting Chief Minister Yogi Adityanath.
+
+---
+
+### 122 voters above 115 in UP rolls? Poll body fact-checks ethical hacker's claim
+*India Today News Desk · general*
+
+What does a 116-year-old voter in Uttar Pradesh's electoral rolls have to say about the state's voter verification exercise?
+
+A query by 18-year-old coder Sarthak Sidhant about 122 voters aged above 115 has prompted the Chief Electoral Officer's (CEO) office to share details of one such elector from Etah district.
+
+Sidhant, who recently gained attention for digitising electoral rolls and making voter data publicly accessible, raised the issue in a post on X on Wednesday. He questioned the authenticity of the entries, pointing out that the oldest recorded Indian had died at the age of 112.
+
+(Credits: X/Sarthak Sidhant)
+
+Responding to his post, the Uttar Pradesh CEO's office shared details of a 116-year-old voter from the Jalesar Assembly constituency in Etah district.
+
+The electoral office said the voter, identified as Mullo Devi, had been personally verified by a Booth Level Officer (BLO) during a visit to her residence.
+
+### UP CEO SHARES DETAILS OF 116-YEAR-OLD VOTER
+
+According to the CEO's office, Mullo Devi lives in Mohalla Gaganpuri in Nidhauli Kalan, Etah district, and is registered as a voter in the 106-Jalesar Assembly constituency.
+
+The office said BLO supervisor Jai Prakash Pachauri visited her residence on November 6 and verified her identity and age. Photographs of the official meeting Mullo Devi at her home were also shared on X.
+
+In its response, the CEO's office said Mullo Devi was a genuine voter and would exercise her voting option from home during the 2027 Uttar Pradesh Assembly elections.
+
+The office also took a dig at Sidhant's reference to the oldest recorded Indian, suggesting that he update his general knowledge.
+
+"Mr Sarthak may like to correct his general knowledge about the oldest recorded Indian being 112 years old. We would also like to thank him for providing us with an excellent opportunity to present some really solid groundwork being done in the revision of electoral rolls in UP. Please keep it up, Mr Sidhant," the CEO's office said.
+
+(Credits: X/CEO Uttar Pradesh)
+
+### YOUNG CODER CHALLENGES UP CEO TO VERIFY REMAINING 121 VOTERS
+
+Sidhant responded to the clarification by acknowledging the electoral office's efforts but challenged Chief Electoral Officer Navdeep Rinwa to locate and verify the remaining 121 voters aged above 115 years.
+
+"Time to find the 121 more and meet them, Navdeep ji. Please let us know your progress," he wrote on X.
+
+The exchange has brought attention to the verification of unusually high-age entries in electoral rolls and the role of public scrutiny in identifying potential discrepancies in voter data.
+
+### WHO IS SARTHAK SIDHANT?
+
+The 18-year-old self-taught coder from Ranchi first attracted national attention earlier this year after raising questions about the Central Board of Secondary Education's (CBSE) On-Screen Marking (OSM) system.
+
+He flagged irregularities in the tendering process associated with the system and subsequently presented his findings before a parliamentary panel.
+
+Sidhant later worked on digitising India's electoral rolls, making a massive database containing 443.10 crore rows of voter data accessible for public scrutiny.
+
+The project drew considerable attention for making electoral information easier to access and analyse.
+
+\- Ends
+
+---
+
+### Welspun Corp wins ₹2,200 crore US line pipe order; order book hits record
+*BL Mumbai Bureau · business*
+
+Welspun Corp’s Arkansas facility
+
+Welspun Corp Limited said on Thursday that its US subsidiary, Welspun Tubular LLC, has secured an order worth approximately ₹2,200 crore to supply line pipes in the United States.
+
+The order will be executed from the Welspun USA facility during FY30, which the company said gives long-term revenue and profitability visibility. The filing did not name the customer or give details such as pipe specifications, volumes or payment terms.
+
+With the new order, Welspun’s global order book stands at a record of approximately $5.4 billion, or about ₹50,000 crore, according to the announcement.
+
+Shares of Welspun Corp traded at ₹2,226.40 on the NSE at 11:04 am IST, up ₹37.20, or 1.70 per cent, from the previous close of ₹2,189.20. The stock opened at ₹2,225.00 and touched an intraday high of ₹2,260.00 and a low of ₹2,198.30. About 2.85 lakh shares changed hands, worth ₹63.50 crore.
+
+The company’s market capitalisation was ₹58,693.42 crore, of which the free-float portion was ₹29,062.23 crore. The stock trades at a price-to-earnings ratio of 24.36.
+
+Despite the day’s gain, the stock is down 3.25 per cent over the past week and 1.50 per cent over the past month, while the NIFTY 500 fell 0.68 per cent over the week and rose 0.53 per cent over the month. Year to date, the shares are up 178.50 per cent against 0.16 per cent for the NIFTY 500. Over one year, the stock has gained 181.99 per cent, compared with 1.92 per cent for the index.
+
+The shares have traded between a 52-week low of ₹710.00, hit on 2 February 2026, and a high of ₹2,900.00, reached on 29 September 2026. The current price is about 23 per cent below that peak. The stock is part of the NIFTY SMALLCAP 100 index and falls under the iron and steel products industry.
+
+Published on December 17, 2026
+
+---
+
+### India And Europe Chose Unity In A Divided World, Says PM Modi After Historic FTA Signing
+*Arun Dhital · politics*
+
+Prime Minister Narendra Modi on Wednesday (16 December) said India and the European Union had picked partnership over division amid global uncertainty, calling the free trade agreement a fresh base for mutual prosperity.
+
+"While world built barriers, India and EU built bridges," Modi said, noting that ties had grown despite conflicts, economic turbulence and supply disruptions.
+
+"When future generations look back at this period in history, they will be able to say with pride that at a time when divisions were growing across the world, India and Europe worked to bring the world together. At a time when uncertainty was on the rise, India and Europe instilled confidence in the future. When the world was in need of a new direction, India and Europe joined hands to help shape that path," he added.
+
+"The India–EU FTA (Free Trade Agreement) is a new blueprint for our shared prosperity. Along with doubling our trade over the next five years, this agreement will open up immense new opportunities for co-innovation and co-production between our industries and innovators across every sector. It will open new markets for our farmers and artisans, and millions of new jobs will be created for our skilled professionals," the Prime Minister said.
+
+Referring to the leaders' meeting scheduled after the signing, he said, "In a short while, for the first time, the leaders of all the countries of India and the European Union are going to meet together. This historic meeting is a convergence of shared democratic values, of two continents, of two billion aspirations, and of one-fourth of the global economy."
+
+Recalling that Europe had been central to his vision for India since 2014, Modi said, "From clean energy to technology, and from talent mobility to defence and security, we have made our relationship deeper and broader."
+
+**Please click here to add** _**Swarajya**_ **as your preferred and trusted news source on Google**
+
+---
+
+### Gold rebounds from two-week low as markets assess Fed rate outlook
+*Reuters · business*
+
+Gold prices ​rose on Thursday, rebounding from a two-week low hit ⁠in the previous session, as the dip in prices spurred bargain-hunting, while investors assessed remarks from Federal Reserve officials for clues on the US ‌interest rate outlook.
+
+Spot gold rose 0.6 per cent to $3,678.90 per ounce by 0454 GMT, after touching its lowest level since ‌December 2 on Wednesday. US gold futures climbed 1.7 per cent to $3,698.50.
+
+"Today’s ‌move ⁠is a mix of mild dollar weakness and value-hunting ⁠by buyers after gold’s recent decline," said Tim Waterer, chief market analyst at KCM Trade.
+
+The dollar index pulled back slightly, making greenback-priced bullion more affordable for ​buyers overseas, although the currency ‌hovered near a 21-month high.
+
+US retail sales were unchanged in November as lower gasoline prices weighed on receipts at service stations, but spending elsewhere was strong, which could limit an anticipated ‌slowdown in economic growth in the fourth quarter.
+
+Meanwhile, Federal ​Reserve Vice Chair for Supervision Michelle Bowman said on Wednesday incoming data will shape her view on what ⁠the US central bank will need to do at its upcoming policy meetings, with the mission to lower inflation back to ‌the 2 per cent target remaining paramount.
+
+Traders see an 83 per cent chance of a US rate hike in January, according to CME's FedWatch Tool.
+
+Although gold is considered a hedge against inflation, higher rates diminish the appeal of the non-yielding metal by increasing returns on interest-bearing assets.
+
+Elsewhere, the European Central Bank is all but certain to raise interest ‌rates on Thursday, economists polled by Reuters said, as an energy price-induced ​inflation surge proves more durable than forecast, with investors likely to focus on whether it signals any further moves.
+
+"If ⁠the ECB says there are more hikes to be expected ⁠then that could potentially see a further pullback of dollar strength, which would be a bullish driver for gold," ‌said Kelvin Wong, senior market analyst at OANDA.
+
+Among other metals, spot silver rose 1.3 per cent to $42.94 per ounce, platinum gained 1.8 per cent to $1,314.30 ​and palladium climbed 2 per cent to $900.65.
+
+Published on December 17, 2026
+
+---
+
+### Drugs Hidden In Toys, Pickle Bottles: Telangana EAGLE Force Busts Multi-State Syndicate
+*Parishmita Saikia · general*
+
+Drugs hidden in stuffed toys and pickle bottles, deliveries through secret drop points. How did Telangana's EAGLE Force uncover this interstate syndicate?
+
+[Read full article](https://www.news18.com/cities/hyderabad-news/drugs-hidden-in-toys-pickle-bottles-telangana-eagle-force-busts-multi-state-syndicate-ws-l-10471004.html)
+
+---
+
+### Social Worth Technologies lists at 0.6% discount after $153.4-million IPO
+*Reuters · business*
+
+##### CRUDEOIL   7,383.00
+
++ 138.00
+
+##### GOLD   126,050.00
+
++ 1,647.00
+
+##### SILVER   150,922.00
+
++ 3,344.00
+
+##### CRUDEOIL   7,383.00
+
++ 138.00
+
+##### CRUDEOIL   7,383.00
+
++ 138.00
+
+##### GOLD   126,050.00
+
++ 1,647.00
+
+1.  Home 
+2.  Markets 
+3.  Stocks 
+
+## Social Worth Technologies shares debut below issue price after $153.4-million IPO
+
+## The TPG-backed company operates Fibe, a digital lender platform, and priced its shares at ₹179 in the public offering
+
+Updated - December 17, 2026 at 11:09 AM.
+
+Social Worth Technologies, which operates digital lender platform Fibe, listed on the National Stock Exchange of India at ₹177.95 per share.
+
+TPG-backed ​Social ‌Worth Technologies , which ​operates ⁠digital lender platform ‌Fibe, listed at ‌a ‌0.6% ⁠discount ⁠on Thursday, following a $153.4 ​million initial ‌public offering.
+
+The stock listed at ‌₹177.95 ​on the ⁠National Stock Exchange of ‌India, compared with its issue ‌price of ₹​179 per share.
+
+(Reporting ⁠by Payel ⁠Das; Editing ‌by Harikrishnan Nair ​and Ronojoy Mazumdar)
+
+Published on December 17, 2026
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+---
+
+### Dense Fog Disrupts Flight Operations At Delhi, Noida Airports; IndiGo Issues Advisory
+*Aanchal Sinha · general*
+
+Delhi woke up to a cold and foggy morning, with mist and shallow fog affecting visibility across the national capital and neighbouring NCR areas.
+
+[Read full article](https://www.news18.com/india/dense-fog-disrupts-flight-operations-at-delhi-noida-airports-indigo-issues-advisory-ws-kl-10471040.html)
+
+
+---
+
 ## 16 December 2026
 
 ### School closings today December 16: Idaho Falls’ Bonneville District 93, 7 other schools shut Wednesday as black ice hits roads; West Michigan snow raises closure concerns - The Economic Times
