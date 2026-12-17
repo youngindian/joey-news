@@ -1,10 +1,178 @@
 # Editorials
 
-_Last updated: 2026-12-16 12:47 UTC_
+_Last updated: 2026-12-17 07:39 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
 
+## 17 December 2026
+
+### The wider stakes of declaring a tree sacred
+*The Hindu · Opinion*
+
+On December 10, 2026, the Supreme Court of India permitted the Sikkandar Badhusha dargah on Thirupparankundram hill in Madurai, Tamil Nadu, to conduct its annual uroos and santhana koodu festivals but barred it from hoisting a ceremonial flag at a disputed location near a tree that the dispute’s Hindu litigants consider sacred. The Court allowed the dargah to hoist the flag within its premises instead. The dargah declined; its counsel Huzefa Ahmadi said religious tradition precluded it from hoisting the flag elsewhere. Mr. Ahmadi also submitted that the flag had been hoisted at the location for more than a century, on a pole separate from the tree. Since the Hindu litigants have also contended that the flag-hoisting amounted to an assertion of proprietary rights over temple land, Mr. Ahmadi expressed the apprehension that if the Hindu parties could object to the practice today on the ground that it took place near a site they considered sacred, they could tomorrow claim the entire hill as sacred.
+
+Religion has played an important part in conserving India’s natural heritage. Without certain communities consecrating trees, forests, hills, water bodies, and so on, many of these natural features may not exist today. Yet, there is also a difference between consecrating nature and territorialising religion: the latter will only undermine the relationship between people and nature that the former has cultivated. The Court’s December 10 order is an interim arrangement that does not recognise the tree or the disputed flagstaff as the exclusive property of either religious institution. That said, if the dargah’s account of its customary practice is correct, objections to an existing religious practice have occasioned its suspension. This is at odds in effect, if not necessarily in law, with the Court allowing the Hindu litigants, as a one-off measure, to light the ‘Karthigai Deepam’ on the disputed stone pillar on the hill in November.
+
+Any religious community can claim that its members have a right to regard it as sacred, that they have a right to perform religious rituals involving the tree, and that they have a right to prevent members of other communities from undertaking their own religious activities involving or near the tree. Article 25 of the Constitution protects the first two, subject to some restrictions, although it does not automatically confer a right to use a particular site for worship; the third point does not arise automatically. In S.R. Bommai vs Union of India (1994), the Court affirmed that secularism is part of the Constitution’s basic structure. Together with Articles 25 and 26, religious belief is not by itself a source of proprietary rights.
+
+Also, the state can intervene if one community damages a tree or obstructs another community’s worship. But if the objection is principally that another community’s activities compromise the tree’s sanctity, it faces the risk of imposing the religious prescriptions of one community on another.
+
+Mr. Ahmadi’s apprehension is important in this context because religious belief does not furnish a limiting principle that a secular state can apply independently. If the sanctity of a tree warrants restricting the activities of other communities in its vicinity, how is the state to determine the extent of this vicinity?
+
+[Read full article](https://www.thehindu.com/opinion/lead/the-wider-stakes-of-declaring-a-tree-sacred/article71824006.ece)
+
+---
+
+### A necessary retreat from moral policing
+*Deccan Herald · Editorial*
+
+The legislature’s passage of the Bill repealing the Karnataka Protection of Right to Freedom of Religion Act, 2022, is a welcome move towards restoring individual liberty. Enacted by the previous BJP government ostensibly to prevent religious conversions through force, fraud, coercion, undue influence, or allurement, the law went far beyond targeting unlawful conduct and ventured into regulating personal belief and choice. Its broad definitions of ‘allurement’ and ‘undue influence’, combined with provisions allowing third-party complaints, risked casting suspicion on legitimate religious activity, charitable work, and social service initiatives. Particularly troubling were the provisions on marriage and conversion.
+
+The Act permitted marriages involving conversion solely for that purpose to be declared null and void, while requiring advance declarations to district authorities, public notices, and official inquiries. Both the person converting and the religious functionary conducting the conversion had to notify authorities. Where they belonged to different districts, separate administrative procedures applied. Such requirements exposed deeply personal decisions to scrutiny by officials, families, and vigilante groups, increasing the risk of intimidation and harassment. Enhanced punishments for conversions involving women and members of SC/ST communities were also paternalistic, undermining their dignity by presuming an inability to exercise independent choice.
+
+Karnataka Cabinet approves Bill to repeal anti-conversion lawConsenting adults should not have to seek the State’s approval for matters of faith, marriage, or personal relationships. The legislation, however, raised serious constitutional concerns. Article 25 guarantees freedom of conscience and the right to profess, practice, and propagate religion, subject to public order, morality, and health. Articles 14 and 21 protect equality, dignity, personal liberty, and privacy. In Shafin Jahan v State of Kerala (2018), the Supreme Court affirmed that a consenting adult does not need parental approval to marry, while in Shakti Vahini v Union of India (2018) it held that choosing a life partner was a fundamental right of a consenting adult. The State undoubtedly has a legitimate interest in preventing conversions secured through force, fraud, or coercion. In Rev Stanislaus v State of Madhya Pradesh (1977), the apex court held that the right to propagate religion does not include the right to convert another person by force or fraud. Existing provisions of the Bharatiya Nyaya Sanhita address cheating, criminal intimidation, assault, wrongful confinement, and other coercive acts. A separate law creating intrusive procedures and sweeping offences was unnecessary.
+
+Love, faith, and marriage are matters of individual conscience, not subjects for police surveillance or administrative permission. The repeal is not merely the removal of a flawed statute but a reaffirmation of the constitutional principle that personal liberty cannot be subordinated to political convenience.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/a-necessary-retreat-from-moral-policing-4257221)
+
+---
+
+### A wake-up call beyond Telangana
+*Deccan Herald · Editorial*
+
+The detection of the Nipah virus in two districts of Telangana, resulting in five deaths and strict containment measures, is a matter of serious concern. Telangana is the third state after Keralam and West Bengal to report the virus. The virus does not spread as fast as the Covid-19 virus, but it is more dangerous, with a fatality rate of 40-75%. With no approved vaccine or antiviral treatment, it poses a major public health threat. It is a zoonotic disease transmitted from fruit bats to humans, though other animals have also been found to be intermediaries. The death of a health worker in Telangana has led to fears of human-to-human transmission.
+
+Over 700 persons have been quarantined, and large-scale testing is underway. But the standard operating procedures are not being implemented to the best effect. These measures include detailed contact tracing, isolation of suspected patients, and monitoring of contacts. A larger number of tests need to be done, even if the results in most cases are negative. It has been reported that public events have been held in areas close to places where cases have been reported. The government and the district and health authorities should ensure that antivirus protocols are strictly implemented. There is a view that the transmission of the virus may have happened through palm sap. Bats are known to visit palm trees at night, and the sap could be contaminated by their saliva. The state government has imposed restrictions on the sale of palm toddy in the affected and vulnerable areas.
+
+Nipah virus vaccine: Oxford, Moderna trials progress, but no shot is ready yetThere is no clarity about the strain of the virus detected in the state, as genetic sequencing results are awaited. Nipah was first detected in Malaysia in 1998, and since then there have been outbreaks in the Philippines, Singapore, Bangladesh, and India. It is necessary to compare the scientific information about the virus and the strategies employed to counter it in different countries. This is important because the virus is now appearing in new regions. Karnataka and Maharashtra have done well in sounding the alert about the virus. The Karnataka health department has stepped up surveillance in the districts that border Telangana, including Bidar, Yadgir, Raichur, Kalaburagi, and Ballari. Maharashtra has also issued an advisory. Though no fresh cases have been reported in the last few days, sustained vigil is needed against the virus.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/a-wake-up-call-beyond-telangana-4257222)
+
+---
+
+### Musi rejuvenation navigates troubled political waters: Hyderabad's ambitious project faces displacement concerns
+*Deccan Herald · Opinion*
+
+Hyderabad: The Revanth Reddy government is pressing ahead with the Musi River rejuvenation project despite Opposition criticism and unresolved concerns over displacement and rehabilitation. Tendering is under way, and work is expected to begin next month.
+
+The project aims to revive the river and turn its entire 55-km stretch through Hyderabad into an urban hub. Defending it at a public meeting in Parigi, Vikarabad district, in February, Chief Minister A Revanth Reddy said the Bharatiya Janata Party (BJP) showcases the Sabarmati riverfront in Gujarat and the cleaning of the Yamuna in Delhi and the Ganga in Uttar Pradesh as its achievements. Yet both the BJP and the Bharat Rashtra Samithi (BRS), he said, were creating obstacles as his government tried to clean the Musi and provide schools and housing for the poor living along its banks.
+
+A tributary of the Krishna River, the Musi originates in the Ananthagiri Hills near Muchukunda in the Vikarabad forest, 90 km west of Hyderabad. It flows for 267 km before joining the Krishna at Wadapally, Nalgonda district. Rapid urbanisation has left it severely polluted, and within Hyderabad it has become a foul-smelling channel for sewage and industrial waste.
+
+The Central Pollution Control Board (CPCB)’s 2025 report on polluted river stretches listed the Musi among India’s critically polluted rivers, alongside the Yamuna in Delhi and the Sabarmati in Gujarat. Its biochemical oxygen demand (BOD) ranges between 20 and 30 mg/l, far above the safe bathing-water benchmark of 3.0 mg/l. State action plans submitted with the CPCB’s monitoring note that untreated domestic sewage and drains drive the pollution load. Existing sewage treatment capacity is about 725.8 million litres a day (MLD), while sewage in the Musi basin is projected to reach roughly 1,625 MLD by 2029, leaving a gap of around 900 MLD unless capacity is expanded.
+
+Who pays for our polluted rivers?During its first term, the BRS had set up a dedicated corporation for Musi riverfront development, but work never began. After the Congress came to power in 2023, the Reddy government reworked the plan into a far more ambitious one. It is modelled on London’s Thames, Seoul’s Cheonggyecheon stream, Tokyo’s Sumida River and Ahmedabad’s Sabarmati riverfront — projects that show how revived waterways can drive tourism, recreation, and economic activity.
+
+The first phase covers a 21 km stretch divided into two converging at Gandhi Sarovar (Bapu Ghat) and is estimated to cost about Rs 6,000 crore. The total cost is pegged at around Rs 58,000 crore. The Asian Development Bank has committed a loan of Rs 4,100 crore, and the FY 2026 state Budget earmarked Rs 1,500 crore.
+
+Beyond cleaning the river, it envisages an urban corridor with walkways, transport links, parks, and economic zones.
+
+Reddy has argued that the Musi can transform the city because it cuts through its heart, separating the old city from the new. A functional riverfront, with mobility corridors, public spaces, and transport hubs could connect the eastern and western parts of the city. If it works, commutes could become easier, air quality could improve, and the river could become a spine for the city.
+
+However, concerns centre on displacement as a December 2025 state gazette notified 3,279.19 acres containing 10,017 structures for acquisition. These include low-income riverine settlements as well as registered residential complexes. In late 2024, municipal authorities and the Hyderabad Disaster Response and Asset Monitoring and Protection Agency (HYDRAA) marked hundreds of homes in Chaderghat, Shankar Nagar, and Malakpet with ‘RBX’ (River Bed Extreme) and demolished about 300 structures. Residents and activists protested the 24-to-48-hour eviction notices.
+
+The government is offering 2BHK flats in housing complexes as rehabilitation, but execution has been rocky, with protests marking the settlement efforts. In April, the People’s Committee for Musi River Rejuvenation, a coalition of civil groups and experts, held a satyagraha at Dharna Chowk. It questioned whether the displaced would truly benefit from the regenerated riverfront. The government maintains that those displaced will receive fair compensation and that the project will boost economic activity once complete.
+
+The BJP says it supports cleaning the Musi so that clean water flows from Hyderabad to its confluence with the Krishna and benefits farmers through irrigation, but its leaders asserted legally constructed houses should not be demolished.
+
+The BRS also backs rejuvenation but opposes the current project, citing mass displacement, alleged cost inflation, and a lack of transparency.
+
+Both parties have joined protests by the displaced, who are mostly low- and middle-income families. The government, for its part, has shown no sign of slowing. On December 7, Defence Minister Rajnath Singh and Revanth Reddy laid the foundation stone for the Gandhi Sarovar project at Bapu Ghat.
+
+Whether the Musi project proves a model of urban renewal or a political gamble remains to be seen, as does its electoral effect on the Congress in the 2028 Assembly polls. For now, it is a test case of how development, environment, policy, and politics intersect.
+
+[Read full article](https://www.deccanherald.com/opinion/musi-rejuvenation-navigates-troubled-political-waters-hyderabads-ambitious-project-faces-displacement-concerns-4257214)
+
+---
+
+### Offline realities of online forms: How rigid application processes exclude the marginalised
+*Deccan Herald · Opinion*
+
+Most examination and recruitment procedures today begin with an online application form as the first step. The forms seek to collect and classify applicants’ information into identical patterns along a predefined matrix. While the online forms privilege uniformity, the applicant’s experience of engaging with these documents is far from uniform. In fact, it can be starkly differential, enabling some and limiting the others.
+
+Many of us have filled out examination, recruitment and job application forms online. Filling an online form requires access to a functional computer, with a reasonable degree of processing speed, and a stable internet connection to begin with. The Covid-19 years, when the entire system of education across the country moved online, demonstrated the gaping holes in access to these facilities.
+
+Filling an online form demands concerted investment of time, effort, and attention. In the absence of a computer and a stable Internet connection, filling out an online form usually necessitates a trip to an Internet café (if one is within reach), spending long hours in those often-crammed spaces, paying for service, and even compromising the sanctity of one’s personal data.
+
+Beyond the necessary paraphernalia comes the actual form itself, designed for collecting, classifying, and storing information of different applicants. This information can be processed correctly only if it is filled in predefined columns or fields. Otherwise, the form simply gets stuck, preventing the applicant from progressing any further. So, homogeneity is privileged at every step, and the need for uniformity reigns supreme.
+
+Ministry of Education develops 'Exam Prep Karo' portal for free entrance exam preparation resourcesThis is not to say that any attempt at aggregating and systematising information is by itself suspect. In online forms, however, the methods of collecting and storing information often become ends in themselves, firmly tying the applicants down to pre-written codes. The designer’s vision thus becomes absolute, while the applicants are left with little room to manoeuvre, even forcing them to leave out important details. Online application forms at times specify the exact number and type of characters that can be entered in each field. Given this rigidity, a D’Souza might, for instance, be forced to omit the apostrophe from her last name. These are still surmountable hitches that can be tackled by pragmatism. However, there are far more serious challenges, with the potential to cause deeper damage.
+
+The forms are typically in English or, at best, in the dominant regional language. Reading the form on a computer screen and grasping its full import is a simple ask from those who are proficient in the form’s language, while for those who lack fluency in that language, this becomes a demanding task. They often find themselves in a fix, struggling to make full sense of it.
+
+Compounding matters is the anxiety of the online window displaying the form closing at any moment, without the applicants’ data being duly saved for further processing. Hence, a stable Internet connection becomes vital.
+
+Moreover, the supporting documents that accompany the forms, such as the applicant’s photograph, identity proof, and marksheets can only be uploaded in specified file formats. Likewise, there are specifications of acceptable file sizes (mentioned in terms of kilobytes or megabytes). These predetermined criteria compel the applicants to align the supporting documents with the form’s requirements. This naturally tilts the balance in favour of those who have access to better-quality gadgets and high-speed Internet, essentially those with more capital, often both economic and cultural.
+
+Online examination and recruitment forms also work against those who fail or refuse to fit into pre-given categories. This list of potential outliers might include children born of intercommunity unions, people with different disabilities, trans people, and those who identify as queer, to name a few. Thus, these forms further disenfranchise and exclude groups that are already disenfranchised and marginalised. Arguably, they cement existent structures of privilege, inequity, and marginality.
+
+Simplifying online application forms and devising parallel mechanisms allowing for the submission of offline forms, filled in longhand, can be critical for increasing the ease of access. Democratisation of the form itself can certainly help in making the application processes more responsive to and accommodative of the needs and circumstances of a diverse body of applicants.
+
+The writer is an assistant professor at Azim Premji University, Bhopal, Madhya Pradesh.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/offline-realities-of-online-forms-how-rigid-application-processes-exclude-the-marginalised-4257211)
+
+---
+
+### The night the Pandava women took revenge
+*Deccan Herald · Opinion*
+
+Abhimanyu was 16 when he died. He broke into the chakravyuha alone. That morning he had told Yudhishthira he knew how to get in but not how to get out. The Pandavas who were meant to follow him were held back at the entrance by Jayadratha, and the Kaurava veterans surrounded the boy until his chariot, bow, and sword were gone. At the end, he was fighting with a chariot wheel. In Vyasa, Abhimanyu and the son of Dushasana club each other to the ground. The Kaurava boy gets up first and brings his mace down on Abhimanyu's head as he tries to rise, and Vyasa never bothers to tell us the killer's name. The women of the Pandava camp weep, and the story moves on to Arjuna's oath: kill Jayadratha before the next sunset, or walk into fire.
+
+Kavi Sanjay, writing in Bengali in the early 1400s, could not let it move on. He gives the killer a name, Rudradev. And he gives the women something other than tears.
+
+Little is known about Kavi Sanjay. He came from Laur, in Sunamganj in Srihatta, now Sylhet, Bangladesh. He names his lineage as Bharadvaja but never calls himself a Brahmin, and he worked without royal patronage. Dinesh Chandra Sen found the manuscript in the 1890s, and Manindra Kumar Ghosh's 1969 Calcutta University edition draws on about 70 copies. His date is disputed. Most scholars say the early fifteenth century, but some, judging by his language, put him in the seventeenth. His poem has a separate ‘battle of Draupadi’ section, which he says came from a bard named Ramadasa.
+
+In Kavi Sanjay’s Drona Parva, Draupadi raises an army of women. Riding with her are Subhadra (Abhimanyu's mother), Uttara (Abhimanyu's young widow), the queens of Krishna, and Revati (wife of Balarama). Under cover of the night, they fall on the Kaurava army and scatter it. Night fighting was itself a breach of the rules of dharma-yuddha. Sanjay does not seem to mind. The Kauravas had already broken the rules when they surrounded a boy, and a side that cheats loses the right to complain about cheating.
+
+Draupadi takes on the men who matter most. She defeats Drona, the teacher who designed the chakravyuha, and his son Ashvatthama. She beats Duryodhana. And she finds Duhshasana, seizes him by the hair and whirls him around. This repays the day he dragged her by her hair into the dice hall while her husbands sat silent. Years of humiliation are settled in one gesture.
+
+Then she stops. She lets them live, because Bhima has sworn to break Duryodhana's thigh and drink Dushasana's blood, and those vows must still be kept. Sanjay's listeners knew how it ended. The blood is drunk in the Karna Parva, and the thigh is broken in the Shalya Parva. This restraint is the most interesting part of the episode. Draupadi has the power to end the war that night and chooses not to, so that the epic can still run its course. She wins, and then she hands the victory back to the men.
+
+The mercy costs her. Ashvatthama, whom she spares in the dark, comes back in the dark after the war is over and kills her five sons in their sleep. Sanjay may not have meant the echo. It is there all the same. One night raid by women spares the guilty. Another, by a Brahmin warrior, butchers the innocent.
+
+The other women are less patient. Subhadra, Krishna's sister, captures Jayadratha, the man who kept the Pandavas out of the chakravyuha. She binds his hands and feet and lets her maids kick him senseless. Uttara finds Rudradev, and cuts off his head. A girl who was a bride only weeks earlier, kills her husband's murderer herself, and in this poem nobody stops her. She is also pregnant with Abhimanyu's son, the child who will become Parikshit. When the war ends, he will be the only heir the Pandavas have left. So, the mother of the next king of Hastinapur goes into battle with a sword, and Sanjay finds nothing strange in it.
+
+Scholars see the episode through Bengal's Shakta tradition, with Draupadi as Mahishasuramardini, the goddess who slays the buffalo demon. That is the right reading. Sanjay's audience worshipped Durga every autumn, and they would have known her at once in Draupadi with a weapon in her hand. Vyasa himself had hinted at it, in two neglected scenes. In the forest Draupadi shoves Jayadratha so hard that he falls like a felled tree, and in Virata's palace she throws Kichaka to the ground. Sanjay takes those hints and builds a battle out of them. Vyasa's Draupadi pushes men away. Sanjay's Draupadi goes looking for them.
+
+Sanjay's raid seems to have no twin. No other Mahabharata found so far sends the women of the Pandava camp out to avenge Abhimanyu. Other tellings did turn Draupadi into a goddess, though, and some went further than Sanjay dared. In the Telugu tradition Alf Hiltebeitel records, Krishna tells Bhima that Draupadi is the primal Shakti he promised to feed with human flesh, and that this is the reason he arranged the war. Through it she roams the battlefield at night, eating. In Tamil Nadu she wanders forests and cremation grounds the way Kali does, and in the Terukkuttu plays, the war ends only when Duryodhana dies, and she can tie up her hair. Bengal and the Tamil country came to the same idea on their own: the woman born from the fire is Durga, and Durga does not wait for her husbands to act. Sanjay's Draupadi stands halfway between Vyasa's queen, who pushes men away, and the southern goddess, who feeds on them. She rides out at night, wins, and then gives the victory back.
+
+A Draupadi who can end the war in one night is a hard thing to put in front of a household audience. Weeping women were easier to handle, so for 500 years that is the version most people knew.
+
+Devdutt Pattanaik is the author of more than 50 books on mythology. X: @devduttmyth.
+
+Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.
+
+[Read full article](https://www.deccanherald.com/opinion/the-night-the-pandava-women-took-revenge-4257667)
+
+---
+
 ## 16 December 2026
+
+### Bad blood: on Chhattisgarh’s Adivasi protests
+*The Hindu · Editorial*
+
+Agitating at the intersection of the state’s long-standing failure to institutionalise Adivasi self-government and the heavy-handed suppression of the Maoist insurgency, thousands of tribal demonstrators stormed the Chhattisgarh Legislative Assembly in Nava Raipur on December 15. The protesters, organised under the Sarva Adivasi Samaj (SAS), had submitted a memorandum to the Governor in June on better distributing political and economic power in tribal areas. After monthly follow-ups proved infructuous, the SAS resolved in November to beat drums outside MLAs’ residences, and finally to lay siege to the Assembly. This decision to lay siege was subsequent to unsuccessful meetings on December 13-14. Chhattisgarh has around 41% forest cover and large coal and iron-ore reserves, especially in its predominantly tribal areas. Scheduled Tribes made up 30.6% of the population in 2011. The protesters have contended that the Centre and States routinely bypass safeguards under the Fifth Schedule, the Panchayats (Extension to the Scheduled Areas) Act 1996, and the Forest Rights Act 2006 to clear mining projects. The Centre and multiple State governments have eroded the Acts using administrative diktats and regulatory rollbacks. Chhattisgarh itself has delayed implementing the Acts’ provisions, selectively recognised forest rights, and diverted forest land before settling forest rights. The State constituted an executive task force in May that included representatives from RSS-affiliated bodies and was empowered to discharge functions preserved for statutory committees. The governments should repeal their subversion to mitigate the crisis of bad faith and establish independent appellate mechanisms, and help gram sabhas secure independent funding. The laws neither empower Adivasis to veto projects without reason nor empower governments to treat community engagement as a procedural formality.
+
+The accelerated fight against Left-wing extremism from mid-2024, to meet Home Minister Amit Shah’s deadline, also sidelined efforts to address displacement. Besides, as recorded by the A.K. Patnaik committee, anti-Maoist policing often swept up peaceful protesters. The SAS’s demand for time-bound rehabilitation of Adivasis displaced by the ill-conceived Salwa Judum campaign is reasonable considering the State began working on a resettlement arrangement after two decades of being aware of the need. Many protesters demanded that their gram sabhas function without interference. However, the State also created a perverse incentive by announcing a committee to examine the SAS’s demands only following violence, failing in its duty to preserve the effectiveness of peaceful engagement.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/bad-blood-on-chhattisgarhs-adivasi-protests/article71823242.ece)
+
+---
+
+### Collective failure: on the Donald Trump-hosted G-20 summit
+*The Hindu · Editorial*
+
+The “Doral Declaration” that the United States issued at the end of the Donald Trump-hosted G-20 summit, in Miami, does not augur well for the future of the world’s biggest such multilateral summit. The Declaration itself left out two important founding members — South Africa, not invited due to bilateral tensions, and Brazil, which protested the exclusion of South Africa — and several other issues that previous G-20 summits and declarations have always included. In fact, this G-20 summit, which marks the beginning of a new cycle of summits of the 21-member grouping started in 1999, is a complete departure from past summits in Global South countries — Indonesia in 2022, India in 2023, Brazil in 2024 and South Africa in 2025. It does not refer to climate change; in fact the document does not include the word “climate” at all, given the Trump administration’s anathema to the term “climate change”. In a year when the global economy has been turned topsy-turvy by the U.S.-Israel strikes on Iran in February, there are only general references to the need to resolve “ongoing conflicts” and of keeping the trade routes through the Hormuz Strait, Bab-el-Mandeb and Black Sea free and safe. No reference has been made to the U.S.’s unilateral actions in Venezuela in January this year, or to arbitrary reciprocal tariffs announced since 2025. There is no reference to the war in Ukraine either, which is presumably the reason that Russia signed on to the declaration. China, which escaped direct criticism over Most Favoured Nation trading principles, agreed to sign on after the U.S. altered the text. The African Union chose to play safe, and the AU Chair, which criticised the exclusion of South Africa at the G-20 plenary session, signed on to the declaration.
+
+Given the outcomes and Prime Minister Narendra Modi’s championing of the Global South in Miami, it is surprising that New Delhi has issued no protest over the exclusion of South Africa, which is India’s traditional partner, and fellow member of the IBSA and BRICS groupings. The U.S.’s decision to publish the Doral Declaration, not as a Chairperson’s statement, but as a joint statement, even including special invitees to the process, makes a mockery of the efforts for consensus that previous G-20 summits have undertaken with considerable delicacy. Foreign Secretary Vikram Misri has pointed to the inclusion of India’s concerns on terrorism, critical minerals recycling, arbitrary export controls and Mr. Modi’s push for human-centric AI as a win for India. However, the individual victories in this case are unable to mask the collective failure of the grouping to override the American host’s decision to turn the multilateral summit into a show of unilateral, brute force.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/collective-failure-on-the-donald-trump-hosted-g-20-summit/article71823383.ece)
+
+---
 
 ### Mend the farm: on November’s retail inflation
 *The Hindu · Editorial*
@@ -42,6 +210,44 @@ For India’s 436 million children and adolescents, climate change is not a dist
 Children born in 2020 are projected to experience two to seven times more extreme weather events in their lifetime than those born in 1960. Between 2016 and 2021, India recorded 6.7 million child displacements due to weather events. These are not merely statistics. Behind each of these numbers is a child whose need for care, health, nutrition, education, and a sense of security are disrupted.
 
 [Read full article](https://www.thehindu.com/opinion/lead/climate-justice-must-begin-with-the-rights-of-children/article71819044.ece)
+
+---
+
+### DC Edit | IPL Retains Its Supremacy
+*Deccan Chronicle · Editorial*
+
+In the run-up to the mini-auction held on Wednesday, IPL was dealt with a curve ball. Quite a few of cricket’s established names decided to pull out of India’s glitzy league that keeps the country as well as cricketing world tizzy for two months every summer. They left IPL, the gold standard when it comes to global franchise cricket, for dollops of dollars more that the Pakistan Super League is offering to wean them away from India.Most of these have stated that they took the decision to spend more time with their families, which is partly true since PSL gets done in six weeks, about half the length of IPL. However, the huge sums of money on offer, surpassing their IPL earnings by about five times, cannot be ignored.So less work, more pay and family time is how Pakistan seems to be luring top cricketers away from IPL. It is believed the Pakistan Cricket Board, headed by their interior minister Mohsin Naqvi, is contributing financially to the direct signings that PSL teams are indulging in. That indirectly would mean the PCB is paying from the big chunk of revenue it garners from the International Cricket Council, to which India is the major contributor.The BCCI is understandably upset and has said the doors to IPL are closed for players who preferred the Pakistan league at the last minute. They will also not be part of any/ many team(s) owned by Indian franchises in leagues run by other countries, the BCCI announced.There is a bright side to the sudden empty slots though. Vacant big shoes mean opportunity for youngsters with fire in their bellies. Mitchell Marsh leaving Lucknow Super Giants made way for a certain Siddharth Joon from Delhi who is yet to play a match for India. LSG kept the bidding paddle going on Wednesday until they snapped up the big-hitter for a whopping Rs 19.75 crore from his base price of Rs 30 lakh — a record for an uncapped player.It’s a win-win for India.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-ipl-retains-its-supremacy-2014630)
+
+---
+
+### DC Edit | More Style Than Substance at Trump’s G20 Gathering
+*Deccan Chronicle · Editorial*
+
+In the ultra-rich atmosphere of Mr Donald Trump’s golf course in Miami, among the things that shone was his gilded statue. The spotlight, however, revealed a world in disarray as no new light was shed on how to correct global imbalances in trade and how to rein in the war monger Vladimir Putin who bizarrely tried to justify the unjustifiable in describing his invasion of Ukraine as a question of sovereignty, even as a G20 audience was forced to listen to him.It would not have escaped the eye that Mr Trump feted Mr Xi Jinping, treating him to a lavish private dinner, while declining to invite Mr Volodymyr Zelenskyy and the South African president Cyril Ramaphosa. But the assembly only heard Mr Xi defending China’s annual trade surplus of a trillion dollars plus in saying protectionism was not going to protect or nurture new industries or new jobs.India and Vietnam may have been the ones to benefit from Mr Trump’s yearning for the Miami limelight as he oversaw the signing of significant trade deals on the sidelines though how his whimsicality in trade and tariff matters will weigh on those deals is unfathomable. And since nothing was agreed upon regarding AI, cybersecurity, wars and energy supply chains, which were disrupted severely by America’s war on Iran, very few of the G19 plus a load of invitees may have come away with an empty feeling.Russia may have lost more than half a million troops in close to five years that it has been at war with Ukraine, but its foreign minister was only heard hitting out at sanctions imposed on his country while he denounced Ukraine as run by a Nazi regime. It might have been blindingly obvious that Mr Vladimir Putin was the only man who could call halt to a war he cannot win but Mr Trump thinks it is Ukraine that is putting a spoke in the wheel of peace he thinks he globally steers.The so-called middle powers, among which India must count itself, made themselves heard in the little time allotted for so many to speak. Even as Mr Trump handed over the G20 baton, he reminded the UK that the USA and China alone were the leaders in AI and they would look after the subject of ‘mutual’ guardrails, etc., even as the world continues to be fearful of the damage an unbridled AI run could cause to everyone on the planet.The Doral Declaration may have incorporated several priorities of Trump's domestic economic agenda, but it largely ignored climate issues. Brazil’s President Luiz Inácio Lula da Silva bemoaned the gathering at Trump’s club being the first G20 in 20 years to ignore the alarming climate change issue. Given that this year the US was hosting the summit, it was predictable that the meeting would be happy to affirm the sovereign right of individual nations to determine their own energy policies.True to predictions, the summit had more style to offer than substance with not even the 150-minute private dinner Mr Trump hosted for Mr Xi, there was only the Chinese rendition of the event revealing that the US President had agreed to cooperate on chips. Unlikely as the opening up of sales of the most advanced chips to China was, the US has only that as a bargaining chip to prevent China from clamping down even more on rare earths.
+
+The summit may have been suffused with pomp and luxury but had little to offer by way of credible joint attempts to stop the two wars in Europe and West Asia nor offere any constructive solutions to the global economy being battered by energy price shocks and trade warfare.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-more-style-than-substance-at-trumps-g20-gathering-2014639)
+
+---
+
+### Chandrakant Lahariya | When Doctors Spot Implants, but Overlook Healthy Bones
+*Deccan Chronicle · Opinion*
+
+A few months ago, I was unexpectedly added to a WhatsApp group of nearly 600 orthopaedicians, or bone and joint specialists. Unsure why I had been included, I decided to stay. One day, I shared a message about increasing medicalisation and the need to reduce unnecessary medicines. An orthopaedician promptly responded: “Bro, this is the wrong group. We don't give pills, we insert implants.” Several others responded with enthusiastic thumbs-up emojis.The remark might have been light-hearted, but the approving responses were unsettling. They reflected something increasingly troubling about contemporary medical practice: specialists viewing patients through the narrow lens of their procedures rather than their overall health. Equally concerning was the implied dismissal of overprescription as someone else's problem.Orthopaedics is not merely about replacing joints or repairing fractures. It concerns the health of bones, muscles, joints, ligaments and tendons. Surgery is important, sometimes lifesaving and often transformative. Yet much musculoskeletal care involves exercise, physiotherapy, nutrition, medicines, rehabilitation and prevention. The World Health Organisation estimates that 1.71 billion people worldwide live with musculoskeletal conditions, a leading cause of disability. Much of this suffering can be managed or reduced without entering an operating theatre.Consider an older woman who falls and fractures her hip. The surgeon successfully repairs the fracture, and the patient returns home. But why did she fall? Was osteoporosis undiagnosed? Were her muscles weak, eyesight poor, medicines causing dizziness or home surroundings unsafe? Unless these questions are addressed, another fracture may already be waiting.Bone health is inseparable from the rest of human biology. Excess thyroid hormones, including from overtreatment, accelerate bone loss. Overactive parathyroid glands disturb calcium regulation. Menopause, diabetes, kidney disease, nutritional deficiencies and prolonged steroid use also contribute. Calcium, protein and vitamin D matter, but assessment and supplementation should follow individual needs.While bones have occupied medical attention for centuries, muscles are only belatedly receiving their due. They determine whether an older person can rise from a chair, climb stairs, carry groceries or maintain balance. Muscles support joints, protect against falls, regulate glucose and preserve physical independence.Sarcopenia, the progressive loss of muscle strength and mass, contributes to frailty, disability and falls. Strong bones without strong muscles offer incomplete protection. Yet people routinely discuss calcium, vitamin D and bone density, rarely asking whether their leg muscles are strong enough to prevent a fall. Resistance training, adequate nutrition and regular physical activity deserve as much attention as osteoporosis prevention.Physiotherapists, therefore, should occupy a central position in musculoskeletal healthcare. Their expertise in strength, balance, movement and injury prevention should be available long before someone requires postoperative rehabilitation.Why, then, does orthopaedic practice become disproportionately focused on implants and surgery? Part of the answer lies in following the money.An implant generates a bill; a prevented fracture generates no hospital revenue. Joint replacement comes with a package price; counselling about balance exercises rarely does. Corporate hospitals advertise robotic surgery, sophisticated operating theatres and expensive implants. They seldom advertise how many patients avoided surgery through effective preventive programmes.The problem is an incentive structure that rewards interventions more visibly than prevention and functional recovery.Increasing specialisation compounds this distortion. Orthopaedicians focus on joints, endocrinologists on hormones, neurologists on nerves and rheumatologists on inflammatory disorders. The patient who needs attention to all these aspects may fall between specialties.General physicians and family doctors should be the starting point for most non-emergency musculoskeletal complaints. They can review medicines, identify metabolic and hormonal disorders, assess fracture risks and facilitate appropriate referrals. This is particularly relevant to India's ageing population, where sedentary lifestyles, diabetes, nutritional inequalities and expanding surgical capacity coexist.The FRAX calculator estimates the ten-year probability of hip and major osteoporotic fractures. Dual-energy X-ray absorptiometry (DXA) measures bone mineral density and helps diagnose osteoporosis. Neither should become another indiscriminate health screening package. Age, previous fractures, steroid exposure, menopausal status and other clinical factors should guide their use. Certain fragility fractures warrant treatment without awaiting bone density measurements.However, bone density alone cannot determine whether someone can...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/chandrakant-lahariya-when-doctors-spot-implants-but-overlook-healthy-bones-2014657)
+
+---
+
+### Syed Ata Hasnain | The Copper, the Gold and the Anger of Balochistan
+*Deccan Chronicle · Opinion*
+
+The recent militant attack on the Reko Diq copper and gold mining project in Balochistan raises some fundamental questions about Pakistan’s approach to counter-insurgency. Responsibility was claimed by the Balochistan Liberation Front (BLF). Eight civilians, including an Australian and two South African nationals, lost their lives. Pakistan’s security forces eliminated the attackers and evacuated over a thousand employees. An effective response is only one measure of professional competence. The ability to anticipate and prevent such attacks is an equally important test of a security force’s capability.The attack on the Jaffar Express in March 2025, repeated targeting of Chinese personnel and attacks on military installations reflect the persistence of the Baloch insurgency. Pakistan’s almost reflexive response has been to attribute these incidents to Indian sponsorship, an allegation consistently denied by India. This serves a convenient political and institutional purpose, diverting attention from domestic grievances and security inadequacies. Repeated recourse to such explanations discourages institutional introspection. The latest exchange of military strikes between Pakistan and Afghanistan following the Reko Diq incident further externalises an essentially internal security challenge.Having spent considerable years in operational environments in Sri Lanka, Punjab and Jammu and Kashmir, I have had opportunities to understand the peculiar dynamics of such conflicts. One of the most important lessons is that the arithmetic of counter-insurgency differs substantially from that of conventional warfare. The elimination of militants provides a measurable tactical achievement. Its contribution towards the eventual resolution of an insurgency is much more difficult to assess.Security forces may conduct successful operations for months, only to have public confidence severely undermined by a single major militant attack. Casualties among militants and those suffered by security forces and civilians have disproportionately different psychological consequences. Foreign casualties introduce an international dimension, affecting diplomatic relationships, investment decisions and national credibility.Balochistan constitutes approximately 44 per cent of Pakistan’s geographical area. Its vast expanses, difficult terrain and dispersed population present enormous security challenges. Even the most elaborate counter-insurgency grids cannot guarantee comprehensive protection. No country possesses the resources to provide permanent security coverage across such extensive territory. Effective intelligence, public cooperation and confidence in the security apparatus become particularly important. These are acquired gradually through sustained engagement with the population.Pure counter-violence frequently provides military commanders with a convenient but incorrectly assessed means of demonstrating operational effectiveness. Commanders under pressure following security setbacks understandably seek tangible results. The elimination of militants offers quantifiable achievements and helps overcome perceptions of failure. However, successive tactical successes can create an illusion of strategic progress while the fundamental causes of an insurgency remain largely unaddressed.For military formations suffering repeated casualties, the employment of soft power becomes psychologically challenging. Anger and frustration are natural human responses. Reaching out to an alienated population under such circumstances demands enlightened leadership, emotional discipline and considerable professional confidence; most of this is lacking in Pakistan’s security forces. Within a muscular military culture, restraint and accommodation are sometimes perceived as manifestations of weakness.The Pakistan Army’s conventional warfare orientation, historically Punjab-centric institutional character and preference for coercive responses appear to have constrained its evolution as an effective counter-insurgency force. Its dominance over national governance complicates the pursuit of independent political solutions.The Frontier Corps, with its regional orientation and familiarity with local society, could have evolved into a sophisticated counter-insurgency force. Its experience in Balochistan suggests that this potential remains inadequately realised.The effectiveness of the Indian Army’s Rashtriya Rifles may not be appreciated by Pakistan but it offers useful professional lessons. Three decades of operational experience, setbacks and institutional introspection have made operational continuity, cultural awareness, intelligence acquisition and community engagement integral to its functioning. Operation Sadbhavana reflected institutional recognition of soft power in conflict environments.The economic dimension of Balochistan’s alienation deserves particular attention. The historical experience of natural gas extraction at Sui has contributed to a...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/syed-ata-hasnain-the-copper-the-gold-and-the-anger-of-balochistan-2014663)
 
 ---
 
@@ -22266,167 +22472,6 @@ M K Bhadrakumar is a former diplomat.
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/brics-has-set-the-compass-for-global-politics-4150485)
-
----
-
-## 17 September 2026
-
-### Currency conundrum: On the BRICS New Delhi Declaration
-*The Hindu · Editorial*
-
-The BRICS New Delhi Declaration shows that progress in enhancing local currency trade has been incremental. The paragraph pertaining to local currency trade acknowledges the efforts of various task forces and committees but falls short of offering any concrete proposals. Recently, the Commerce Ministry indicated that India’s rupee trade with its BRICS partners was limited, with only the UAE and Russia engaged in it. Even those volumes are relatively small. Until recently, Russia had struggled to dispose of the rupees it was accumulating from its exports to India. Some avenues have now opened, with Russia being forced to import petroleum products from India due to Ukraine’s attacks. But that is a trickle. Another option is to treat any BRICS currency as ‘local’. India has already been using the UAE Dirham to pay for Russian oil. However, the latest Declaration’s mention of promoting BRICS local currency trade “while respecting national priorities and acknowledging that there is no one-size-fits-all approach” is telling. Clearly, there are some intra-BRICS issues that need to be addressed. The deliberations are not public, but it would not be surprising if it was India that had emphasised national priorities and raised problems with a “one-size-fits-all” approach. Local currency trade involves several strategic considerations for India.
-
-On the one hand, India would prefer to continue being paid for its exports in dollars. A depreciating rupee ensures that every dollar paid to India results in a higher amount of rupees. As a country looking to boost exports, India would want to retain this advantage. On the other hand, India is also a major importer and would like to pay in relatively cheaper local currencies. It will eventually have to choose. Then there is the fact that China accounts for about two-thirds of all BRICS exports. BRICS local currency trade will largely be trade in the yuan. Relations with China might be thawing now, but India would still be loath to conduct its business in the yuan. It is also important to distinguish between local currency trade and a BRICS currency. While India has so far been cautiously supportive of the former, it has been vocal in opposing a BRICS currency, largely because of China’s likely dominance of such a currency. Then there is U.S. President Donald Trump’s threat of 100% tariffs on countries adopting a BRICS currency. India has displayed a pragmatic approach to dealing with Mr. Trump, and it will not court such tariff threats lightly. Countries such as Iran and Russia have pressing reasons to move away from the dollar. So far, India does not have a convincing enough one, and the New Delhi Declaration reflects that.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/currency-conundrum-on-the-brics-new-delhi-declaration/article71472831.ece)
-
----
-
-### Hog in the limelight: On Assam’s pygmy hog programme
-*The Hindu · Editorial*
-
-The decline of the pygmy hog — the sole surviving species of the genus Porcula and the world’s smallest wild suid — is a narrative about the decline of India’s alluvial floodplains. The pygmy hog depends significantly on dense grasslands to feed, conceal itself, and reproduce, so distress among these animals is an indicator of the floodplain suffering degradation. Protecting the pygmy hog can also extend protections to threatened species such as the Bengal florican, hispid hare, hog deer, and greater one-horned rhinoceros. The Assam government was recently right to laud the efforts of a captive breeding programme that increased the pygmy hog population in the State 32-fold in the last three decades. Breeding from a small founder stock while preventing diseases — suids are highly susceptible to swine diseases — and inbreeding requires conservationists to track pedigree, follow biosafety protocols, and condition individuals before release. That said, the species’ survival in the wild depends on the survival of specific ecosystems, and the latter remains a work in progress. The pygmy hog was believed to be extinct by the mid-20th century as floodplains were converted for farms, tea plantations, and flood control infrastructure and were degraded by invasive plants and altered flood cycles, with the unscientific burning of grasslands further fragmenting habitats. A few individuals were rediscovered in 1971, prompting one conservation effort. The current efforts are due to the Pygmy Hog Conservation Programme from 1995.
-
-Even now, the difficulty of spotting and counting these animals means that it is hard to say how many exist in the wild; per the Durrell Wildlife Conservation Trust, there were some 250 individuals in early 2025, with the last surviving natural population in the Panbari grasslands area of the Manas National Park. Since they continue to be threatened, the captive individuals form the insurance group, but even so, the group’s long-term evolutionary fitness is still not guaranteed. Researchers are also alert to the accumulation of harmful gene variants in the population and low genetic diversity, and thus look forward to the pygmy hog’s natural habitats being restored. Alluvial floodplains are dynamic ecosystems; in addition to threats such as land conversion, efforts to ‘save’ them, such as widespread dry-season fires, can still destroy the dense cover the pygmy hog needs. On the other hand, suppressing ecological processes can leave trees and shrubs to turn grassland into woodland. Given the plan to increase the wild pygmy hog population to 300 by 2040, Assam needs to revert the fragmentation of its protected grasslands, especially in Rupahi and Kanchanbari, and to restore buffer zones around the Manas and Orang National Parks and the Sonai Rupai Wildlife Sanctuary.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/hog-in-the-limelight-on-assams-pygmy-hog-programme/article71472854.ece)
-
----
-
-### Nationalism beyond borders, the question of loyalty
-*The Hindu · Opinion*
-
-A section of Hindu nationalists in India has long questioned the national loyalty of its religious minorities. Under attack, Muslims and Christians have often sought to affirm their loyalty to the nation. But in a curious turn of history, the Rashtriya Swayamsevak Sangh (RSS), a key platform of Hindu nationalism, is now explaining to the world that loyalty to a nation is not determined by the faith traditions of its citizens.
-
-“There is no conflict in being Indian and being a citizen of another country for a Hindu,” RSS chief Mohan Bhagwat said. At an event titled Celebrate Oneness/Celebration of Oneness in London, on September 6, 2026, Mr. Bhagwat said: “If British Hindus are good, committed, and true Hindus, there will never be a conflict between British and Bharat interests. If at all that happens, it is obvious that British Hindus will go with Britain. Exceptions may happen, but Hindutva is clear on this. Your Karmabhoomi is where your loyalties lie. Your Janmabhoomi, or land of your origin or your birthplace, Punyabhoomi or Janmabhoomi, is where you get your values, and you have to live those values in your Karmabhoomi, serving the Karmabhoomi. So, Hindutva never asks you to betray your Karmabhoomi. You are living there, you are earning there, you are living there,” he said.
-
-[Read full article](https://www.thehindu.com/opinion/lead/nationalism-beyond-borders-the-question-of-loyalty/article71473424.ece)
-
----
-
-### AI alarm is a call to slow down
-*Deccan Herald · Editorial*
-
-Science has always seen the cheer around its progress tempered with grim predictions on what could go wrong. Some of these have come true. Writers of science fiction have dabbled with extreme scenarios – from time travel to the eradication of the human race. These projections, typically set in distant time and worlds, have stayed closer to fiction than verifiable truth. But what Jacob Coxon, a former Anthropic researcher, says – that AI could kill us all by the end of the decade – is a threat that is real and immediate. AI scientists have in the past raised concerns about the consequences of their work and felt morally culpable for them. Nobel laureate and the ‘Godfather of AI’, Geoffrey Hinton, has expressed regret over his work.
-
-Since Coxon issued his warning, Dario Amodei, the CEO of Anthropic, has sought a slower pace for AI model development. He termed the associated risks serious and said companies and governments should be given time to address the evolving risks. Sam Altman of OpenAI and Elon Musk of SpaceX have since agreed with Amodei. Altman also said OpenAI would not go for its Initial Public Offering (IPO) this year because of safety concerns over AI. He said even a 10% risk of human extinction was serious enough for AI companies to act. Anthropic also revealed last week that it had stopped attempts by malicious actors to exploit its AI models for cyberattacks, surveillance, and the development of biological weapons.
-
-Rubrik unveils AI-powered Code Guardian to detect complex security flawsCoxon’s warning concerns companies testing self-improving models which could go out of control and act against their creators. The threat has parallels in the story of Bhasmasura and other fables about the perils of unchecked power. Every advance in technology has been followed by discussions about the potential for misuse. There were serious warnings about the destructive power of nuclear energy. However, the worries about AI are of a different scale. While in the other cases, the threat emanated from humans abusing the science or technology, by design or accident, Coxon’s words point to the possibility of technology taking control of humans. It is difficult to see companies competing in business slowing down or governments trying to wield ever more dangerous weapons controlling the companies. The projections of rapidly improving AI capabilities make a case for a comprehensive regulatory framework. However, considering the competitive and sensitive nature of AI work, it is difficult to imagine a consensus on who can regulate it and how.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/ai-alarm-is-a-call-to-slow-down-4148736)
-
----
-
-### Conservation must follow the elephants
-*Deccan Herald · Editorial*
-
-Karnataka, home to more than 6,000 elephants – their largest population in India – is witnessing a persistent human-elephant conflict over space. A Wildlife Institute of India (WII) study of major elephant-bearing forest divisions between 2000 and 2025 recorded 755 conflict incidents, claiming 522 human lives and injuring many others. Elephant deaths linked to human activity numbered 216, including 144 from electrocution and 41 from poaching. The toll underlines how costly these encounters are for both people and wildlife. The study’s significance lies in its rejection of a one-size-fits-all approach. Conflict is concentrated in identifiable landscapes and hotspots, with Hassan recording the highest human casualties, followed by Kodagu. Incidents occur throughout the year, peaking during the monsoon, with crop cycles, water availability, and elephant movement shaping the seasonal pattern.
-
-The causes are not difficult to identify. Reduction of natural feeding areas due to fragmentation and degradation of forests, obstruction of traditional corridors, and expanding road and rail networks force herds into farms and settlements, while irrigated cultivation at forest edges draws them further out of the woods. As human habitation expands and elephant populations remain high, competition for space and resources intensifies. WII has therefore recommended mapping conflict landscapes and tailoring responses to local conservation and co-existence needs. Areas of concentrated elephant deaths require inspection and modification of power lines and fences, removal of illegal connections, securing of open wells and drains, and greater attention to infrastructure development. Human-casualty hotspots need reliable early-warning systems, rapid communication with forest personnel, and safer methods of guarding crops. Habitat restoration and protection of elephant corridors must form the long-term response. Improving food and water availability within forests can reduce the incentive for elephants to venture into farms. Tracking, radio-collaring, and specialised intervention may have a role in chronic hotspots.
-
-Karnataka: 2 wild elephants in Kodagu get radio collars The proposed five-year regional action plan covering Andhra Pradesh, Karnataka, Kerala, and Tamil Nadu, with an outlay of Rs 999.87 crore, recognises the larger reality of a problem rooted in landscape fragmentation. Mapping movement routes, removing bottlenecks, strengthening alerts, involving communities, and improving scientific monitoring will require coordination across state boundaries. Regular coordination can help ensure elephants are managed according to their natural range, not administrative borders. Karnataka cannot eliminate conflict. The sustainable answer is to reduce encounters by giving elephants secure space to move and communities the means to stay safe. Conservation and human safety need not compete if policy follows the landscape rather than the map.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/conservation-must-follow-the-elephants-4148735)
-
----
-
-### Are India’s engineering colleges ready for technological self-reliance?
-*Deccan Herald · Opinion*
-
-Fifty years ago, engineering students used drafting boards and T-squares; hands-on skills in carpentry and machining were prized. Today, students need to get into quantum computing, machine learning, and cyber systems.
-
-An important question arises: are our academic institutions keeping up with technologies that are being constantly upgraded? Progress has mistakenly been perceived by institutions as a mix of science, engineering, technology, and manufacturing. However, technology and engineering are distinct from pure science, but at the same time equally important for national growth.
-
-While pure sciences explore the question of why, engineering needs to focus on the question of ‘how do we build this for social utility?’ Engineering is an integral component of technology, and must be distinguished from manufacturing, which, in turn, involves replication and supply chain optimisation, with a focus on consistently producing a pre-designed object. India's ambition to become technologically sovereign will fall short if it merely assembles electronic components designed elsewhere. This is especially true in semiconductors, where local companies put together components manufactured elsewhere.
-
-India promised 6% of GDP for education. Six years after NEP 2020, spending is still stuckSophisticated digital manual labourers
-
-Indian classrooms remain stuck in mid-20th-century paradigms. Because of the huge increase in the number of sub-standard engineering colleges, quality has been compromised. These colleges and institutions have shifted their focus from education to certification, relying on rote learning that stifles curiosity and prioritises grades over critical thinking. Laboratories often serve as static environments for rote experiments rather than fostering genuine exploration.
-
-The best minds produced by our ‘premier’ institutions are routinely shunted into back-office software maintenance, outsourced IT services, and routine coding for multinational corporations. We have converted our brightest talent into highly sophisticated digital manual labourers, in other words, computer coolies, optimising software written elsewhere rather than inventing core architectures, developing impactful algorithms and physical infrastructure that the nation desperately requires.
-
-In this context, it is instructive to note that in the June address on ‘The State of Science 2025’, by the president of the National Academy of Sciences of the United States identified 64 emerging and disruptive technologies that spanned advanced manufacturing, quantum computing, and biotechnology. China led in 57 of these 64 technologies, with the US trailing as a distant second. India was nowhere in this list.
-
-A radical restructure
-
-To reverse this institutional decay, engineering colleges in India must radically restructure both what they teach and how they teach it. Artificial Intelligence (AI) cannot be relegated to a single, isolated course; it must be integral to every single engineering discipline. However, such integration demands new pedagogy.
-
-Students cannot be allowed to passively consume AI-generated outputs. If a civil engineering student asks an AI model to design a building, it will generate something immediately. The student's task is then to rigorously verify the AI result — a task that can be done only by a human. AI accelerates the workflow, but it does not replace the human component of reasoning in any creative task. It cannot be treated as a replacement for human intellect; but rather as a bicycle for the mind, accelerating capability under strict human direction and control.
-
-Engineers’ Day 2026: AI is changing engineering education and jobs. Are students prepared?Moving to the practical, cloud computing and AI require physical infrastructure that is highly resource-intensive. Building massive data centres that consume millions of litres of water in water-stressed regions is a failure of engineering ethics. The demand for copper metal will rise inexorably because the flux of electricity needed for even moderate AI servers is very large. Where will India get all this copper, and at what price, given the scale involved?
-
-Refashioning technology for India
-
-Colleges must teach students to evaluate holistic impact, encourage them to engage with policymakers and question policy decisions, and to design decentralised, lower-consumption models. Technical education must bridge the gap between innovation and governance. If engineering research cannot translate into a scalable policy intervention that addresses localised healthcare, clean drinking water distribution, sustainable agriculture, and decentralised energy in tier-two and tier-three cities and rural areas, it will fail the test of national utility.
-
-How do we make this transformation a uniquely Indian experience? Refashioning technology for India necessitates radical structural and conceptual changes tailored to our national ethos. The bedrock of any world-class institution rests on three non-negotiable principles: Truth, Trust, and Integrity.
-
-A uniquely Indian educational model must dismantle the stifling, hierarchical administrative structures of the past. Academic leaders must empower faculty and scholars rather than seeking personal aggrandisement. When transparent, trust-embedded governance ecosystems are established — enforcing uncompromising standards of research integrity and swift action against academic misconduct, faculty and students will be empowered to undertake bold, high-risk research.
-
-What is required now is a fundamental mindset shift. Policymakers have wrongly clubbed ‘Science’ and ‘Technology’ together under a single ‘S & T’ label. This has been a fundamental error. Technology and Science are independent silos that establish separate frameworks that reward creation over memorisation while instilling an uncompromising culture of academic integrity.
-
-Only by making several course corrections can India provide its aspirational millions with the appropriate opportunities to construct a sovereign technological future.
-
-Gautam Desiraju is Professor Emeritus, Indian Institute of Science and Dean, SASTech School of Technology, Rishihood University, Sonipat.
-
-Mirle Surappa is at NIAS, Bengaluru and a founder Director of IIT Ropar and former Vice–Chancellor, Anna University.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/are-indias-engineering-colleges-ready-for-technological-self-reliance-4149139)
-
----
-
-### India’s EV grid needs a common language
-*Deccan Herald · Opinion*
-
-Imagine an EV driver pulling into a highway charging plaza with a critically low battery, only to find five vacant fast chargers they cannot use because they lack the right app, wallet, or RFID card.
-
-This friction stands in contrast to India’s rapid infrastructure expansion. According to the Ministry of Heavy Industries, India had installed 29,151 public EV charging stations as of February.
-
-It points to an important shift. The next phase of EV adoption will depend not only on how many chargers India installs, but on how easily drivers can use them. Interoperability can turn scattered charging points into a reliable network that works across brands, operators, and locations.
-
-Three pillars of a frictionless grid
-
-EV charging needs the kind of simplicity USB Type-C charging brought to personal devices: plug in without having to think about compatibility. But for EVs, that experience requires more than a universal plug. A genuinely interoperable network must work across three layers: physical connection, digital communication, and cross-network access and payment.
-
-While hardware standardisation is progressing, the bigger friction has shifted to software and payment access. Many Charge Point Operators (CPOs) continue to operate within closed ecosystems, forcing drivers to manage multiple apps across networks. This reduces convenience for drivers, creates billing complexity for fleets, lowers charger utilisation for operators, and can weaken confidence in EV ownership.
-
-The goal, therefore, is not simply a common plug. It is a charging experience in which the vehicle, charger, network, and payment systems can work together with minimal effort from the driver.
-
-Learning from global markets
-
-Some global markets are already moving toward this experience. The EU’s Alternative Fuels Infrastructure Regulation (AFIR), for example, requires ad hoc payment options at public charging points, reducing dependence on operator-specific apps or subscriptions.
-
-The principle is similar to mobile roaming. When people travel, their phones can connect to partner networks without requiring a new SIM card. EV charging should become just as predictable: arrive, connect, pay, and continue the journey regardless of who operates the station.
-
-India is investing heavily in charging infrastructure. Under the PM E-DRIVE scheme, Rs 2,000 crore has been allocated toward public charging infrastructure, with plans for more than 72,000 chargers. The Ministry of Power has also classified EV charging as an unlicensed activity, helping lower barriers for new operators.
-
-But expanding supply is only part of the challenge. Drivers also need to know where chargers are, whether they are available, and whether they can access and pay for them easily.
-
-The BHEL-led unified EV ‘Super App’ is one effort to bring charger availability and payment access across networks into a common interface. Standards such as OCPI can help charging networks share data, while Unified Bharat e-Charge, built on the Beckn Protocol, aims to make discovery and transactions across networks easier. OCPP supports charger-to-system communication, while ISO 15118 supports communication between vehicles and charging infrastructure.
-
-For drivers, however, the technology underneath should become almost invisible. What matters is whether charging simply works.
-
-The critical role of AI
-
-As more vehicles, chargers, operators, and systems connect, keeping the network reliable becomes harder. This is where AI can help.
-
-AI does not create interoperability, standards and network agreements do that. But AI can help operators detect faults, predict maintenance needs, anticipate demand, manage electricity loads, and identify patterns behind failed charging sessions.
-
-In simple terms, interoperability connects the ecosystem; AI can help keep it running reliably.
-
-Early EV adopters may have accepted multiple apps, cards, and charging networks as part of trying new technology. Mass-market users will expect charging to be simple, reliable, and convenient.
-
-That is why adding more chargers alone will not be enough. True interoperability is what turns separate charging points into a network people can trust and use with confidence.
-
-The standards, technology, and investment are already taking shape. What remains is for regulators and the industry to bring charging networks closer together, so drivers can move seamlessly between them without juggling different apps, accounts, or payment methods.
-
-Arun Kumar Ravi Kumar is director - Automotive & Smart Mobility Solutions, Experion Technologies.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/indias-ev-grid-needs-a-common-language-4149140)
 
 ---
 
