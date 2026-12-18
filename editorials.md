@@ -1,10 +1,245 @@
 # Editorials
 
-_Last updated: 2026-12-17 07:39 UTC_
+_Last updated: 2026-12-18 07:01 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
 
+## 18 December 2026
+
+### Migration policy must put people first
+*The Hindu · Opinion*
+
+For International Migrants Day 2026 on December 18, the United Nations has chosen the theme “Beyond the Journey” — a quiet rebuke to the way public debates reduce people on the move to border crossings, visa caps and money transfers. Migration, the UN notes, is part of a person’s story, not the entirety of who they are.
+
+For India, few subjects are more tempting to view through a ledger. According to the International Organization for Migration’s (IOM) World Migration Report 2026, India remains the world’s largest origin country — with 18.5 million emigrants (over 6% of global migrants) and a diaspora exceeding 35 million. It is also the top remittance recipient country at $150.71 billion in 2025, according to the World Bank (16.3 % of total remittances). Reserve Bank of India (RBI) data peg personal transfers in FY 2025-26 at $151.8 billion, helping contain the current account deficit at 0.6% of GDP.
+
+A balance-sheet view of migration is comforting because it presents a neat case — foreign exchange is earned and deficits are narrowed. New Delhi has actively tried to leverage its overseas workforce diplomatically pairing trade talks with mobility frameworks, and securing migration quotas in ageing high-income economies. What it misses is the human cost borne before departure, during work abroad, and upon return. And, more importantly, who truly benefits from these agreements.
+
+Consider the low- and semi-skilled workers who still make up a substantial proportion of India’s overseas migrant stock and are concentrated heavily in the Gulf Cooperation Council (GCC) states — the India-United Arab Emirates corridor (has approximately three million migrants) being the world’s fifth largest. corridor. Although advanced economies account for 51.2% of India’s remittance inflows lowering the GCC contribution to 37.9% , West Asia remains the backbone of working-class emigration. Many workers take on loans with high interest rates to pay informal sub-agents, mortgaging scarce assets, only to encounter no contracts, delayed wages, or withheld passports. The RBI’s all-channel average cost of sending $200 to India was 4.9% in 2023, but the lower remittance fees do little to offset the upfront debt.
+
+Escalating tensions in West Asia have underscored the fragility of this bargain for GCC migrants and their families in Kerala. Regional instability compounds everyday precarity, exposing workers to sudden layoffs, delayed wages and loss of accommodation. Many face a difficult dilemma as despite safety concerns, they are reluctant to return for fear of losing their livelihoods. Older migrants, meanwhile, recall the trauma and the financial ruin caused by the 1990 Gulf War.
+
+[Read full article](https://www.thehindu.com/opinion/lead/migration-policy-must-put-people-first/article71827776.ece)
+
+---
+
+### DC Edit | Lapses Led To Mine Tragedy
+*Deccan Chronicle · Editorial*
+
+The discovery of 17 more bodies in the underground coal mine Chinakuri No. 3 of the state-run Eastern Collieries Ltd in Asansol in West Bengal has taken the toll in the explosion there on December13 to 33, even while officials and rescue workers have little information about 40 workers trapped some 1,900 metres below the earth. The accident and the avoidable deaths raise serious questions about the enforcement of security protocols when work is outsourced to private companies.
+
+Seven officials working for a private contractor of the Innovative Mining Projects Private Ltd, which has taken the operations on lease for 25 years, have been booked and three of them arrested for their lapses that led to the explosion and the loss of lives. Reports point to the company officials ignoring early warnings by the workers about an accumulation of flammable methane gas inside the coal seams that triggered the underground explosion which damaged the underground passages and ventilation. The company is also accused of flouting provisions of the Coal Mines Regulations, 2017, which mandate the immediate recall of all workers in such a situation. Workers even allege that the operator increased the blasting frequency by three times than allowed. The company also neglected the mandatory hourly air checks using electronic methanometers before using explosives. There are reports of the regulatory agencies including the directorate-general of mines safety lowering its guard, giving the operator a free hand.
+
+Coal was once a fully nationalised sector which was in due course deregulated with a view to attracting private investment. But that does not mean that the State can wash its hands of such a critical sector. The government must conduct an audit of the developments in the sector post-privatisation and identify the places where worker interests have been compromised. Action must follow so that glitches are fixed and valuable lives safeguarded.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-lapses-led-to-mine-tragedy-2015060)
+
+---
+
+### DC Edit | Trade Deals Mark Shift In Economic Policies
+*Deccan Chronicle · Editorial*
+
+At a time of great uncertainties over trade, India has swivelled towards greater global integration in signing deals with major economies which are also important trading partners. The signing of three deals in four days, especially the FTA dubbed the “mother of all deals” with the European Union bloc of 27 nations, makes the present time an inflection point in India’s economic and commercial history, probably second only to the opening up of the economy in the early 1990s.
+
+The ambition to become a global manufacturing power and export powerhouse is reflected in the agreements towards finalising which India had to display a willingness to give up the policy of protectionism it had been practising for decades in the name of safeguarding the interests of the domestic industry.
+
+The US President Donald Trump was not complimenting India when he called it “a big tariff nation”. That will be changing soon with the deals, including with the US, to kick in gradually in 2027 by the second half of which Indian exporters will get to enjoy heavily lowered to nil tariffs in 97 to 99 percent of goods even as India itself will be opening pathways to more foreign goods.
+
+It is remarkable that in a dizzy week, India has removed the cobwebs of a closed economy that had been opening only reluctantly and in dribs and drabs over decades. Some of the deals may have been on the discussion tables for over two decades but only now has India found the will to energise its export trade though economic growth to around a $4 to $4.5 trillion economy in nominal GDP terms must have helped do this. Of course, there will be anxieties regarding the trade deficit, which was approximately $282.5 billion in 2025, and which might only expand as India must drop many of its protective tariffs for reciprocity.
+
+The challenge is now that of Indian manufacturers and traders to step up and use the opportunity to sell abroad to a wide array of developed countries that import trillions of dollars of goods, commodities (and services) every year. Preferential or no tariffs alone cannot help in marketing Indian goods globally as quality will become an important marker as much as assured and timely deliveries. Trade and industry cannot complain now that there are no impediments to their contribution to creating jobs and serving the economy better.
+
+India has no trade deal with China, with whom it suffers the most in terms of trade deficit, but it is pursuing confidently the Chinese philosophy of open markets it also expressed at G20 with Mr Xi Jinping’s clear message that restricting trade isn’t the way to strengthen the global economy and that fewer barriers to international commerce was the way to go. India may be no match to China in its nurturing and support of its manufacturing industry to make goods for the world, but this attempt at free trade had to be made to offer a platform virtually free of tariffs for the benefit of India’s manufacturers and traders.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-trade-deals-mark-shift-in-economic-policies-2015055)
+
+---
+
+### Competing Agendas Rule Trump’s Doral G20 Meet
+*Deccan Chronicle · Opinion*
+
+The G20 summit was held on December 14-15, at the Trump National Doral golf course. In 2019, the G7 summit scheduled there had got shifted after bipartisan objections citing conflict of interest.
+
+Although the host normally determines the agenda, the current summit had many peculiarities, reflecting Trumpian preferences. Firstly, South Africa, the last summit’s host, was left uninvited. Secondly, while Russian President Vladimir Putin was invited, despite his exclusion since Russia’s 2022 Ukraine attack, the Ukrainian President was excluded. Thirdly, Chinese President Xi Jinping not only got personal attention from the host, including being constantly seated next to him, but was even hosted at a dinner following the summit.
+
+This relegated members of the European Union, Japan, India, Brazil, Canada, etc., into a different category. The European members did not directly criticise President Trump for siding with President Putin on the Ukrainian issue, but berated the Russian leader instead. Similarly, the members, without criticising the US role in triggering the Iran war raised its role in escalating global energy costs, with resulting economic impact.
+
+Canadian Prime Minister Mark Carney arrived for the summit immediately after signing a Comprehensive Economic Partnership Agreement (CEPA) with India. This added to seven other trade deals signed by Canada in the preceding nine months. He also argued that with the world facing an irreparably upended Post-WW2 world order, due to the US President’s actions, “middle powers” must push back. He added that Canada “will not take orders from the US or technology companies”. Canada is close to becoming, for the first time for any nation, an “associate member” of the European Union.
+
+However, none other than Brazilian President L.I. Lula da Silva dared to raise the exclusion of South Africa, the only African member of G20 and its last chair. He also correctly advised that “economic growth depends on stability, predictability and trust”, thereby criticising US-mounted war and tariffs as undercutting global growth.
+
+President Donald Trump, however, arrogantly announced that his nation is the “undisputed leader of the world” in the defence and the technology fields. He even maintained that some of the invitees he did not respect “in the slightest”.
+
+The G20 members, consisting of 19 nations and the European and African Unions, constitute 85% of the world’s economic output. Thus the Doral Declaration, adopted on December 15, merits close study, despite Brazil taking exception to it. While the themes addressed in it are of interest to all members, and the world, there are US-scripted twists.
+
+Under the subheading “Innovation as a Driver of Growth”, each country's authority is recognised to establish national governance policies. Also supported is voluntary international cooperation through knowledge exchange and capacity development. Additionally, it encourages risk-based regulatory approaches as well as secure and reliable AI adoption and investment in workforce skills. The document uses the term Super Intelligence or SI as the US prefers that instead of AI.
+
+The declaration also recognises the importance of tackling cyber crime and supports the use of AI to safeguard digital and critical infrastructure. On critical minerals, scientific and technological cooperation is supported in extraction as well as processing, refining and recycling. Of course, national sovereignty over natural resources is emphasised.
+
+The Brazilian ministry of foreign affairs has spelt out its objections over climate change, energy, transitions, sustainable development, and trade-related provisions. The G20 group was elevated to the summit level in 2009, immediately after the 2008 global financial crisis. That reflected the need for the principal economies of the world to cooperate in handling the global financial and economic order. But the current summit was held against the backdrop of geopolitical and economic instability caused by wars involving Ukraine and Iran, unleashed by Russia and the US respectively, besides the US’s weaponisation of tariffs. Therefore, the participants faced the peculiar scenario of their host America attempting to protect its mistakes while pushing its own agenda.
+
+Consequently, many members had arrived either having partly achieved, or while still attempting, to diversify trade and economic cooperation beyond old dependency on the US. One example is Canada’s outreach to eight nations in the past nine months for finalising trade deals. The other is Prime Minister Narendra Modi signing trade deals with Canada and the European Union during his G20 trip.
+
+The US, meanwhile, was more focused on handling China. Hence, the Doral Declaration, when covering trade, refers also to “food weaponisation”. It seeks removal of “coercive pressure” in the trading of food, agricultural products and agricultural inputs, like fertiliser. China has in the past curtailed the...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/competing-agendas-rule-trumps-doral-g20-meet-2015057)
+
+---
+
+### A warning against political indifference
+*Deccan Herald · Editorial*
+
+The storming of the Chhattisgarh Assembly in Nava Raipur by tribal protesters on December 15, which saw large-scale vandalism and disruption of the legislative session, was an unprecedented event. It showed not only the administration’s failure in law enforcement and protest management, but also the government’s political failure to address the protesters’ grievances. Thousands of protesters, organised under the Sarva Adivasi Samaj, broke through barricades, scaled walls, damaged ministerial offices, and occupied the Speaker’s podium, forcing the evacuation of ministers, legislators, and officials. The protesters must be faulted for lawless conduct, but it must not be overlooked that the political leadership continued to neglect their demands and drove them to violence. The government has acted against the district administration, police, and intelligence officials for failing to prevent the incident. But the greater responsibility lies with the government and its leaders, including Chief Minister Vishnu Deo Sai, who is himself a tribal.
+
+The Sarva Adivasi Samaj has been agitating peacefully for tribal rights for many months. The protesters had presented a 15-point charter to the governor, chief minister and others. The demands, including the restoration of 32% reservation for Scheduled Tribes, strict enforcement of the Panchayats (Extension to the Scheduled Areas) Act, 1996, and the Forest Rights Act, and protection of local jobs, reflect deep anxieties over land, resources, identity, and livelihood. The protesters argue that government actions have steadily undermined laws meant to protect their rights. Executive overreach has disempowered bodies like the gram sabhas and threatened land and forest rights. There are concerns over corporate exploitation of mineral and forest resources, and fears that the proposed delimitation of constituencies could reduce tribal-dominated seats. Many victims of anti-Maoist operations are yet to receive rehabilitation or justice.
+
+Deeply concerning, stark warning to BJP: Kharge on tribal protesters storming Chhattisgarh'Warning to BJP': Rahul Gandhi after tribals storm Chhattisgarh Assembly; asks party govt to talk to protestersThe government did not respond positively to the demands. The chief minister did not even meet the Samaj’s representatives. It has now set up a 15-member committee to examine the demands but has continued to blame the protesters and the Opposition Congress for the incident. Sai alleges that ‘Dimagi Naxals’ were behind it. The ruling establishment has a tendency to dub all protests and dissent as the work of anti-nationals and ‘Dimagi Naxals’. Instead of addressing legitimate grievances, the government is using the incident to attack the Opposition. The Chhattisgarh protest carries a stark warning: When governments fail to respond democratically to legitimate protests, those protests risk taking an undemocratic turn.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/a-warning-against-political-indifference-4258620)
+
+---
+
+### Protecting cattle, upholding the law
+*Deccan Herald · Editorial*
+
+The Karnataka Protection of Cow and Preservation of Cattle Bill, 2026, passed by the legislature, has sparked political controversy, with the Bharatiya Janata Party (BJP) accusing the Congress government of weakening cow protection. While the legislation offers limited relief to farmers, it strengthens penalties, closes legal loopholes, and reinforces the principle that enforcement must remain with the State. The key change protects bulls, bullocks, and buffaloes up to the age of 13, a move the government says addresses the burden of maintaining ageing, unproductive cattle. The BJP contends that the exemption could facilitate illegal slaughter and weaken safeguards against cattle smuggling, but Chief Minister D K Shivakumar counters that BJP-ruled Uttar Pradesh accounts for India’s highest buffalo meat exports. Nonetheless, minimum fines rise fourfold for first offences, to Rs 2 lakh, and fivefold for repeat offenders, to Rs 5 lakh. The Bill makes it mandatory to transfer confiscated cattle to recognised gaushalas.
+
+The central issue is vigilantism. By removing the earlier provision granting immunity to those acting in 'good faith’, the legislation explicitly prohibits private players from intercepting vehicles, conducting searches, detaining persons, or seizing cattle. Violators face prosecution under the Bharatiya Nyaya Sanhita (BNS) and a fine of up to Rs 50,000. The BJP argues that these provisions unfairly target cow-protection groups. Such objections overlook the dangers of private enforcement. Suspicion of cattle smuggling or beef possession has led to assaults and killings, including the fatal assault on dairy farmer Pehlu Khan in Rajasthan in 2017 and the killing of 19-year-old Aryan Mishra in Haryana in 2024 after vigilantes mistook his vehicle for that of cattle smugglers. In Tehseen S Poonawalla v Union of India, the Supreme Court declared mob lynching and vigilantism unlawful and directed states to adopt preventive and punitive measures. The Bill upholds the court's central principle that law enforcement is the State's responsibility. It also does not conflict with Section 33 of the Bharatiya Nagarik Suraksha Sanhita (BNSS), which requires citizens to report specified offences. Reporting a suspected crime does not authorise stopping vehicles or conducting searches. The apex court has established a settled legal maxim: ‘Suspicion, however grave or strong it may be, cannot take the place of proof.’
+
+Explained | Karnataka cow protection bill retains slaughter ban, makes vigilantism an offenceBy combining stronger penalties, better protection for seized cattle, and a clear rejection of vigilantism, Karnataka’s new law seeks to balance animal welfare, farmers’ interests, and public order. In a constitutional democracy, cow protection must be pursued through the rule of law, not the rule of the mob.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/protecting-cattle-upholding-the-law-4258621)
+
+---
+
+### Chhattisgarh is a warning | A majority is not a mandate to ignore the people
+*Deccan Herald · Opinion*
+
+Political parties are obsessed with winning elections and exercising power, and legislatures are becoming ineffective forums for articulating or resolving popular demands. The Chhattisgarh tribal protests reflect this disconnect.
+
+Tribal fury that led to a breach of the Assembly shows a growing disjunction in India between the politics of representation and the politics of the represented. Because they felt that their elected representatives had failed them, they stormed the Assembly and created havoc by damaging the very institution of democratic representation.
+
+It demonstrates that the people of Chhattisgarh have understood that merely having a tribal chief minister and tribal MLAs does not necessarily translate into political agency for ordinary tribals.
+
+Chhattisgarh Assembly vandalism: Involvement of Congress is 'clearly visible', says CMIt is a warning shot for Indian democracy. Increasing the number of legislators across the country by 50% is not going to resolve this disjunction. There might well be copycat breaches of legislatures in other states if people’s demands are not met. The Madhya Pradesh government has already held a meeting to address the security of the Assembly. But it is not only a security issue.
+
+Chhattisgarh’s Chief Minister Vishnu Deo Sai called protesters ‘Dimagi Naxals’, while a BJP on the backfoot described the breach as desecrating the ‘temple of democracy’. However, the problem will not be resolved by treating the protestors’ actions as only a law-and-order issue.
+
+This is not the first breach of a legislature that India has seen in recent times. Nor is it the first protest to point to a deep crisis of public confidence in State institutions.
+
+In December 2023, five youngsters broke into Parliament protesting unemployment, inflation, and what they called suppression of democratic dissent. That was the action of a small group that entered Parliament with passes for the Lok Sabha Visitors’ gallery and released smoke canisters inside the chamber. Their intrusion was covert and only aimed at making a dramatic political statement.
+
+Kharge calls Chhattisgarh Assembly storming a ‘major warning’ to BJPDeeply concerning, stark warning to BJP: Kharge on tribal protesters storming ChhattisgarhIn contrast, the Chhattisgarh protests were the result of mass mobilisation by the Sarva Adivasi Samaj. The protestors broke through barricades and scaled walls to enter the Assembly building; damaged furniture, windows and doors while other protestors tried to gherao the Assembly outside. Their demands were far less inchoate — 32% reservation for Scheduled Tribes, land and forest rights, Gram Sabha powers under PESA (Provisions of the Panchayats (Extension to the Scheduled Areas) Act, 1996); and tribal autonomy.
+
+Protest leaders claimed they had been denied appointments with ministers, and sought to bring a veritable charter of demands directly to the law-making institution that reflected grievances accumulated over a long time.
+
+Their demands were framed within the Constitution — that the State implement the statutory protections offered to them by the Fifth Schedule, PESA, and the Forest Rights Act. Therefore, even if unruly and disorderly, their protests must be seen as forcing the legislature to confront the gap between constitutional promises and their implementation.
+
+That the legislature that should have protected their interests, became the destination and site of their protest is significant. It suggests that tribal citizens felt that their representatives were inaccessible and institutionalised democratic channels ineffective. The appointment of Sai, a tribal, as chief minister was seen as a tokenism rather than a substantive representation of tribal aspirations. Unless political authority translates into policies protecting the tribal rights of reservation, land, forests, employment, customary rights, and local governance, symbolic representation offers little.
+
+Post-Assembly unrest, Chhattisgarh govt grants district collectors NSA detention powers for 3 monthsThe protest points to the larger issue of Indian democracy having narrowed down to elections, to acquire and retain power. Electoral management has taken precedence over representing community interests, mediating between citizens, and the State and providing remedies. When the legislature does not carry out these mediatory functions, people are turning to demonstrations, agitations, blockades, and forcibly occupying these institutions to show their outrage. The vandalism must not be allowed to overshadow the disappointment of unfulfilled promises, and substantive grievances brought to the Assembly by the tribals.
+
+The Chhattisgarh protest, along with the 2020-2021 farmers’ protest, the Gen-Z movement earlier this year, and smaller agitations over land rights, dams, forests, dams, and displacement, points to the breakdown of democratic mediation.
+
+The problem is not that people are protesting — peaceful protest, after all, is an established democratic instrument to force governments to listen and respond. A government may have an overwhelming majority but that does not mean that people have accepted all its policy decisions — the farmers’ movement demonstrated this unequivocally and a government that had passed three farm laws through brute majority had to withdraw them. The Gen-Z movement showed that an entire generation, although it had the same voting rights as everyone else, felt its interests were not represented by the government. The tribal protests show that even if one of their own community runs the government their interests are not represented.
+
+'Dimagi Naxals' won't succeed: CM Sai after tribals vandalise Chhattisgarh AssemblyWinning an election with a clear majority can no longer be seen as a blank cheque to do whatever the elected government wants. Each policy decision has to be mediated through debate and discussion to ensure that people’s interests are reflected in government policies and programmes. The crisis is not necessarily that people have lost faith in democracy, but that they are losing faith in the ability of representative democratic institutions to deliver democracy.
+
+Not understanding this even after the Chhattisgarh Assembly was stormed by angry tribals would be fatal for Indian democracy because there could be copycat protests in other Assemblies. The tribal protestors of Chhattisgarh have demonstrated that Assemblies are not beyond the reach of a determined crowd and it has generated unprecedented visibility with protestors occupying legislators’ seats, sitting near the Speaker’s seat, entering the chief minister’s office or raising their banners inside the Assembly chamber.
+
+There are already movements in India that have demonstrated their willingness to confront the government directly and many protesters in the national capital threaten to march to Parliament. However, the Chhattisgarh case is a serious escalation. Unresolved local grievances and their accumulation over time present a vast reservoir of anger which must not be underestimated as it could lead to normalisation of extra-institutional politics. Calling such protests the handiwork of troublemakers reflects the inability of the political class in power to understand their significance.
+
+Bharat Bhushan is a New Delhi-based senior journalist.
+
+(Disclaimer: The views expressed above are the author’s own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/chhattisgarh-is-a-warning-a-majority-is-not-a-mandate-to-ignore-the-people-4258942)
+
+---
+
+### Exploring the geometry of life: From a point to the infinite
+*Deccan Herald · Opinion*
+
+During our school days, we are introduced to elementary concepts of geometry, such as lines, shapes, and angles. Even those who were not so fortunate may still have used measuring tapes, scales, or cylindrical cans to get a sense of geometry.
+
+Movement from point A to point B along the shortest distance, assuming zero curvature, results in a straight line. This one-dimensional line, extended endlessly in opposite directions, becomes infinite. In such a one-dimensional space, every point on this infinite line remains inseparable from the line itself.
+
+Here we see that a point is dimensionless, yet from points we conceive a line. From a set of lines emerges a plane, and from planes emerge solid forms. Every higher-dimensional form resolves into its more fundamental constituents.
+
+The unending journey of consciousness Stretching this idea into three-dimensional space, our body with a certain height, width, and depth appears finite. This body appears conscious due to the presence of the infinite Brahman, the underlying reality. Each experience we have arises from the stimuli received through the five senses and the mind. This logic can be applied to everything, both animate and inanimate, around us in this phenomenal world.
+
+The finite derives its true existence from the infinite and is no different from the infinite. Any understanding that an aggregation of all finite parts constitutes an infinite is incorrect. It is the Infinite that shows up as the finite elements everywhere in this phenomenal world.
+
+The nature of true happinessThis is the essence of Advaita Vedanta, the philosophy of non-dualism. All the Upanishadic texts point out that the substratum of everything around us is Brahman or the Infinite. Om is the primordial sound and all sounds emerge from that. Brahman is the primordial existence, and all that is perceived emerges from there. Each Jiva is in essence the infinite Brahman. The entire existence that presents itself in innumerable names and forms has its substratum in the one and only Brahman, the common reality underlying everything around us. This is very much akin to how geometric figures collapse into a single overarching principle. The purpose of a human life, according to Advaita Vedanta, is to recognise this truth. This is the culmination of the geometry of life. As the imagined boundaries of separateness dissolve, one discovers the fullness, peace, and unending bliss – not acquired anew but essentially revealed as our own true nature.
+
+[Read full article](https://www.deccanherald.com/opinion/exploring-the-geometry-of-life-from-a-point-to-the-infinite-4258619)
+
+---
+
+### Joe Sacco's graphic ethnography unveils the cyclical nature of communal violence in Muzaffarnagar
+*Deccan Herald · Opinion*
+
+A tractor overtakes an oxcart, a truck overtakes the tractor, and a taxi carrying a cartoonist overtakes the truck, all at the same time. The tractor carries cattle, the oxcart fodder, and people cling to the edges of the speeding truck. Nearby, a motorcycle zooms past, ridden by a bearded Muslim man and a woman with a headscarf, carrying a child, all three without helmets. This is Joe Sacco’s first glimpse of rural Uttar Pradesh in The Once and Future Riot as he travels towards Muzaffarnagar, the site of devastating communal violence in the late summer of 2013. The Indian edition of the book was published by LeftWord Books in September, almost a year after its release in the United States and the United Kingdom. The delay followed Penguin India’s withdrawal from its planned distribution of the book after an extended standoff with the author over the depiction of India’s borders on a map and sensitive political messaging.
+
+The Once and Future Riot (as shared by Bilal Ahmad Tantray).
+
+Looking back, what unfolded in western Uttar Pradesh in 2013 may not be a landmark riot, given that much larger riots have occurred before and since. Sacco presents it as a riot that has occurred many times in the past and is very likely to recur in the future. No riot, according to Sacco’s reading of them, is an independent occurrence. It is painstakingly constructed by effort, circumstance, and stupidity. ‘It is scary to think about the amount of human effort that goes into carnage,’ says Sacco quite early in the book.
+
+The Once and Future Riot (as shared by Bilal Ahmad Tantray).
+
+This is, of course, not Sacco’s first book. He is a globally recognised pioneer of longform comics journalism, bending genres of both news reporting and novel writing. The Once and Future Riot is an investigative journalistic work presented through hand-drawn sketches. The length of this comics-style reportage qualifies it as a graphic novel — a descriptor that fails to do justice to the complexity of Sacco’s work. Given the method and extent of his research, his engagement with the field, and his presentation style, it may be better to call it a graphic ethnography.
+
+The Once and Future Riot (as shared by Bilal Ahmad Tantray).
+
+Banu Mushtaq to inaugurate three-day Bengaluru Book Jatre on December 11Through his sketches, Sacco takes readers to the three districts of Uttar Pradesh that witnessed intense communal rioting in 2013. The narration oscillates between his 2014 fieldwork, which he experiences firsthand, and the past, which he pieces together from fragments he discovers through interviews and site visits. The sketches are so poignant that when he lunges into the past, you are dragged into it with him. You often feel as if you are standing behind his character, who frequently appears in the sketches.
+
+Sacco’s grammar of storytelling is original and experimental. Lettering in the form of speech and thought bubbles interrupts drawings; maps locate the places being discussed. Crowds fill the pages, with heads becoming smaller as they recede into the distance, eventually dissolving into a blur of dots. The pages themselves are mini tapestries, with narratives running one end to the other. As you move from left to right on the page, you progress through the series of events, conversations, and time.
+
+The mode of Sacco’s reporting is autobiographical, disowning the journalistic trope of objectivity, which he has long abhorred as superficial. In his foregrounding of attempts to understand a part of the world alien to him, his unfamiliarity with it is reflexively acknowledged. The scepticism with which he examines the sources is also depicted. The process of finding things out is as much a part of the final product as the things found out.
+
+A flattened story of the Muzaffarnagar riot is not hard to tell. It begins with an instance of eve-teasing. The eve-teaser, a Muslim, is knifed to death by two Jat cousins, who are then fatally beaten by neighbouring Muslims. In response, the Jats organise a mass meeting or Mahapanchayat. Nearby, a car carrying a Muslim politician and his companions is targeted. Another Mahapanchayat is called, and a convoy travelling to attend it through a Muslim-dominated area is attacked. Several Hindus are killed and dozens injured. A massive mobilisation of Jats and other Hindus follows. Muslim labourers bear much of the brunt of the violence and are forced to flee their homes. Dozens are killed, hundreds injured, and thousands displaced.
+
+In his 1992 book, Ordinary Men, Christopher Browning examined the actions of German Reserve Police Battalion 101 during the Holocaust through the testimonies of its members. Browning notes that had he relied on a single testimony, he might have produced a much simpler account. Contradictions complicate the truth while making it more truthful. In Muzaffarnagar, for instance, was the car attacked on the day of the first Mahapanchayat an adorned vehicle belonging to a political leader, or an unadorned car belonging to ordinary Muslims? Sacco gives space to multiple sources who disagree on the matter.
+
+The book reveals that Muslims are not a singular category in western Uttar Pradesh. Those who attacked the convoys en route to the second Mahapanchayat were self-assured, powerful, land-owning Muslims. In contrast, those whose houses were burnt and who spent subsequent years in refugee camps were mostly landless labourers with no involvement in the earlier clashes. Pre-existing vulnerability often determines who becomes a victim of riots. Misfortune is its own tradition. The poor, landless, and defenceless are so because of what has transpired in the past.
+
+However, while recognising the agency of propertied Muslims, Sacco pays insufficient attention to landless Muslims, who played no role in the build-up to the riots but bore a disproportionate share of the violence. The balancing act does the Muslim labourers a disservice. In sharp contrast to his usual empathetic style, which sides unapologetically with victims and the disempowered, Sacco’s voice in this book is uncharacteristically dispassionate. Despite its many merits, the book glosses over both the range and scale of the violence faced by Muslim labourers. The systematic use of sexual violence, extensively documented in the media and recognised in court proceedings, also receives inadequate attention.
+
+Commendably, in occasional but insightful vignettes, Sacco ventures into the afterlife of the Muzaffar riots beyond the refugee camps. People who once travelled freely through neighbouring villages have now become wary of moving alone after dark. Everyday associations are irreparably damaged. Fear creeps into places vacated by friendship. In the joviality that fills the room when his two colleagues, one Jat and one Muslim, share rapturous laughter, Sacco finds the remnants of a camaraderie long buried. It shows that the social world destroyed by a riot cannot be measured solely by deaths, injuries, damaged houses, or the number of people displaced. Violence also changes the rules of peacetime engagement. It is made possible by a world that precedes it, and it leaves behind a world that is never quite the same.
+
+The suggestion in the title is reiterated throughout the book. The 2013 Muzaffarnagar violence was specific in its circumstances, but the processes Sacco documents are not confined to a place or time. It is a future riot as well because the political incentive of riots and their ability to launch leaders and parties into power, remains. Riots, as Paul Brass repeatedly reminds us, have political utility. They are, in a way, a perverse extension of Indian democracy.
+
+(The writer is a teaching fellow at Ashoka University)
+
+Disclaimer: The views expressed above are the author’s own. They do not necessarily reflect the views of DH.
+
+[Read full article](https://www.deccanherald.com/opinion/joe-saccos-graphic-ethnography-unveils-the-cyclical-nature-of-communal-violence-in-muzaffarnagar-4258618)
+
+---
+
 ## 17 December 2026
+
+### Dead with pollutants: on the Court and Palar river pollution
+*The Hindu · Editorial*
+
+Three decades after the Supreme Court embedded the polluter-pays and precautionary principles in Indian law in Vellore Citizens’ Welfare Forum (1996), it has observed that the river that paved the way for that jurisprudence, the Palar in Tamil Nadu, appears to be “completely dead”. In its order, the Court shut nearly 200 tanneries along the river and dubbed Pollution Control Boards nationwide as “thoroughly useless”. Indeed, the CPCB had removed the Palar from its list of polluted river stretches in 2025 based on biochemical oxygen demand, which does not capture the extent of tannery pollution. The Court also rightly rejected the TNPCB chairman’s submission that during dry periods, effluents infiltrate the soil and contaminate groundwater, while evaporation concentrates the salts and the monsoon later washes them downstream. The Water (Prevention and Control of Pollution) Act 1974 explicitly includes temporarily dry watercourses in its provisions. That the TNPCB argued thus signals a voluntary repudiation of its duties. Vellore Citizens has wound its way through several orders since 1991, many necessitated by compensation non-payment and lack of ecological restoration, before gathering new pace in 2025. Given the similar plight of rivers such as the Yamuna, Sabarmati, Chambal, and Tungabhadra, India should enact laws to hold public and corporate officials accountable for allowing damage to accumulate.
+
+Governments often measure pollution-control infrastructure as a capital asset rather than as a service. The Environment Ministry told the Lok Sabha last year that 98% of industries complied with effluent standards. However, the Environmental Audit Committee found tampered flow meters, equipment activated only during inspections and holes in compound walls discharging liquids into the Palar, alongside raw municipal sewage. SPCBs are also understaffed, although the Boards’ inaction points to regulatory unwillingness, with their leadership posts often being overrepresented by industry associations and municipal bodies, the very entities the Boards regulate. SPCBs have become clearinghouses for States promoting cheap industrial development while maintaining the appearance of controlling pollution. Effective climate action and sustainable agriculture demand healthy rivers, so Boards’ performance must be assessed independently of the governments whose industrial and urban development policies they regulate. State legislatures must be given the findings, with deadlines for action and central intervention for failures. The Centre and the States are also responsible for mitigating SPCBs’ dependence on discretionary allocations and revenue. The Finance Commission should recommend dedicated grants to augment regulatory capacity and States should institute environmental supervision charges on industries and earmark the proceeds for enforcement.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/dead-with-pollutants-on-the-court-and-palar-river-pollution/article71827283.ece)
+
+---
+
+### Different tracks: on India’s EU and U.S. trade deals
+*The Hindu · Editorial*
+
+The last few days have shown how different India’s trade relationships with the European Union (EU) and the U.S. are. India just signed a full-fledged free trade agreement (FTA) with the EU that the government says is the broadest and the deepest that India has ever entered into. The scope of the chapters, multiple annexes, and accompanying agreements show that this is not hyperbole. The EU FTA has 20 chapters, separately covering trade in goods, services, and sticky issues such as Rules of Origin, intellectual property, dispute settlement, and several other aspects that make up any robust and detailed trade agreement. In contrast, the U.S. deal is only a “substantially concluded” interim agreement that largely focuses on tariffs, despite about two years of negotiations. The steady progress of the EU deal since negotiations restarted in 2022 also highlights the wild swings in the India-U.S. trade relationship. This is largely a reflection of the U.S.’s erratic trade policy. Given that the U.S. deal is still incomplete and final tariffs are awaited, it is understandable that all the details are not available yet. However, the Indian government’s refusal to reveal any of the concessions it has made makes it seem that they are indeed as expansive as what U.S. President Donald Trump has been making them out to be. If the Indian government can be vocal about what India stands to gain, it should at least reveal what it is giving up.
+
+There is a very clear feeling that, while the EU deal is one for the future, the arrangement with the U.S. is a stop-gap mechanism for as long as Mr. Trump remains President. The larger Bilateral Trade Agreement is likely to take much longer. That is a shame, given how fruitful a properly thought-out India-U.S. goods and services relationship could be. The opportunities that stand to open up for Indian exporters through both deals, when they materialise, are vast. In the U.S. deal, India has done well to negotiate a “sustained comparative advantage”. This means that, even if Mr. Trump changes tariff policy in the future, India’s advantage over competitors will remain. The EU deal, set to be implemented by mid-2027, similarly either puts India on a par with or gives it an edge over most of its competitors in a huge market that Indian exporters have so far barely tapped. It also has provisions to quickly address the various non-tariff barriers that the EU is erecting, as and when they arise. It is now down to Indian States to address perennial land, labour, water, and electricity issues, and for Indian companies to step up their quality standards. India is running out of excuses for why its exports are globally uncompetitive.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/different-tracks-on-indias-eu-and-us-trade-deals/article71827310.ece)
+
+---
 
 ### The wider stakes of declaring a tree sacred
 *The Hindu · Opinion*
@@ -20,6 +255,27 @@ Also, the state can intervene if one community damages a tree or obstructs anoth
 Mr. Ahmadi’s apprehension is important in this context because religious belief does not furnish a limiting principle that a secular state can apply independently. If the sanctity of a tree warrants restricting the activities of other communities in its vicinity, how is the state to determine the extent of this vicinity?
 
 [Read full article](https://www.thehindu.com/opinion/lead/the-wider-stakes-of-declaring-a-tree-sacred/article71824006.ece)
+
+---
+
+### India’s AI Edu Boom Needs Thinkers, Not Just Certificates
+*Deccan Chronicle · Opinion*
+
+India’s AI education story is usually told through one impressive number: enrolments in AI micro-credentials grew by 181% last year, compared with 122% globally. But what is often overlooked is that this is the only major measure in Coursera’s Global Skills Report 2025-26 in which India outpaces the world. On almost everything else, it falls behind. The question, therefore, is: are we learning to use AI, or learning to think with it?
+
+Overall, AI course enrolments grew by 57% in India against 67% globally. AI security enrolments increased by 296% here, compared with 665% worldwide. The figures for agentic workflows were 238% and 546%, and for generative AI, 125% and 132%. The gap is equally worrying in the human skills needed to work with AI. Enrolments in complex problem-solving grew by 55% in India against 126% globally, while critical thinking grew by 65% against 107%. India ranks 40th among 98 countries on the AI-Human Skills Synergy Index, behind Germany, France, Japan and the United States, and only marginally ahead of Pakistan.
+
+These rankings need some qualification. The index gives 60% weight to Coursera’s learning data and 40% to Oxford Insights’ Government AI Readiness Index. Coursera’s users cannot represent India’s entire workforce, and enrolment is not competence. Someone who signs up but never completes a course is not equivalent to someone who applies the actual learning. Growth rates also need to be read alongside actual enrolment levels. India already had high enrolment volumes in AI micro-credentials at the beginning of the period. The concern, therefore, is not a lack of interest in AI learning but the uneven growth of the wider skills needed to make that learning useful.
+
+Now, how do we understand the rush towards micro-credentials?Almost 95% of Indian employers surveyed prefer credentials developed with industry partners, 13 percentage points above the global figure. Another 81% say candidates with such credentials clear recruitment faster. For graduates competing in a crowded job market, a short-course certificate offers an affordable way to demonstrate employability. But employers themselves have not worked out what they expect from an AI-ready graduate. Nearly 60% of surveyed companies report active AI deployment and 88% of employees use AI at work. However, AI is largely being added to existing jobs without corresponding changes to job roles. Employers want AI-ready graduates but often offer unchanged job descriptions and little clarity about who takes responsibility when an AI-assisted decision goes wrong. Certificates cannot answer the more important question: how has the nature of work changed?
+
+That is why the skills India needs to strengthen are precisely those that will remain valuable as AI models improve. AI can draft, summarise and write code. But who decides whether the problem being addressed is the right one? Who questions an answer that sounds convincing but is wrong? And who takes responsibility for the final decision? These require judgement, critical thinking and problem-solving. They distinguish someone who can use a tool intelligently from someone who simply follows what it produces. India’s 55% growth in complex problem-solving against the global 126% should concern us. There is an encouraging sign, though: Indian learners combine prompting and generative AI with communication skills, and AI workflows with innovation, more often than the global average. But this describes motivated online learners, not necessarily what our education system teaches the average student.
+
+Karnataka joins Maharashtra and Andhra Pradesh in considering the establishment of an AI university. With Rs 200 crore earmarked, the bill has cleared the Assembly and Legislative Council. The university is expected to offer programmes from undergraduate to doctoral levels, with substantial industry participation. Establishing a public university is a welcome step. But it must go beyond teaching AI tools. Reasoning, critical thinking, and problem-solving need to be developed across disciplines, not confined to an AI department. It must also reach students beyond Bengaluru and ensure that industry involvement serves broader educational goals rather than merely meeting immediate industry requirements.
+
+What are the lessons for the country from this? Critical thinking, reasoning, data literacy and problem-solving must become integral to undergraduate education, irrespective of discipline. Students should be assessed on their ability to question, analyse and apply knowledge, not simply reproduce information generated by a chatbot. Adding a vendor’s AI course to an existing syllabus is not educational reform. The National Credit Framework should establish clear standards for what short-term credentials certify. The IndiaAI Mission’s FutureSkills programme and the Yuva AI for All initiative, which aims to reach 10 million people, should be judged by course completion, access beyond metropolitan centres...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/indias-ai-edu-boom-needs-thinkers-not-just-certificates-2014913)
 
 ---
 
@@ -22272,206 +22528,6 @@ Any political or ideological narrative that comes between a Bengali and their fi
 (The writer is an assistant professor at Amity University, Bengaluru. She extensively works on the religious, folk, and oral traditions of West Bengal) (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/dont-mess-with-the-machher-jhol-why-food-politics-may-backfire-in-bengal-4151289)
-
----
-
-## 18 September 2026
-
-### Complex priorities: On UPI transactions, MDR charges
-*The Hindu · Editorial*
-
-The Merchant Discount Rate (MDR) charges announced for UPI transactions show how political considerations can dilute economic benefits. In a quest to preempt political attacks, the rate structure announced by the National Payments Corporation of India has been made overly complex. From October 15, the new rates will apply only to UPI payments of ₹2,000 or more made at merchants. As such, the charge is limited to only about 2.5% of all UPI transactions, which is a welcome limitation. Yet, within this, the rules have created different gradations. UPI payments made at small merchants earning less than ₹1 lakh a month are exempt. Those made to merchants operating in certain essential sectors will attract a flat MDR charge instead of the 0.4% applicable on other sectors. Capital market payments above ₹2,000 will attract a different MDR. These are clearly designed keeping political backlash in mind. However, they raise some important doubts among merchants, and could potentially slow the adoption of UPI in India. For example, the rules are not clear on what happens to a small merchant who crosses the ₹1 lakh a month turnover threshold, which is a low limit at today’s prices. Who is monitoring their incomes? This will either increase the compliance burden on small merchants, or involve a new mechanism for real-time transaction-checking that banks will have to develop. In the short run, it will likely result in small merchants simply refusing to accept UPI until greater clarity emerges.
-
-The government has also instructed banks to make sure that merchants do not pass on this charge to customers. But it has not specified how banks are expected to check whether merchants tweak their prices to absorb this additional charge. A back-of-the-envelope calculation based on past trends suggests that the MDR will yield an upper limit of ₹2,400 crore of monthly revenue for the payments ecosystem. The sector-wise flat rates and reduced rates will likely result in a lower amount. The government has denied any U.S. pressure to bring these rates to favour American credit card companies. Yet, the data suggest that the benefit will largely accrue to private banks and U.S.-owned UPI apps. There is still an argument to be made for the Reserve Bank of India to foot this bill from the vast surpluses it generates every year. Maintaining vital payment infrastructure is surely a good use of these funds. However, if the government persists in implementing this charge, it should certainly simplify the structure. There is still time before its rollout. The Goods and Services Tax experience shows that rate complexity hits small businesses the hardest.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/complex-priorities-on-upi-transactions-mdr-charges/article71476513.ece)
-
----
-
-### New fault lines: On Manipur’s Kuki-Zo–Naga conflict
-*The Hindu · Editorial*
-
-In the three years since the conflagration of May 2023 hardened into a fault line between the Meitei and Kuki-Zo communities, Manipur has traversed a slow path towards peace between them. After nearly a year of President’s Rule gave way in February 2026 to a Bharatiya Janata Party-led government under a new Chief Minister, Yumnam Khemchand Singh, attempts to engineer a thaw gathered pace with the everyday violence between the communities abating. Yet, many of those displaced in 2023 remain in relief camps; an RTI reply puts those dead in these camps at over 700, many due to the lack of access to basic health care and adequate nutrition. Even so, there have been tentative and encouraging openings towards rebuilding normalcy. On September 2, two Kuki-Zo MLAs attended the Assembly session — the first time since legislators from the community began boycotting it following the attacks in Imphal at the start of the ethnic conflict. In doing so they defied a directive from the Kuki-Zo civil society organisation, the Kuki Inpi Manipur, to continue the boycott until there was a concession on the demand for a separate administration. The two MLAs seem to acknowledge that it is time to reopen the political space even if differences persist, and for this, their presence in the Assembly must be welcomed.
-
-Yet, these moves have coincided with a new ethnic fault line in Manipur. Since February, violence between the Naga and Kuki-Zo communities — which began as localised disputes — has spread across the hill districts. Till July, at least 15 Kuki-Zo people, 11 Nagas, three security personnel and a truck driver were killed; more have died in the last two months. Houses in Naga and Kuki-Zo villages have been burnt down and the newly displaced have moved into camps. Blockades imposed by partisans of the communities against the other have held up essentials and medicines, with the smaller Kuki-Zo community the worse affected. Health centres in the hills have been left dysfunctional. This echoes the Naga-Kuki violence of the 1990s, now revived by armed groups claiming to act on behalf of their respective communities and resurrecting arguments over who controls the hills and whose customary laws prevail there. With its tenure ending soon and Assembly elections due next year, the State government must move quickly to contain this outbreak of hostilities. It must work with civil society to lower the rhetoric — reportage from the ground suggests a weariness with the violence across communities – while acting against the armed groups with the help of the security forces. Those imposing blockades must be deterred by the force of law. Criminal law must apply equally across communities in the hills, and the safety and welfare of civilians must be guaranteed irrespective of ethnicity.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/new-fault-lines-on-manipurs-kuki-zonaga-conflict/article71476964.ece)
-
----
-
-### The crucial Uttar Pradesh test of the BJP’s hegemony
-*The Hindu · Opinion*
-
-The political dominance of the Bharatiya Janata Party (BJP), which appeared almost unassailable after 2014, is beginning to show cracks. The 2024 general election was an important setback: the party lost its parliamentary majority and had to depend on its allies to form the government. Since then, disillusionment has acquired greater political salience through youth protests, rising prices, unemployment and failures of governance, particularly irregularities in the education and examination systems. To these can be added the defeat of the Constitutional Amendment Bill on delimitation and women’s reservation in April, the Cockroach Janta Party (CJP) protests that led to the resignation of the then Union Education Minister and the complete washout of the monsoon session of Parliament, as both the Prime Minister and Home Minister stayed away. Questions over accountability for the excessive police action against student protesters on July 20, compounded by the absence of the two leaders from Parliament, reinforced the impression of a government unwilling to answer for its actions.
-
-But these setbacks do not by themselves amount to an erosion of hegemony. The BJP remains a formidable political force, retaining a substantial electoral base and considerable ideological appeal. What is now at issue is whether the forces that produced the BJP’s dominance are beginning to encounter limits. Uttar Pradesh is where this can be most clearly tested.
-
-[Read full article](https://www.thehindu.com/opinion/lead/the-crucial-uttar-pradesh-test-of-the-bjps-hegemony/article71477301.ece)
-
----
-
-### DC Edit | India’s Non-Alignment Redux
-*Deccan Chronicle · Editorial*
-
-India’s response to the passage by the US House of Representatives of the Sanctioning Russia and Iran Act that authorises President Donald Trump to impose up to 100 per cent tariffs on countries such as India and China for buying Russian oil was defiant, sharp and non-reconciliatory in its tone, reflecting a newly acquired confidence in its own strengths and the reliability of the network it has of late woven around its neighbours and long-time friends.
-
-The Indian note contained references which do not conform to the usual pattern of its communication with the US. The government said it is “firmly committed to ensuring energy security for its 1.4 billion people through diversified sourcing”; US imposition of high tariffs could affect bilateral ties, and that the government will work closely with Indian trade and industry bodies to deal with the implications. It’s an assertion of its independence, a warning to an overbearing global partner and an announcement about its plans to deal with it once it comes to such a pass.The Trump administration has discovered a powerful weapon in tariffs ever since it assumed office last year and has been using it with abandon. The US government offered no logic or reason why it hiked or lowered the tariffs, even on its friendly countries. There was no policy stability, which is a necessary ingredient for countries to plan their transnational trade and commerce. Most nations gave up fighting the bulldozer raj of Mr Trump and scrambled for ways to propitiate the US. India was also among those nations.It was perhaps the success of the back-to-back summits of the Shanghai Cooperation Organisation and the BRICS, in which some of the leading and emerging economies of the world, sans the US and Western Europe, were part of that emboldened the Indian stand. Non-alignment was a nuanced response of Indian foreign policy during the Cold War, and India is perhaps discovering a timely version of it in the changed global political theatre.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-indias-non-alignment-redux-1988616)
-
----
-
-### DC Edit | Noel Concerns Legitimate, Tatas Must Resolve Them
-*Deccan Chronicle · Editorial*
-
-A public fight between the directors of Tata Sons, which indirectly controls over 100 companies and is the largest corporate conglomerate, and its difference of opinion with its promoter Tata Trusts is unfortunate.After the Reserve Bank of India (RBI) rejected its request to surrender an NBFC licence, the Tata Sons Board in a majority decision, reappointed incumbent chairman N. Chandrasekaran for another five years. The decision split two nominee directors of Tata Trusts, with Noel Tata opposing it, while Venu Srinivasan approved it. Since any major decision at Tata Sons needs approval from the majority nominee members of Tata Trusts, the promoter of Tata Sons called the decision illegal. Noel Tata also opposes the public listing of Tata Sons and wants the board to explore all options available to protect its unique charity-led ownership structure. Other directors of Tata Sons, however, appear to have accepted the inevitability of listing and want Mr Chandrasekaran to lead it.Mr Chandrasekaran is one of the best corporate leaders in India. As Tata Sons argued, he is the best person to lead the historic transformation of 108-year-old Tata Sons. However, Noel Tata questioned Mr Chandrasekaran’s appointment as chairman because the company’s general body, where Tata Trusts holds the majority, had not yet convened to renew his directorship. This statement raises an important legal contention that Tata Sons must address.Tata Sons, incorporated on November 11, 1917, is owned by an extremely close-knit group, with the largest beneficiary being the charitable trusts. Nine charitable trusts, collectively known as Tata Trusts, own a 64.53 per cent stake. The Shapoorji Pallonji Group owns 74,352 shares, or an 18.40 per cent stake. Ten Tata Group companies own 60,851 shares, or a 15.05 per cent shareholding. Eight members of the Tata family hold 8,129 shares, or a 2.01 per cent stake.Given the Tata Group’s unique character, Noel Tata believes Tata Sons should not be listed on stock exchanges as listing will increase pressure on the board to meet profit-linked goals — a stance that is logical and plausible.In March 2024, the Tata Sons board under the guidance of Ratan Tata unanimously resolved to remain unlisted. The incumbent directors must, therefore, explain why they abandoned their previous resolution when options were available to seek a legal remedy.Since Tata Sons is not owned by an individual or a family and has been a vehicle for the country’s largest philanthropic initiative, the RBI should not use the same yardstick it uses for individual or family-run companies. Regarding transparency and public accountability, all major Tata companies are already listed on exchanges.The Tata Group is one of the most respected conglomerates in the country, having contributed immensely to Indian industry. Its board members and the representatives of the Tata Trusts and Tata family, therefore, must protect its respect and its brand by resolving their differences internally, without washing dirty linen in public.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-noel-concerns-legitimate-tatas-must-resolve-them-1988610)
-
----
-
-### Farrukh Dhondy | How Hard Can It Possibly Be To Reactivate a Bank Account?
-*Deccan Chronicle · Opinion*
-
-Years ago I took all the bank notes from under my mattress and opened a bank account in the Bandra, Mumbai branch of Standard Chartered Bank. Deter the thieves?
-
-The bank gave me a debit card. And then disaster. My own trusting, naïve idiocy? I flew to Majorca for work and was at the baggage carousel hall, sitting, waiting for the bags to be loaded. My passport, OCI card and the wretched Standard Chartered debit card were in a shoulder bag which I left on my seat as I saw my bag arriving. And went to fetch it.
-
-As I started towards the exit I went for my shoulder bag. Gone! Removed? No! Stolen! Back in London after my workshop stint, I applied for all three documents — passport, OCI card and the Standard Chartered hole-in-the-wall debit card. The passport and the OCI card arrived without much stress — a form to fill, and they both came by post in reasonable time. No word from Standard Chartered and no card. I wrote again and then again. Still no card after three months. Four, then six… But yes, finally some communication, and the card was sent by post to my niece’s address in Mumbai, an address which I must have given the bank at some point, even though all my requests for a card came from my London address, where I wanted it delivered. Taat pis! My niece will keep it safe (I hope)… And then last month, gentle reader, I get an e-mail from the very paper you are reading, saying that the monthly cheque they tried to deposit in my Standard Chartered account had been sent back. The account was not accepting payments into it. What??? Why? Molest a duck? Some months ago, I’d received an e-mail from a Standard Chartered official saying that she was assigned to be my customer support. At that point I wished that this offer of support had come before I had all those shenanigans and unexplained delays about my replacement debit card. Kher! I would now email this generous person assigned to look after my interests and ask why the cheque into my account had been rejected.Yes, gentle reader, I received a prompt reply saying my account had been put on ‘hold’. No explanation why! I asked the obvious question. Why after all these years? Some suspicion of illegal activity? I thought to myself, the only laundering I do is of my clothes. I have absolutely no clue about ‘laundering’ money and would certainly not put any £20 or even a Rs 5 note in the washing machine with my clothes.I naturally asked why my account had suffered this ‘hold’. Answer came there none — at first — and then my liaison contact said it was because I hadn’t filled in KYC forms. I didn’t know what KYC meant and said so in my next email. The liaison carer sent me six forms to fill in, without saying what KYC was and with other abbreviations I didn’t understand. I did my best filling the forms, spending hours affixing photographs of myself, my passport, my OCI card, my motor car insurance, my driving licence, etc. I sent these off to Standard Chartered — the person who was looking after my interests (?). I got a reply saying I was to present copies of the same form to the Standard Chartered office in London.Gentle reader, I traced the address and went to Moorgate with the documents and proof that I existed. The official dealing with ‘verifications’ was not in the office that day. I was asked to ring her the next day and make an appointment. I did and, yes, I took my six forms and all my identity stuff. The lady was polite and thorough and even told me what KYC and the other obscure abbreviations meant. Sorted? No! This is Standard Chartered. I got an email a few days later saying two forms were missing. I said I had filled all the forms I had received. They sent me two more forms which I had never seen before. I filled these and sent them to the
-
-verifier at the London office. Was my account reinstated? No chance. Even as I write this, I get three phone calls from India saying that the eight forms I have filled don’t have my initials in the right places. My custom-‘carer’ tells me about other things I have to fill in. I don’t have the forms to so do and ask her to email them to me. She says she will courier them. An hour later she emails, asking for my postal address. Still no indication or explanation for why my account was put on ‘hold’.
-
-have to (still) go through this tedious, boring, unexplained, unnecessary procedure. Will I be told? Likely? Will the Pope convert to Zoroastrianism?And of course, I want Standard Chartered to pay me three days wages for wasting my time. Like wanting Trump to voluntarily resign and confess? I’ve been seriously thinking of restoring the new, much larger sum to under the mattress?
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/farrukh-dhondy-how-hard-can-it-possibly-be-to-reactivate-a-bank-account-1988589)
-
----
-
-### Papers Missing, But Not Overly Worried About Passing SIR Test
-*Deccan Chronicle · Opinion*
-
-“Attendance at the hearing is mandatory. Please treat this as urgent and make the necessary arrangements to attend without fail.”
-
-I had meant to ignore the SIR notice which came over WhatsApp and had decided against going. But then my wife went the day before me. The notice-issuing official seemed upset, she said, that I hadn’t even responded to his WhatsApp message.
-
-Noblesse oblige, and so I appeared before him with the raggedy file of papers I have to prove that I exist and that I am qualified to elect those we euphemistically call public servants.
-
-The place was overrun with anxious people, as is to be expected in a place where uncertainty and chaos are usually the norm and into which this government has gratuitously injected more uncertainty.
-
-The tech set is fond of the word ‘disruption’ and use it in the positive sense but it is actually a violent term. Disruption of whose lives and to what end? That is not considered, if it is thought of at all. The poor and the marginalised have no real vote in how their existence is unsettled.
-
-Anyway, the official turned out to be a teacher who would be doing this well into October rather than teaching. He was pleasant, polite and competent and finished off the process in a few minutes. This is often the case and I have found that those at the business end of government are like this, even when asked to do things that are absurd. I include many of the officials who have raided our office and have been told to book me and so on. It is further up the chain of command that we have malice and incompetence and, as is the case in these present times, a certain absurdity.
-
-My file of documents is raggedy because of acts of god and acts of man. More precisely acts of man who thinks he is god. The birth certificate (Nanavati Hospital in Bombay) and the school leaving certificate (Sir JJ English School) were washed away in the Surat flood of 2006. Minimum government had allowed water to accumulate in the dam upstream and then maximum governance released it without warning or preparation, flooding the banks of the city.
-
-My parents spent four days on their terrace, alone and without assistance, losing most of what they had. What else is there to produce? My passport of course is with a court, impounded. It occurs to me that the state insists I am Indian when taxing me and filing cases against me, but suspects I am not when it comes to voting. I wonder how my fellow criminals around the country are dealing with this paradox.
-
-Anyway I still had some documentation — bank statement, property papers, etc. — to submit and these were accepted. Perhaps they will be sufficient, perhaps not. We shall find out. It would be more exciting to be struck off the rolls and be moved along the line of torture. In Assam, those unable to prove citizenship to the satisfaction of the malevolent state have been jailed in addition to being disenfranchised.
-
-Consider what happens to people who are told one day that their bank accounts, licenses, passports are no longer valid.
-
-Then of course there are all these deportation stories. I am hoping to be sent to some civilised nation, perhaps in Southeast Asia. I would not mind China either, the rising star of humanity, though in all honesty it is in another South Asian nation that I would be really at home by way of culture and diet.
-
-Knowing my luck, and knowing this government, that will likely not happen. I will instead be kept here, disenfranchised but told to stand through six stanzas of Vande Mataram. The mother of democracy demands respect and adoration but it is a one-sided relationship. You have to prove you are her child, which is a strange position if we think of it.
-
-The presumption of guilt has been baked into many laws in New India. It existed for the laws on terror and narcotics. In 2015 it was extended to the possession of beef. It was for the accused to prove that they were not guilty. In 2018 it was extended to the love jihad laws. Assam showed us the way for doing it on citizenship and here we are.
-
-Wasn’t the BJP only some time ago talking of passing a law on compulsory voting? Wonder what happened to that and why the position went from “everyone must vote” to “nobody can vote unless they pass this purity test”. To expect consistency of principle from them is the same as to expect humanity or civility.
-
-At an earlier time I would be deeply upset by both this process and the thought of being deprived the right to vote (I used to queue up at the booth at the crack of dawn). Now I am more relaxed about it and frankly I don’t care. I have great affection for the people who comprise this nation; I have little and perhaps none for the rest of what comprises it.
-
-The New York city mayor in his magical campaign last year spoke of meeting a constituent for whom all romance about home had vanished. “I used to love New York,” she said to him, “now it’s just where I live.”
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/papers-missing-but-not-overly-worried-about-passing-sir-test-1988322)
-
----
-
-### Shobhaa De | No Women or Ukraine, but Trump Is Smarting
-*Deccan Chronicle · Opinion*
-
-Guess who dropped the biggest Bric? Now that the fun and games are over (…are they?), we can all sit back and get a giggle out of the sideshows that go hand in hand with ambitious global events and are invariably more instructive than the official main act. Take the optics. Hello uncles!Where were the women?? They exist! In case you haven’t noticed! Where was the missing colour? But there you were — so many of you — in dead boring attire, playing mine is bigger than yours. It was so exaggeratedly and comically Alpha, someone should have kept smelling salts handy for the faint-hearted. BRICS 2026 has been declared a gigantic diplomatic coup for India — mainly in India and by Indians.Theek hai. Even the most strident critics readily admitted it was a casting coup if not a geo-political one. Imagine getting 11 A-List Hollywood Actors to come up on stage and share an Oscar awarded to a multi-star cast ensemble blockbuster. Prime Minister Narendra Modi’s magnum opus was described as a ‘’coming of age moment for Brics@20.” The agenda was strictly vegetarian - American Turkey was pointedly missing. So what? World leaders rushed back to their suites to order Room Service.Will come to the Shudh Shakahari banquet menu later. First off, let’s talk entertainment. Two world leaders broke into song, and no, they did not croon music from their own countries. Plus, it wasn’t a duet.
-
-Instead, both men picked Punjabi and Urdu/Hindi popular songs from India. Indonesian President Prabow Subianto attempted “Gallan Goodiyan” which loosely translates to “sweet talk, loving chatter, friendly conversation”, possibly to send out a lovey-dovey message to the host (India’s Prime Minister Narendra Modi). Malaysian PM Anwar Ibrahim was more direct. He sang a Kishore Kumar classic, “Khwaab ho tum ya koi haqqeeqat”. Errr… here’s the literal translation — “Are you a dream or are you a reality?” Modiji may have blushed… disappointingly enough, he didn’t respond with his favourite Gujarati song.While the watching world tried to make a song and dance out of the tightly orchestrated summit, with its inbuilt implications and complications, the “New Delhi Declaration”, was a huge hit with the Big Boys backing it. Global South solidarity got further strengthened as leaders negotiated a delicate diplomatic tightrope walk, making sure not to tread on each other’s toes. Given the presence of top dogs representing nations engaged in active hostilities (Iran and the United Arab Emirates), this indeed was the icing on PM Modi’s eggless cake.Ooops, that reminds me of the banquet which started with khandvi (besan roll, ok?)
-
-and ended with shahtoot phirni (doodh pudding, ya!). Chef Sanjeev Kapoor defended the almost “sattvic” menu by saying something like, “Vegetarians do not consume non-vegetarian food, but all non-vegetarians eat vegetarian food.” Sorry, Boss, but a good host thoughtfully caters to the palate of his honoured guests. What if the next host, Chinese President Xi Jinping, offers succulent Peking duck and a strictly non-vegetarian Chinese menu to his mehmaan in 2027? A jelly fish starter in place of khandvi, and sliced roast pork instead of carrot bean poriyal and millet pulao? Well, I am sure our delegation will come armed with packets of methi theplas…The tree-planting photo ops? Good touch. Putinji shovelling dirt. Modiji rearranging the world’s most feared leaders into a neat file, grabbing a hand here, nudging a shoulder there. Boys will be boys.Especially when there are so many cameras around. Ten saplings of the great banyan tree, symbolising deep roots, longevity and strength, were planted by the mighty leaders.It irks that women were all but invisible throughout the summit while a bunch of men planned and plotted the future of the new world. Deftly excluded? Women and Ukraine — same-same but different. Both rendered inconsequential, non-existent while these men focused on real stuff that’s far more important — war, arms, ammunition, bombs, planes, war heads, nukes. Donald Trump was given the biggest thappad. So… at least some good came out of the Summit. Now, let’s wait for Yellow Hair’s backlash.Then comes a far weightier issue than the Brics 2026 Summit and the Bharat Mandapam gathering of the greats. Let’s call it the Fat Shaming of India. Followed by the fat shaming of prominent female personalities. Both are interlinked. The world has recognised one incontrovertible fact: India will never go back to being Size Zero.India was once visibly anorexic… and not fashionably so. It wasn’t out of choice. India was not bulimic. India was poor. There wasn’t enough food for its people. Today’s India is visibly prosperous and is happy to flaunt its Plus Size. Our people are not just well-fed; some are clearly overfed. This is a sharp response to food deprivation, which defined the earlier generation. Some political rivals insist India has become obese and needs to go on a diet. But that’s not happening.We can’t get over the psychological ...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/shobhaa-de-no-women-or-ukraine-but-trump-is-smarting-1988598)
-
----
-
-### 0.4% UPI charge for some merchants: Could this push India back towards cash?
-*Deccan Herald · Editorial*
-
-The Union government’s decision to set a Merchant Discount Rate (MDR) for person-to-merchant Unified Payments Interface (UPI) transactions above Rs 2,000 was expected after Parliament passed an amendment to the Payment and Settlement Systems Act, 2007, last month. Individual consumers are exempt from the MDR of 0.4%, and there will be no fee on person-to-person transactions. For transactions of Rs 75,000 and above, the MDR has been capped at Rs 300, which will be paid by the merchants. Through a notification, the government has restricted the imposition of direct or indirect charges on people making or receiving payments through electronic modes such as RuPay-enabled debit cards and UPI transactions up to Rs 2,000.
-
-UPI has been a major success story and has revolutionised payments in the country. A transaction value of Rs 0.07 lakh crore in 2016-17 has grown to around Rs 314 lakh crore in 2025-26. Volumes have increased at a compound annual growth rate of 188%, and the average transaction value has increased by 155% since the system’s inception. On average, the interface handles 660 million daily transactions. It has reached the poorest sections of society. Around 96% of the transactions are below the Rs-2,000 threshold. It is necessary to protect the overwhelming majority of everyday payments made by small vendors and consumers.
-
-No US pressure in UPI MDR decision; NPCI circular offers no advantage to foreign credit cards: Finance MinistryThe argument for imposing a cost on the transactions is that such a large payment system will not be sustainable solely on subsidies. A parliamentary committee observed that the government incentive to UPI covered only 11% of the operational costs. Investments are necessary to ensure security and prevent fraud. The infrastructure needs to be constantly upgraded. The MDR regime, as it is designed now, can help meet these objectives. A viable business model is also necessary to attract new players. However, there is an element of unfairness in imposing a new cost on a facility that the users have grown accustomed to. It must be ensured that the merchants do not pass on the MDR costs to the consumers. Continuous monitoring is required to ensure that platform fees or hidden charges are not levied on the consumers. The system should continue to be simple and affordable to the vast majority of users. The goal of a cashless system will be defeated if the UPI – a digital public good – loses its attraction. The new payment policy should be open to review if the changes become counterproductive.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/04-upi-charge-for-some-merchants-could-this-push-india-back-towards-cash-4150029)
-
----
-
-### Karnataka’s anti-conversion law must go
-*Deccan Herald · Editorial*
-
-When Archbishop of Bengaluru Peter Machado led a delegation of bishops to meet Congress president Mallikarjun Kharge seeking the repeal of Karnataka’s anti-conversion law, they reminded the party of a pledge made on the eve of the assembly elections. The Karnataka Protection of Right to Freedom of Religion Act, 2022, enacted under the Basavaraj Bommai government, remains on the statute book despite the Siddaramaiah cabinet deciding in June 2023 to repeal it. At the time, the government cited the lack of a majority in the legislative council for not moving the repeal bill, a hurdle that no longer exists. The Act prohibits conversion through force, fraud, coercion, undue influence or allurement. But its procedures raise serious concerns about liberty. A person intending to convert must give 30 days’ notice to the District Magistrate, triggering a public notice, police inquiry, and a post-conversion appearance before authorities. Relatives and associates may also lodge complaints. Such provisions expose consenting adults, particularly interfaith couples, to unwarranted intervention.
-
-The constitutional position is nuanced. Article 25 guarantees freedom of conscience and the right to profess, practise, and propagate religion, subject to public order, morality, and health. In Rev. Stainislaus v. State of Madhya Pradesh (1977), the Supreme Court held that propagation does not confer a right to convert another person by force or fraud. Coercive conversion can therefore be restrained. The question is whether voluntary change of faith by an adult should be subjected to extensive prior disclosure and official oversight. In later rulings, the Court has emphasised autonomy, dignity, and privacy in intimate personal choices. In a 2025 judgment on Uttar Pradesh’s conversion law, it cautioned against unrelated third parties using such statutes to intrude upon individual decisions of faith.
-
-'Repeal anti-conversion law, provide 1% quota': Christian delegation urges Congress chief Mallikarjun KhargeThe contrast with Karnataka’s recently enacted Eva Nammava Eva Nammava law is instructive because both laws concern adults making personal choices. That legislation protects adults choosing inter-caste marriages and penalises violence, intimidation, and social or economic boycott aimed at obstructing such choices. This principle should guide the debate on conversion. There is also a deeper social dimension. Conversions cannot be debated without acknowledging the discrimination that drives sections of Dalits to seek dignity and equality elsewhere. The state has a legitimate duty to prevent force, fraud, and coercion, but that duty cannot justify surveillance of voluntary choices. Adults must be free to choose their faith without being treated as suspects. The government must repeal the law and uphold individual liberty.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/karnatakas-anti-conversion-law-must-go-4150028)
-
----
-
-### MDR regime should not dilute UPI promise
-*Deccan Herald · Editorial*
-
-The Union government’s decision to set a Merchant Discount Rate (MDR) for person-to-merchant Unified Payments Interface (UPI) transactions above Rs 2,000 was expected after Parliament passed an amendment to the Payment and Settlement Systems Act, 2007, last month. Individual consumers are exempt from the MDR of 0.4%, and there will be no fee on person-to-person transactions. For transactions of Rs 75,000 and above, the MDR has been capped at Rs 300, which will be paid by the merchants. Through a notification, the government has restricted the imposition of direct or indirect charges on people making or receiving payments through electronic modes such as RuPay-enabled debit cards and UPI transactions up to Rs 2,000.
-
-UPI has been a major success story and has revolutionised payments in the country. A transaction value of Rs 0.07 lakh crore in 2016-17 has grown to around Rs 314 lakh crore in 2025-26. Volumes have increased at a compound annual growth rate of 188%, and the average transaction value has increased by 155% since the system’s inception. On average, the interface handles 660 million daily transactions. It has reached the poorest sections of society. Around 96% of the transactions are below the Rs-2,000 threshold. It is necessary to protect the overwhelming majority of everyday payments made by small vendors and consumers.
-
-No US pressure in UPI MDR decision; NPCI circular offers no advantage to foreign credit cards: Finance MinistryThe argument for imposing a cost on the transactions is that such a large payment system will not be sustainable solely on subsidies. A parliamentary committee observed that the government incentive to UPI covered only 11% of the operational costs. Investments are necessary to ensure security and prevent fraud. The infrastructure needs to be constantly upgraded. The MDR regime, as it is designed now, can help meet these objectives. A viable business model is also necessary to attract new players. However, there is an element of unfairness in imposing a new cost on a facility that the users have grown accustomed to. It must be ensured that the merchants do not pass on the MDR costs to the consumers. Continuous monitoring is required to ensure that platform fees or hidden charges are not levied on the consumers. The system should continue to be simple and affordable to the vast majority of users. The goal of a cashless system will be defeated if the UPI – a digital public good – loses its attraction. The new payment policy should be open to review if the changes become counterproductive.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/mdr-regime-should-not-dilute-upi-promise-4150029)
-
----
-
-### BRICS has set the compass for global politics
-*Deccan Herald · Opinion*
-
-A mega event in international diplomacy such as the BRICS Summit 2026, which took place in New Delhi last weekend, inevitably generated a lot of clutter. But if one were to cut out the diplomatic gibberish that BRICS is evolving as a bridge-builder, what stood out is that the grouping has taken a significant step forward aimed at reshaping the world order after a long period of hibernation, meandering through by-lanes and ensuring balance of power and maintaining peace. This trajectory returns the grouping unambiguously to its original mooring, pivoted on the concept of multipolarity as expounded by one of the great visionaries of 20th century statecraft Yevgeny Primakov.
-
-Russia’s Foreign Minister Sergey Lavrov recently noted, “Many people saw the early 1990s as ‘the end of history’ and an irreversible turn to unipolarity. But it was in that period that Yevgeniy Primakov formulated the concept of multipolarity.”
-
-To be sure, the evolution of BRICS was not easy, as Primakov was ahead of his time. The West could grasp the import of what he prophesied, namely, multipolarity and its explosive potential to reorder the international system that was dominated by the Western world through the past 4-5 centuries. Much of the non-Western world, including India and the bulk of the ‘Global South’, was entrapped in the ‘unipolar predicament’. Unsurprisingly, the West first tried to ignore the BRICS and the potential of its espousal of multipolarity, but gradually began realising that no amount of debunking and derisive laughter was helping matters, and the grouping was here to stay. Meanwhile, the BRICS itself took time to get its act together.
-
-Addressing the opening session of the Summit in New Delhi on Saturday, Prime Minister Narendra Modi said BRICS “has arrived at its ‘coming of age’ moment. Over the past 20 years, BRICS has established a distinct identity on the global stage.” China’s President Xi Jinping amplified that estimation in a forward-looking direction when he called on BRICS nations to take on a ‘peacemaking role’.
-
-Modi shared warm moments with Russia’s President Vladimir Putin and Xi, greeting both leaders together, holding their hands, and sharing smiles. A Reuters report noted that the ‘images reflected personal camaraderie and convergence among the three leaders as the expanded BRICS entered its third decade.’ Later, on Sunday, while summing up Xi’s two-day visit to Delhi, China’s Foreign Minister Wang Yi told Chinese official media that the ‘most important consensus’ Xi and Modi reached at their bilateral meeting was that China and India should be partners.
-
-According to Wang, Xi said China and India can draw on each other's strengths, support one another, help each other succeed, and pursue common development. Wang underscored that the Modi-Xi meeting drew widespread international attention. A Chinese foreign ministry readout said that under the strategic guidance of the two countries’ leaders, China-India relations have gradually emerged from a low point, progressing from a ‘restart’ to a ‘renewed elevation’.
-
-Indeed, areas of co-operation between the two countries keep expanding, trade volume has hit record highs, and people-to-people exchanges are growing more dynamic. There is no question that the ‘renewed elevation’ of India-China relations can be expected to create synergy for the BRICS processes, which, in turn, will collaterally hold profound significance for the Global South and the wider non-Western world.
-
-BRICS turns 20: What India gains from staying inside the blocSuffice to say, the Western attempts to deride or downplay the BRICS bloc won’t fly. Notably, Western commentaries have moved away from studiously ignoring BRICS as an artificial marketing acronym coined by Goldman Sachs to a shift in the coverage of the group to often focus heavily on its internal divisions, structural economic flaws, and potential to fail. Equally, a frequent point of criticism in Western media centred on exacerbating the incipient geopolitical and economic rivalries within the bloc that are endemic to any international grouping. The New Delhi Declaration issued after the summit will compel a rethink in this respect.
-
-Interestingly, Modi proposed in his speech a ‘Troika-like arrangement’ for BRICS to carry forward its agenda in the period between the annual summits. It essentially entails India and China (which holds the chairmanship next year) working together. This signifies a radical shift in New Delhi’s perception of BRICS as a vehicle that potentially brings together India and China as partners. Simply put, BRICS lubricates the India-China normalisation and puts it on a trajectory of co-operation that adds to the gravitas. True, a good beginning has been made to take matters also to the next level of an RIC summit (Russia-India-China) — incidentally, a platform that Primakov originally proposed in the late nineties.
-
-The international situation is positioning BRICS to play a pivotal role. The decline of the West is accelerating, and the major European economies such as Germany, Britain, and France are looking into the abyss of recession. For the US economy too, the staggering debt problem exceeding $40 trillion has become an albatross. A vicious cycle is playing out in the US bond crisis — a surge in Treasury yields and falling bond prices driven by rising national debt, high interest rates, inflation fears, and geopolitical tensions, creating stress in the government debt market.
-
-According to Bloomberg, the US is experiencing significant bond market turmoil reflecting investor concerns over fiscal sustainability and inflation pressures. Meanwhile, there is no end in sight for the US’ war with Iran. The quagmire in the Persian Gulf prompted US President Donald Trump to turn down a request for US help from the Saudi Crown Prince Mohammed bin Salman to counter the Houthis of Yemen — although the closure of the Red Sea will block the Suez Canal and deepen the crisis in the Strait of Hormuz.
-
-The defeat of the West in the Ukraine war will mark the return of a resurgent Russia to the world stage, which is, of course, good news for India and the BRICS. New Delhi has learned the hard way the pitfalls of putting all its eggs in the US basket. An equal relationship based on mutual interests and mutual respect is way too much to expect from Washington.
-
-Alas, there are still interest groups in India espousing co-habitation with the West, overlooking the grim reality of the West’s agenda of global hegemony. But such delusional thinking has no future. The BRICS has set its compass.
-
-M K Bhadrakumar is a former diplomat.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/brics-has-set-the-compass-for-global-politics-4150485)
 
 ---
 
