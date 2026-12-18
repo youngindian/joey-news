@@ -1,3 +1,515 @@
+## 18 December 2026
+
+### Gold, Silver Rates Today: Check 24K, 22K Gold Prices In Delhi, Mumbai, Chennai And Other Cities On December 11
+*Mohammad Haris · business*
+
+Gold prices ease across major Indian cities on Friday, December 18, 2026, with the price of 24-carat gold standing at Rs 1,27,530 per 10 grams in Delhi.
+
+[Read full article](https://www.news18.com/business/savings-and-investments/gold-silver-rates-today-check-24k-22k-gold-prices-in-delhi-mumbai-chennai-and-other-cities-on-december-18-ws-l-10472676.html)
+
+---
+
+### Nifty Prediction Today – December 18, 2026: Nifty 50 Futures: Key resistance ahead. Watch the price action
+*BL Research Bureau · business*
+
+Nifty 50 is attempting to bounce after witnessing a fall in the early trades. The index touched a low of 25,543 and then has recovered slightly from there. It is currently trading at 25,660. The advances/declines ratio is at 26:24. This will need a close watch. If the trend tilts in favour of the declines, then Nifty can fall back again during the day.
+
+## Nifty 50 Outlook
+
+Support is around 25,520 which is holding well for now. Resistance is around 25,725. If Nifty manages to breach this hurdle, a rise to 25,800-25,850 is possible during the day.
+
+Failure to rise above 25,725 can take the index down towards 25,520. A break below 25,520 can then drag the index down to 25,430-25,400.
+
+So, 25,520 and 25,725 are key levels to watch during the day. A breakout on either side of these two levels will then determine the next leg of move.
+
+## Nifty 50 Futures
+
+The Nifty 50 December Futures (25,730) has risen back well after making a low of 25,585. Immediate support is at 25,660. If the bounce sustains, the contract can rise to test the intraday resistance level of 25,800.
+
+If the contract manages to break above 25,900, then an extended rise to 25,900-26,000 can happen in the coming sessions.
+
+A lower support is at 25,560. The Nifty 50 December Futures contract has to break this support to come under more pressure. If that happens, a fall to 25,400 can be seen.
+
+## Trade Strategy
+
+Considering the risk/reward ratio, it is better to stay out of the market today. See how it closes for the week today and trades can be taken accordingly next week.
+
+Supports: 25,660, 25,560
+
+Resistances: 25,800, 25,900
+
+Published on December 18, 2026
+
+---
+
+### Gold set for second weekly fall as Fed rate concerns loom
+*Reuters · business*
+
+Gold prices fell on ​Friday and headed for a second consecutive weekly ⁠decline, as stubborn inflation and hawkish Federal Reserve remarks reinforced expectations of further interest rate hikes.
+
+Spot gold was down 0.6% at $3,672.29 per ‌ounce by 0436 GMT, while US gold futures for February delivery fell 1.2% to $3,690.60.
+
+“Gold is consolidating above ‌support near $3,650, and unless upcoming data point to easing ‌price ⁠pressures, gold could remain within the current range ⁠or even fall below it if expectations of tighter monetary policy rise,” said Ross Maxwell, chief strategy officer, VT Markets.
+
+Bullion dropped to a two-week ​low on Wednesday as ‌concerns about Fed rate hikes weighed on the non-yielding metal.
+
+Fed officials broadly agree on the need to curb high inflation.
+
+Cleveland Fed President Beth Hammack on Thursday said ‌she expects further rate hikes, while Fed Bank of ​New York President John Williams on Tuesday said it would take longer than he had previously expected ⁠to get inflation down to target.
+
+Meanwhile, the number of Americans filing new claims for unemployment benefits fell back to ‌a more than 57-year low last week, suggesting a rebound in nonfarm payrolls after a surprise decline in November.
+
+Traders see an 85% chance of a US rate hike in January, according to CME’s FedWatch Tool.
+
+Market participants now await the US Personal Consumption Expenditures index data next week ‌for further insights into the US central bank’s monetary policy trajectory.
+
+Elsewhere, Switzerland’s ​gold exports rose 16% month-on-month in November to 125.8 metric tons as shipments to India jumped to ⁠their highest level in 13 months, Swiss customs data showed ⁠on Thursday.
+
+Among other metals, spot silver dropped 1.6% to $42.73 per ounce and was on track for ‌a second consecutive weekly fall.
+
+Platinum fell 0.7% to $1,315.60 and was headed for a weekly gain. Palladium dipped 0.7% ​to $911.58 per ounce.
+
+Published on December 18, 2026
+
+---
+
+### IndiGo shares fall 4.5% as Adani explores airline partnership with Rakesh Gangwal
+*Reuters · business*
+
+##### GOLD   125,766.00
+
+ -1,307.00
+
+##### SILVER   150,194.00
+
+ -2,531.00
+
+##### GOLD   125,766.00
+
+ -1,307.00
+
+1.  Home 
+2.  Markets 
+3.  Stocks 
+
+## IndiGo shares fall 4.5% after report of Adani-Gangwal airline partnership talks
+
+## The airline’s stock was trading lower in morning deals, extending losses after a report on the Adani Group’s aviation plans
+
+Updated - December 18, 2026 at 10:41 AM.
+
+IndiGo shares fell as much as 4.5 per cent after a report said the Adani Group was exploring a partnership with co-founder Rakesh Gangwal. | Photo Credit: KRISHNAN VV
+
+Shares ​of ‌Indian carrier IndiGo fell ​as ⁠much as 4.5%, ‌a day ‌after ‌Reuters ⁠reported that the ⁠Adani Group was ​exploring ‌a partnership with IndiGo co-founder Rakesh ‌Gangwal for ​its planned entry ⁠into the airline industry.
+
+Shares ‌were trading 3.8% lower at ‌₹5,490.5 ​as of 10:18 a.m.
+
+Published on December 18, 2026
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+---
+
+### I Can Spend 7 Years in Jail: Rahul Gandhi Recalls 55-Hour ED Questioning
+*ET Online · business*
+
+Congress leader Rahul Gandhi recalled being questioned by the Enforcement Directorate (ED) for 55 hours, claiming an officer warned him that he could face seven years in prison. Addressing a rally in Saharanpur, Uttar Pradesh, Gandhi said he was not afraid of jail and invoked his great-grandfather J...
+
+[Read full article](https://economictimes.indiatimes.com/news/short-videos/i-can-spend-7-years-in-jail-rahul-gandhi-recalls-55-hour-ed-questioning/videoshow/136840175.cms)
+
+---
+
+### NHAI To Use IoT-Enabled Sensors For Round-The-Clock Monitoring Of Critical Reinforced Earth Walls Along National Highways
+*Swarajya Staff · politics*
+
+The National Highways Authority of India (NHAI) has launched a Structural Health Monitoring (SHM) initiative for critical Reinforced Earth (RE) and Reinforced Soil (RS) walls along National Highways across the country, using advanced sensors and automated early warning systems to identify structural damage before it becomes critical.
+
+The initiative seeks to replace reliance on conventional visual inspections with continuous, technology-enabled monitoring, the Ministry of Road Transport and Highways said in a statement on Thursday (17 December).
+
+Reinforced soil walls are extensively used to support elevated highway embankments and flyover approaches.
+
+Conventional inspections often identify problems such as panel tilting, bulging and reinforcement displacement only after significant deformation has occurred.
+
+Under the new framework, geotechnical sensors will detect underground movements and variations in structural stress that cannot be identified through visual inspections.
+
+The system will use Internet of Things (IoT) technology and Long Range Wide Area Network (LoRaWAN) connectivity to transmit data from prism targets, tilt meters and vibrating wire crack meters to a centralised cloud-based platform for round-the-clock monitoring.
+
+An automated Early Warning System (EWS) will classify structural conditions into three categories -- Alert (Green), Action (Amber) and Critical (Red) -- based on thresholds established using Indian and international guidelines.
+
+When structural deformation exceeds permissible limits, NHAI will receive automated alerts through SMS and email, enabling timely repairs and traffic management measures.
+
+Five zones have been created across the country for implementing the initiative.
+
+Installation is targeted for completion within 90 days of the appointed date, followed by a 24-month monitoring period.
+
+The system will also generate monthly structural assessments and emergency reports with GPS coordinates and comparative movement data.
+
+Through preventive maintenance, NHAI aims to improve highway safety, reduce long-term maintenance expenditure and extend the operational lifespan of highway infrastructure.
+
+**Please click here to add** _**Swarajya**_ **as your preferred and trusted news source on Google**
+
+---
+
+### Atomberg Technologies jumps 31%, Oyo parent Oravel Stays lists at 4% premium
+*Madhu Balaji · business*
+
+Atomberg Technologies and Oravel Stays make their stock market debuts, with both companies listing above their respective IPO prices. | Photo Credit: Chinmayi Shroff
+
+Atomberg Technologies and Oravel Stays made their stock market debuts, with both companies listing at a premium to their respective IPO prices, reflecting the response to their public issues.
+
+## Listing performance
+
+Atomberg Technologies shares debuted at a premium of over 30 per cent on both the NSE and BSE. On the NSE, the stock opened at ₹166, marking a 30.7 per cent premium over its IPO price of ₹127. On the BSE, it listed at ₹164.90, registering a 30 per cent premium.
+
+Oravel Stays, the parent company of OYO Hotels, also made a positive debut, listing at ₹13.50 on the NSE and BSE, nearly 4 per cent above its previous close of ₹13.
+
+## IPO subscription
+
+Atomberg Technologies’ IPO received an overall subscription of 132.55 times. The non-institutional investor (NII) category was subscribed 146.41 times, while the Qualified Institutional Buyers (QIBs) portion received 143.61 times subscription. The retail investor category was subscribed 82.15 times, and the employee portion received 22.68 times subscription.
+
+Meanwhile, PRISM’s ₹3,350-crore IPO, which included the listing of Oravel Stays, was subscribed 1.74 times overall. The QIB category was subscribed 1.58 times, while the NII portion received 1.46 times subscription. The employee category was subscribed 13.11 times, and the retail portion received 2.64 times subscription.
+
+## IPO details
+
+Atomberg Technologies’ ₹1,329-crore IPO comprised a fresh issue of shares worth ₹425 crore and an offer for sale (OFS) of 7.12 crore shares by existing shareholders. The issue received strong participation across investor categories.
+
+PRISM’s ₹3,350-crore IPO was priced in the range of ₹12–13 per share and comprised a fresh issue of equity shares, with no OFS component. At the upper end of the price band, the company’s post-issue market capitalisation was estimated at ₹22,957 crore, compared with ₹21,449 crore at the lower end.
+
+Published on December 18, 2026
+
+---
+
+### Mid-briefing disruption: Ceiling panel falls during Australian PM Albanese’s briefing
+*ET Online · business*
+
+An unexpected disruption occurred during Australian Prime Minister Anthony Albanese’s media briefing when a ceiling panel suddenly fell. The incident interrupted the briefing, drawing attention from those present.
+
+[Read full article](https://economictimes.indiatimes.com/news/short-videos/mid-briefing-disruption-ceiling-panel-falls-during-australian-pm-albaneses-briefing/videoshow/136840026.cms)
+
+---
+
+### CBSE's two-level Math, Science exams: Opportunity or another academic hurdle?
+*Mridusmita Deka · general*
+
+An examination that is officially optional may not necessarily remain so in the eyes of students and parents. As the Central Board of Secondary Education (CBSE) moves towards its two-level assessment structure for Mathematics and Science, educators have flagged the possibility of the additional Advanced-level option becoming another source of academic competition among school students.
+
+Introduced from the 2026-27 academic session for Class 9, the framework allows students to appear for a common Standard examination while offering those interested in deeper subject learning the option of an additional Advanced-level assessment. The system will extend to Class 10 board examinations from the 2027-28 academic session.
+
+While the move is aimed at encouraging conceptual understanding and higher-order thinking skills, questions remain over whether the optional assessment will retain its intended purpose or gradually become another academic expectation.
+
+Kshipra, head mistress and Sonia Yadav, HoD mathematics at Silverline Prestige School, Ghaziabad, said the framework could provide students with greater flexibility in exploring subjects according to their interests and learning abilities.
+
+"A two-level assessment system could give students more room to learn at a pace and depth suited to their interests. The core assessment would allow every student to build strong foundations in Mathematics and Science, while the optional Advanced level could offer students drawn to STEM a chance to tackle more complex concepts, apply knowledge to unfamiliar problems and develop stronger reasoning skills," they said.
+
+However, they cautioned that the implementation of the system would be crucial in determining whether it encourages learning or adds to academic competition.
+
+"If the Advanced level is treated as a mark of superior ability or becomes a route to better opportunities, it could fuel comparison and competition. Both levels must be academically credible and equally respected," they added.
+
+### WHY THE OPTIONAL EXAMINATION COULD BECOME A PRESSURE POINT
+
+Under the CBSE framework, all students will study the common Standard Mathematics and Science curriculum and appear for an 80-mark examination of three hours. Students can additionally opt for Mathematics Advanced, Science Advanced or both.
+
+The optional assessment will carry 25 marks and have a duration of one hour, with questions designed to assess higher-order thinking skills. Students securing at least 50 per cent marks in the Advanced examination will have the achievement recorded on their marksheet. The marks, however, will not be added to their overall aggregate or total score.
+
+The school representatives said that schools would need to actively communicate the purpose of the two pathways to prevent the Advanced assessment from being perceived as a measure of intelligence or academic potential.
+
+"Schools will need to make clear that the Advanced assessment is an option, not a measure of a student's intelligence, ambition or future potential. That message should be reinforced in conversations with students and families, as well as in counselling about subject choices and career pathways," they said.
+
+They also stressed that teachers should help students make informed decisions based on their interests and confidence rather than encourage everyone to opt for the more demanding assessment.
+
+"Schools should also recognise achievement in both pathways and avoid labels that imply one group is more capable. When families see that the core route offers a rigorous education and keeps future options open, the Advanced level is more likely to remain a genuine choice," they added.
+
+### WILL COACHING INSTITUTES INTRODUCE SEPARATE ADVANCED PROGRAMMES?
+
+Another concern is the possibility of coaching institutes developing separate preparation programmes around the Advanced assessments, particularly if parents begin viewing the qualification as important for their children's future academic prospects.
+
+The school representatives said such a development could bring exam-oriented preparation into the picture at an earlier stage.
+
+"It is possible that coaching providers will develop programmes around the Advanced assessment, particularly if families come to see it as important for later academic opportunities. That could introduce exam-focused preparation earlier and risk turning an optional pathway into another source of pressure," they said.
+
+They added that the emphasis on conceptual learning could be beneficial if it encourages students to understand subjects beyond textbook exercises and memorised answers.
+
+"A clearer focus on concepts can be positive if it encourages students to ask questions, connect ideas and solve unfamiliar problems rather than memorise model answers. But schools and policymakers will need to guard against a parallel coaching race," they said.
+
+The educators also called for clear guidelines on the purpose of the assessment and how the qualification would be used, alongside stronger classroom teaching, to ensure that students do not feel compelled to enrol in additional coaching.
+
+The two-level assessment structure reflects an attempt to provide students with different levels of academic challenge without affecting their compulsory examination scores.
+
+However, its success will depend on how schools, parents and the wider coaching ecosystem respond to the change. If the Advanced pathway is treated as an additional opportunity for students interested in deeper learning, it could serve its intended purpose. If it becomes another marker of academic achievement, it could risk adding to the pressure students already face in middle school.
+
+\- Ends
+
+---
+
+### 'Khisiyani billi': Kirti Azad's fresh swipe amid war of words with Mahua Moitra
+*Karan Manral · regional, india*
+
+The two TMC MPs are embroiled in a bitter war of words over Azad voting in favour of the delimitation Bills
+
+NEW DELHI: TMC MP Kirti Azad appeared to take a swipe at party colleague and fellow Lok Sabha member Mahua Moitra on Friday, referring to a "khisiyani billi" (frustrated cat), a day after he accused her of asking him to quit the party and join the Congress along with her."The frustrated cat is scratching the pillar. She has not stopped making 'Darshan' (appearances) on X. Look at the extent of shamelessness — she is getting 'Hira Anandit' (revelling)," Azad wrote on social media without naming Moitra, in a play on the name of businessman Darshan Hiranandani.
+
+Kirti Azad X post
+
+In December 2023, Moitra was expelled from the Lok Sabha over allegations in the cash-for-query case involving Hiranandani.
+
+She returned to the Lower House after winning the 2024 Lok Sabha elections.Meanwhile, Azad reiterated his allegation that Moitra "traded national security for lipstick.""Stealing lipstick and powder, and then acting defiant about it. If we even let out a sigh, we end up being maligned. They can even commit murder (breaching Parliament's security), yet it goes undiscussed," he added.The exchange comes amid an ongoing war of words between the two leaders, after Moitra called Azad a "traitor" for defying the party whip and voting in favour of the BJP-led Centre's delimitation Bills on December 2.
+
+Azad later defended his decision, citing his "inner voice", while asserting that he remained committed to the TMC and its chief, Mamata Banerjee.The TMC has since moved to disqualify Azad, a former Indian cricketer, from the Lok Sabha.Addressing a press conference at his Delhi residence on Thursday, Azad alleged that Moitra had privately criticised Mamata Banerjee and suggested that they both quit the TMC and join the Congress."I would request you, my younger sister Mahua, to tell the public what you have said to me. Just as I am sitting here and speaking before the press, you should also address the media and tell people that you made a mistake. There is no point in me saying it. You should admit your mistake and disclose what gifts you received and what mistakes you made," he said.
+
+"You even asked me to leave the TMC. You said, 'Didi (Mamata Banerjee) has lost her mental balance.
+
+It is time we went and met Rahul Gandhi and joined the Congress. You even remarked that he (Rahul Gandhi) may be a Pappu, but what can one do? We are left with no choice if we wish to sustain our political careers'," he added.Moitra hit back at Azad, saying, "Rs 50 crore buys a lot. Just saying. 'Gadhe ko bhi baap bana deta hai...'" (Even a donkey is treated like one's father).She also declined to respond directly to his allegation, saying: "No presser held in an official bungalow occupied courtesy of the very party he betrayed needs responding to."
+
+---
+
+### West Bengal mine blast toll rises to 42 as six more bodies recovered - The Economic Times
+*ET Online Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print · general*
+
+The death toll in the Chinakuri coal mine blast in West Bengal's Paschim Bardhaman district has risen to 42 after six more bodies were recovered during overnight operations. Australian tunnel expert Arnold Dix said finding any survivors at this stage would be nothing short of a miracle.
+
+Rescue teams are continuing efforts to locate the remaining trapped workers, even as hazardous underground conditions have made the operation more difficult.
+
+Mining experts have warned that advancing through the affected passages without accurately assessing gas levels and underground fire conditions could trigger another explosion and put rescue personnel at risk.
+
+RM Bhattacharjee, professor of Mining Engineering at IIT-ISM (Indian School of Mines), Dhanbad, said the site of the explosion remained inaccessible for a proper assessment because several underground ventilation stoppings had been destroyed, preventing fresh air from reaching the affected areas.
+
+"Whatever sample we are getting, that sample is from the upper side actually. So, what is the condition in that area, the main site of the explosion, we are not very sure," he said, explaining why rescue teams were moving cautiously.
+
+Bhattacharjee said the explosion, suspected to have been triggered by methane, could have left pockets of fire burning underground. Additional methane could also have accumulated in the affected passages.
+
+A combination of methane, oxygen and fire could trigger another explosion, he warned, adding that rescuers must not put their lives at risk while trying to reach the missing workers.
+
+He said authorities were planning surface drilling to assess the affected zone if rescue teams could not access it through the underground passages.
+
+Samples collected from accessible sections of the mine have been sent to three laboratories, including IIT-ISM Dhanbad, for cross-verification, he said.
+
+Rescue teams are gradually strengthening underground stoppings, improving ventilation and monitoring gas levels before moving further into the mine, Bhattacharjee said.
+
+Dix described the operation as extraordinarily complex and praised rescue personnel for their efforts despite the hazardous underground conditions.
+
+"It is an incredible compliment to India and its institutions that despite how dangerous it is inside, there is a big-hearted commitment to advancing carefully with gas analysis and small steps to bring those miners home safely," he said.
+
+Rescuers had advanced up to Pillar No. 74, around 2,990 metres from the mine's incline mouth, by 7 am, officials said.
+
+Temporary ventilation using brattice cloth had been established up to Pillar 68, around 2,750 metres from the incline mouth. A Fresh Air Base (FAB) had also been set up at Pillar 63, they said.
+
+Chief Minister Suvendu Adhikari has said the bodies could be handed over to families from Sunday, subject to DNA tests confirming their identities.
+
+As the bodies were beyond visual recognition, DNA profiling would be required to match the remains with their relatives, officials said.
+
+Preliminary post-mortem examinations of seven workers indicated carbon monoxide poisoning and severe injuries to the head and chest, officials said.
+
+The government has constituted a three-member high-level expert committee to oversee the rescue and recovery operation. The panel includes a former Director General of Mines Safety and a former Coal India chairman.
+
+---
+
+### Asansol mine blast toll rises to 42, six more bodies located
+*Tapas Sengupta · general*
+
+The death toll in the Asansol coal mine blast in West Bengal rose to 42 on Friday after rescuers located six more bodies inside the underground mine during the morning search operation. Around twenty miners are still trapped inside the mine, five days after the blast.
+
+The bodies were located as rescue teams continued their painstaking efforts to retrieve the dead and reach workers still feared trapped, even as experts warned that hazardous underground conditions could trigger another explosion.
+
+According to the latest official update, five of the 18 bodies located on Wednesday were recovered overnight and shifted to the hospital. Rescue teams are now working to retrieve the remaining 13 bodies, along with six more located during Friday's search operation.
+
+As the search team nears a crucial phase of the operation, experts warned that the prospects of finding survivors appear increasingly bleak.
+
+"Ask Maa Kali; we are absolutely in miracle country. If there is someone alive down there, it would go against all the engineering," said Australian geologist Arnold Dix, who is part of the Asansol rescue operation and played a key role in saving 41 workers trapped in the Silkyara tunnel in 2023.
+
+While rescuers continue to make progress underground, the operation has become increasingly complicated because of the possibility of residual fire and the accumulation of explosive gases. Dix described the operation as extraordinarily complex and praised the commitment of rescue personnel despite the dangerous conditions.
+
+### PM MODI REVIEWS RESCUE OPERATION
+
+Prime Minister Narendra Modi on Friday directed that all efforts be made to rescue workers trapped inside the blast-hit mine and assured that the government stood firmly with the affected people and their families during the difficult time.
+
+After landing in New Delhi following his foreign visit, the Prime Minister chaired a high-level meeting at the airport to review the ongoing rescue and recovery operations at the Eastern Coalfields Limited mine, officials said.
+
+Union Home Minister Amit Shah, senior officials of the Prime Minister's Office (PMO), the Union Home Secretary and National Disaster Response Force (NDRF) officials were present at the meeting. West Bengal Chief Minister and the Union Coal Minister joined the meeting through video conferencing.
+
+"Reflecting on the gravity of the situation and the need to attach utmost priority to the matter, the prime minister convened the review meeting at the airport itself, immediately after landing," a statement issued by the Prime Minister's Office (PMO) said.
+
+PM Modi also interacted with various stakeholders involved in the operations and was briefed in detail on the progress of the rescue and recovery efforts, mobilisation of specialised rescue teams and technical resources. He was also apprised of the food and lodging arrangements for the families of trapped workers and the coordinated efforts of various central and state agencies, officials added.
+
+The Prime Minister closely reviewed the operational and technical challenges being faced by rescue teams and the measures being taken to overcome them. He directed officials to ensure that all possible efforts were made to rescue those still trapped underground.
+
+\- Ends
+
+---
+
+### Not 120, extended up to 230 minutes: Namma Metro clarifies after BJP MP's request
+*Sagay Raj · general*
+
+The Bengaluru Metro Rail Corporation (BMRCL) has clarified that Namma Metro travel time limit was increased from 120 minutes to 230 minutes (3 hours and 50 minutes) between stations in August 2025 after BJP MP Tejasvi Surya requested to extend the window.
+
+In a statement, the BMRCL said, "BMRCL wishes to clarify that the maximum permissible journey time for passengers travelling on the Namma metro network was revised from 120 minutes to 230 minutes with effect from 10th August, 2025, taking into consideration the expansion of the Metro network and commuter convenience."
+
+Surya had flagged that Namma Metro imposes an overstay penalty of Rs 50 on only 120-minute journey time as opposed to Delhi and Chennai that allow 170 minutes with a fine of Rs 10.
+
+"With the expansion of the Metro network and more commuters undertaking longer journeys, this time limit must be revised. Have urged MD BMRCL to extend the time limit and reduce the overstay penalty, especially to encourage long-distance commuters," he tweeted on Thursday.
+
+The BMRCL was swift to respond to the BJP MP, explaining that the overstay penalty for Namma Metro is Rs 50 per hour with a maximum charge of Rs 100.
+
+BMRCL said the extended time limit takes into account longer journeys, multiple interchanges and waiting periods, making travel more convenient for commuters across the expanding Metro network.
+
+\- Ends
+
+---
+
+### Philippines Airlines resumes India flights with Delhi and Mumbai nonstops
+*TNN · regional, india*
+
+Philippine Airlines Airbus A330-300 plane (File photo)
+
+NEW DELHI: Philippine Airlines has returned to India with nonstops between Manila and Delhi and Mumbai. With three weekly nonstop flights from Delhi and four weekly flights from Mumbai, the airline will provide Indian travellers with direct access to the Philippines and onward connectivity across Australia, North America, and Asia.With its return, the airline says it has "renewed nearly eight decades of ties with India in its 85th anniversary year." The airline's history with India dates back to 1947, when Calcutta, now Kolkata, formed part of its "pioneering" route to Europe, two years before India and the Philippines formally established diplomatic relations. In 2011, PAL launched passenger services to Delhi during its 70th anniversary year."The launch comes at a meaningful time in bilateral relations, following the elevation of India–Philippines relations to a Strategic Partnership in 2025, with direct air connectivity identified as an area of cooperation," the airline says.
+
+“For many Indian travelers, the Philippines remains a destination waiting to be discovered. From the beaches of Boracay and Palawan to the natural wonders of Corporate Affairs Department, G/F Lucio K.
+
+Tan, Jr. Center, PAL Gate 5 Andrews Avenue, Pasay City, Philippines 1300 Cebu and Bohol, we have much to offer,” said airline president Richard Nuttall during the Mumbai inaugural send-off ceremony in Mumbai.Eligible Indian nationals can get visa-free entry to the Philippines for up to 14 days for tourism, while holders of qualifying foreign visas or residence permits may enjoy visa-free stays of up to 30 days, subject to applicable entry requirements.
+
+---
+
+### Parliament Winter Session: Rijiju calls all-party meet on December 20; 6 key Bills lined up
+*Subhadra Srivastava · regional, india*
+
+Kiren Rijiju calls all-party meeting on December 20 ahead of Parliament's Winter Session
+
+NEW DELHI: Union parliamentary affairs minister Kiren Rijiju has called an all-party meeting on Saturday, a day before Parliament's Winter Session begins. The meeting will be held at 10 am at Parliament House Annexe in New Delhi.
+
+It comes as the government prepares to push its legislative agenda during the 10-day session.Rijiju is expected to seek the cooperation of political parties to ensure the smooth functioning of both Houses.The Winter Session will run from December 21 to December 30, following President Droupadi Murmu's approval for the summoning of Parliament. The 10-day session is expected to have seven sittings, with the Christmas holiday taken into account.
+
+### Six Bills likely to be taken up
+
+The Rajya Sabha is likely to consider six Bills during the session, according to the Parliamentary Bulletin on Government Legislative and Other Business.These include amendments to laws governing the National Capital Territory of Delhi, anti-doping regulations, banking corporate governance, and the Central Goods and Services Tax, Integrated Goods and Services Tax and Union Territory Goods and Services Tax.
+
+Among the six Bills, the National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026, seeks to extend the validity of the 2011 Act by four years, from January 1, 2027, to December 31, 2030.The National Anti-Doping (Amendment) Bill, 2026, proposes changes to the Anti-Doping Act, 2022. It seeks to introduce penal provisions under a new Chapter VIA, titled “Offences and Penalties”, and align the existing framework with the revised World Anti-Doping Code, 2027.The government is also expected to seek Parliament's approval for the first batch of supplementary demands for grants for 2026-27.
+
+---
+
+### Rupee rebounds to 92.15 against dollar on trade optimism, foreign inflows
+*Trisha Mahajan · business*
+
+NEW DELHI: The rupee gained 12 paise to 92.15 against the US dollar in early trade on Friday, recovering from the previous session's losses as expectations of stronger trade flows and renewed foreign fund inflows supported sentiment.At the interbank foreign exchange market, the domestic currency opened at 92.23 before strengthening to 92.15. It had declined 14 paise to close at 92.27 against the dollar on Thursday.However, gains remained limited by a stronger US dollar. The dollar index, which measures the greenback against a basket of six currencies, was down 0.09 per cent at 105.95. Brent crude, meanwhile, slipped 0.14 per cent to $89.53 per barrel.
+
+Amit Pabari, managing director of CR Forex Advisors, said, "USD/INR is likely to remain range-bound over the next few sessions, with immediate support at 91.80–92.00 and resistance at 93.20–93.50. While the 91.60–91.80 zone offers a strong support base for the rupee, elevated crude oil prices and a stronger DXY continue to pose challenges," as quoted by PTI.Meanwhile, domestic equities traded lower in early deals, with the Sensex falling 383.74 points to 83,202.81 and the Nifty declining 101.25 points to 25,559. Foreign institutional investors, however, bought equities worth Rs 1,472.66 crore on Thursday, according to exchange data.
+
+---
+
+### Bengal bride threatens to slap groom on mandap over too much sindoor, sparks backlash
+*India Today Trending Desk · general*
+
+## A Bengali bride's reaction to her groom applying sindoor during their wedding ceremony has drawn criticism online, after she was caught on camera threatening to slap him on the mandap.
+
+Bengal bride threatens to slap groom on mandap over too much sindoor (Photos: Priyanka Dey/Instagram)
+
+New Delhi,Dec 18, 2026 10:20 IST
+
+A wedding video from Bengal has sparked criticism online after a bride was seen threatening to slap her groom on the mandap over the way he applied sindoor to her forehead during the wedding ritual.
+
+The video, posted by an influencer named Priyanka Dey, showed the newlywed couple sitting at the mandap shortly after the sindoor daan ceremony. The bride appeared unhappy with the amount of sindoor the groom had applied, which had spread across her forehead. She then confronted him in front of the wedding guests.
+
+"_Puro kopaal kano bhore dile_ (Why did you fill my entire forehead),” she asked angrily. She then turned towards someone else at the mandap and said, "_Eke naa ek baar bolle, bujhte paarena_ (I've told him once, but he just doesn't understand).”
+
+As the groom remained silent and appeared visibly embarrassed, the bride continued, "_Ekta thappod mere debo kintu bole dichchi_ (I'm warning you, I'll slap you).”
+
+The video drew criticism from several social media users, who questioned the bride's behaviour and said such remarks were disrespectful towards a partner, irrespective of the circumstances.
+
+"A slap threat is a slap threat. Humiliation is humiliation. It does not become love just because it is a bride saying it," a Facebook user wrote while sharing his views on the incident.
+
+Another user commented, "It is truly disappointing to hear a woman say to her husband _ekta thappad debo_ (I'll slap you). Such words are hurtful and disrespectful. A relationship deserves dignity, not humiliation. Respect should always come from both sides."
+
+Several others described the behaviour as "distasteful" and "unacceptable." Some users also felt that the groom should have walked away from the wedding mandap following the remark.
+
+"He should have walked out at that very moment," one comment read.
+
+Meanwhile, some users speculated that the video might have been staged for social media views, but maintained that the behaviour was distasteful even if it was scripted.
+
+\- Ends
+
+---
+
+### Delhi: Minimum temperature settles at 8.2 deg C, AQI in 'poor' category
+*PTI · business*
+
+Dense fog enveloped Delhi on Friday morning as the minimum temperature settled at 8.2 degrees Celsius, marginally above normal, while the air quality remained in the 'poor' category with an AQI of 296.
+
+Station-wise data showed that Safdarjung recorded a minimum temperature of 8.2 degrees Celsius, 0.1 degrees above normal. Palam recorded 6.5 degrees Celsius, 2.1 degrees below normal, while Lodhi Road registered 6.6 degrees Celsius, 0.4 degrees below normal.
+
+The Ridge recorded a minimum temperature of 8.3 degrees Celsius, 0.4 degrees below normal, while Ayanagar registered 6 degrees Celsius, 1.9 degrees below normal.
+
+The India Meteorological Department (IMD) has forecast dense fog conditions in the city. The maximum temperature is expected to settle around 21 degrees Celsius.
+
+Meanwhile, Delhi's overall Air Quality Index (AQI) stood at 296 at 8 am, placing it in the 'poor' category, according to the Central Pollution Control Board (CPCB).
+
+Of the 59 air quality monitoring stations that recorded data, 30 registered 'very poor' air quality, 23 recorded 'poor' air quality and six remained in the 'moderate' category.
+
+Nehru Nagar recorded the highest AQI at 380, followed by Mundka at 377. Jahangirpuri registered an AQI of 365.
+
+According to the CPCB, an AQI between zero and 50 is considered 'good', 51 and 100 'satisfactory', 101 and 200 'moderate', 201 and 300 'poor', 301 and 400 'very poor', and 401 and 500 'severe'. PTI MSJ AMJ
+
+Published on December 18, 2026
+
+---
+
+### Meet Indian-origin Gaurav Srivastava, the alleged conman who inserted himself into US-Iran talks - The Economic Times
+*ET Online Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print · general*
+
+Gaurav Srivastava, an Indian-origin businessman accused of posing as a CIA operative, has positioned himself as an unofficial intermediary between Washington and Tehran, claiming links with senior US Treasury officials and Iran's powerful parliamentary speaker, according to a Financial Times (FT) investigation.
+
+Srivastava, a major donor to the Trump-run Kennedy Center, has been operating as an informal channel between the US and Iran since at least September, people familiar with the matter told the FT.
+
+He has also been working with the US Treasury in an unofficial advisory capacity, primarily engaging with Gene Lange, who is performing the duties of under secretary for terrorism and financial intelligence, according to the report. He has simultaneously positioned himself as a go-between with Iran.
+
+Two people familiar with the matter told the FT that Srivastava has spoken to associates about his connections with the Treasury and Mohammad Bagher Ghalibaf, Iran's powerful parliamentary speaker. US President Donald Trump's special envoy Steve Witkoff and his son-in-law Jared Kushner have also worked with Srivastava on Iran-
+
+A third person said Srivastava was introduced to Witkoff and Kushner as someone with connections in Iran. The two subsequently introduced him to the Treasury, the person added.
+
+## Srivastava's role in US-Iran talks
+
+Srivastava's reported involvement comes at a time when Washington has stepped up economic pressure on Tehran. US Treasury Secretary Scott Bessent's role in shaping Iran policy has grown since he launched Operation Economic Outcast in August, part of the Trump administration's efforts to put pressure on the Iranian economy and compel Tehran to meet US demands.
+
+Meanwhile, regional mediators, including Qatar, Pakistan and the United Arab Emirates, have been attempting to broker an interim understanding between Washington and Tehran. The proposed arrangement aims to reopen the Strait of Hormuz and bring the two sides back to negotiations for a broader settlement to end the war.
+
+Srivastava's involvement has reportedly complicated these diplomatic efforts. One person familiar with the matter told the FT that he has claimed he could secure a better agreement for Washington than the one being pursued through regional mediators.
+
+He has also shown acquaintances a letter from the US Treasury addressed to the Iranian government, which appeared to present him as an unofficial envoy, another person familiar with the matter said.
+
+Two sources identified Lange as Srivastava's principal contact at the Treasury, with one saying the two had met several times.
+
+Srivastava's reported links with Ghalibaf, who has led Iran's negotiations with Washington, are believed to have been established through a Chinese businessman, according to one of the people cited by the FT. Ghalibaf headed the Iranian delegation during talks with US representatives in Pakistan in April and Switzerland in June.
+
+## ****CIA impersonation claims****
+
+Srivastava, 36, was born in India and has lived in the US for more than a decade. On his personal website, he describes himself as a strategic investor in emerging markets, focusing on energy, commodities and finance.
+
+However, his business record has come under scrutiny, with former associates accusing him of misrepresenting his links with US intelligence agencies to gain their trust.
+
+Earlier this year, Dutch oil trader Niels Troost filed a lawsuit against Srivastava, alleging that he had posed as an undercover CIA operative and used the claim to defraud him of more than $43 million.
+
+The lawsuit describes Srivastava as a conman who allegedly deceived political leaders, senior officials and think-tanks.
+
+Court filings also include recordings of conversations between Srivastava and Troost from May 2023. An audio forensics expert authenticated the recordings, in which Srivastava allegedly claimed to be part of a secret CIA programme that allowed him to contact government agencies and officials across countries.
+
+In the recordings, Srivastava allegedly describes his arrangement as a non-official cover, or NOC, a term used for intelligence operatives who do not have formal diplomatic status.
+
+The allegations are not the first time Srivastava has been accused of presenting himself as a US intelligence representative. According to people who travelled with him and court filings, he claimed to represent Washington during meetings with senior officials in Libya and Sudan in 2020 and 2021.
+
+Srivastava has denied the allegations, described the recordings as fake and filed a motion seeking dismissal of Troost's lawsuit, calling the complaint baseless.
+
+## Previously worked as FBI informant
+
+Court records unsealed last year revealed that Srivastava had worked as a confidential informant for the Federal Bureau of Investigation (FBI) for more than five years from 2019.
+
+However, the Bureau had raised concerns about his control, reliability and honesty, including questions about the information he provided, according to the records.
+
+The FT first reported on Srivastava in December 2024, he denied ever claiming to represent a US government agency. He had described himself as a businessman and commodities investor living with his family in Los Angeles.
+
+Despite those denials, his public relations team emailed the FT in April, claiming that he was involved in high-level negotiations concerning Iran. The team also said he was in touch with senior figures across policy and intelligence circles and was providing an on-the-ground perspective on developments.
+
+
+---
+
 ## 17 December 2026
 
 ### When Cracked Pipes Stalled The World's Biggest Fusion Experiment, A Gujarat Factory Ran Three Shifts To Fix Them, Making Them Into The Company Big Science Calls On
