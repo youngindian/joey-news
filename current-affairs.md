@@ -1,3 +1,338 @@
+## 19 December 2026
+
+### Hormuz war insurance costs rise after latest wave of attacks
+*Bloomberg · business*
+
+Insurance costs to cover Hormuz transit rise to ~7% of ship value amid Iran attacks, signaling tighter war-risk premiums for oil shipments.
+
+[Read full article](https://www.bloomberg.com/news/articles/2026-12-18/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks)
+
+---
+
+### 'No Single Company Can...': Microsoft Advances Encryption Deadline By Two Years
+*Maanya Manchanda · general, business*
+
+The accelerated transition is aimed at preparing digital infrastructure for emerging AI and quantum-computing threats.
+
+[Read full article](https://www.ndtvprofit.com/technology/no-single-company-can-microsoft-advances-encryption-deadline-by-two-years-12485919)
+
+---
+
+### US adds 47 entities, including Megaspeed Indonesia, to trade blacklist
+*Reuters · business*
+
+Megaspeed has said it conducts ‌lawful business.
+
+‌The US Commerce Department has ​added 47 entities ⁠in China and other countries, including Megaspeed Indonesia, to its trade ‌blacklist over national security and diversion concerns, ‌according to a Federal ‌Register notice ⁠published on Friday.
+
+“These additions ⁠are being made because these entities are involved in the diversion ​to unauthorized ‌end users of advanced semiconductors and servers used to develop cutting edge super intelligence (SI) ‌technology,” the department wrote, ​using President Donald Trump’s preferred term for artificial intelligence.
+
+The ⁠move comes as the Commerce Department plans new chip-tracking requirements ‌to help prevent diversion to China.
+
+Those plans follow news that Nvidia AI chips were smuggled into China, and after Nvidia ‌CEO Jensen Huang acknowledged an affair ​with a former executive at Singapore-based cloud provider Megaspeed, ⁠which is suspected of diverting chips ⁠to China. Megaspeed has said it conducts ‌lawful business.
+
+Published on December 19, 2026
+
+---
+
+### Bihar's Vaishali Sees Deadly Shootout; 3 Killed, Over 40 Cartridges Recovered
+*Parishmita Saikia · general*
+
+Bihar News: A man, his nephew and an associate were killed in a Vaishali shootout. Police suspect gang rivalry, with over 40 cartridges and a loaded pistol recovered
+
+[Read full article](https://www.news18.com/cities/patna-news/bihars-vaishali-sees-deadly-shootout-3-killed-over-40-cartridges-recovered-ws-l-10474093.html)
+
+---
+
+### 'Rs 50 Lakh Salary, But Unhappy In India': Techie Regrets Not Moving Abroad When He Had Chance
+*NDTV Profit News · general, business*
+
+According to his post, poor roads, traffic fights, public behaviour, politics and lack of basic facilities has left him unhappy.
+
+[Read full article](https://www.ndtvprofit.com/trending/rs-50-lakh-salary-but-unhappy-in-india-techie-regrets-not-moving-abroad-when-he-had-the-chance-12485830)
+
+---
+
+### Starbucks faces racism complaint in Ireland after barista writes 'India' on cup
+*India Today Trending Desk · general*
+
+## Two customers accused Starbucks of racial discrimination in Ireland after a barista wrote 'India' on a coffee cup instead of a customer's name in May 2025.
+
+Two customers alleged discrimination faced at a Starbucks outlet in Ireland. (Photo: Yukti Arora/LinkedIn)
+
+New Delhi,Dec 19, 2026 10:20 IST
+
+A barista's decision to write ‘India’ on a Starbucks coffee cup instead of a customer's name has landed the coffee chain before Ireland's Workplace Relations Commission (WRC). Two customers have alleged discrimination over the May 2025 incident at a Dublin outlet, while the employee says she mistook the word for a first name.
+
+According to The Irish Times, the customers Yukti Arora and Kushal Kabra filed complaints under Ireland's Equal Status Act 2000 against Atercin Liffey ULC, which operates Starbucks outlets, over their visit to the North Earl Street branch in Dublin on May 31, 2025.
+
+During the WRC hearing on Wednesday, Arora said she had clearly given her name to the barista, Cristina Gonzles-Morales, but the employee wrote ‘India’ on the cup instead. She also alleged that the barista called out the word twice when the coffees were ready.
+
+“I’m not a very confrontational person, and it takes a lot of courage to bring it up. I felt very embarrassed. I didn’t know what to do,” Arora told the commission, as reported by The Irish Times.
+
+The barista, however, told the WRC that she believed ‘India’ was the name given by the customer, describing it as a popular first name. She said she remembered serving Arora because she found it “quite a coincidence that she could be named ‘India’ and she might be from there”.
+
+Arora later raised the matter in an email to Starbucks, saying she had initially debated whether to complain but decided to speak up following what she described as a recent racist incident in Dublin.
+
+“Standing in a crowded cafe and being reduced to nothing more than India was humiliating, disrespectful and discriminatory,” she wrote.
+
+She sought a formal apology from the company, staff training, disciplinary action and compensation in line with previous WRC decisions.
+
+The complaints are being considered under Ireland's Equal Status Act 2000, which prohibits discrimination in the provision of goods and services. WRC adjudication officer Jim Dolan said he would issue his decision by January 2027.
+
+\- Ends
+
+---
+
+### No AI Chatbots, No Infinite Scroll, Feeds Curbed: Massive Overhaul Proposed For Kids' Social Media
+*Vaishnavi Mishra · general, business*
+
+Several protections would be treated as core safeguards that cannot be relaxed even with parental consent.
+
+[Read full article](https://www.ndtvprofit.com/india/no-ai-chatbots-no-infinite-scroll-feeds-curbed-massive-overhaul-proposed-for-kids-social-media-12485924)
+
+---
+
+### WhatsApp launches SIM binding in India: Here’s what you should know
+*PTI · business*
+
+The latest update of WhatsApp on Android features “SIM Permission” under the “Account” section of the app’s “Settings” menu. | Photo Credit: Dado Ruvic
+
+Instant messaging platform WhatsApp has rolled out the SIM binding feature in India under which it may deactivate the service if the SIM card of the registered mobile number is replaced or removed from the device.
+
+The SIM binding rules will come into effect from January 1, 2027.
+
+## How it works
+
+The latest update of WhatsApp on Android features "SIM Permission" under the "Account" section of the app's "Settings” menu.
+
+On clicking the "SIM permission”, it displays a message that "SIM check permission allowed".
+
+"Keep the SIM card for (existing number in the device) in this phone. WhatsApp will check your SIM card regularly. If you remove or replace it, you may not be able to use WhatsApp," the message displayed by the app says.
+
+Under SIM binding rules, messaging apps are required to check if the SIM number with which the app is linked is available in the device of the user.
+
+The rules aim to prevent misuse of mobile numbers and protect users of messaging apps from cybercriminals who create app accounts using a SIM but then use the same number without the SIM to commit crimes, making them harder to identify and act against.
+
+Messaging apps, including WhatsApp and Telegram, have been directed by the Department of Telecom (DoT) to enforce SIM binding for new accounts from January 1, 2027, while shifting existing users to the verification system in a graded and automated manner.
+
+The DoT has relaxed the SIM-binding rules for verifying existing accounts from January 1, where it has asked messaging companies to give an option to voluntarily verify the existence of the SIM in the device.
+
+It has asked apps to send notifications to users to authenticate the existence of the SIM in their device.
+
+In case a user is accessing the app either using a dual-SIM device or without a SIM present in the device or with a SIM other than that of the registered mobile number, the user may receive appropriate in-app notifications regarding action to be taken.
+
+If automated SIM binding verification fails, the app provider will need to provide due support, including in-app notifications and online assistance.
+
+If the verification still fails, the apps are required to follow up with phased restrictions on app use and ultimately log out a non-compliant account after adequate opportunity, as per the SIM binding rules.
+
+A query sent to WhatsApp on the status of SIM binding roll out did not elicit any reply.
+
+Published on December 19, 2026
+
+---
+
+### India to always retain lower US tariff than competitors; full BTA talks to resume soon
+*PTI · business*
+
+Commerce and Industry Minister Piyush Goyal on Friday said India would continue to enjoy a tariff advantage over countries competing with it in the US market and would also benefit from any future changes in tariff rates agreed upon by Washington.
+
+He also said that Indian and US teams would resume discussions for a full bilateral trade agreement (BTA) after the Christmas and New Year holidays, expressing confidence that the comprehensive pact would be concluded at an early date.
+
+He added that the comprehensive BTA could cover additional sectors, including services, critical minerals, technology partnerships and other areas of contemporary interest in global trade.
+
+Goyal said that India has accepted the current US tariff rates in view of the prevailing circumstances.
+
+"However, if there are any changes in the future, they would be downward only rather than an increase, and India's comparative advantage would always remain intact," he told reporters here.
+
+He added that if there is any tariff change in the future, India will also benefit from it.
+
+"However, our tariff rate will always remain lower than that of competing countries, and India's comparative advantage in the US market will continue," the minister said.
+
+Under a US Section 301 probe on issues 
+
+So now, on December 14, India and the US announced the "substantial" conclusion of negotiations for the interim trade agreement.
+
+India's 17 per cent is lower than the 18 per cent proposed for its competitor countries such as Bangladesh, Indonesia, Malaysia, Thailand and Cambodia, and the 20 per cent rate for China and Vietnam.
+
+This gives Indian exporters a modest tariff advantage over several competing Asian economies, particularly in labour-intensive sectors such as textiles, garments, footwear and engineering goods.
+
+Certainty, predictability and stability, in relation to the US and India, have been ensured by this trade deal, he said, adding that India's comparative advantage vis-a-vis its competitor nations, such as the neighbouring countries, ASEAN grouping, especially China, "our (tariff) rate will be the lowest in this competition".
+
+"In today's world, in such a large market, it is a great achievement for India to get a lower rate as compared to all these countries," he added.
+
+He also said that India has urged the United States to assist in providing it with data centre equipment as quickly as possible.
+
+"We have held discussions requesting that they authorise their companies to sell us at least USD 150 billion worth of data centre equipment, electronic equipment, GPUs (graphics processing units), computing hardware, and similar high-tech products, and to ensure that we receive an adequate supply of these items," he said.
+
+Also, the minister said that India needs the delivery of aeroplanes as domestic airlines are not receiving them on time; there are significant delays.
+
+"We have held discussions requesting the US government to assist us by engaging with their companies so that we can receive aircraft and aircraft engines sooner. This would help boost our tourism, potentially lower domestic airfares, and also lead to a reduction in international airfares," Goyal said.
+
+These remarks assume significance as India has expressed intentions to purchase US goods worth USD 500 billion in five years.
+
+In the agri sector, the minister said that India has provided calibrated concessions to certain US goods such as apples, DDGS (Distillers' Dried Grains with Solubles - an animal feed) and soybean oil.
+
+He said the ministry has received a lot of requests to open imports of animal feed as domestic prices are increasing.
+
+"India's requirement at present is 700 lakh tonnes, and we have given a quota of just 5 lakh tonnes for DDGS," he said.
+
+On the other hand, Goyal said India has secured duty concessions on several agricultural products, which will help boost exports, as the US imports these goods worth around Rs 5 lakh crore annually.
+
+India's agricultural exports to the US currently stand at around Rs 40,000 crore, of which goods worth about Rs 20,000 crore will attract zero duty once the trade deal is implemented.
+
+Indian agri goods such as arecanut, cashew nut, pine nuts, tapioca, certain bakery goods, fruit paste, pulp and juices will not attract any additional tariffs.
+
+India has not offered any duty concessions on agricultural products in which it is self-sufficient, including dairy products, cereals, oilseeds, groundnuts, genetically modified (GM) food products, starch and tobacco.
+
+The agreement also provides zero-duty access for several key Indian export sectors.
+
+These include auto components, with India currently exporting goods worth around USD 3 billion to the US, aircraft parts, textiles and smartphones.
+
+Further, generic medicines worth around USD 14 billion exported from India to the US will also face no additional tariffs.
+
+Nearly half of India's exports to the US will continue to enjoy zero-duty access, while around 70 per cent of the country's current exports to the US will attract no additional tariffs.
+
+Goyal said the negotiations took time, but India finalised the deal while safeguarding its national interests and protecting the interests of farmers, fishermen and MSMEs.
+
+On the timeline for implementation of the pacts with the US and Canada, he said both will take a few months to do the legal scrubbing.
+
+"The legal text is almost complete. Once the documents undergo legal scrubbing, both sides will be able to finalise the definitive agreement," he added.
+
+He said India has granted preferential access to US industrial goods as the country needs these products to support its manufacturing sector.
+
+India has opened up these goods under other trade agreements as well, including those with Japan, South Korea, the UK, the EU, EFTA and Canada, he added.
+
+In 2025-26, India's merchandise exports to the US edged up 0.92 per cent to USD 87.3 billion, imports from the US rose 15.95 per cent to USD 52.9 billion, and India's goods trade surplus narrowed to USD 34.4 billion (down from USD 40.89 billion in FY25.
+
+INDIA-US BTA:
+
+\----------------
+
+He said that India and the US have not discussed services as part of this interim deal.
+
+"When we discuss the BTA (bilateral trade agreement) in its entirety for a comprehensive trade agreement, we will be taking up services," he said, adding the interim deal mainly covers goods.
+
+"Other sectors which could be included (in a full BTA) are services, critical minerals, technology partnership, and various areas of our contemporary interest in global trade.
+
+"We will be discussing; our teams, soon after the New Year or Christmas vacations are over, will be engaging with their counterparts in the US and I am very confident that we will conclude the second part also at an early date," he added.
+
+Published on December 19, 2026
+
+---
+
+### 'Jo Milta Hai Le Lo’: Basant Maheshwari Warns Job Seekers Against Hard Salary Negotiations Amid Weak Job Market
+*Maumita Mitra · general, business*
+
+India's unemployment rate eased to 4.7% in November, but technology-sector layoffs and changing workforce requirements continue to raise concerns about job security and hiring opportunities.
+
+[Read full article](https://www.ndtvprofit.com/economy/jo-milta-hai-le-lo-basant-maheshwari-warns-job-seekers-against-hard-salary-negotiations-amid-weak-job-market-12485871)
+
+---
+
+### Delhi's AQI hovers at 231, cold mornings and 'poor' air quality to persist
+*India Today Science Desk · general*
+
+Delhi saw another cold December morning on Saturday, December 19, with minimum temperatures expected to settle between 5°C and 7°C.
+
+Meanwhile, the capital recorded a slight improvement in air quality, with its Air Quality Index (AQI) dropping to 231 at 9 am, placing it in the 'poor' category, according to the Central Pollution Control Board (CPCB).
+
+A man sits near a fire on a cold winter day, near Jama Masjid in New Delhi. (Photo: PTI)
+
+The reading marked an improvement of 63 points from the AQI of 294 recorded at the same time on Friday, providing some relief after several days of high pollution levels. However, with the index remaining in the poor category, the improvement is still limited.
+
+According to the India Meteorological Department (IMD), Delhi is likely to experience partly cloudy skies through the day, with the maximum temperature expected to settle at 21-23°C.
+
+Mist and shallow fog are also likely at a few places during the morning.
+
+### DELHI TEMPERATURES TO DROP
+
+Delhi's base weather station at Safdarjung recorded a minimum temperature of 8.2 degrees Celsius on Friday, December 18, marginally above the seasonal normal of 8.1°C.
+
+However, the mercury is expected to dip on Saturday, with the minimum temperature forecast between 5°C and 7°C. The maximum temperature is likely to remain between 21°C and 23°C.
+
+People walk and traffic moves on a cold morning in New Delhi. (Photo: PTI)
+
+The prevailing northwesterly winds are bringing relatively cooler air into the national capital, keeping winter conditions firmly in place. Winds are expected to blow at speeds of 5-10 kmph through the day.
+
+The chill, however, is not expected to intensify significantly over the coming days.
+
+The IMD has forecast a gradual rise of 2-3°C in minimum temperatures over the next three days, while maximum temperatures are likely to remain largely unchanged over the next five days.
+
+### WHY IS AQI IMPROVING AND WILL IT LAST?
+
+The improvement in air quality comes after relatively stronger winds helped disperse pollutants over the capital on Friday. Westerly winds prevailed at speeds of 20-25 kmph, with gusts reaching up to 33 kmph, according to the IMD.
+
+(Source: CPCB)
+
+Such winds help dilute and disperse pollutants, preventing them from accumulating close to the surface.
+
+However, their impact can weaken when wind speeds fall, particularly during winter nights and early mornings.
+
+Cold weather also creates conditions favourable for pollution accumulation. Temperature inversions, which occur when a layer of warmer air traps colder air closer to the ground, restrict the vertical movement of pollutants.
+
+Fog and shallow atmospheric mixing can further complicate dispersion. The improvement may therefore not translate into sustained relief.
+
+Commuters make their way amid low visibility due to dense fog on a cold morning, in New Delhi. (Photo: PTI)
+
+With morning mist and shallow fog forecast on Saturday and atmospheric conditions remaining seasonally unfavourable, Delhi's air quality could continue fluctuating over the coming days.
+
+The IMD expects minimum temperatures to rise gradually, but the persistence of winter conditions means pollution is likely to remain a concern.
+
+\- Ends
+
+---
+
+### Chhattisgarh Assembly Vandalism: Ex-Minister Amarjeet Bhagat, Influencer Akanksha Toppo Named In 4 FIRs
+*Oindrila Mukherjee · general*
+
+Sources said 33 individuals, along with a few unnamed associates, are now named in four FIRs, though the police statement initially named only the 21 people arrested
+
+[Read full article](https://www.news18.com/india/chhattisgarh-assembly-vandalism-ex-minister-amarjeet-bhagat-influencer-akanksha-toppo-named-in-4-firs-ws-l-10474091.html)
+
+---
+
+### Are We Set For India's First Bullet Train In 2027? Ashwini Vaishnaw Shares This Update
+*Maanya Manchanda · general, business*
+
+Railway Minister Ashwini Vaishnaw reviewed the project's progress on December 17 and directed officials to expedite the pending construction and testing work.
+
+[Read full article](https://www.ndtvprofit.com/india/are-we-set-for-india-s-first-bullet-train-in-2027-ashwini-vaishnaw-shares-this-update-12485824)
+
+---
+
+### AI to direct planes, humans to step in during emergencies? FAA's big automation push
+*Aastha Jha · politics*
+
+FAA explores AI-led air traffic control, with human supervisors stepping in during emergencies, as safety concerns mount
+
+The Federal Aviation Administration (FAA) is exploring a plan to let artificial intelligence (AI) direct aircraft at high altitudes, with human air traffic controllers stepping in during emergencies and other unforeseen situations.
+
+The proposal, being pushed by FAA administrator Bryan Bedford, is at an early stage and could take years to implement, according to a report by The New York Times.The plan marks a significant expansion of the agency’s publicly stated approach to AI, which has so far focused on using the technology to assist human controllers rather than replace them. Chris Wilbanks, deputy chief of the FAA’s air traffic division, told agency personnel at a meeting last month that the proposed model would use human supervisors on a “control by exception” basis.The push has raised concerns within the agency over the pace of automation and its potential impact on flight safety. Two senior officials were removed from their positions after expressing concerns about the AI rollout. A whistle-blower has also warned that the technology could increase the risk of mid-air collisions.
+
+### What is FAA planning
+
+According to the report, Wilbanks told officials that the agency intended to move beyond its initial AI experiments and allow the technology to direct aircraft at high altitudes.
+
+Under this approach, human supervisors would intervene in emergencies or situations that the system could not handle.The proposal goes beyond the FAA’s current AI programme, SMART, which provides rerouting recommendations to controllers to help avoid weather-
+
+### Concerns over AI rollout and flight safety
+
+The proposed expansion comes amid growing unease within the FAA over how quickly the agency is adopting AI. The rollout of SMART, a key part of the Trump administration’s air traffic modernisation effort, was accelerated this year.The system began a 90-day trial in Washington, DC, on September 21. However, the FAA cut short the trial and launched it nationally on November 10, just 50 days later.The pace of implementation has concerned experienced air traffic officials, some of whom say the system is adding to the workload of already overworked controllers rather than easing it.The November meeting took place shortly after two senior officials, Shawn McClosky, air traffic manager at the FAA’s national command centre, and LaKisha Price, the agency’s vice-president for systems operations, were removed from their positions. They had reportedly raised concerns about the speed of the AI rollout.During the meeting, Wilbanks acknowledged the challenges of the transition. He said the agency appeared to be moving from “Stage A” to “Stage C” of its planned automation process without a “middle ground” in between.He also told personnel that those who disagreed with the agency’s direction could volunteer to move to another job, according to the report.
+
+### Whistle-blower warns of collision risks
+
+The AI programme has also drawn scrutiny from whistle-blower Michael Rejent, whose lawyers raised concerns about SMART in a letter to Congress on Friday.They alleged that the system had provided unclear instructions, recommended unsafe routes and created additional layers of bureaucracy for controllers.“To put it bluntly, if the SMART system is allowed to continue injecting confusion into air traffic management processes and increasing air traffic controllers’ workloads by forcing them to clarify or correct its instructions, there is a significantly increased risk that planes will crash into other planes,” Rejent’s lawyers wrote.The FAA said it would examine the whistle-blower’s claims.The company developing SMART, Boston-based Air Space Intelligence, said the system provides recommendations, while human operators retain control over decisions.
+
+Its president of civil aviation, Bernard Asare, said every route or amendment was reviewed, accepted or declined by multiple human operators.He added that SMART “does not perform tactical air traffic control or separate aircraft”. Those functions, he said, remain entirely with human controllers and the existing systems they use.
+
+### AI push comes amid controller shortage, ageing infra
+
+The FAA’s automation plans come as the Trump administration seeks to overhaul the country's ageing air traffic control infrastructure.A nationwide ground stop last month, triggered by communication interruptions, highlighted the system’s continued dependence on a copper-wire-based network. The administration is working to replace it with fibre-optic cables. Duffy has requested $50.1 billion from Congress for major upgrades.The agency is also grappling with a chronic shortage of air traffic controllers. Staffing problems have persisted since 1981, when then-president Ronald Reagan fired thousands of controllers after a strike. Attrition and a mandatory retirement age of 56 have added to the shortage.
+
+
+---
+
 ## 18 December 2026
 
 ### Gold, Silver Rates Today: Check 24K, 22K Gold Prices In Delhi, Mumbai, Chennai And Other Cities On December 11
