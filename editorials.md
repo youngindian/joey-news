@@ -1,10 +1,178 @@
 # Editorials
 
-_Last updated: 2026-12-18 07:01 UTC_
+_Last updated: 2026-12-19 06:49 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
 
+## 19 December 2026
+
+### India’s vitamin B12 debate echoes its vitamin D story
+*The Hindu · Opinion*
+
+A little over a decade ago, India woke up to an apparent vitamin D crisis. In 2014, a widely cited scientific review in the journal, Nutrients, drawing upon studies of different population groups, estimated vitamin D deficiency among Indians at between 70% to 100%. This had followed the U.S. Endocrine Society’s 2011 guidelines, which had classified serum vitamin D concentrations below 20 ng/ml as deficient and those between 21 ng/ml and 29 ng/ml as insufficient.
+
+Thereafter, diagnostic laboratories swiftly incorporated vitamin D3 testing into nearly every health package, while pharmaceutical companies expanded their portfolio to include vitamin D3 in their product list. Somewhere along the way, the distinction between deficiency and insufficiency became increasingly blurred. Overnight, nearly the whole of India was made to believe that it has deficiency and needs supplementation. Consuming vitamin D supplements gradually became a ritual among health-conscious Indians. At a physician’s level, even marginally low laboratory readings became grounds for prescribing supplements. Pharmaceutical industry data cited in scientific literature showed that India’s vitamin D market grew from ₹298 crore in 2014 to ₹538 crore in 2018.
+
+This is a classic example, how sometimes scientific guidelines can unintentionally medicalise daily life. In fact, vitamin D deficiency had subsequently become a persistent myth, with people routinely talking about taking daily or weekly vitamin D supplements. It had subsequently become available in various formulations such as capsules, tablets, drops, solutions and even gummies and flavours. When a medical product is sold for taste and flavours such as cough syrups or rehydration solutions, it is a surrogate marker of that drug either being oversold and over marketed.
+
+Meanwhile, scientific understanding evolved. In India, some experts questioned the high prevalence attributed to vitamin D deficiency, while others argued that supplementation was unnecessary unless levels were very low or clinical signs and symptoms were present. In 2024, the U.S. Endocrine Society revised its earlier position, moved away from thresholds for sufficiency and insufficiency, discouraged routine testing and advised against supplementation beyond recommended dietary requirements for most healthy adults under 75 years. The emphasis shifted to clinical relevance and physicians’ judgement. Commercial enthusiasm, however, has outlasted scientific consensus, making vitamin D supplementation a way of life for many urban Indians.
+
+With a new survey making headlines, India may now be at the risk of repeating that experience with vitamin B12. Recent findings of the Indian Council of Medical Research’s Survey for Assessment of Markers of Population Health, Activity, Diet and Anthropometry (SAMPADA), challenge a long-standing assumption.The survey has concluded, contrary to what was believed, that India’s anaemia problem is not simply an iron deficiency problem. This warrants a fundamental rethinking of India’s anaemia control strategy. The findings clearly indicate that iron supplementation — and specially universal iron supplementation — is a wrong solution to India’s anaemia burden.
+
+[Read full article](https://www.thehindu.com/opinion/lead/indias-vitamin-b12-debate-echoes-its-vitamin-d-story/article71832167.ece)
+
+---
+
+### Christmas Myths, Zoroastrian Magi, and London’s Festive Lights
+*Deccan Chronicle · Opinion*
+
+“Christmas is coming,
+
+The cat is on the mat
+
+I think I’ll stick to humming
+
+My singing voice is flat
+
+The night is hardly silent
+
+So shut your eyes and plug your ears
+
+And pronounce “Jai Shambho!” “
+
+—From Kiss Miss Moral by BachchooOn the street next to my local tube station, the last house of a modest late Victorian terrace is known locally as The Christmas House. In early December each year its small front garden is elaborately decorated with a dolls-house style manger, statuettes of the Virgin May and Joseph, the three magi bearing gifts, reindeer, mimic snow — all lit up after dark.
+
+There’s always a small mock post box in which children are invited to post letters to Santa and there’s a collection box for contributions from passers-by, which go to a children’s charity.
+
+All over London one sees similar decorated fronts. I suppose everyone who celebrates Christmas knows that there was no snow in Bethlehem, no reindeer and certainly no conifers in the Middle East. I am told that these elements of Christmas myth were imported into Britain by Victoria’s German husband, Prince Albert. That seems somewhat mysterious as Prince Albert may have brought these to Britain but they seem to now be universally adopted symbols of Christmas — in countries whose population probably never heard of Prince Albert. Ho, how, ho?
+
+Another feature of the neighbourhood is the presence of a Jehovah’s Witness compound and meeting place. These Witnesses occasionally go door to door to pass on the good word. When I answered the doorbell to two of them, one asked “Sir, do you know about Jesus?”
+
+I said, “Of course, any man who can turn water into wine — that’s my man!”
+
+They looked at each other and left.
+
+And one day I was at ourlocal bus stop with two young black girls, in their Sunday best — obviously Witnesses. They very politely asked if they could speak to me and I said of course they could.
+
+“Do you know the Bible?” they asked.
+
+“Bits of it,” I said and before they could ask their next question, I asked them if they knew the Bible. They said they did.
+
+“OK, then, in which book of the Bible are the three Magi who brought gifts for the infant Jesus mentioned?”
+
+They looked at each other. They didn’t know.
+
+“In St Matthew,” I said and then asked them, what was the religion of the Magi?
+
+“They were Zoroastrians,” I said. “Right, an easy one: from which book of the Bible
+
+is the phrase ‘In the beginning was the Word’?”
+
+Both of them immediately said “Genesis!”
+
+“Wrong,” I said. “It’s not in the Old Testament, It’s in the Gospel of St John.”
+
+And then my bus arrived, so as I got onto it, I said: “Remember you heard it on the road to Damascus.”
+
+It is of course obvious that the custom of Christmas presents originates from the Magi bringing gold, frankincense and myrrh at Jesus’ birth. Not that the newborn infant had any use for these, but St Matthew recounts this to demonstrate that the three Zoroastrian Magi — senior priests — brought these as tribute to the divine birth. Mark, Luke and John don’t mention the Magi or the gifts.
+
+Matthew does for a very specific reason. The Roman army, encountering the Persians in battle and in settlements in the east, had in large numbers adopted the religion of Mithraism, an offshoot of ancient Zoroastrian worship.
+
+Matthew’s inclusion of Zoroastrians endorsing the coming of the Christ was clearly his attempt to reach out to the Romans, under whose occupation he lived, to embrace the messiah’s teaching as the word of a single God.
+
+The gospels of Mark and John both begin with Jesus as a preacher and don’t start with his birth in the manger. Luke mentions the birth but not the visit by the Magi. He has shepherds turning up to herald the arrival of God’s son. Perhaps he was attempting to attract rural communities, or at least cattle herders, to the Christian fold?
+
+There is no mention in Zoroastrian records or lore of any Magi following a star or arriving in Jerusalem or, subsequently, Bethlehem.
+
+Matthew’s account, probably written in 80 AD or nearabout, doesn’t say where the Magi went after handing over their presents. They couldn’t have returned to Persia, because if they did, being high priests of the religion, and there being profound respect for the Magi from the Zoroastrian population who regarded them as spiritual leaders, they would have recounted their journey led by the miraculous star which rose in the east — and indeed their acknowledgement that the son of Ahura Mazda had been born.
+
+If Matthew’s account is simply a ploy to convert Mithraic Romans, then we may conclude that no such Magi journeyed to Bethlehem. I don’t want to conclude that St Matthew fabricated the story and so have convinced myself that since no Zoroastrians in Persia are known to have converted to Christianity when the Magi returned, the three didn’t go back to Persia but wandered off or met with some fatal mishap.
+
+At any rate, even though my Zoroastrian...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/christmas-myths-zoroastrian-magi-and-londons-festive-lights-2015365)
+
+---
+
+### The human cost of unsafe mining
+*Deccan Herald · Editorial*
+
+The tragedy at West Bengal’s Chinakuri coal mine is a grim reminder of the dangers that lurk in many of India’s mines, especially coal mines. Five days after an explosion cut off the mine from the outside world, 42 bodies have been recovered, and 18 to 20 workers are feared trapped inside.
+
+The disaster has revived memories of the 1958 explosion at the same mine that claimed 176 lives. The question is whether lessons have been learnt from that and other mining mishaps, and whether adequate steps have been taken to improve safety.
+
+The Chinakuri mine, owned by Eastern Coalfields Ltd (ECL), was handed over to Innovative Mining Projects in 2025 under a 25-year contract to run its operations. Within a short period, its operations ended in tragedy.
+
+There is no paucity of laws and rules governing mine safety. They have improved over the years from the Mines Act of 1952 to the Coal Mines Regulations of 2017 and the Occupational Safety, Health and Working Conditions Code, 2020. But enforcement has lagged, and mishaps remain frequent. Coal mine deaths rose from 28 in 2022 to 54 in 2025.
+
+More than 220 people lost their lives in mining accidents between 2020 and 2024, according to government data. Most of these deaths could have been averted if safety norms had been followed. It was reportedly high methane levels in the mine that caused the explosion in Chinakuri. According to reports, workers’ warnings were ignored and the mandatory hourly methane checks were not carried out in the mine.
+
+Some officials of Innovative Mining Projects have been arrested in the wake of the disaster. But accountability must extend to everyone responsible for ensuring safety, including senior officials and ECL itself. It is reported that the exact number of people who were inside the mine is not known because no such records were kept. Workers were paid as low as Rs 500 a day for the hazardous work.
+
+Most were contract workers without statutory benefits, though compensation has now been promised. Many families, which were poor and destitute, have been orphaned by the tragedy. The government has announced a comprehensive safety audit of all mines in the country. The need is to strictly enforce safety norms, ensure accountability among mine operators, and protect workers. The disaster has again raised questions about the culture of safety in mines, and the technical and managerial capabilities of their operators.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/the-human-cost-of-unsafe-mining-4259945)
+
+---
+
+### Welfare must not be tied to the ballot
+*Deccan Herald · Editorial*
+
+Chief Minister D K Shivakumar’s proposal to restrict Karnataka’s Shakti scheme, which provides women with free bus travel, to those on the state’s electoral rolls is deeply misguided as it makes welfare conditional on voter registration. His argument that Karnataka should not subsidise women from other states is unconvincing, because Shakti already requires photo identification establishing Karnataka domicile.
+
+The proposal treats welfare as an electoral favour rather than a public responsibility, potentially excluding genuine beneficiaries. More fundamentally, the Special Intensive Revision (SIR) is intended to determine eligibility to vote, not entitlement to welfare. An electoral verification exercise cannot be repurposed as a welfare survey or an additional eligibility filter without legal authority. The two serve distinct purposes and follow different verification standards. Conflating them raises questions of fairness and constitutional propriety.
+
+Karnataka’s SIR has removed nearly one crore names from the electoral rolls. Independent studies indicate that women have borne a disproportionate verification burden, with changes in names and addresses after marriage, spelling variations, and documentation mismatches creating obstacles. Linking welfare to this process would turn administrative shortcomings into economic penalties for women.
+
+The implications extend beyond registered voters. Shakti covers girls below 18, who are ineligible to vote. Would they be denied free bus travel because their names do not appear on electoral rolls? What about elderly women whose names have been wrongly deleted or residents whose claims remain unresolved? Transgender persons, who often face greater documentation hurdles, could also be affected. A scheme promoting mobility and economic independence must not become hostage to an electoral exercise.
+
+Shakti cards only for women voters in Karnataka: D K ShivakumarThe Supreme Court has clarified, while dealing with the Bihar SIR, that deletion from electoral rolls does not automatically extinguish other rights or welfare entitlements. In ongoing West Bengal proceedings, it has sought the state government’s response to allegations of welfare denial and orally asked it to consider extending benefits to people with valid Aadhaar cards. Though no final ruling has been delivered, its observations should caution Karnataka against pursuing such a course.
+
+Admittedly, Shakti imposes a substantial fiscal burden, with expenditure approaching Rs 23,000 crore since its introduction. If rationalisation is necessary, the government should consider economic criteria to exclude affluent beneficiaries rather than arbitrarily linking eligibility to voter registration. Welfare cannot become a reward for electoral participation. Shivakumar’s proposal creates the impression that the government is more concerned with counting women’s votes than safeguarding their welfare. That is an indefensible inversion of the principles of inclusive governance.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/welfare-must-not-be-tied-to-the-ballot-4259953)
+
+---
+
+### Who’s afraid of Ambedkar? The censorship controversy surrounding 'Makkal Kaavalan'
+*Deccan Herald · Opinion*
+
+Across India, especially in Tamil Nadu, moviegoers watching Makkal Kaavalan were treated to a bizarre spectacle: at the mere mention of the protagonist’s name, the audio would be muted momentarily. Even the protagonist’s nameplate on his uniform and signature were scrubbed away. The Central Board of Film Certification (CBFC) ordered an unprecedented 52 cuts to this Tamil film before allowing it to be released in theatres. Directed by debutant Santosh Kumar, co-produced under Pa Ranjith’s Neelam Studios alongside Birla Studios, and starring K Manikandan as S Ambedkar, the titular protagonist, the film exposes the lived experiences and realities of caste in modern society.
+
+In the movie, Manikandan plays S Ambedkar, a trainee sub-inspector posted in Chethanur, who primarily deals with caste-based prejudices across the neighbouring villages. During a peace meeting between the different villages, which was dominated by dominant-caste folk and erupted into violence, he orders a lathi charge against the villagers who initiated the violence to bring the situation under control and maintain law and order. However, after the incident, when the dominant-caste folk discover his identity, they pressure him to surrender his uniform and fall at their feet to seek forgiveness. The movie navigates the socio-cultural pressure faced by the protagonist because of his birth-based identity and explores how he navigates the hurdles posed by casteism within the police force, and the system at large.
+
+Why Manikandan's 'Ambedkar' was muted by CBFC? 'Makkal Kaavalan' controversy explainedThis one scene portrays the crux of the film — whenever Dalits achieve social mobility within the entrenched caste system, don a government uniform, wield constitutional authority, proudly assert their identity, and rise above their socially prescribed position, they threaten the centuries of entrenched social stratification and privilege that certain castes have enjoyed. This shows that regardless of social progress one achieves or one’s rise to positions of relative power, authority, or economic prosperity, one’s caste identity continues to remain the defining social identifier. By blurring and muting the name of the protagonist in this film, the CBFC essentially turned a blind eye towards the erasure of Dalit identity.
+
+The excuses the CBFC offered only appeared to aggravate the situation. Officials reportedly said that attaching Ambedkar’s name to a fictional protagonist risked disturbing ‘social harmony’. If the mere mention of the name Ambedkar could disturb ‘social harmony’, it shows the precarious state of our society. ‘Social harmony’ in this context essentially serves as a euphemism for the further erasure of Dalit identity.
+
+According to Manikandan, certain officials lamented that watching the character experience such structural violence on screen might deter certain parents from naming their children ‘Ambedkar’. This proposition is dumbfounding because B R Ambedkar stood for the just treatment and equality of the downtrodden, and relegating his name to obscurity based on made-up fears does nothing but reproduce the same caste-based hierarchical system that is bent on relegating him to a ceremonial figure.
+
+Equally concerning is the CBFC’s claim that the filmmakers voluntarily accepted these cuts. Manikandan refuted this, saying that the team resisted these cuts for days on end, only to concede at the eleventh hour due to the risk of financial losses if the planned release date was postponed. Writer-filmmaker Varun Grover perfectly encapsulates this dilemma by likening the CBFC’s defence to kidnappers boasting that a family willingly paid a ransom.
+
+The Tamil Nadu State Commission for Scheduled Castes and Scheduled Tribes also demanded the full list of cuts and an explanation from the CBFC within seven days as to why the scenes and dialogues were blurred, muted, or removed entirely. The film’s censorship further amplifies its core theme; this was especially evident when Manikandan, at one of the screenings, declared, ‘My Name is SI Ambethkar’. This led to considerable backlash from intellectual circles, the general public, and members of the film fraternity. On December 9, the CBFC, after a revised censorship review, decided to backtrack on its earlier decision and allow an uncensored version of the film to be screened in theatres.
+
+This controversy is not merely about the film; it also exposes the entrenched reality of caste and the place of Ambedkar’s ideals and values in contemporary India. Even though the restoration of the protagonist’s name may offer a reprieve, it does not address the entrenched problems of caste hierarchy and social injustice. To address these issues, the Union government and the CBFC should consider the representation of marginalised communities both on screen and behind the camera, as outlined in the Oscars’ diversity principles.
+
+Karamala is Head, Department of International Relations, Peace and Public Policy, and Adala is a student of International Relations and Peace Studies, St. Joseph’s University, Bengaluru.
+
+(Disclaimer: The views expressed above are the author’s own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/whos-afraid-of-ambedkar-the-censorship-controversy-surrounding-makkal-kaavalan-4259951)
+
+---
+
 ## 18 December 2026
+
+### Sealed cover-up: on the Court and the 2025 Air India crash investigation
+*The Hindu · Editorial*
+
+On June 12, 2025, the world watched in horror as grainy airport surveillance footage tracked the fiery end of an Air India Boeing 787-8 on a scheduled flight from Ahmedabad to London Gatwick. In the preliminary report, released on July 12, 2025, by India’s Aircraft Accident Investigation Bureau, flight recorder data showed that both engine fuel control switches had moved from “Run” to “Cutoff” shortly after the plane lifted off, cutting off the fuel supply to its twin GEnx-1B70 engines. The report did not establish why this had happened, but the recorder captured one pilot on flight AI 171 asking why the cutoff had occurred and the other pilot replying that he had not done so, before the switches were moved back toward “Run”. Now, 18 months later, a three-judge Bench of the Supreme Court of India has made it clear that the judges will read the investigation report first before deciding whether it goes into the public domain. The Court will take up the matter in January 2027 after being told that the probe was in “its final stages” — a line that has been put out at intervals, perhaps to quell legitimate demands for answers.
+
+The tragedy extinguished the lives of 260 people — 241 of the 242 souls on board and 19 on the ground. Sadly, the investigation so far has been overshadowed by a troubling lack of information and communication, made worse by leaks in the western media that have fuelled one narrative: the suggestion of human involvement/pilot suicide. On the other side of the divide are pilot groups and family members who have pushed back against premature blame being placed on the crew; they have instead raised questions about possible technical or electrical issues that could have seriously affected the aircraft and its controls. Under Annex 13 to the Convention on International Civil Aviation (ICAO), aircraft accident investigations are intended to be independent, impartial and focused on improving aviation safety, with the final investigation report meant to be published. An IATA safety newsletter in 2025 also pointedly noted that 43% of accident investigations between 2018 and 2023 had failed to produce a final report. India’s air accident investigators must learn from the detailed and timely aviation accident probes conducted by the U.S. National Transportation Safety Board, and its recommendations. The “sealed cover” approach that the Court now wants raises a key concern: confidentiality intended to protect the integrity of an investigation should not become a mechanism to withhold the findings. And, judicial vetting should not become a hurdle in what is an established international accident-investigation framework. The world is watching and India cannot afford to lose credibility in its aviation safety system and regulatory functions.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/sealed-cover-up-on-the-court-and-the-2025-air-india-crash-investigation/article71831607.ece)
+
+---
 
 ### Migration policy must put people first
 *The Hindu · Opinion*
@@ -36,6 +204,21 @@ Coal was once a fully nationalised sector which was in due course deregulated wi
 
 ---
 
+### DC Edit | Lord Ram Saves NDA, For Now
+*Deccan Chronicle · Editorial*
+
+As cracks appear in the NDA ahead of Assembly elections in Uttar Pradesh, Lord Ram has been pressed into service to keep the BJP’s flock together. With a UP Cabinet minister taking to the streets against his government, the task of defusing the crisis fell to BJP leader Siddharth Nath Singh who invoked the legendary bond between Lord Ram and Nishad Raj to placate an agitating Sanjay Nishad. The Nishad Party’s longstanding demand is that the Nishads and allied riverine communities be brought under the Scheduled Castes category and their corresponding share of the OBC quota be transferred to the SC reservation pool. Despite repeated assurances from the BJP, nothing has yet been done.
+
+Mr Nishad, with five MLAs in his kitty, has reportedly demanded at least 38 seats for his outfit. Following the invocation of Lord Ram and the government’s assurance that a committee would examine the demands, Mr Nishad has called off the agitation for the time being. While the Yogi is scrambling to keep his herd together, Samajwadi Party chief Akhilesh Yadav has wasted little time. Akhilesh has thrown open his doors to Mr Nishad. The two were allies in 2018 when Mr Nishad’s son, Praveen, contesting on an SP ticket, snatched Gorakhpur from the BJP. Mr Nishad subsequently switched sides in 2019 following differences in seat-sharing.
+
+As the going gets tough for the ruling disposition, the BJP can ill afford to antagonise the Nishads and its allied groups, including Mallahs, Kevats and Bind, who constitute nearly five to six per cent of the state’s vote share. They apparently have a considerable presence in nearly 160 of the state’s 403 Assembly seats and can influence electoral outcomes in 50-60 seats, particularly in eastern and central Uttar Pradesh. The SP’s impressive performance in the 2024 Lok Sabha polls has made the situation somewhat tricky for the BJP. Much will depend on how smoothly the SP and Congress work out their seat-sharing arrangement.
+
+While the SP is trying to consolidate the OBC vote, the Congress could possibly eat into the BJP’s share in the upper-caste vote bank. Even as the BJP was heavily relying on Asaduddin Owaisi and Chandrashekhar Azad to split the secular vote bank, their stand on delimitation could become an issue among their supporters. For the Yogi, the challenge is not merely to prevent defections, but also to keep the caste calculations in the BJP’s favour. The stakes, for the BJP and Yogi Adityanath, are far greater than the loss of a few allies.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-lord-ram-saves-nda-for-now-2015327)
+
+---
+
 ### DC Edit | Trade Deals Mark Shift In Economic Policies
 *Deccan Chronicle · Editorial*
 
@@ -52,6 +235,25 @@ The challenge is now that of Indian manufacturers and traders to step up and use
 India has no trade deal with China, with whom it suffers the most in terms of trade deficit, but it is pursuing confidently the Chinese philosophy of open markets it also expressed at G20 with Mr Xi Jinping’s clear message that restricting trade isn’t the way to strengthen the global economy and that fewer barriers to international commerce was the way to go. India may be no match to China in its nurturing and support of its manufacturing industry to make goods for the world, but this attempt at free trade had to be made to offer a platform virtually free of tariffs for the benefit of India’s manufacturers and traders.
 
 [Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-trade-deals-mark-shift-in-economic-policies-2015055)
+
+---
+
+### DC Edit | Ukraine Banks On India For Russia Peace Deal
+*Deccan Chronicle · Editorial*
+
+In a meeting with Prime Minister Narendra Modi in Brussels, the Ukrainian President Volodymyr Zelenskyy declared that he is ready for de-escalation and appropriate reciprocal steps in the war which the Russian President Vladimir Putin started in February 2022. The European Union leaders who met Mr Zelenskyy in the Belgian capital — Ukraine was not invited to the G20 in Miami — also reiterated that the Indian Prime Minister is best placed to convince Mr Putin into working on a peace deal.
+
+Mr Modi’s pronouncements on the war have been consistent over nearly five years that peaceful resolution of the conflict through dialogue and diplomacy is the best way out. He had often said that he had told Mr Putin that “this is not the era of war”. How significant can an Indian intervention for peace with the Russian president be when Mr Putin has had significant support from Mr Donald Trump this week, including being given a controversial opportunity to address the G20 summit through a video link?
+
+Getting Mr Putin to accept to talk directly to Mr Zelenskyy remains the greatest challenge amid US efforts in initiating peace talks, but Mr Modi could probably attempt this at a time when the US is said to be pressuring Ukraine to reach a swift deal to end the fighting, perhaps costing Ukraine considerable territory. Of course, this must be seen against Mr Putin’s most recent statement that he expects the war to go on for at least six more months in which time he expects Russia to take the whole of Donetsk.
+
+Stuck in war in which his troops are moving at snail’s pace regarding conquest of territory and losing far more than half a million personnel in the process, Russia is also facing fierce resistance in innovative Ukrainian tactics that have to do with drones which have caused quite some damage to civilian infrastructure and oil processing facilities to the extent that Russia had to order diesel rationing.
+
+Mr Trump, unable to end the Ukraine war after having boasted that he could solve it in one day in office, has refused further funding while also cutting the supply of Patriot missiles, leaving Ukraine dependent on the support of its European allies, of whom the UK has stuck its neck out to stave off what they believe could be greater Russian designs on Europe. Ukraine and the Europeans are angry that Mr Putin has shot down an Indian call for safe passage of ships to organise food exports by sea out of Ukraine.
+
+In the absence of any progress with Russia in the matter of talks to end the war, Ukraine is forced to press on to see how much more damage its military effectiveness will inflict on Russian troops and how it can stave off further territorial losses to Russian advances . At a time when the end of the Ukraine war remains a remote possibility given Mr Putin’s obstinacy, India’s call for peace might go unheard.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-ukraine-banks-on-india-for-russia-peace-deal-2015337)
 
 ---
 
@@ -83,6 +285,37 @@ Consequently, many members had arrived either having partly achieved, or while s
 The US, meanwhile, was more focused on handling China. Hence, the Doral Declaration, when covering trade, refers also to “food weaponisation”. It seeks removal of “coercive pressure” in the trading of food, agricultural products and agricultural inputs, like fertiliser. China has in the past curtailed the...
 
 [Read full article](https://www.deccanchronicle.com/opinion/columnists/competing-agendas-rule-trumps-doral-g20-meet-2015057)
+
+---
+
+### State Polls Matter Before Delimitation Hits; Gird Up
+*Deccan Chronicle · Opinion*
+
+Larger legislatures and the follow-on of freshly drawn constituency boundaries, that is, delimitation is not the “one-done deal” that the jubilant Bharatiya Janata Party and its critics insist it is. Delimitation and the addition of constituencies will probably be finalised by 2029, when the next Lok Sabha election is scheduled.
+
+Between the time that delimitation and the anticipated gerrymandering of constituencies to accommodate the 50 per cent increase from the existing 543 seats in the Lok Sabha comes into effect, there will be state elections in 16 states, most of which are ruled by the BJP. The elections in 2027, in
+
+Uttar Pradesh, Punjab, Gujarat, Uttarakhand, Himachal Pradesh, Manipur and Goa will not be affected by delimitation. Nor will it be relevant to the polls to be held in Madhya Pradesh, Chhattisgarh, Telangana, Nagaland, Tripura, Rajasthan, Meghalaya and Karnataka in 2028.
+
+There are two reasons why delimitation will not be the prime consideration of voters in 2027 and 2028. First, voters will not have to adjust to the new delimitation reality till 2029. Second, voters will have a more immediate decision to make; should they vote for continuity or vote for change?
+
+In other words, can Congress and the Opposition damage the BJP before delimitation takes effect? And beat the odds that the Special Intensive Revision has created? The outcome of these elections are not already written in stone; not even with heavily engineered electoral rolls through the now discredited SIR process masterminded by India’s best known bureaucrat, the chief election commissioner, Gyanesh Kumar, as the Opposition believes.
+
+A serious Opposition determined to fight to present itself as the alternative and foil the conspiracies that it accuses the BJP of unrolling to keep itself in power in the long term has only one option; win every election between now and 2029. But if indeed the Congress is prepared to fight regardless of the odds, as the leading party of the Opposition, it is certainly going about it the wrong way. Its star campaigner Rahul Gandhi is so obsessed with the defeat of the Opposition’s efforts to block the Delimitation Bill that his campaign is about how elections will not be winnable in the future.
+
+For voters in the 16 states heading into elections in 2027 and 2028, the logic of Rahul Gandhi’s preoccupation may verge on paranoia, because there will be no boundary changes of constituencies or gerrymandering when they go to their polling stations. Since elections are about legitimising a political party’s claim to represent the majority as the ruling party, it is a transaction. Each individual’s vote counts, and voters know that they can barter votes to edge forward in getting their demands recognised and sometimes implemented. Delimitation is not a reward for them; it is a cost.
+
+How the BJP campaigns in 2027 will be interesting; it really has little to sell in a market that is primed to make bargains. If, the Congress and the other parties in Opposition, namely the Samajwadi Party and the Aam Aadmi Party, can focus on the immediate battle instead of being diverted with thoughts of winning the war against what they describe as BJP’s machinations, they have a fighting chance. In five of the states going to polls in 2027, the BJP is the ruling party and politically the dominant force. Out of nine states heading to elections in 2028, the BJP is either directly in power or in the ruling alliance in seven states.
+
+Anti-incumbency is the spectre that
+
+is haunting the party which is quite aware of its dipping popularity and underperformance. Voters face food inflation, joblessness, negative returns on investments in agriculture on the one hand, and rising crime, poor law and order and the inevitable instability that is tied to divisive identity politics of caste and religion on the other.
+
+In these states, the politics of carved up constituencies to serve the interests of the dominant political party, the BJP, is not the preeminent concern of voters. According to several public opinion-pre-poll surveys, voters are discontented and could be ready to make a change, if the alternative seems viable. The pity is the Opposition — the Congress and the Samajwadi Party principally in UP, the Congress and the Aam Aadmi Party in Punjab and Gujarat and the Congress in Uttarakhand, Himachal Pradesh and Manipur — are not as yet a fully operational alternative. The Congress is on a loop, saying the same things about “Vote Chori” vis-à-vis the defeat of the Opposition in blocking the 132nd Constitutional Amendment, aka the Delimitation Bill, and is blind to this fact.
+
+Having demonstrated its invincibility in beating the odds of an Opposition that could be manipulated through dubious means to get the Delimitation Bill passed and endorsed by at least eight state Assemblies where it is in power, the BJP can now preen about how clever it is to its core constituency of approximately 20 per cent of voters, as experts and...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/state-polls-matter-before-delimitation-hits-gird-up-2015291)
 
 ---
 
@@ -22380,154 +22613,6 @@ None of this lands in a vacuum. This week, the US Fed—under new Chair Kevin Wa
 Author of The Gated Republic, Aadhaar: A Biometric History of India’s 12 Digit Revolution, and Accidental India
 
 [Read full article](https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Sep/19/trump-stages-tariffs-in-the-theatre-of-endless-wars)
-
----
-
-## 19 September 2026
-
-### Continental glory: On the Asian Games 2026
-*The Hindu · Editorial*
-
-Even as Japan, known for efficiency, welcomes its third Asian Games and the first in 32 years, on Saturday, the Aichi-Nagoya Games have already earned the ‘worst ever’ tag because of accommodation and logistical issues. A country that successfully hosted two Olympics — in 1964, within two decades of suffering atomic bombings, and in 2021, behind closed doors amid the unprecedented COVID-19 pandemic — is now strangely struggling to accommodate more than 17,000 athletes and officials from 45 nations in hotels, containers and a cruise ship. Despite these issues, 501 of India’s athletes, including 267 men and 234 women, across 36 disciplines, will try to keep its flag flying high. At the previous Hangzhou Asiad, India had an impressive tally of 106 medals and was placed fourth behind China, Japan and South Korea. There is a significant drop in the number of Indian athletes, from 650-plus in 40 disciplines three years ago, following rationalisation, discouraging a mad rush because of the perks and money associated with the Asiad. Nevertheless, Indian sports authorities expect around 100 medals, which may noticeably improve the athlete-to-medal ratio.
-
-The presence of 310 debutants in the contingent signals a brighter future for the country, which has spent nearly ₹800 crore on Asian Games preparations in the last cycle. Shooting and athletics, which together field 105 athletes, should continue to be the major contributors to India’s medals tally, followed by archery, boxing, badminton, squash and wrestling. Stars including Manu Bhaker, Mirabai Chanu, Lovlina Borgohain, P.V. Sindhu, Aman Sehrawat, Tajinderpal Singh Toor, Gulveer Singh, Harmanpreet Singh, Smriti Mandhana and Jasprit Bumrah will lead India’s campaign. At 39, squash player Joshna Chinappa will be the first Indian to compete in seven consecutive Asian Games. The youngest athlete, 15-year-old cricketer Vaibhav Sooryavanshi, and the oldest, 55-year-old rider Shruti Vora, are the other attractions. Some attention will also be devoted to Indian men’s and women’s hockey teams, which will aim to win gold medals and secure berths at the 2028 Los Angeles Olympics. While India can take pride in fielding athletes in debut-making disciplines, such as mixed martial arts and teqball, it should ponder over its poor representation in swimming, gymnastics and cycling, which offer more medals and open avenues for Olympic glory. Meanwhile, the Indian men and women’s teams would be watched closely in cricket. In pushing for continental excellence, India should also remain vigilant about its deteriorating global reputation due to the sharply rising doping graph.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/continental-glory-on-the-asian-games-2026/article71480936.ece)
-
----
-
-### No hard ceilings: On the revision to EPFO wage ceiling
-*The Hindu · Editorial*
-
-The Union Cabinet’s approval to raise the wage ceiling for mandatory coverage under the Employees’ Provident Fund Organisation (EPFO) from ₹15,000 to ₹25,000, though belated, is commendable. The BJP-led government has finally responded to this long-standing demand of workers in the organised sector. Around 51 lakh additional employees may be brought under the PF fold, which has around 7.98 crore contributing members. Those in the wage slab of ₹15,000-₹25,000 will now be covered under the Employees’ Pension Scheme (EPS), 2026. Although Union Labour Minister Mansukh Mandaviya cited a government survey as the basis for the increase, the 12-year delay in implementing it should have been avoided. The Minister, who said that the average salary in private establishments was ₹23,000, should also make the survey’s findings public for a better understanding of the country’s overall wage situation. With some concerns having been raised that not every employer may be willing to make the additional contributions required after the revision, the government must ensure that all employers comply with the law.
-
-So far, the government has been silent on revising the EPS minimum pension of ₹1,000, fixed in September 2014 alongside the previous revision in the PF wage ceiling. EPFO pensioners have been demanding the hike in the minimum pension amount. Before it assumed office at the Centre in 2014, the BJP had urged the Congress-led UPA government to keep the minimum pension at ₹3,000 and index it to inflation. Yet, it has not made even a symbolic beginning towards the indexation of pension to inflation. Moreover, about 45% of the nearly 82 lakh pensioners receive ₹1,000 or less. In March 2026, the Joint Parliamentary Standing Committee on Labour reminded the government that “the existing minimum pension amount is inadequate to meet even the basic needs of pensioners particularly in the ... scenario marked by ... rising healthcare and living expenses”. Also, little is known about the follow-up to the panel’s recommendation for “an urgent and comprehensive review of the minimum pension”. The EPFO must release the findings of actuarial assessment, made by valuers in recent years. This should also be beneficial to the PF body, as EPFO CEO Ramesh Krishnamurthi observed in an interview with The Hindu in August that “there is a misconception that the [pension] fund has unlimited resources”, while ruling out the reopening of the window for higher pensions. Even if the government is unwilling to restore the pre-2014 coverage, under which all employees were covered regardless of their wages, it should consider relaxation of the restriction on the coverage. Else, many pensioners will be pushed below the poverty line.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/no-hard-ceilings-on-the-revision-to-epfo-wage-ceiling/article71480865.ece)
-
----
-
-### A homegrown innovation ecosystem is taking root
-*The Hindu · Opinion*
-
-Technologies that once arrived in India through imports are increasingly being invented at home through local research institutions, industry, and startups. Three institutional foundations of an innovation economy are now advancing together: public research, corporate research and development (R&D), and deep-tech entrepreneurship. The transformation is yet incomplete, but the architecture is finally visible. Gallium Nitride (GaN) semiconductor technologies, critical for advanced radar, space systems, and next-generation communications, are increasingly being developed domestically, helping close a strategic gap in a tightly regulated, export-controlled field. At the same time, affordable immunotherapies developed in India are expanding access to advanced cancer care and demonstrating the country’s growing capacity for biomedical innovation.
-
-Patent filings are often cited as a ready indicator of innovation. The filing numbers continue to show impressive growth. From just over 1,10,000 patent filings in 2024-25, the number grew to more than 1,43,000 in 2025-26, a 30.2% increase. Moreover, domestic applicants now account for almost seven in 10 filings.
-
-However, the sheer volume of applications does not tell the complete story. Even a modest enquiry reveals an innovation story that begins to fray at the edges. The number of patents in force in India (just over 2,40,000 in 2025) is a fraction of those in China (5.7 million), the United States (3.5 million), and Japan (2.1 million); all these are 2024 data.
-
-Related StoriesPreparing India for a true innovation-led economy
-
-India’s next challenge — from invention to global scale
-
-Deep-Tech, AI, Innovation to shape India’s future: Dr. Mashelkar
-
-This suggests low grant rates, high abandonment rates, or a combination of both. Add to this meagre commercialisation, low R&D spending — India still spends just under 1% of GDP on research and development, against about 2.4% in China and 3.5% in the U.S. — and we see how far we are from a truly technology-driven, innovation-led economy.
-
-The emerging pillarsHowever, there lies a resilient core, and shaping it are three strong and vital strands that promise to anchor India’s future. Public institutions with government support have made vital breakthroughs in long-gestation innovation. Private R&D spending exceeded that of all levels of government combined for the first time in 2024. This is expected to climb and account for 55% through 2025-26. Domestic industrial houses are beginning to reap rewards from focused and committed R&D. A maturing startup ecosystem is finding its feet beyond low-hanging service platforms, actively showcasing deep tech and complex manufacturing. That all three strands are coming of age together bodes well for India.
-
-Editorial | Innovate or be eaten: On India and an innovative ecosystem
-
-In March 2023, Defence Research and Development Organisation (DRDO) scientists at the Solid State Physics Laboratory (SSPL) in Delhi and the Gallium Arsenide Enabling Technology Centre (GAETEC) in Hyderabad announced a breakthrough in making gallium nitride (GaN) monolithic microwave integrated circuits (MMICs). The technical know-how to make these circuits, which are critical for military and defence applications, was, by widely reported accounts, refused to India under the offset provisions of the Rafale fighter jet purchase from France. The DRDO is now actively transferring the technology for GaN High Electron Mobility Transistors (HEMTs)-based MMICs to be used in 5G/6G wireless infrastructure, electric vehicles on-board chargers, and renewable energy inverter systems. India is now one of seven countries to have mastered this technology, alongside China, France, Germany, Russia, South Korea and the U.S. AGNIT Semiconductors, a spin-off from the Centre for Nano Science and Engineering (CeNSE) at the Indian Institute of Science, Bengaluru is translating homegrown GaN technology to real-world commercial applications.
-
-From implementer to innovatorWhile long-gestation R&D at public institutions is starting to pay off, there is growing optimism from academia and domestic industry-led R&D as well. The Bharat 6G Alliance (B6GA) is making rapid progress in its stated aim of contributing 10% of the global 6G patents by 2030. According to a review meeting by Union Minister for Communications Jyotiraditya Scindia, B6GA members have made more than 7,700 patent filings across 5G and 6G technologies, including over 4,400 foreign filings. But, these are applications, not yet grants or declared standard-essential patents, and their true impact remains to be seen. However, taken together with almost 3,000 technical contributions to 3GPP last year, a 15-fold increase from 2020, these figures point in the right direction. The World Intellectual Property Organization’s 2025 Patent Cooperation Treaty rankings showed that Jio Platforms Limited had broken into the top 20 international patent filers for the first time, rising more than 300 places to be placed 19th overall.
-
-Related StoriesIndia has a research blindspot: its own science system
-
-From job seekers to job creators: experts stress on innovation shift India needs
-
-Why Indian healthcare cannot function in silos: leaders weigh in
-
-While patent numbers are only a part of the story, participation in standards bodies and intellectual property ownership increasingly determine who captures value from future communication networks. India is securing ownership of critical digital infrastructure and is moving from being a standard-implementer to a standard-setting innovator.
-
-There is also a marked shift in India’s startup ecosystem. Buoyed by the government’s commitment to Research, Development, and Innovation (RDI) and private capital matched by initiatives such as the more than $2.5 billion in deep-tech commitments made by members of the India Deep Tech Alliance (IDTA), Indian startups are aiming farther and higher than before. Pixxel Space, founded by two Birla Institute of Technology and Science (BITS) Pilani alumni, is carving a niche in hyperspectral imaging technology with six satellites in orbit and a full constellation of 18 to 24 planned. The Vikram-1 low earth orbit launch by Skyroot Aerospace and the IIT Madras nurtured Agnikul Cosmos’s parallel push towards fully reusable launch vehicles promise to strengthen India’s role as a frugal space technology leader.
-
-Startups such as ImmunoACT, incubated at IIT Bombay in partnership with the Tata Memorial Centre, are expanding access to advanced and affordable health care. NexCAR19, India’s first indigenous CAR-T cell therapy, has delivered effective cancer treatment at a tenth of typical treatment costs. Leveraging the Biotechnology Industry Research Assistance Council (BIRAC) early-stage support, Bengaluru-based Remidio Innovative Solutions is at the forefront in the fight against preventable blindness, such as diabetic retinopathy and glaucoma, through smartphone enabled retinal imaging systems and AI.
-
-The direction is clearThese examples do not by themselves make India an innovation superpower but demonstrate that the three strands are coming together to weave an enduring innovation ecosystem. The GaN story illustrates the emerging innovation pipeline. Government laboratories developed the foundational capability, academic institutions nurtured the talent and research ecosystem, and startups such as AGNIT are now carrying the technology into commercial markets.
-
-However, sustaining these three strands will demand more work, from standardising tech-transfer terms for publicly funded IP and expanding examiner capacity at the patent office, to funding the translational gap between a granted patent and a first paying customer. Yet, as we look through the innovation lens, the direction is clear. India is gradually shedding its identity as a back-office service provider and strengthening the institutions that enable nations to generate their own technology, intellectual property, and industrial capabilities. The journey remains unfinished, but the contours of an innovation economy are beginning to form.
-
-Mukundan Chakrapani holds a PhD in science and a law degree and is an academic; Gaurav Jain is the founder of Hastin Research and an intellectual property rights expert helping enterprises, startups, and universities transform ideas into intellectual property. The views expressed are personal
-
-[Read full article](https://www.thehindu.com/opinion/lead/a-homegrown-innovation-ecosystem-is-taking-root/article71481820.ece)
-
----
-
-### Politics on the pitch dims title shine
-*Deccan Herald · Editorial*
-
-India’s women cricketers set a record on Sunday by winning the Asia Cup for the eighth time. However, some of the title’s sheen was taken away when Harmanpreet Kaur’s side decided to skip the presentation ceremony after the final against Sri Lanka.
-
-The team’s refusal to accept the trophy from Asian Cricket Council (ACC) chairman Mohsin Naqvi, who is also Pakistan’s Interior Minister, was a replay of what the men’s team led by Suryakumar Yadav did after winning the 2025 Asia Cup.
-
-It was then described as an expression of national sentiment following the Pahalgam terror attack. The Board of Control for Cricket in India (BCCI) has described the decision on Sunday as “institutional” and “collective”, taken in view of the prevailing political tensions. It said the women’s team was expressing solidarity with the men’s side.
-
-The Indian side has also avoided post-match handshakes with Pakistani players. India plays Pakistan in multi-nation events to avoid disqualification under the International Cricket Council (ICC) rules and in consideration of the financial stakes involved in these highly popular fixtures. If the national sentiment is to be respected, as claimed, India should avoid playing against
-
-Pakistan and be ready to pay the price for the decision. The current policy and the conduct of the players veered towards theatrics, turning a sporting triumph into an unnecessary show of bitterness.
-
-Pakistan will go to 'any extent' to defend Saudi Arabia: Army spokesman amid Houthi attacks The team earned the victory and the trophy, and to deny them the right to claim it is unjust. Coach Amol Mazumdar said the trophy did not matter because the team were champions anyway. That is a rhetorical line for public consumption and does not carry conviction.
-
-Sport is expected to unite people, not to divide them. The friction that played out in Dubai was dictated by narrow political interests. It was aimed to appease certain sections of people and is of a piece with the divisive policies practised in other areas.
-
-Sporting relations between India and Pakistan have seen better times; the politics were also in tune with those ties. When the Indian team set out for the Pakistan tour in 2004, the then Prime Minister Atal Bihari Vajpayee presented captain Sourav Ganguly a signed cricket bat with a written message: khel hi nahi, dil bhi jeetiye – shubhkamnaye (win not only the game, but the hearts too). The team did both. The dominant policy and thinking are different now, and the message is the opposite of what it was.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/politics-on-the-pitch-dims-title-shine-4151295)
-
----
-
-### A train to nostalgia: The long-haired girl on the train led me to an unforgettable school reunion
-*Deccan Herald · Opinion*
-
-On a train journey from Bengaluru to Chennai over 35 years ago, I got talking to a lady sitting opposite me. Her daughter wore her long hair in two braids. Commenting on the girl’s hair became our icebreaker, and we chatted.
-
-The lady said she was returning from Pune, where her husband was the principal of a Kendriya Vidyalaya, while she, a KV teacher herself, was posted in Chennai. So I mentioned that I had studied at the Avadi Central School in Chennai from 1965 to 1968.
-
-When I mentioned my maiden name, she got so excited and mentioned she was Saroja Miss. Oh, what joy! We would never have recognised each other under any other circumstances! I remembered her very vividly. She was our Girl Guides teacher, and immediately her image in the blue sari, with the long, collared white blouse tucked into her petticoat, came to mind. We couldn’t stop exchanging news.
-
-Growing up in those years, our thoughts never went to our teachers falling in love and marrying. Actually, I don’t know if it was a marriage arranged by their colleagues or by their family members or if these two planned it on their own.
-
-In our Avadi school, we had a maths teacher whose getup stood out, but we students never talked about it and accepted it very naturally. He always wore white pants and a grey coat and a turban (a la President Radhakrishnan).
-
-Going back to 1980s? How viral nostalgia comes with a hidden priceSome hair, neatly cut straight, peeped out at the nape of his neck. He wore ruby earrings on both lobes and the sacred ash on his forehead. He always carried an umbrella. He was a brilliant teacher and totally old school in his attire.
-
-Saroja Miss mentioned that Mr Mahadevan, the maths teacher, was her husband. Noticing my astonished look, she immediately clarified that before they got married, he got himself a normal haircut and stopped wearing his turban, and he gifted her his ruby earrings.
-
-Mr Mahadevan was perhaps a trendsetter, and I wonder if he realises that his man bun is a fashion statement of some young men today. I wonder if he grew bald or let his grey hair grow back long and if he ever wore a man bun again!
-
-Thinking of this couple fondly this morning, I hoped that life is treating them well, that they always have enough and are content with their life’s journey.
-
-[Read full article](https://www.deccanherald.com/opinion/a-train-to-nostalgia-the-long-haired-girl-on-the-train-led-me-to-an-unforgettable-school-reunion-4151297)
-
----
-
-### Don’t mess with the Machher Jhol: Why food politics may backfire in Bengal
-*Deccan Herald · Opinion*
-
-Bengalis are known all over the world for their love of fish, pujo, and politics. Several fish sellers in Kolkata courier vacuum-sealed fish to their dedicated NRI clientele, who wait for their padmar ilish (Hilsa) sitting in New York, London, or Frankfurt.
-
-So, when the Bharatiya Janata Party (BJP) stormed to power in May this year, ending Mamata Banerjee’s 15-year run at the helm, the question on many Bengalis’ lips was not about GST or governance. It was simpler, and far more urgent: how will the BJP acclimatise itself in a land where vegetarianism constituted less than 2% of the community? The doubts were not unfounded, given the BJP’s national image as a party of assertive and sometimes moralising vegetarianism, cultivated over decades by leaders who wouldn’t touch an egg, let alone ilish.
-
-If anyone doubted how seriously West Bengal took this gastro-political anxiety, the campaign trail before the elections settled the matter. Mamata Banerjee toured the state, warning that the BJP would snatch fish, meat, and eggs off every plate, turning ilish, mutton, and chingri into instruments of psychological warfare.
-
-The BJP answered the charges with a fish basket, quite literally, which was carried through the election rallies for the cameras, vouching to adapt itself to the pescatarian state. Anurag Thakur posed over a plate of fish and rice in Kolkata; Amit Shah personally vouched that nobody could tell Bengalis to change their palates. And Narendra Modi, a lifelong vegetarian, found himself accusing the outgoing government of failing Bengal’s fisheries. The Prime Minister is, perhaps, the only politician on record to campaign for someone else’s fish.
-
-BJP intensifies social media push, Nitin Nabin reviews leaders' digital outreachHowever, within a few months of the BJP coming to power in the state, a call by Bageshwar Baba for Bengalis to turn vegetarian during the annual Durga Puja created a furore. The Baba’s provocation of the Bengali psyche seemed to have backfired spectacularly, with senior leaders distancing themselves from the sentiment. The outcry from Bengalis led the state BJP president Samik Bhattacharya to publicly reject the Baba’s appeal and reaffirm that Bengalis will eat what they always have and nobody can tell them otherwise.
-
-The politicisation of food in Bengal might prove costly for its proponents because that idea fails to engage the state’s distinct religious and gastronomical landscape, where the divine is worshipped not as an entity separate from the people, but rather as one embedded in their ordinary lives. The current controversy around food choices has an allied context – an ongoing project to reposition an inclusive, cultural festival as an event with stronger religious bearings.
-
-The Shakta-Tantra religious landscape of Bengal is unique, both in terms of its practices and belief systems. If one looks at Bengal’s ancient goddess traditions, one can easily notice that the gods and goddesses chose to live amidst the people, intricately involving themselves in the lives of these people, rather than retreating to some distant, separate plane.
-
-In that sense, food is also a medium that connects the human and the divine, thereby retaining the bonds of filiality and devotion for millennia. Furthermore, the goddesses of Bengal are known to throw tantrums if their favourite foods go unserved – tantrums that, tradition warns, could lead to consequences. In such a scenario, Bageshwar Baba’s call is not only ridiculous but also deeply insensitive.
-
-Bengal’s festivals are carnivalesque in their origin and nature. And like the festivals in the state, the food is not defined by categories. It does not tether itself to the binaries of purity and profanity, vegetarian and non-vegetarian. Bengalis believe their goddesses first cleanse their palate with the bitter shukto before they sink their fingers into macch and mangsho (fish and mutton). Bengalis and their goddesses do not discriminate on the basis of food. Rather, they cook fish with spinach and vegetables, and serve it as chocchori; they cook daal with fish-head and relish it as machher-matha diye moong daal; they can even turn a modest pulao into the fish-infused murighonto.
-
-Any political or ideological narrative that comes between a Bengali and their fish is set for certain failure. Ideologies may rise and fall in the state, chief ministers may come and go, but the machher jhol will simmer on regardless. And any party foolish enough not to see this will find itself, sooner or later, thoroughly cooked.
-
-(The writer is an assistant professor at Amity University, Bengaluru. She extensively works on the religious, folk, and oral traditions of West Bengal) (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/dont-mess-with-the-machher-jhol-why-food-politics-may-backfire-in-bengal-4151289)
 
 ---
 

@@ -1,5 +1,153 @@
 # Editorials archive — 2026-09
 
+## 19 September 2026
+
+### Continental glory: On the Asian Games 2026
+*The Hindu · Editorial*
+
+Even as Japan, known for efficiency, welcomes its third Asian Games and the first in 32 years, on Saturday, the Aichi-Nagoya Games have already earned the ‘worst ever’ tag because of accommodation and logistical issues. A country that successfully hosted two Olympics — in 1964, within two decades of suffering atomic bombings, and in 2021, behind closed doors amid the unprecedented COVID-19 pandemic — is now strangely struggling to accommodate more than 17,000 athletes and officials from 45 nations in hotels, containers and a cruise ship. Despite these issues, 501 of India’s athletes, including 267 men and 234 women, across 36 disciplines, will try to keep its flag flying high. At the previous Hangzhou Asiad, India had an impressive tally of 106 medals and was placed fourth behind China, Japan and South Korea. There is a significant drop in the number of Indian athletes, from 650-plus in 40 disciplines three years ago, following rationalisation, discouraging a mad rush because of the perks and money associated with the Asiad. Nevertheless, Indian sports authorities expect around 100 medals, which may noticeably improve the athlete-to-medal ratio.
+
+The presence of 310 debutants in the contingent signals a brighter future for the country, which has spent nearly ₹800 crore on Asian Games preparations in the last cycle. Shooting and athletics, which together field 105 athletes, should continue to be the major contributors to India’s medals tally, followed by archery, boxing, badminton, squash and wrestling. Stars including Manu Bhaker, Mirabai Chanu, Lovlina Borgohain, P.V. Sindhu, Aman Sehrawat, Tajinderpal Singh Toor, Gulveer Singh, Harmanpreet Singh, Smriti Mandhana and Jasprit Bumrah will lead India’s campaign. At 39, squash player Joshna Chinappa will be the first Indian to compete in seven consecutive Asian Games. The youngest athlete, 15-year-old cricketer Vaibhav Sooryavanshi, and the oldest, 55-year-old rider Shruti Vora, are the other attractions. Some attention will also be devoted to Indian men’s and women’s hockey teams, which will aim to win gold medals and secure berths at the 2028 Los Angeles Olympics. While India can take pride in fielding athletes in debut-making disciplines, such as mixed martial arts and teqball, it should ponder over its poor representation in swimming, gymnastics and cycling, which offer more medals and open avenues for Olympic glory. Meanwhile, the Indian men and women’s teams would be watched closely in cricket. In pushing for continental excellence, India should also remain vigilant about its deteriorating global reputation due to the sharply rising doping graph.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/continental-glory-on-the-asian-games-2026/article71480936.ece)
+
+---
+
+### No hard ceilings: On the revision to EPFO wage ceiling
+*The Hindu · Editorial*
+
+The Union Cabinet’s approval to raise the wage ceiling for mandatory coverage under the Employees’ Provident Fund Organisation (EPFO) from ₹15,000 to ₹25,000, though belated, is commendable. The BJP-led government has finally responded to this long-standing demand of workers in the organised sector. Around 51 lakh additional employees may be brought under the PF fold, which has around 7.98 crore contributing members. Those in the wage slab of ₹15,000-₹25,000 will now be covered under the Employees’ Pension Scheme (EPS), 2026. Although Union Labour Minister Mansukh Mandaviya cited a government survey as the basis for the increase, the 12-year delay in implementing it should have been avoided. The Minister, who said that the average salary in private establishments was ₹23,000, should also make the survey’s findings public for a better understanding of the country’s overall wage situation. With some concerns having been raised that not every employer may be willing to make the additional contributions required after the revision, the government must ensure that all employers comply with the law.
+
+So far, the government has been silent on revising the EPS minimum pension of ₹1,000, fixed in September 2014 alongside the previous revision in the PF wage ceiling. EPFO pensioners have been demanding the hike in the minimum pension amount. Before it assumed office at the Centre in 2014, the BJP had urged the Congress-led UPA government to keep the minimum pension at ₹3,000 and index it to inflation. Yet, it has not made even a symbolic beginning towards the indexation of pension to inflation. Moreover, about 45% of the nearly 82 lakh pensioners receive ₹1,000 or less. In March 2026, the Joint Parliamentary Standing Committee on Labour reminded the government that “the existing minimum pension amount is inadequate to meet even the basic needs of pensioners particularly in the ... scenario marked by ... rising healthcare and living expenses”. Also, little is known about the follow-up to the panel’s recommendation for “an urgent and comprehensive review of the minimum pension”. The EPFO must release the findings of actuarial assessment, made by valuers in recent years. This should also be beneficial to the PF body, as EPFO CEO Ramesh Krishnamurthi observed in an interview with The Hindu in August that “there is a misconception that the [pension] fund has unlimited resources”, while ruling out the reopening of the window for higher pensions. Even if the government is unwilling to restore the pre-2014 coverage, under which all employees were covered regardless of their wages, it should consider relaxation of the restriction on the coverage. Else, many pensioners will be pushed below the poverty line.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/no-hard-ceilings-on-the-revision-to-epfo-wage-ceiling/article71480865.ece)
+
+---
+
+### A homegrown innovation ecosystem is taking root
+*The Hindu · Opinion*
+
+Technologies that once arrived in India through imports are increasingly being invented at home through local research institutions, industry, and startups. Three institutional foundations of an innovation economy are now advancing together: public research, corporate research and development (R&D), and deep-tech entrepreneurship. The transformation is yet incomplete, but the architecture is finally visible. Gallium Nitride (GaN) semiconductor technologies, critical for advanced radar, space systems, and next-generation communications, are increasingly being developed domestically, helping close a strategic gap in a tightly regulated, export-controlled field. At the same time, affordable immunotherapies developed in India are expanding access to advanced cancer care and demonstrating the country’s growing capacity for biomedical innovation.
+
+Patent filings are often cited as a ready indicator of innovation. The filing numbers continue to show impressive growth. From just over 1,10,000 patent filings in 2024-25, the number grew to more than 1,43,000 in 2025-26, a 30.2% increase. Moreover, domestic applicants now account for almost seven in 10 filings.
+
+However, the sheer volume of applications does not tell the complete story. Even a modest enquiry reveals an innovation story that begins to fray at the edges. The number of patents in force in India (just over 2,40,000 in 2025) is a fraction of those in China (5.7 million), the United States (3.5 million), and Japan (2.1 million); all these are 2024 data.
+
+Related StoriesPreparing India for a true innovation-led economy
+
+India’s next challenge — from invention to global scale
+
+Deep-Tech, AI, Innovation to shape India’s future: Dr. Mashelkar
+
+This suggests low grant rates, high abandonment rates, or a combination of both. Add to this meagre commercialisation, low R&D spending — India still spends just under 1% of GDP on research and development, against about 2.4% in China and 3.5% in the U.S. — and we see how far we are from a truly technology-driven, innovation-led economy.
+
+The emerging pillarsHowever, there lies a resilient core, and shaping it are three strong and vital strands that promise to anchor India’s future. Public institutions with government support have made vital breakthroughs in long-gestation innovation. Private R&D spending exceeded that of all levels of government combined for the first time in 2024. This is expected to climb and account for 55% through 2025-26. Domestic industrial houses are beginning to reap rewards from focused and committed R&D. A maturing startup ecosystem is finding its feet beyond low-hanging service platforms, actively showcasing deep tech and complex manufacturing. That all three strands are coming of age together bodes well for India.
+
+Editorial | Innovate or be eaten: On India and an innovative ecosystem
+
+In March 2023, Defence Research and Development Organisation (DRDO) scientists at the Solid State Physics Laboratory (SSPL) in Delhi and the Gallium Arsenide Enabling Technology Centre (GAETEC) in Hyderabad announced a breakthrough in making gallium nitride (GaN) monolithic microwave integrated circuits (MMICs). The technical know-how to make these circuits, which are critical for military and defence applications, was, by widely reported accounts, refused to India under the offset provisions of the Rafale fighter jet purchase from France. The DRDO is now actively transferring the technology for GaN High Electron Mobility Transistors (HEMTs)-based MMICs to be used in 5G/6G wireless infrastructure, electric vehicles on-board chargers, and renewable energy inverter systems. India is now one of seven countries to have mastered this technology, alongside China, France, Germany, Russia, South Korea and the U.S. AGNIT Semiconductors, a spin-off from the Centre for Nano Science and Engineering (CeNSE) at the Indian Institute of Science, Bengaluru is translating homegrown GaN technology to real-world commercial applications.
+
+From implementer to innovatorWhile long-gestation R&D at public institutions is starting to pay off, there is growing optimism from academia and domestic industry-led R&D as well. The Bharat 6G Alliance (B6GA) is making rapid progress in its stated aim of contributing 10% of the global 6G patents by 2030. According to a review meeting by Union Minister for Communications Jyotiraditya Scindia, B6GA members have made more than 7,700 patent filings across 5G and 6G technologies, including over 4,400 foreign filings. But, these are applications, not yet grants or declared standard-essential patents, and their true impact remains to be seen. However, taken together with almost 3,000 technical contributions to 3GPP last year, a 15-fold increase from 2020, these figures point in the right direction. The World Intellectual Property Organization’s 2025 Patent Cooperation Treaty rankings showed that Jio Platforms Limited had broken into the top 20 international patent filers for the first time, rising more than 300 places to be placed 19th overall.
+
+Related StoriesIndia has a research blindspot: its own science system
+
+From job seekers to job creators: experts stress on innovation shift India needs
+
+Why Indian healthcare cannot function in silos: leaders weigh in
+
+While patent numbers are only a part of the story, participation in standards bodies and intellectual property ownership increasingly determine who captures value from future communication networks. India is securing ownership of critical digital infrastructure and is moving from being a standard-implementer to a standard-setting innovator.
+
+There is also a marked shift in India’s startup ecosystem. Buoyed by the government’s commitment to Research, Development, and Innovation (RDI) and private capital matched by initiatives such as the more than $2.5 billion in deep-tech commitments made by members of the India Deep Tech Alliance (IDTA), Indian startups are aiming farther and higher than before. Pixxel Space, founded by two Birla Institute of Technology and Science (BITS) Pilani alumni, is carving a niche in hyperspectral imaging technology with six satellites in orbit and a full constellation of 18 to 24 planned. The Vikram-1 low earth orbit launch by Skyroot Aerospace and the IIT Madras nurtured Agnikul Cosmos’s parallel push towards fully reusable launch vehicles promise to strengthen India’s role as a frugal space technology leader.
+
+Startups such as ImmunoACT, incubated at IIT Bombay in partnership with the Tata Memorial Centre, are expanding access to advanced and affordable health care. NexCAR19, India’s first indigenous CAR-T cell therapy, has delivered effective cancer treatment at a tenth of typical treatment costs. Leveraging the Biotechnology Industry Research Assistance Council (BIRAC) early-stage support, Bengaluru-based Remidio Innovative Solutions is at the forefront in the fight against preventable blindness, such as diabetic retinopathy and glaucoma, through smartphone enabled retinal imaging systems and AI.
+
+The direction is clearThese examples do not by themselves make India an innovation superpower but demonstrate that the three strands are coming together to weave an enduring innovation ecosystem. The GaN story illustrates the emerging innovation pipeline. Government laboratories developed the foundational capability, academic institutions nurtured the talent and research ecosystem, and startups such as AGNIT are now carrying the technology into commercial markets.
+
+However, sustaining these three strands will demand more work, from standardising tech-transfer terms for publicly funded IP and expanding examiner capacity at the patent office, to funding the translational gap between a granted patent and a first paying customer. Yet, as we look through the innovation lens, the direction is clear. India is gradually shedding its identity as a back-office service provider and strengthening the institutions that enable nations to generate their own technology, intellectual property, and industrial capabilities. The journey remains unfinished, but the contours of an innovation economy are beginning to form.
+
+Mukundan Chakrapani holds a PhD in science and a law degree and is an academic; Gaurav Jain is the founder of Hastin Research and an intellectual property rights expert helping enterprises, startups, and universities transform ideas into intellectual property. The views expressed are personal
+
+[Read full article](https://www.thehindu.com/opinion/lead/a-homegrown-innovation-ecosystem-is-taking-root/article71481820.ece)
+
+---
+
+### Politics on the pitch dims title shine
+*Deccan Herald · Editorial*
+
+India’s women cricketers set a record on Sunday by winning the Asia Cup for the eighth time. However, some of the title’s sheen was taken away when Harmanpreet Kaur’s side decided to skip the presentation ceremony after the final against Sri Lanka.
+
+The team’s refusal to accept the trophy from Asian Cricket Council (ACC) chairman Mohsin Naqvi, who is also Pakistan’s Interior Minister, was a replay of what the men’s team led by Suryakumar Yadav did after winning the 2025 Asia Cup.
+
+It was then described as an expression of national sentiment following the Pahalgam terror attack. The Board of Control for Cricket in India (BCCI) has described the decision on Sunday as “institutional” and “collective”, taken in view of the prevailing political tensions. It said the women’s team was expressing solidarity with the men’s side.
+
+The Indian side has also avoided post-match handshakes with Pakistani players. India plays Pakistan in multi-nation events to avoid disqualification under the International Cricket Council (ICC) rules and in consideration of the financial stakes involved in these highly popular fixtures. If the national sentiment is to be respected, as claimed, India should avoid playing against
+
+Pakistan and be ready to pay the price for the decision. The current policy and the conduct of the players veered towards theatrics, turning a sporting triumph into an unnecessary show of bitterness.
+
+Pakistan will go to 'any extent' to defend Saudi Arabia: Army spokesman amid Houthi attacks The team earned the victory and the trophy, and to deny them the right to claim it is unjust. Coach Amol Mazumdar said the trophy did not matter because the team were champions anyway. That is a rhetorical line for public consumption and does not carry conviction.
+
+Sport is expected to unite people, not to divide them. The friction that played out in Dubai was dictated by narrow political interests. It was aimed to appease certain sections of people and is of a piece with the divisive policies practised in other areas.
+
+Sporting relations between India and Pakistan have seen better times; the politics were also in tune with those ties. When the Indian team set out for the Pakistan tour in 2004, the then Prime Minister Atal Bihari Vajpayee presented captain Sourav Ganguly a signed cricket bat with a written message: khel hi nahi, dil bhi jeetiye – shubhkamnaye (win not only the game, but the hearts too). The team did both. The dominant policy and thinking are different now, and the message is the opposite of what it was.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/politics-on-the-pitch-dims-title-shine-4151295)
+
+---
+
+### A train to nostalgia: The long-haired girl on the train led me to an unforgettable school reunion
+*Deccan Herald · Opinion*
+
+On a train journey from Bengaluru to Chennai over 35 years ago, I got talking to a lady sitting opposite me. Her daughter wore her long hair in two braids. Commenting on the girl’s hair became our icebreaker, and we chatted.
+
+The lady said she was returning from Pune, where her husband was the principal of a Kendriya Vidyalaya, while she, a KV teacher herself, was posted in Chennai. So I mentioned that I had studied at the Avadi Central School in Chennai from 1965 to 1968.
+
+When I mentioned my maiden name, she got so excited and mentioned she was Saroja Miss. Oh, what joy! We would never have recognised each other under any other circumstances! I remembered her very vividly. She was our Girl Guides teacher, and immediately her image in the blue sari, with the long, collared white blouse tucked into her petticoat, came to mind. We couldn’t stop exchanging news.
+
+Growing up in those years, our thoughts never went to our teachers falling in love and marrying. Actually, I don’t know if it was a marriage arranged by their colleagues or by their family members or if these two planned it on their own.
+
+In our Avadi school, we had a maths teacher whose getup stood out, but we students never talked about it and accepted it very naturally. He always wore white pants and a grey coat and a turban (a la President Radhakrishnan).
+
+Going back to 1980s? How viral nostalgia comes with a hidden priceSome hair, neatly cut straight, peeped out at the nape of his neck. He wore ruby earrings on both lobes and the sacred ash on his forehead. He always carried an umbrella. He was a brilliant teacher and totally old school in his attire.
+
+Saroja Miss mentioned that Mr Mahadevan, the maths teacher, was her husband. Noticing my astonished look, she immediately clarified that before they got married, he got himself a normal haircut and stopped wearing his turban, and he gifted her his ruby earrings.
+
+Mr Mahadevan was perhaps a trendsetter, and I wonder if he realises that his man bun is a fashion statement of some young men today. I wonder if he grew bald or let his grey hair grow back long and if he ever wore a man bun again!
+
+Thinking of this couple fondly this morning, I hoped that life is treating them well, that they always have enough and are content with their life’s journey.
+
+[Read full article](https://www.deccanherald.com/opinion/a-train-to-nostalgia-the-long-haired-girl-on-the-train-led-me-to-an-unforgettable-school-reunion-4151297)
+
+---
+
+### Don’t mess with the Machher Jhol: Why food politics may backfire in Bengal
+*Deccan Herald · Opinion*
+
+Bengalis are known all over the world for their love of fish, pujo, and politics. Several fish sellers in Kolkata courier vacuum-sealed fish to their dedicated NRI clientele, who wait for their padmar ilish (Hilsa) sitting in New York, London, or Frankfurt.
+
+So, when the Bharatiya Janata Party (BJP) stormed to power in May this year, ending Mamata Banerjee’s 15-year run at the helm, the question on many Bengalis’ lips was not about GST or governance. It was simpler, and far more urgent: how will the BJP acclimatise itself in a land where vegetarianism constituted less than 2% of the community? The doubts were not unfounded, given the BJP’s national image as a party of assertive and sometimes moralising vegetarianism, cultivated over decades by leaders who wouldn’t touch an egg, let alone ilish.
+
+If anyone doubted how seriously West Bengal took this gastro-political anxiety, the campaign trail before the elections settled the matter. Mamata Banerjee toured the state, warning that the BJP would snatch fish, meat, and eggs off every plate, turning ilish, mutton, and chingri into instruments of psychological warfare.
+
+The BJP answered the charges with a fish basket, quite literally, which was carried through the election rallies for the cameras, vouching to adapt itself to the pescatarian state. Anurag Thakur posed over a plate of fish and rice in Kolkata; Amit Shah personally vouched that nobody could tell Bengalis to change their palates. And Narendra Modi, a lifelong vegetarian, found himself accusing the outgoing government of failing Bengal’s fisheries. The Prime Minister is, perhaps, the only politician on record to campaign for someone else’s fish.
+
+BJP intensifies social media push, Nitin Nabin reviews leaders' digital outreachHowever, within a few months of the BJP coming to power in the state, a call by Bageshwar Baba for Bengalis to turn vegetarian during the annual Durga Puja created a furore. The Baba’s provocation of the Bengali psyche seemed to have backfired spectacularly, with senior leaders distancing themselves from the sentiment. The outcry from Bengalis led the state BJP president Samik Bhattacharya to publicly reject the Baba’s appeal and reaffirm that Bengalis will eat what they always have and nobody can tell them otherwise.
+
+The politicisation of food in Bengal might prove costly for its proponents because that idea fails to engage the state’s distinct religious and gastronomical landscape, where the divine is worshipped not as an entity separate from the people, but rather as one embedded in their ordinary lives. The current controversy around food choices has an allied context – an ongoing project to reposition an inclusive, cultural festival as an event with stronger religious bearings.
+
+The Shakta-Tantra religious landscape of Bengal is unique, both in terms of its practices and belief systems. If one looks at Bengal’s ancient goddess traditions, one can easily notice that the gods and goddesses chose to live amidst the people, intricately involving themselves in the lives of these people, rather than retreating to some distant, separate plane.
+
+In that sense, food is also a medium that connects the human and the divine, thereby retaining the bonds of filiality and devotion for millennia. Furthermore, the goddesses of Bengal are known to throw tantrums if their favourite foods go unserved – tantrums that, tradition warns, could lead to consequences. In such a scenario, Bageshwar Baba’s call is not only ridiculous but also deeply insensitive.
+
+Bengal’s festivals are carnivalesque in their origin and nature. And like the festivals in the state, the food is not defined by categories. It does not tether itself to the binaries of purity and profanity, vegetarian and non-vegetarian. Bengalis believe their goddesses first cleanse their palate with the bitter shukto before they sink their fingers into macch and mangsho (fish and mutton). Bengalis and their goddesses do not discriminate on the basis of food. Rather, they cook fish with spinach and vegetables, and serve it as chocchori; they cook daal with fish-head and relish it as machher-matha diye moong daal; they can even turn a modest pulao into the fish-infused murighonto.
+
+Any political or ideological narrative that comes between a Bengali and their fish is set for certain failure. Ideologies may rise and fall in the state, chief ministers may come and go, but the machher jhol will simmer on regardless. And any party foolish enough not to see this will find itself, sooner or later, thoroughly cooked.
+
+(The writer is an assistant professor at Amity University, Bengaluru. She extensively works on the religious, folk, and oral traditions of West Bengal) (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/dont-mess-with-the-machher-jhol-why-food-politics-may-backfire-in-bengal-4151289)
+
+---
+
 ## 18 September 2026
 
 ### Complex priorities: On UPI transactions, MDR charges
