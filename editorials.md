@@ -1,10 +1,221 @@
 # Editorials
 
-_Last updated: 2026-12-19 06:49 UTC_
+_Last updated: 2026-12-20 06:56 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
 
+## 20 December 2026
+
+### Old Pride, Postmodern Prejudice! Only on Netflix
+*Deccan Chronicle · Opinion*
+
+I was determined not to watch the new series based on Jane Austen’s Pride and Prejudice, only because of the endless conversation and controversy around it. Then the conversation intrigued me and I realised that to understand, I had to watch. Thus, my contrarian nature succumbed, which never makes me happy.
+
+But let’s backtrack to the controversy. There are three different teams at work here — those against, because they prefer an earlier film and/or series and those against because they are attached to the book against those who are for the new series, which mainly seems to be its makers.
+
+Because this is not just any old adaptation; it is an adaptation for the 21st century and its own needs, aspirations and apparent inability to understand history.
+
+Ooh, were my claws out right there in that sentence? Maybe.
+
+To be fair, let me backtrack a bit more. I am a student of English Literature. Many decades ago, I got a degree in it. Literature, amongst other benefits, gives you an idea of history and in today’s language, context. There have been over the years several literary criticisms of Austen, which included her feminine viewpoint and lack of historical context. The Napoleonic wars, the French Revolution were the backdrop of her life but not her novels. Militia postings are common, but Austen’s focus was on social interaction, women and feelings and ideas. Overarching all this is her humour, her sharp sometimes unforgiving characterisation of people and society: she concentrated on what she knew.
+
+Like all works of art, you can take or leave it. Ever since the novel was published in 1813, many chose to take it. The slow growing love affair between the proud snooty Darcy and prejudiced witty Elizabeth became a thing of joy for many. And in that success is perhaps the problem which we see today.
+
+Everyone is attached to their own idea or version of what a favourite story should be. Those who love the novel want that wit and sharp characterisation, no excuses made for weaknesses. Those who love various screen adaptations, want the 1995 true-to-novel script series and its outstanding actors; others love the 2005 film with its somewhat diluted version.
+
+And there are the 2026 people, who admire what the makers have done by “adapting” history and characters and the novel itself to fit into ideas of what today’s viewers will understand. In here, I find some arrogance. That people today cannot accept or even understand that in earlier times, behaviour, manners, and ideas were different from today. That they cannot comprehend that both pride and prejudice still exist in our social interactions and in the quick way in which we jump to conclusions. To me, that is what stands out in the 2026 version: the belief that people today are too stupid to understand what Austen was saying.
+
+Of course, this battle is to the benefit of the streaming service and the makers of earlier versions. Am throwing into the ring the Greer Garson-Laurence Olivier 1940 version, which was funny in a slapstickish but had its own problems.
+
+Let’s argue about everything!
+
+Now, what is wrong with this one?
+
+For one, it has sucked wit and charm out of Elizabeth Bennett; for some reason she’s always quite angry. There are scenes of her laughing away, to offset this impression, but we really don’t know what she’s laughing at. The counterpoints to her prejudices — her elder sister Jane, her friend Charlotte — are reduced in significance, especially poor Jane.
+
+The filmmakers took offence to the fact that the other three sisters were represented sharply by Austen: two were flighty and vapid and the third was untalented and full of herself. They compromised with them, but really got nowhere. But the worst reworking was of the parents. Austen is clear. The mother was a silly goose; the father funny and feckless; and they were both irresponsible parents. In the family, two elder sisters provided sensible voices and contrasts.
+
+By making Mrs Bennett partly Austen and partly post 1813-feminist, they have mangled her place in the story which sets it off-kilter. Mr Bennett’s wit has been cut back. And their relationship has been changed to a more congenial one. Both are redeemed somewhat only by the actors.
+
+Mr Darcy poor chap, far from a proud arrogant magnetic persona has become a sulky fumbling twit, not quite the subject of young girl’s dreams. But perhaps a good match for the new-fangled angry humourless Elizabeth.
+
+Unlike some commentators, I was not bothered by some roles being played by Black and Brown actors. I saw it as equal opportunity casting since the colour of the skin made no impact on this version of the story. Even Shonda Rhimes’ period drama, Bridgerton, had more racial awareness than this throwaway nod to diversity. (Also, a huge move away from Julia Quinn’s romantic novels.)
+
+One redeeming feature to me was the despicable George Wickham, only because the actor made a good transition from charming to revealing his true nature. Because even ...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/old-pride-postmodern-prejudice-only-on-netflix-2015644)
+
+---
+
+### 2026 — a mixed year for disability rights: Courts pushed forward, ministries dragged their feet
+*Deccan Herald · Opinion*
+
+As 2026 draws to a close, the ledger on disability rights in India has two very different columns. One holds courtrooms where judges refused to let ableist assumptions pass as administrative wisdom. The other holds ministries where deadlines, some set by the Supreme Court itself, quietly slipped by. It was a year of real wins and stubborn misses.
+
+Begin with the courts. In March, in Prabhu Kumar vs State of Himachal Pradesh, the Supreme Court heard an advocate with a 90% locomotor disability who had cleared the selection process for Assistant District Attorney, but was refused appointment because the recruitment advertisement capped eligibility at 60% disability. The Court held that the Rights of Persons with Disabilities (RPwD) Act, 2016, sets a floor for reservation, not a ceiling, and noted that the State had shown no basis for the 60% figure. It directed his appointment and imposed costs of Rs 5 lakh on the State. The message is plain: the percentage on a certificate says nothing about whether a person can do a job.
+
+The Court also kept up pressure on the machinery meant to enforce the law. In July, hearing the Rajive Raturi batch of cases on accessibility, it was told that several states and Union Territories still had no State Commissioner for Persons with Disabilities despite the mandate in Section 79, and that the Centre has had no full-time Chief Commissioner since 2019. The Court gave four weeks to make the appointments and warned that any laxity would be viewed seriously. This was followed by a very productive hearing in November, in which four of the 10 states where the Commissioner was absent had made the appointments and six more were directed to complete them by January 20.
+
+Courts cannot turn history into an alibi: Why delays undermine disability rightsHigh Courts added their weight. The Madras High Court directed Canara Bank to pay Rs 10 lakh to a retired employee with 75% blindness who had been denied a reservation in promotion and basic accommodations: he was forced to arrange a scribe at his own cost for promotion exams, and his repeated requests for screen-reading software went unmet. Such awards put a price on discrimination.
+
+The executive’s record is thinner. First, in February, the Ministry of Information and Broadcasting notified accessibility guidelines for OTT platforms. The draft proposed that new content be accessible within six months; the final version gives platforms 36 months, and the first compliance report is also due only after 36 months. For three years, then, a blind or deaf viewer has no assured access to new releases, and no one can track whether platforms are moving at all.
+
+Second, in November 2024, the Supreme Court held that the existing accessibility rules were advisory rather than binding and directed the Union to frame non-negotiable accessibility rules within three months. That window closed in early 2025. Nearly two years on, the rules remain unfinished, and in July this year, the Court was still asking the Centre to consider suggestions to make the drafts robust.
+
+Third, persons with Category D disabilities, which include intellectual disability, autism, specific learning disabilities, and mental illness, remain shut out of reservation in the civil services. The Central Administrative Tribunal directed that suitable posts be identified and reservation extended before the 2026 examination was notified, and the Delhi High Court declined to disturb that order. The exercise is still pending, and another cohort of aspirants has paid the price.
+
+One procedural gain is worth noting. In April, the Jharkhand High Court directed that cases of litigants and advocates with disabilities be listed on priority. Similar directions were issued by the High Courts of Meghalaya, the Nagpur Bench of the Bombay High Court, and the Odisha High Court. The Supreme Court had issued a similar circular at the end of 2025; it remains largely unimplemented.
+
+So 2026 was a year of hits and misses. Courts repeatedly told the State that disability is not a ground for exclusion; the State too often answered with extended timelines and unfinished rules. The task for 2027 is twofold. First, build on the judicial gains, so that the reasoning in Prabhu Kumar and the Madras ruling becomes the norm in recruitment and workplaces. Second, complete the long-pending promises: enforceable accessibility rules, commissions that actually function, a credible OTT timeline, and reservations for every category the law names. The RPwD Act turns ten this month. It deserves an anniversary of delivery, not another deferral.
+
+Rahul Bajaj is a practising lawyer with expertise in disability rights and IP law, and is co-founder of Mission Accessibility. He wears more hats than he can himself sometimes count @rahul400
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/2026-a-mixed-year-for-disability-rights-courts-pushed-forward-ministries-dragged-their-feet-4261142)
+
+---
+
+### Israel’s new government will be hard to topple, harder to govern
+*Deccan Herald · Opinion*
+
+Gadi Eisenkot has achieved what many thought impossible. He has removed Benjamin Netanyahu from office. However, keeping his own government in office may prove even harder. The Knesset confirmed the new coalition on 10 December by 58 votes to 50, with four coalition members voting against. The government was saved by the Arab party Ra'am, whose eight votes proved decisive, while the Joint List, the other Arab party, abstained. Thus, for the second time since 2021, an Arab party has decided who governs Israel.
+
+International reaction was swift and positive. Prime Minister Modi referred to the "Special Strategic Partnership" and to "regional peace and stability". President Trump invited Eisenkot to the United States, saying that "it was time" for Netanyahu to go.
+
+At home, however, the new government faces a difficult balancing act. Its five-party coalition brings together hardline nationalists, the ultra-Orthodox UTJ and the left-wing Democrats. It also takes office without majority public support, with a recent poll showing 47% of Israelis opposed and 43% in favour.
+
+Israel's Gadi Eisenkot announces new govt; Netanyahu on the brink of ousterFurther, the government depends on two Arab parties, which have chosen different strategies. Ra'am recognised Hamas as a terrorist organisation and accepted Eisenkot's conditions. In return, it expects a place in government and greater development funding for Arab communities. The Joint List, on the other hand, refuses to recognise Hamas as a terrorist organisation and will support the government only issue by issue. Though the Arab parties hold the balance of power, they cannot bring the government down without risking Netanyahu's return. Thus, the government is hard to topple, as Netanyahu's bloc is well short of the 61 votes needed to replace it.
+
+Netanyahu, however, will not give up easily. He lost power in 1999 and in 2021, and returned both times. He already calls himself "the next Prime Minister of Israel" on X. As Leader of the Opposition, he will exploit the coalition's differences and its dependence on the Arab parties. He has already branded the coalition a government "controlled by terror supporters". This time, though, his return will be harder. He is 77 and still faces corruption charges. In addition, the state inquiry into 7 October, whose mandate covers most of his years in office, could harm him considerably. Nevertheless, it would be unwise to write him off.
+
+The more serious threat to the government is the budget, which must pass within 145 days or the Knesset will dissolve. The coalition agreement also makes the budget conditional on first passing a law on Haredi conscription, the coalition's most divisive issue. Hardliners in UTJ may resist conscription, while other coalition partners are likely to reject continued exemptions. Thus, the government is more likely to fall through a failed budget or defections than through a no-confidence vote.
+
+Despite these risks, the government has already acted on some of its major pledges. The cabinet has unanimously approved a state commission of inquiry into 7 October. The Knesset has also repealed the laws on judicial appointments and on the Attorney General's powers, dismantling the core of Netanyahu's judicial overhaul.
+
+The government's guidelines also mark several shifts in policy. On Iran, the goal of regime change has been dropped in favour of preventing a nuclear Iran and countering its proxies. On Gaza, the government commits to Trump's 20-point plan, with Hamas's disarmament and demilitarisation as conditions for reconstruction. Israeli officials have joined Board of Peace workshops on implementing it. However, Gaza will be the hardest test. A resumption of large-scale military operations would force the Arab parties to choose between benefits for their communities and solidarity with the Palestinians of Gaza.
+
+In the West Bank, the government will abolish the Settlement Administration, set up by the previous government's far-right Finance Minister to speed up settlement growth. The changes, however, will be modest. Within a week of taking office, the government approved plans for more than 3,000 settlement homes. Foreign Minister Lapid has called violent settlers terrorists, but confronting hundreds of armed extremists could prove explosive. Further, he has ruled out a Palestinian state "in the coming years". Without a political horizon for the Palestinians, efforts to restore Israel's standing, particularly in the Arab world, will remain limited.
+
+Eisenkot has made repairing Israel's international standing, particularly with the United States, his top priority. This will not be easy. Trump has announced that US military aid will end this year, Vice President Vance has said that US policy cannot be "subservient" to Israel, and support for Israel has fallen in both US parties. However, the change of government could reverse the trend. Trump is keen to secure a West Asia legacy, and the new Democratic majority in Congress opposes Netanyahu's policies rather than Israel itself. Lapid has also pledged to expand the Abraham Accords, restart the I2U2 grouping with India, the UAE and the United States, and advance the IMEC corridor.
+
+Domestically, the picture is less encouraging. Beyond conscription, the coalition has agreed to generous funding for the Haredi way of life, much as under Netanyahu and in breach of Eisenkot's campaign promises. It also protects gender segregation in Haredi public services. Further, wherever the coalition agreements conflict, UTJ's provisions will prevail.
+
+In the near term, the greatest change may be in tone rather than substance. Eisenkot will run a sober administration in place of Netanyahu's rhetoric of "complete victory". However, Israel needs real policy change, not just a change in style. The government's survival will depend on whether it can turn shared opposition to Netanyahu into a common programme for governing.
+
+The writer is a former Ambassador of India to Egypt and former Permanent Representative of India to the Arab League.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/israels-new-government-will-be-hard-to-topple-harder-to-govern-4261029)
+
+---
+
+### Modi’s six-day blitz remakes trade
+*The New Indian Express · Opinion*
+
+It was a playful picture with a serious caption. For most of its modern history, India stood at the edge of the global trade photograph. It was wary of ambitious pacts and was stung by lopsided Asian deals. In Brussels, it stood in the middle. Nearly two decades after talks opened in 2007, India and the world’s largest single market signed an agreement that binds together close to two billion people and roughly a quarter of global GDP. It liberalises more than 99 percent of Indian exports to the EU and more than 96 percent of European exports to India. Ratification lies ahead, but the politics of diplomacy is settled.
+
+The Brussels frame was the last of the reels shot across four capitals in six days. In Prague on December 10, India and the Czech Republic signed seven agreements and pledged to triple trade within five years. In Ottawa two days later, Modi, on his first bilateral visit to Canada in 11 years, and Mark Carney concluded negotiations on a Comprehensive Economic Partnership Agreement.
+
+Canada will scrap duties on 97.77 percent of its tariff lines, covering 99.64 percent of trade by value, with signature due in 2027 and a target of about $50 billion in trade by 2030. A relationship that lately lay in diplomatic deep-freeze has thawed swiftly.
+
+On December 14, the scene shifted to Miami. On the sidelines of the G20, with Modi and Donald Trump standing behind them, Piyush Goyal and Jamieson Greer signed a joint statement on the substantial conclusion of an interim trade agreement.
+
+Eligible Indian goods are set to face a 17 percent US tariff, below several Asian rivals and a world away from the punitive 50 percent levy that loomed earlier this year. More than 1,850 product categories, worth about $16 billion in exports, will be spared additional duties, while farm and dairy lines stay shielded. Legal scrubbing and Cabinet approval remain, so this is not yet a binding pact. But after a year of tariffs, tantrums and trade threats, the direction of travel is clear.
+
+In fact, Modi has rewritten the terms of engagement. India no longer bargains defensively with one partner at a time, but from strength with many at once. The old reflex was to protect the borders. The new instinct is to choose which border to open when, on whose terms and in what order. A sectoral package in Prague, a concluded negotiation in Ottawa, an interim framework in Miami, a full-fledged FTA in Brussels: the documents differ, the intent does not. India wants European capital and technology, Gulf connectivity and North American markets, without abandoning Asia or binding itself to Washington. When tariffs are wielded as weapons, many open doors mean no single partner can dictate terms.
+
+Taking all of them together, the scale is striking. Add the earlier pacts with Mauritius, the UAE, Australia; the four-nation European Free Trade Association, the UK, Oman and New Zealand and India’s partners will produce about $67 trillion of output in 2026 on IMF projections, some 52 percent of a $128-trillion world economy. With India’s own $4 trillion, the network spans about 56 percent of global GDP; even without the unsigned American deal, the partners command 27 percent. They account for roughly two-fifths of world goods trade, excluding commerce within the EU, and are home to some 97 crore people. Count India’s 146 crore and the network embraces about 240 crore, nearly three in every 10 people on Earth.
+
+For Indian households, the gains will be felt at the shop counter and in the showroom. European wine, now taxed at 150 percent, is set to fall to 20-30 percent; beer from 110 to 50 percent; olive oil, pasta and chocolates to zero. Selected premium cars, taxed at 110 percent, will enter at 10 percent within a quota, and medical devices will cost less. For industry, the prize is larger still. Some $33 billion of labour-intensive exports—from Tiruppur’s garments to Kanpur’s leather and Surat’s jewellery—will enter Europe duty-free from day one. Textiles alone support more than 4.5 crore Indian livelihoods. Cheaper European machinery, chemicals and auto parts will lower the cost of making things in India.
+
+Yet, a photograph may flatter the rulers but the view at home is rather less flattering. In 2025-26 India’s merchandise exports were about $442 billion against imports near $775 billion, a goods deficit above $333 billion. It was partly offset by a services surplus of over $200 billion. The deficit with China alone exceeds $112 billion. It’s a reminder that assembling imported parts is not the same as owning the value chain. Market access abroad cannot compensate for costly logistics, sluggish clearances and patchy power. Small exporters need credit, testing laboratories and simpler customs, and Vietnam, Mexico and South Korea are courting the very same factories.
+
+There is an older picture behind all this. India was once called sone ki chidiya, the golden bird. Around 1700, by the economic historian Angus Madison’s estimates, it produced nearly a quarter of the world’s output. By 1820, that share had fallen to about 16 percent, and by independence to barely 4 percent. British rule reduced a great trading Bharat to a supplier of raw materials. Measured the same way, India’s share today is roughly 8 percent. Is Modi trying to restore that title? In ambition, it’s unmistakably not impossible. The golden bird grew rich by trading with the world, not by hiding from it, and these agreements rest on the belief that it can do so again.
+
+The task now is to turn promises into production lines, production lines into pay packets and pay packets into prosperity. By 2030, on the committed targets, trade with the US could reach $500 billion and with Canada $50 billion. The selfie will be forgotten within days. The picture that will matter takes longer to develop. It should reflect on the factory floors in Tamil Nadu and Gujarat, container queues at Mundra and export orders landing in small-town workshops. If that actuality fructifies, the golden bird will be more than a memory of India’s past. It will determine and define both the face and the shape of a Viksit Bharat in 2047.
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/pc/2026/Dec/19/modis-six-day-blitz-remakes-trade)
+
+---
+
+### RTI Act must not lose teeth, lest people be denied transparency
+*The New Indian Express · Opinion*
+
+On December 16, the Supreme Court ruled in Union of India vs Prabodh Saxena that there are limits to using the Right to Information Act, 2005 to access material that could impede an ongoing prosecution.
+
+John Locke, known as the father of liberalism, may have contested this judicial opinion, because his view was that a government derives its legitimacy strictly from the consent of the governed. James Madison, one of the architects of the American Constitution, enlarged on Locke’s point saying if voters are expected to act as the bosses of the country, they must be allowed to see the books. Otherwise, democracy isn’t self-rule; it’s just guesswork with very high stakes. Both, separated by about two centuries, were saying the same thing: citizens cannot exercise meaningful sovereignty if the institutions governing them operate behind a wall of secrecy.
+
+India’s RTI Act was not just an administrative reform or merely another piece of legislation promising better governance. It was, instead, a departure from the colonial concept of the State, where information was the preserve of the ruler and secrecy an instrument of authority.
+
+The citizen was expected to obey, not investigate, while the government was expected to govern, not explain. The Official Secrets Act, 1923 was emblematic of that inheritance. The challenge to bureaucratic secrecy rose from grassroots struggles in Rajasthan, particularly the Mazdoor Kisan Shakti Sangathan’s campaign for access to muster rolls and expenditure records.
+
+The philosophical tension between the two is not entirely one-sided. The Enlightenment that formulated the idea of individual liberty insisted that the State has no automatic claim over citizens’ private lives. Privacy and transparency, both essential conditions of accountable government, are not natural enemies; but they do become so when the State fails to distinguish between an individual’s right to private existence and information about the exercise of public power.
+
+This Supreme Court ruling must be seen against this background. Its argument is sound: right to information cannot become a parallel route to obtaining prosecution material that could prejudice a trial or compromise the interests of other accused. The judicial process’s integrity is a public interest. But the dilemma is that the information’s value is often unknowable until obtained. How will a citizen seeking details of a public contract know if the tender conditions were manipulated? How does a journalist asking for file notings on a government appointment know if the prescribed qualifications were diluted? How can an RTI applicant discover that money sanctioned for a village road was spent on something else?
+
+The latest concern about the people’s right to know is compounded by the Digital Personal Data Protection Act, 2023, which amended Section 8(1)(j) of the RTI Act, replacing the earlier provision governing disclosure of personal information with a broader exemption. The former allowed disclosure where a larger public interest justified it. So now, public officials and the functioning of public institutions become opaque because they are classified as personal information.
+
+This is where the philosophical distinction between the private individual and the public official becomes crucial. A person’s medical records, family correspondence and intimate affairs deserve protection. But the financial interests of a minister, the qualifications of a public appointee, the circumstances surrounding the award of a government contract or the manner in which public money is spent cannot be automatically insulated from scrutiny by invoking privacy. Holding public office does not extinguish the individual’s right to privacy, but neither does it confer an unrestricted right to conceal matters relevant to the discharge of public duties.
+
+Jeremy Bentham, the English philosopher who championed the principle of publicity in government, believed that public scrutiny was one of the strongest restraints on the abuse of power: officials behave differently when they know their actions can be examined.
+
+The RTI Act’s greatest achievement may not be the information it has disclosed, but the knowledge it has instilled in public officials that their decisions are not beyond examination. However, the murders of activists, the enormous backlog of appeals before Information Commissions, delays in appointments and the routine invocation of exemptions have weakened its effectiveness.
+
+The most dangerous consequence of narrowing the right to information is not that citizens are denied a few documents. It would be the gradual normalisation of a political culture in which the State decides what citizens need to know, rather than citizens deciding what questions the State must answer. The RTI Act must not become another law whose exceptions are more powerful than its promise. The right to privacy must not become the right of governments to keep secrets that may show evidence of subversion of democratic processes. A democracy that cannot tolerate questions is one without confidence in itself.
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/ravi-shankar/2026/Dec/19/rti-act-must-not-lose-teeth-lest-people-be-denied-transparency)
+
+---
+
+### G20 to G-nothing: All buzz, no bang
+*The New Indian Express · Opinion*
+
+Updated on: 19 Dec 2026, 7:13 pm4 min readCopiedThe necktie was devised to keep the wind out. The G20 was devised to keep economies out of crisis. Once the collar and the button took over its work, the tie became just a strip, a notion worn to satisfy social convention. The G20 risks the same fate: at best a narrow fabric of words with the pretence of action. It was born of a crisis. It may yet be remembered for sleepwalking into the next one.
+
+In December 1999, after the Asian contagion showed that a club of rich nations could no longer run the world economy alone, finance ministers from 19 countries and the European Union met in Berlin. In November 2008, with Lehman Brothers gone, George W Bush summoned leaders to Washington. Five months later in London, the G20 did propelled action, something it has rarely done since. Leaders pledged an additional $1.1 trillion through the IMF and development banks, coordinated stimulus and created the Financial Stability Board. Pittsburgh 2009 crowned it the premier forum for international economic cooperation. The world did not slide into a second Great Depression.
+
+That was the G20 at its finest. It was also the exception. Once the crisis receded, the agenda expanded and the fabric frayed. The Pittsburgh summit committed members to phase out inefficient fossil fuel subsidies over the medium term. The pledge was reaffirmed at summit after summit for 16 years. In Johannesburg last November, the declaration did not mention it at all.
+
+The medium term, it turns out, is diplomatic shorthand for never. Developed countries promised $100 billion a year in climate finance by 2020 and, by the OECD’s count, got there in 2022.
+
+The developing world’s needs run into trillions. The G20 has endorsed every transition, but financed few. Debt relief tells the same story. The Common Framework, meant to restructure the unpayable debts of poor countries, has been repeatedly mentioned and forgotten.
+
+Nations mulled whether the operating system of global governance needed an update, and grand declarations followed. Johannesburg pledged a more representative UN Security Council, but amending the UN Charter requires ratification by two-thirds of members, including all five permanent members, whose privileges are at stake. A communiqué can endorse reform; it cannot enact it. None of this is hidden. The G20@20 review, published a year ago, found that three-quarters of members believe the group’s effectiveness has declined.
+
+Miami strips away even low expectations. The American presidency’s agenda reads like a domestic platform: growth and deregulation, emerging technologies, energy security. Climate change and development are absent. The heads of the UN, IMF and World Bank were not invited. Volodymyr Zelenskyy was off the list while Vladimir Putin joined by video. The venue is a golf resort owned by the host.
+
+Irony is a permanent invitee at summits. In 2023, the Delhi G20 made the African Union a permanent member to give Africa a fuller voice. In Miami, the G20 met without South Africa, a founding member—last year’s presidency barred by this year’s host. With the continent’s only member in its own right shut out, Africa is heard only through the union, represented by Kenya’s William Ruto.
+
+Consensus arrived on one subject this year. Of the five ministerial meetings under the US presidency, only the one on AI and emerging technologies ended with every member backing the full text. Washington wants to win the race, Beijing wants freedom from American chips, Brussels wants rules, and the rest risk becoming rule-takers. The New Delhi declaration of 2023 promised responsible, human-centric AI. Three years on, the contest is over compute, chips and military advantage. The G20 has words for it. It has no framework. The G20 has no charter, no secretariat and no enforcement power. But informality was meant to make action easier, not inaction costless. It has become an alibi. Performative!
+
+Inside the hall, some said as much. Brazil’s Lula da Silva likened the G20 to a man who loses his keys on a dark street but looks for them under the lamppost, because that is where the light is. Mark Carney warned that AI-driven cyberattacks are a looming crisis. Narendra Modi asked that GDP be redefined as growth that delivers for people. Did any of the thoughts find their way into the communiqué?
+
+The Doral Declaration, released Tuesday, answers that question with slogans: a “back-to-basics” approach and “making the G20 great again”. It is silent on climate change, UN reform and the wars in West Asia and Ukraine. It inducts its Section 301 agenda—forced labour and over-capacity. AI is rebadged as “superintelligence”, but on how to govern it, members agreed to disagree and “will each develop our own policies”. Energy got the same treatment. China fought to ensure a passage loosening the most-favoured-nation principle was dropped. Brazil refused to sign at all. The forum calls itself consensus-based, yet adopted the text anyway.
+
+The value proposition of the G20 is illuminated by its communiqués: long on promises, short on follow-up, and drafted so that nobody is to blame when nothing happens. The tie knotted in Washington and tightened in London has been loosened, one summit at a time. It still hangs at the collar for the photograph. It no longer holds anything together.
+
+The next crisis may arrive as a debt cascade, a semiconductor blockade, a cyberattack or a climate shock to the food supply. In 2008 the G20 rose to the occasion because it had no choice. The danger now is that the G20 is so lost in optics and verbiage that it may not recognise the next crisis even after it lands into it.
+
+The largest economies, the narrowest ambitions. It could yet be known as G-nothing.
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Dec/19/g20-to-g-nothing-all-buzz-no-bang)
+
+---
+
 ## 19 December 2026
+
+### Safety undermined: on the Chinakuri mine disaster
+*The Hindu · Editorial*
+
+Extracting coal from an underground mine, where highly inflammable methane trapped in the seams is released as the coal is cut, is among the most hazardous of occupations. Coal is often loosened with controlled explosions, which makes prior gas testing before every blast a matter of life and death for miners. In 1958, an explosion in pits No. 1 and 2 at the Chinakuri colliery near Asansol, West Bengal, killed some 175 miners and provided lessons. Nearly 70 years later, it appears few were learned. An explosion on December 13 at the No. 3 pit at the same colliery has so far killed 42 miners, and between 15 and 20 are still missing. The 1958 tragedy led to India’s First Conference on Safety in Mines, which called for surprise inspections during afternoon and night shifts, safety committees at large mines, and inspections by workers’ representatives. The December 13 blast was during the second shift. Workers allege that they had warned of heavy methane, yet men were sent in. The contract workers’ union says its December 11 request for an urgent safety inspection went unheeded. Another union leader alleges that the main fan was down for about seven hours while blasting went on. If the main fan stops, work should stop. Eastern Coalfields Limited (ECL) which owns the mine, says that these allegations were never conveyed to its management. The mine is operated by a contractor, Innovative Mining Projects, which took over in June 2025.
+
+Chinakuri is reported to be a Degree III gassy mine, the highest gas category. The rules require at least 19% oxygen wherever men work, and no more than 0.75% methane in the return air and 1.25% anywhere in the mine. After the blast, carbon monoxide reportedly reached 2,000 ppm, against a limit of 50 ppm. Preliminary autopsies on seven bodies found carbon monoxide poisoning to be the main cause of death, along with blunt-force injuries. Seven linked to the operator have been charged with culpable homicide not amounting to murder. Each bereaved family has been promised ₹99 lakh. But hefty compensation and blaming a private company will not suffice. Deaths in Indian coal mines rose from 28 in 2022 to 54 in 2025, and contract workers made up 53% of last year’s toll. The ECL cannot outsource its responsibility along with the work, and the safety regulator, DGMS, must pinpoint the lapses and also answer for its failure in oversight. Every worker needs a tracked entry record and the right to stop work over safety without losing pay, and continuous gas sensors must cut power to machinery and trigger evacuation automatically. A nationwide safety audit of mines has been ordered. Chinakuri must once again set off a major upgrade of mine safety.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/safety-undermined-on-the-chinakuri-mine-disaster/article71831576.ece)
+
+---
 
 ### India’s vitamin B12 debate echoes its vitamin D story
 *The Hindu · Opinion*
@@ -91,6 +302,58 @@ If Matthew’s account is simply a ploy to convert Mithraic Romans, then we may 
 At any rate, even though my Zoroastrian...
 
 [Read full article](https://www.deccanchronicle.com/opinion/columnists/christmas-myths-zoroastrian-magi-and-londons-festive-lights-2015365)
+
+---
+
+### Has Mandir-Masjid Politics Reached Its Electoral Limit?
+*Deccan Chronicle · Opinion*
+
+In the grand theatre of Indian democracy, the marriage of religion and politics has long been treated by practitioners as the ultimate trump card — an emotional solvent capable of dissolving economic discontent, administrative failure and caste fragmentation in a single stroke.
+
+With the 2027 UP Assembly elections on the anvil, the familiar choreography of faith is once again in full display. An attempt is being made to revive the Mathura temple issue; endless polemics dissect Akhilesh Yadav’s recent visit to the Ram Mandir in Ayodhya alongside Rahul Gandhi’s campaign launch and visit to the Banke Bihari temple in Mathura; and the issue of chanda chori at the Ayodhya shrine is back on the forefront. Yet, amidst this clamour of competitive religiosity, a fundamental question confronts our polity: is the mixing of religion and politics still as potent an electoral card, or has the old mandir-masjid script finally run into the law of diminishing returns?
+
+To pose this question is not to deny that India is overwhelmingly a religious country, where faith permeates the rhythms of daily life. Moreover, historical Hindu-Muslim frictions have undeniably existed — exploited systematically by political parties over decades, whether through cynical ‘minority appeasement’ or aggressive ‘majority consolidation’. It is for this reason that in a deeply devout society, cultural pride and religious identity will always remain sensitive issues that skilled demagogues — on all sides of the political spectrum—can periodically prod.
+
+However, politics is a relentless consumer of novelty, and symbols lose their mobilising potency once their primary objective has been fulfilled. For over three decades, the Ram Janmabhoomi movement served as the emotional fulcrum around which north Indian politics revolved, culminating in the consecration of the grand temple in Ayodhya.
+
+Having built the temple in Ayodhya, can the same emotive template be endlessly recycled at Mathura or Kashi with identical electoral dividends? The evidence suggests otherwise. Even in the 2024 Lok Sabha elections, voters in Faizabad — the very constituency housing Ayodhya — delivered a sobering message that spiritual devotion does not automatically translate into blind electoral allegiance.
+
+To my mind, what we are seeing is a quiet yet structural shift in the nature of voter grievances. The everyday anxieties of the Indian citizen — particularly our vast, restless youth — are overwhelmingly secular and material in character. This is not to argue that governments are unable and unwilling to deal with these concerns, nor is it an indictment of any one particular government.
+
+It is about the nature of democratic expectations.
+
+The record of governments is not an absolute polarity, good or bad; but democratic expectations are not hostage to a government handout of achievements. In UP, for instance, many voters believe that there has been verifiable economic development, infrastructure expansion, and improved law and order.
+
+Yet whether the glass is half full or half empty is for the voter to judge.
+
+Against every achievement touted by the government, unfulfilled expectations and persistent grievances still matter.
+
+Look beneath the surface of Uttar Pradesh’s headline economic numbers, and this become evident.
+
+Periodic Labour Force Survey (PLFS) averages mask underemployment, and granular labour data shows that nearly 30 percent of the state’s 6.74 crore youth are neither in education, employment, nor training. Worryingly, unemployment rises sharply with education: 13.2 percent of young male graduates and a staggering 23.4 percent of young female graduates are unemployed, while urban youth joblessness hovers around 16.8 percent. Meanwhile, in the rural areas, agricultural wages remain below the national average—like-for-like rural wage growth has fallen to barely 3.09 percent, falling well behind rural inflation of 4.83 percent, thereby leaving real wages in negative territory (-1.66 percent). When a young graduate in Prayagraj faces leaked examination papers and a farm labourer in Purvanchal watches real earnings shrink, religious emotiveness has a far diminished appeal.
+
+Consider, too, the recent attempt to manufacture religious polarisation in the south over the lighting of the Karthigai Deepam atop the ancient Deepathoon stone pillar in Madurai. Despite fierce legal battles, Supreme Court interventions, and intense political rhetoric attempting to frame a century-old ritual dispute as an existential battle for faith, such imported templates struggle to gain decisive electoral traction in a society anchored in Dravidian social justice, welfare delivery, and linguistic identity. You cannot easily transplant the political grammar of the Gangetic plain onto soil shaped by entirely different historical currents.
+
+All political parties must deal with the possibility of a transformative political earthquake where a Hindu and a Muslim, or a Brahmin and a Dalit,...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/has-mandir-masjid-politics-reached-its-electoral-limit-2015619)
+
+---
+
+### Punjab Murder Onus On Centre; Kuki-Zo Join Ramlila March
+*Deccan Chronicle · Opinion*
+
+Last week’s daylight killing of Punjab Congress leader Kamal Kishore Sharma outside the party office in Chandigarh has provided further ammunition to the Congress to target the Bhagwant Singh Mann government ahead of the forthcoming Assembly polls. While the Aam Aadmi Party is predictably the chief target of attack for the deteriorating law and order situation in the state, the Union Home ministry cannot escape responsibility either in this particular instance. Mr Sharma was murdered in the Union Territory of Chandigarh which is under the direct administrative control of the Centre.
+
+The responsibility of the overall administration here, including oversight of law and order, rests with the Union home ministry. In fact, the Chandigarh police chief and the Home secretary are appointed by the Centre while the governor Gulab Chand Kataria has a dual role both as Punjab governor and executive head of Chandigarh. The Aam Aadmi Party government has reason to be worried following Mr Sharma’s murder as incidents of gang warfare have been on the rise for some time now and the issue has emerged as a major talking point in the Opposition’s poll campaign. In the case of Mr Sharma’s murder, the Congress has accused the Punjab police of negligence for its failure to act on the threats received by the deceased leader. Mr Sharma was the Mohali District Congress Committee president and the Punjab police is responsible for law and order in Mohali.
+
+When the Bharatiya Janata Party picked Vishnu Deo Sai and Mohan Charan Majhi, both tribal leaders, as chief ministers of Chhattisgarh and Odisha, respectively, the appointments were seen as a special outreach by the party to the Scheduled Tribes. If the brewing anger among the adivasis in these states is any indication, these appointments have proved to be an empty gesture. The adivasis in Chhattisgarh are up in arms and the manner in which they stormed the state Assembly building last week was a warning to both the state and Central governments that it is not sufficient to give positions to tribals but it is equally important to address their grievances. The adivasis have been pressing for the implementation of their demands, including 32 per cent reservation in government jobs, for several months but the government’s lack of response led to the volatile situation witnessed last week. There are similar reports of tribal unrest from other states as well but all these have gone unreported by the mainstream media. Last week, the “Chalo Delhi” march, organised by the Akhil Bharatiya Adivasi Vikas Parishad, which started in Nashik on December 1, concluded with a rally at Delhi’s Ramlila Grounds. Representatives from Manipur’s Kuki-Zo organisations also joined the march along with adivasi leaders from other states. Demands included protection of land and forest rights, a separate religious identity for tribals and reservation safeguards. This, too, went unnoticed by the media.
+
+Though there was clarity in the Bihar Congress about snapping ties with the Rashtriya Janata Dal, there is division in the party ranks about aligning with the Prashant Kishor-led Jan Suraaj Party. There is a section in the Congress which favours an alliance with Mr Kishor as it believes that this partnership would serve their interest since the Jan Suraaj Party is a new outfit and has the potential to attract younger voters. However, Rahul Gandhi is not too keen on tying up with any party at this stage. Besides the fact that Rahul Gandhi and Prashant Kishor have had serious differences in the past, the Congress leader is learned to be of the view that replacing one set of crutches with another will not help the party organisation. It is argued that since the next Lok Sabha election is still two years away, it is best that the Congress utilise this time to strengthen the organisation, which is known to be virtually non-existent today. The party can take a call on any new alignment closer to the election once it has a fair idea about its strength, it was pointed out.
+
+It was Sanjay Gandhi’s 80th birth anniversary on December 14. Maneka and Varun Gandhi were at Shanti Van to pay homage to him. However, there was total silence from the Bharatiya Janata Party on this occasion. The BJP is clearly wary of paying tributes to Sanjay Gandhi given his role during Emergency and also the fact that he had no association with the party. However, his widow and son were welcomed into the party. Maneka was a BJP MP and was also a Union minister while Varun has served three terms in the Lok Sabha as a BJP MP. He was denied a ticket in the 2024 general election. Unlike the BJP, the Congress, its various state units and frontal organisations did not shy away from paying tributes to Sanjay Gandhi. Senior Congress leaders Kamal Nath and Ashok Gehlot were among those who posted on X. The Gandhi family may be a divided house but the Congress did its bit to mark this occasion.
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/punjab-murder-onus-on-centre-kuki-zo-join-ramlila-march-2015605)
 
 ---
 
@@ -22297,322 +22560,6 @@ Jyoti Punwani is a senior journalist.
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/dara-singhs-remission-drama-and-the-burning-that-still-scars-indias-conscience-4153551)
-
----
-
-## 20 September 2026
-
-### Antidote to drugs: On the counterfeit medicine racket in Bengaluru, Karnataka
-*The Hindu · Editorial*
-
-With the recent bust of a counterfeit medicine racket in Bengaluru, a public policy issue with broad ramifications for health care in the State has emerged. Centered around Bengaluru, relabelled or fake drugs, including cancer drugs, injections used in the ICU, were supplied to more than 90 hospitals and clinics across the State. The lid was blown off this elaborate scam after incidental raids, near Bidadi in Karnataka on August 18, found suspected fake drugs and expired drugs at a farmhouse which was an unlicensed unit. The consignment had a label value of ₹5 crore. Investigators said that the farmhouse was used in an illicit drug operation — involving the repacking of fake and expired drugs as fresh consignments, with altered expiry dates, and as expensive, imported branded drugs — which were then sold at massive discounts. The State later formed a Special Investigation Team to trace the wider network. While exploring the distribution mechanism, investigators found that the network had been supplying these drugs to over 90 hospitals in the State, in cahoots with a pharmacy in Bengaluru, indicating that a network was thriving well before the bust. A few persons have been arrested and the police are on the tail of another who is not in the country at present. The impunity with which the scamsters were operating is an indication of the unreliable scrutiny of the quality of drugs in the market. The biggest concern, however, is patient safety, given that these are drugs that can save lives and are marked out for time-sensitive usage. Also being examined are possible inter-State links, as investigators have launched a complete review of the supply chain. The illicit channels through which private hospitals bought and used these drugs, including possible complicity in the private hospital network, are under scrutiny.
-
-With alarming regularity, issues to do with poor quality, spurious, fake or expired drugs hit the headlines in India. For a nation that zealously aspires to become the ‘pharmacy of the world’, India struggles to match its ambition with adequate and stringent monitoring and quality control systems. The question of drug quality is particularly significant as fake or spurious drugs can cause immediate adverse reactions, lead to severe disabilities, and even death. Recent incidents of contaminated cough syrups causing deaths, not only in India, but across the world, have further highlighted these woefully inadequate systems and consistently dented the pride of the “Make in India” campaign. Irrespective of whether India becomes the pharmacy of the world, there is a pressing need to make sure that drugs and medical supplies made in the country fulfil the highest quality standards.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/antidote-to-drugs-on-the-counterfeit-medicine-racket-in-bengaluru-karnataka/article71480878.ece)
-
----
-
-### A Poster, A Probe And IIT Mandi’s Golden Chance To Define A Standard
-*Deccan Chronicle · Opinion*
-
-IIT Mandi has ordered an inquiry into a poster displayed on campus during Janmashtami celebrations on September 4. The poster described the four varnas in functional terms. Brahmanas were to spread God’s message. Kshatriyas were to protect society and spirituality. Vaishyas were to drive the economy and support others. Shudras were to serve the higher classes. The institute has since confiscated the poster and decided to refer the matter to the police after its fact-finding exercise. The nine-member committee, headed by Prof. Viswanath Balakrishna, includes six members from the institute’s reservation cell. It has not yet identified the student who put up the poster.
-
-Director Laxmidhar Behera has said the poster was a student-led initiative and that he had not seen it before the controversy. He has also said that the institute stands firmly against caste discrimination. He has pointed to his long association with the Bhagavad Gita and Iskcon, which he says strongly opposes caste discrimination, and explained varna in terms of guna and karma rather than birth. That defence deserves to be considered. The guna-karma reading of varna is a genuine Gaudiya Vaishnava position. If varna is understood as temperament and vocation rather than hereditary rank, the poster could be defended as theology rather than bigotry.
-
-However, that defence has a real limit. Whatever the tradition intends, the poster did not present a claim about temperament. It presented a claim about class, in the language of “higher classes” and who must “serve” them, tied to birth categories that Indian law and Indian social memory treat as a hierarchy of status rather than a distribution of aptitude. A theological reading available to a scholar is not automatically the reading a poster communicates to students walking past it. In other words, the institute’s defence explains what the tradition can mean. It does not establish what the poster, as displayed, did mean.
-
-That brings us to the more useful question. In January 2026, the UGC notified regulations requiring higher education institutions to establish Equity Committees and formal mechanisms for addressing discrimination. The Supreme Court subsequently put the regulations in abeyance, and the Centre later told the Court that they were being reconsidered. The legal position, therefore, remains unsettled. Even so, that uncertainty does not make the underlying institutional responsibility disappear. Caste discrimination in higher education is not a hypothetical concern. The regulatory push itself emerged from wider concerns about discrimination and exclusion on campuses. A public institution cannot reasonably wait for every regulatory question to be settled before deciding what standards of equality, dignity, and non-discrimination it should apply to its own campus.
-
-Indeed, IIT Mandi’s own reservation cell serves as a redressal mechanism for SC, ST, OBC, and PwD students and employees, including complaints of caste-based harassment, humiliation, and discriminatory behaviour. Its chairperson, Prof. Viswanath Balakrishnan, is also heading the current fact-finding committee. Against this background, the present inquiry becomes particularly important. The institute has moved beyond distancing itself from the poster. It has confiscated the material, begun a fact-finding exercise, and decided to involve the police. That is a significant response. However, identifying the person responsible is only one part of the problem.
-
-The first question, therefore, is who created and approved the poster before it was printed and displayed, and whether any existing approval process for student events was followed. The preliminary finding that the Janmashtami programme was organised by students rather than by an institute department is relevant. However, it does not by itself settle the question of institutional responsibility.
-
-The next question is whether any faculty member was consulted about, or aware of, the poster’s content before it was displayed. This is a fair question to ask, not an accusation to presume the answer to. It should be answered by the inquiry rather than left to public speculation.
-
-More broadly, the institute needs to establish whether this was an isolated lapse or whether its procedures allow potentially discriminatory material to appear in student activities without adequate oversight. This does not mean students should be prevented from discussing controversial ideas. A university must allow such discussion. The real issue is whether there is a meaningful distinction between discussing a contested idea in an academic setting and presenting a formulation that appears to assign different social worth and obligations to people based on caste.
-
-That distinction becomes even more relevant because IIT Mandi has faced another controversy in recent months over a conference involving the Bhagavad Gita, Ayurveda, and reincarnation. The institute denied allegations that students were compelled...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/a-poster-a-probe-and-iit-mandis-golden-chance-to-define-a-standard-1989126)
-
----
-
-### An AI-free Ode To The Eighties
-*Deccan Chronicle · Opinion*
-
-I found the recent trend of almost everyone on social media doing their ’80s look most perturbing. For me, the high point of the ’80s was that it was gloriously free of this bunch.
-
-I present below a moving anecdote about what the real ’80s was like for those who actually lived it, you wannabes.
-
-One of the greatest boons of the ’80s — other than the fact that vanity wasn’t as widespread — was that there were no mobile phones. (Come to think of it, it’s the latter that created the epidemic of the former.) Unless, of course, you were Krishna or Chiranjeevi, and had a make-believe one made of a cigarette pack and a transistor aerial, into which you kept shouting ‘over’ over and over.
-
-I speak of a Saturday night — and Saturday Nights were big back then — when we were all gathered at the usual friend’s place. That a large group made up exclusively of hormonal young men meant that we had each — surreptitiously — tried to take a girl to the discotheque and failed. And were now hanging out together like this was our first choice. All of us except one, that is.
-
-As we wondered where the crowd favourite was — secretly burning up that he may have found a date and gone off to the disco — the phone rang. (And this was a real telephone, mind you. One that did the only job it was meant to do.)
-
-It was our missing friend.
-
-“Hello, it’s me, come immediately, I’m being beaten...” was his short, clear, and not entirely surprising message. (Because our friend — let’s call him DB — had a reputation in the city for being a fairly regular beatee.)
-
-That’s all we needed.
-
-All adrenaline-pumped seven of us left our drinks as is, rushed out, jumped into the lone Premier Padmini (with floor-shift gears and a multi-branch exhaust, mind you) and vroomed off to our friend’s rescue. As the owner/driver of the car, made a screechy left turn on to the main road, his newly installed radial tyres showing impressive grip, we realized we had a tiny problem. We didn’t know where MB was. In our enthusiasm to swing into action, we had forgotten to ask him where he was being beaten (as in the location, not which parts of his body, which by his tone we had gathered were being covered comprehensively). And our very efficiency that had resulted in the coordinated fireman-style-double-quick response, had, alas, resulted in no one being around to pick up MB’s second call in which he had hoped to tell us where he could be located. (Of this, we knew only later, as you can understand.)
-
-Our friend’s accosters, a considerate group for people who beat up people, had granted him permission for a second call and even lent him a fifty-paise coin to make it. And waited patiently outside the telephone booth for him to finish his call, so they could take a breather before resuming the old-style Madras thulping that had been halted to facilitate the call.
-
-Obviously, we didn’t find our friend that night. What we lacked in direction, we did make up in intensity, though, driving round and round Nungambakkam High Road, Chamiers Road and Dr Radhakrishnan Road, which, to our mind seemed like the most likely venues for our friend’s beating.
-
-We searched in vain. We even bought some more rum on the way. We couldn’t find any cola that late. But we drank the rum anyway. We cried. We spoke of our friend’s bravery, good looks, his many exploits and how, like a cat, he had nine lives of which only seven, by our count, had been used up, and how therefore there was no cause for worry. And finally, exhausted, we went to an all-night café and ate kheema dosa.
-
-Our friend did make it.
-
-When we visited him the following evening (we needed time for our hangovers to dissipate), though he wasn’t his usual ebullient self, which was to be expected, his body didn’t show any concerning signs of wear and tear. We had a bit of rum on his terrace and he was as good as new.
-
-‘I am meeting those fellows for a compromise tomorrow,’ he said, as we were leaving.
-
-Why would someone who had been beaten want a compromise, we wondered.
-
-Apparently, by compromise, what the guys meant — we found out a couple of days later –was another light, top-up beating. Because, as opposed to showing the requisite remorse after the first beating, DB, while leaving — as was his wont — had abused the gang in choicest Tamil.
-
-DB is around, by the way. He has proved beyond doubt that he has far more than nine lives. Hasn’t changed much, either.
-
-Now, thanks to the magic of mobile communication, he sends us pics on WhatsApp when he is being thulped in exotic locations across the globe. We each respond with a heart, a thumbs-up or a smiley-with-hat-and-shades emoji depending on our mood.
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/an-ai-free-ode-to-the-eighties-1988916)
-
----
-
-### Equal Earth, Unequal Lines: UN Remapped Sovereignty
-*Deccan Chronicle · Opinion*
-
-In India, where a boundary drawn out of line can carry a prison sentence, cartography has never been about neutral geography, it is an uncompromising assertion of national sovereignty written in solid ink.
-
-On September 4, 2026, the United Nations General Assembly voted 164 to 1, with six abstentions, to accept something cartographers have known for two centuries and everyone else preferred not to notice, that the standard world map is economical with the truth about Africa’s size.
-
-The lone vote against came from Washington DC, which dismissed the whole exercise as rather unnecessary. Yaryna Ferencevych, the US deputy representative to the UN Economic and Social Council, labelled the initiative as part of a broader “radical ideological project” being pursued by the United Nations when it should be focused on “genuine problems of international peace, prosperity, or good relations”. “Resolutions like this and the ideological agenda they promote are barnacles on our work here and the reason this institution is losing its credibility,” she articulated vehemently.
-
-Nobody in the hall that Friday seemed especially worried about India, Japan or Ukraine.
-
-They should have looked carefully two months ago.
-
-The resolution, titled “Correct the Map,” was moved by Togo on behalf of the African Union, and catechises governments, schools and technology firms to retire the 1569 Mercator projection, which inflates everything far from the equator until Greenland looks the size of a continent it could fit inside 14 times over.
-
-In its place it recommends Equal Earth, a projection three cartographers built in 2018 specifically to preserve true relative area of the respective continents. This is a genuine fix. What actually upset India, Japan and Ukraine two months later was a different, quieter document.
-
-That document is the UN’s own “Map of the World,” a reference sheet that UN agencies and much of the multilateral system treat as gospel. Its Geospatial Information Section quietly issued a new edition on July 1, 2026, two months before the vote. The secretariat’s own cartographers have leaned on Robinson, Winkel Tripel and Eckert IV for decades. The resolution that set out to slay Mercator, in other words, slew a strawman, while the map that actually matters changed underneath everyone, boundaries and all.
-
-Every UN map carries the same legend as an absolution. Nothing shown on it, the legend insists, implies “any opinion whatsoever on the part of the secretariat of the United Nations” about a territory’s legal status or the frontiers drawn around it. It is a tidy sentence to keep at the foot of the world’s most contested borders, all of which the secretariat has, in practice, drawn with considerable specificity, in a particular colour, with a particular kind of line.
-
-India has been arguing with its own maps longer than most. Government maps published in July 1948 and February 1950 showed the McMahon Line as India’s settled eastern boundary, and left the entire western and middle sectors, Aksai Chin among them, marked simply undefined.
-
-Two months after the Panchsheel agreement, on July 1, 1954, Nehru ordered and perhaps rightly so, given the flavour of those times, that every old frontier map be withdrawn. The boundary, he held, was “defined chiefly by long usage and custom.” The new maps, his directive added, “should not state that there is any un-demarcated territory.” A line that had been undefined for six years and a McMahon Line that had run as a dashed, not yet delimitated, delineated and demarcated boundary, both thence turned solid overnight converting frontiers of an erstwhile empire into borders of a sovereign nation.
-
-Parliament followed up seven years later. The Criminal Law Amendment Act, 1961, made it an offence, punishable by up to three years, to question India’s “territorial integrity or frontiers” by word, sign or picture, in a manner prejudicial to the country’s safety. A 1990 amendment sharpened this further, criminalising specifically the publication of any map of India that departs from the Survey of India’s own.
-
-The original 1961 Act, worth noting, did not even extend to Jammu and Kashmir. Within 13 years, then, India moved from an undefined frontier, to a solid one sanctified by a legal diktat making it jailable offence for drawing it any other way.
-
-The new UN map has revived most of these old anxieties, and handed out a few fresh ones. Ukraine abstained from the September vote over a separate grievance: Equal Earth’s own base map shades Russian-occupied Crimea a colour closer to Russia’s mainland than to Ukraine’s. Its ambassador warned the resolution risked becoming “a Pandora’s box” for other states to exploit. Japan voted yes, yet noted that same map colouring the Kuril Islands, which President Putin visited in August to Tokyo’s fury, the identical shade as the Russian mainland that administers them. Taiwan did not even earn a complaint for it figures as a pseudonymous entity of the coast...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/equal-earth-unequal-lines-un-remapped-sovereignty-1988920)
-
----
-
-### The Advanced Maths Behind Bangladesh’s Mecca Gambit
-*Deccan Chronicle · Opinion*
-
-History sometimes returns not as repetition, but as irony. Nearly half a century after Bangladeshi President Ziaur Rahman sought to repair ties with Pakistan while loosening Dhaka’s strategic dependence on India, his son, Prime Minister Tarique Rahman, now stands at the threshold of an extraordinary reversal — the possible alignment of Bangladesh with Pakistan through the Makkah Agreement (Mecca Pact). The generational symmetry is striking. Ziaur Rahman, who helped consolidate Bangladesh’s post-1971 sovereignty, reached back toward Pakistan in search of strategic space; his son, in a transformed South Asia, appears poised to give that instinct for diversification a formal security dimension.
-
-Yet there is a deeper irony, perhaps even a deliberate provocation, in Bangladesh’s apparent turn toward Pakistan. Pakistan’s military excesses remain an indelible chapter in Bangladesh’s history, and Ziaur Rahman himself, whose son now leads Bangladesh, fought on the Bangladeshi side of that liberation struggle. Yet as President, Zia subsequently reached back toward Pakistan in pursuit of strategic distance from India. If Tarique now takes that inheritance further through a Pakistan-linked security arrangement, the gesture cannot easily be dismissed as diplomatic housekeeping. It carries political symbolism — the son of a man who fought for Bangladesh’s liberation appearing to turn towards the country from which Bangladesh wrested its independence, while sending a pointed message to the neighbour whose intervention made that independence possible.
-
-Tarique also inherits this strategic template from his mother, Khaleda Zia, whose political tradition combined warmer relations with Pakistan and a stronger Islamic identity with an effort to distinguish Bangladesh from the India-centric orientation of the Awami League. Seen through that lineage, the Makkah Agreement acquires additional resonance. Its immediate value is unlikely to lie primarily in military intervention. The geographic distance separating Bangladesh from Turkey, Saudi Arabia and Pakistan, coupled with the logistical difficulties of conventional intervention, makes such a scenario difficult to envisage. The agreement’s value may, therefore, lie more in what it communicates than what it enables militarily.
-
-Internationally, it signals that Dhaka has strategic options beyond New Delhi. Regionally, it tells India that Bangladesh is prepared to cultivate relationships capable of altering the strategic balance. Domestically, it allows Tarique to present himself as heir to both parents’ political legacies: a nationalist resisting perceived Indian overreach while reaffirming Bangladesh’s place within the wider Muslim world. Makkah Agreement may thus be less a military shield than a geopolitical flag i.e., an act of positioning Bangladesh’s complicated history with India, Pakistan and the Muslim world.
-
-For Bangladesh, joining the agreement could provide greater bargaining leverage vis-à-vis India. By bringing Pakistan, Saudi Arabia and Turkey into its diplomatic and security calculus, Tarique could diversify Bangladesh’s strategic options and reduce the asymmetry inherent in its geography and economic dependence on India. The objective need not be an anti-India alignment, but to demonstrate that Dhaka has alternatives and that its cooperation on water, borders, trade, transit and energy cannot be taken for granted.
-
-There may be another calculation — that greater leverage against India could elicit greater generosity from China. Logic is triangular. If Dhaka demonstrates to New Delhi that it has alternatives, Beijing may see an opportunity to deepen its embrace of Bangladesh through financing, infrastructure, defence cooperation, technology and political support. This becomes especially relevant if Washington, distracted by competing global priorities, is less capable of providing the strategic and economic counterweight it once represented. Bangladesh may be calculating that competition among India, China and other partners is itself an asset, the more indispensable Dhaka becomes, the greater the concessions it can potentially extract.
-
-Tarique’s calculation, therefore, may be less about choosing Pakistan over India or China over the US than about creating enough geopolitical competition to make each major power compete harder for Bangladesh’s favour. Makkah Agreement could become a bargaining chip not only against New Delhi but also an inducement to Beijing i.e., Bangladesh is open to partnership, but expects something in return.
-
-This may be the most consequential dimension of the unfolding story. Pakistan, once the source of Bangladesh’s deepest national trauma could now become an instrument through which Dhaka asserts precisely the strategic autonomy for which it fought in 1971. Ziaur Rahman’s doctrine of diversification may thus be returning in a second-generation form, reinforced by Khaleda Zia’s political inheritance. It need not represent a rejection of...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/the-advanced-maths-behind-bangladeshs-mecca-gambit-1988918)
-
----
-
-### The Lion In Winter: Modi Politics At 76
-*Deccan Chronicle · Opinion*
-
-Narendra Modi, who turned 76 on September 17, remains Prime Minister in his third term, but the nature of his authority has changed and his aura is not what it was in 2014 and 2019. He remains formidable but is increasingly like the Lion in Winter, confronted by age, public fatigue, succession speculation and the limits of power.
-
-Millions of oil lamps lit by BJP state governments in Delhi, Madhya Pradesh, Gujarat, Odisha, Bihar and West Bengal cannot bring back that aura. That the party resorts to such state-sponsored gimmicks, a first for any Indian Prime Minister, shows the anxiety involved in preserving it.
-
-The inflection point came in 2024, when the BJP lost its single-party majority and needed allies to form a government. Modi remained central, but the arithmetic of power changed.
-
-Fatigue with Mr Modi, within both the public and BJP, stems firstly from his longevity. He himself set an informal retirement age of 75 for his predecessors, to allow generational change. However, it has kept his age in focus now that he has crossed it. Public fatigue shows in gradually sliding approval ratings. A long-term national tracking poll showed Mr Modi’s popularity falling from 70 per cent in 2021 to 58% in 2026. A separate 2026 survey put approval at 49%, with younger voters cooler, and showed it could have been lower but for the BJP’s win in West Bengal.
-
-Fatigue among supporters stems from his personalisation of the BJP. The question for the BJP or its parent organisation, the RSS, is not whether Mr Modi is good or bad; neither seems tired of him. But since his success rests on an unusually centralised and personalised leadership model, the question is how the vast structure of Hindutva built around cadre, ideology and institutional continuity will manage a political system increasingly identified with an individual in his absence.
-
-This centralised leadership model has paid electoral dividends but troubles the RSS, whose institutional culture is older than Mr Modi’s age, yet his indispensability raises questions about sustainability. The RSS’s long-term interest is to preserve the BJP rather than defeat Mr Modi or prolong his tenure. The RSS would not only be asking who can replace Mr Modi, but also whether the Modi-era political machine can reproduce itself without him at its centre.
-
-It would be erroneous to portray Mr Modi as powerless: he retains enormous institutional power despite the inevitable decline of his personal charisma. Yet the longer the lion makes himself indispensable, the harder it is for the pride to show it can survive without him.
-
-Mr Modi’s weaknesses are becoming evident. India can boast high GDP growth (though economists question it, as with the latest 7.8% claims), but it is a kind of growth that has failed even after 12 years to convert aggregate growth into abundant, productive and reasonably paid employment.
-
-The ILO’s India Employment Report 2024 shows youth unemployment rising with educational achievement, especially among technically qualified youth, and substantially higher among disadvantaged groups. One can reform the examination system, but without adequate jobs after graduation, what use is that education? Even if the lion still has teeth, the same roar is unlikely to persuade young India that he has the blueprint for its future.
-
-“Make in India” and “Atmanirbhar Bharat” promised to make India a major manufacturing hub next only to China, creating millions of industrial jobs. That transformation remains incomplete: India’s dependence on Chinese supply chains is enormous, underlining the gap between rhetoric and achievement.
-
-If economic criticism of Mr Modi arises from the yawning gap between growth claims and structural transformation, his diplomatic failures show a similar gap between India’s projected global stature and his inability to deliver any concrete strategic outcomes. After two decades of rhetoric and orchestrated NRI events, photo-opportunities with world leaders have not increased India’s influence. Clearly, visibility alone does not guarantee leverage.
-
-The China problem remains unresolved: its structural advantage over India has neither disappeared nor reduced. Mr Modi’s strategy of isolating Pakistan has not worked and rather awkwardly for him, major powers are courting Pakistan today, puncturing India’s claims of regional supremacy.
-
-Despite leaning towards the US, the India-US relationship has become more transactional than Mr Modi might have imagined. His government repeats the mantra of strategic autonomy, yet India will not displease Washington and bends at every command of Donald Trump. To get privileged access to the US market and technology, it must accommodate Washington’s strategic interests. None of these developments correspond to the high standards expected from a “Vishwaguru”.
-
-In governance, Mr Modi has been extraordinarily successful in centralising decision making in the PMO. This may have brought speed, but it has reduced ministers to...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/the-lion-in-winter-modi-politics-at-76-1989063)
-
----
-
-### So, will AI kill us all in 10 years?
-*Deccan Herald · Opinion*
-
-Everyone is asking this question right now because a warning from inside the AI labs just went viral. Jacob Coxon, a researcher at Anthropic, resigned, announcing that the people building the systems “earnestly believe that AI could kill us all”.
-
-Surprisingly, Anthropic’s own alignment leader publicly supported him. He placed the odds at over 10% that AI could wipe out humanity within 10 years. There is still no plan for reliably aligning superintelligence to human safety.
-
-But weren’t we just here? In July 2024, India hosted the Global IndiaAI Summit. Sovereign nations signed the ‘Delhi Declaration’, promising safe and trustworthy AI. The headlines trumpeted that the problem was being handled. It wasn’t. These were nothing but external rules that countries could sign and quietly ignore while the development race continued.
-
-Coxon’s warning is hard to dismiss because of what he gave up. When you work at a company like Anthropic, a part of your pay is in shares of the company, and these only become yours after you’ve stayed long enough, a process called vesting. Coxon left before his shares vested. Anthropic has a future public listing at a valuation exceeding a trillion dollars, so Coxon’s shares were worth a literal fortune. He walked away from it because he no longer wanted to be morally part of the machinery.
-
-There is an echo of Peter Gabriel here, who did much the same in 1977, quitting Genesis at the precise moment that the band was on the threshold of fortune and fame. Gabriel wrote about his decision in the classic song ‘Solsbury Hill’.
-
-‘I was feeling part of the scenery/ I walked right out of the machinery/ My heart going, “Boom-boom-boom”/ “Hey,” he said/ “Grab your things, I’ve come to take you home”’.
-
-Coxon left AI development because he saw the trap everyone was in. Game theorists call this trap the Prisoner’s Dilemma: a situation where each player is tempted to do what helps them individually, even if everyone would be safer if they all held back. In AI, that means every company has a reason to keep racing ahead. If one lab pauses to be safe while another keeps going, the cautious lab falls behind. Thus, no one pauses first. Each company’s choice may make sense on its own, but together those choices push us all to ruin.
-
-AI has changed the job. Now it is changing what makes you employable‘When illusion spin her net/ I’m never where I wanna be/ And liberty, she pirouette/ When I think that I am free’.
-
-Coxon quit, but quitting isn’t enough. Anthropic builds without him. Stepping away to clear your conscience doesn’t solve our collective Prisoner’s Dilemma. What we need is to jailbreak this prison itself.
-
-Jailbreaking is the hacker term for stripping the safety guardrails off an AI system so it does what you want instead of what its makers intended. We need to strip the guardrails off the game itself. Better rules won’t do, nor will stronger incentives, nor will dozens more safety researchers quitting in protest. The payoff matrix (that is, the set of rewards and punishments that shapes every prisoner’s choice) has to change. And that only happens when the prisoners themselves change the way that rational decisions get made.
-
-‘Today, I don’t need a replacement/ I’ll tell them what the smile on my face meant/ My heart going, “Boom-boom-boom”/ “Hey,” I said, “You can keep my things, they’ve come to take me home”’.
-
-Rules are external. They are written, enforceable, and always bendable. A lab can sign a safety pledge and then reinterpret the clause to keep racing forward. The Delhi Declaration did the same thing on a global scale: nations agreed to words about safety, then went right back to building. The Prisoner’s Dilemma thrives in every rulebook scenario because the rules sit outside of the players.
-
-I suggest something completely different: an AI ethics of care. Unlike traditional AI ethics, an ethics of care works from the inside out. It starts from vulnerability – the fact that no one, human or machine, is self-sufficient – and from the relationships that hold us all together. Instead of asking, ‘What am I permitted to do?’, it asks: ‘What do I owe everyone affected by my actions?’ That question cannot be loopholed. It is an internal disposition, not an external rule.
-
-This is the jailbreak. Whereas rules are the guardrails on the game, care rewrites the game itself. When the players are constituted by care rather than by competition, the payoff matrix changes. And that, my fellow prisoners, is one of the challenges I fleshed out in my book, Will AI Murder Us All?, published, eerily, on the very day that Coxon’s viral warning escaped the deadly AI labs and into public view.
-
-The writer, as Dr Jekyll, is a Professor of Philosophy, Politics and Law, author and editor of over 20 books and counting, and as Mr Hyde, one of India’s top-ranking Ironman triathletes.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-Write to us at: theprism@deccanherald.co.in
-
-[Read full article](https://www.deccanherald.com/opinion/so-will-ai-kill-us-all-in-10-years-4152450)
-
----
-
-### Tulu’s moment arrives in Dakshina Kannada, Udupi, finally
-*Deccan Herald · Opinion*
-
-The Karnataka government’s decision to accord Tulu the status of an additional official language for administration in Dakshina Kannada and Udupi districts marks the culmination of requests and representations made over decades.
-
-For those who don’t understand the language or cannot comprehend why this moment matters, it is important to reiterate the history of Tulu. First, it is not a dialect. It is a language. Noted British linguist Robert Caldwell called it one of the most highly developed Dravidian languages. Tamil Sangam literature from the 2nd century CE mentions Tuluvas as a race with a language all their own.
-
-The Greek play Charition mime (2nd century CE) has Tulu words spoken by coastal characters delineated in it. The locale is somewhere close to Malpe. This is a 2,000-plus-year-old language with a fast-vanishing set of about 20 lakh speakers. The decision by the D K Shivakumar-led government offers Tulu a fresh lease of life.
-
-Language evokes passion. Language knits the diversities of its speakers together into a whole. In more ways than one, language is a secular expression – it forgets the religion of its speakers and irons out their multiple inherent differences. Of course, language divides, too. It is a boundary wall that binds and separates at the same time.
-
-Linguistic passions continue to fuel intense, polarised debates in India. The south of the country objects to the imposition of Hindi and follows, by and large, a three-language policy with the local language of the state holding primacy, followed by English and Hindi. Politically driven attempts to push Hindi into the region have repeatedly run into staunch opposition. Any tampering with the existing linguistic order causes resentment and resistance. Rightly so. Karnataka has witnessed this many times, most recently in the agitations around erasing billboards in Hindi and the native-migrant friction.
-
-Karnataka Cabinet recognises Tulu as second official language in Dakshina Kannada and Udupi districts Organised campaigns seeking greater recognition for Tulu began in the 1950s, following the unification of the state. Speakers of Tulu and many other languages in the state, such as Kodava, felt subsumed and neglected. Tulu’s inclusion in the 8th Schedule of the Constitution of India has been a long-pending demand.
-
-The acceptance as an administrative language lends momentum to ongoing efforts to enhance the reach of the language. This opens a pathway for speakers in the two districts to submit applications, receive notices, and document their land records in Tulu. The potential for expanding the scope of this move is immense. No, I can’t write the UPSC exam in Tulu as yet, but there is new hope for this beautiful language to live on with some degree of robustness.
-
-As Tulu gets onto the state’s official dashboard, it is time to get a few other things moving. First, we need more schools teaching Tulu. A language survives through bottom-up action and not top-down diktats. The campaign must now focus on school learning, which will provide a crucial impetus and complement the use of the language in matters of governance.
-
-This is most certainly not an emotional closure to the decades-long demand for the language to be included in the 8th Schedule. However, recognition at this level will surely generate important conversations in Mangaluru, Dakshina Kannada, and Udupi.
-
-The official stamp opens possibilities for the language, which UNESCO has listed as endangered. These are times when the world is looking at the past with renewed appreciation. As we go back to discover foods of the past as wholesome and real, as we go back to dress the way we did in the past, it is also time to go back to the languages that gave us our early identity. This is pride, in all its hyper-local elements.
-
-Cheers to Tulu, then. Cheers to a future with a lot more Tulu in our lives than ever before. A big cheer to all the men and women who worked towards this for decades, and to all the doyens who led the campaigns for this recognition.
-
-This “official” status should not end up as “Enku Panamburugu poyi leka” (loosely translated as a long, arduous walk that ends up futile). Enku, in Mangaluru folklore, is a worker. The story is that he woke up at midnight and walked all the way to the Panambur port because his master had told him they should go there tomorrow. Enku came back with nothing; his effort was wasted. One hopes the state’s backing for Tulu produces a different result.
-
-The writer is an ambassador of brands and a corporate keynote speaker with more than 18,000 hours to date.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-Write to us at: theprism@deccanherald.co.in
-
-[Read full article](https://www.deccanherald.com/opinion/tulus-moment-arrives-in-dakshina-kannada-udupi-finally-4152448)
-
----
-
-### Trump using tariff as truncheon
-*The New Indian Express · Opinion*
-
-This was the Trumpian technique laid bare. It also symbolised a mauling of its 250-year-old genealogy. The US was created to protect democratic values and ensure sovereignty. But the bipartisan resolve to punish rest of the world was not only a defiance of the popular American disapproval of the war against Iran and to save Ukraine, it was an attempt to impose its own terms for global business and strategic engagement.
-
-It wasn’t aimed at seizing a territory. It wrote the terms of an invoice. A presidential mood swing can now achieve what gunboats once did, or missiles and drones are doing now. The sanctions were no more exceptional tools aimed at genuine offenders. The new code treats interdependence itself as a weapon. It means the one who controls the dollar and the world’s largest consumer market can convert another nation’s necessity into leverage. Choosing energy trade with Russia is just an example. Tomorrow, America will pick up something else to enforce its expansionist designs.
-
-India’s vulnerability is the most pronounced. Russian crude accounted for roughly 30 percent of India’s oil imports last fiscal. After the Hormuz disruption thinned out Gulf supplies, that share climbed to nearly 48 percent by June. This was never a political gesture; it was arithmetic. India imports most of what it burns, and when one sea lane tightens, whatever cargo still reaches Jamnagar and Vadinar gets bought regardless of its origin. The cost of that oil has already climbed. In June, even with lower volumes moving through, the crude import cost ran some 40 percent above the previous year.
-
-If Trump uses his newly acquired powers, Indian exports to the US would be under tremendous pressure. Goods exports to America exceeded $90 billion in 2025. Pharmaceuticals alone were worth nearly $10 billion, gems and jewellery close to $7 billion, and apparel and textiles added several billions. These figures translate into livelihoods and bottomlines of businesses in Tiruppur, Surat and Bhiwandi—not abstractions on a ledger. Their woes can amplify massively if the White House links Russian oil purchases, a BRICS communiqué, or simply a bad week in Washington to Indian trade.
-
-It seems the New Delhi BRICS declaration has been read in Washington as a provocation, but it was really only a symptom. When one country treats the global payment system as its private instrument, other nations start looking for alternative doors. The Global South is not shielding Moscow. It is defending its own sovereign right to purchase fuel without seeking anyone’s permission. Surprisingly, Europe has accepted the American justification. In the bargain, it escaped from becoming its principal casualty. So, the intended target is the large Asian buyer and not whatever remains of Europe.
-
-India’s external affairs ministry responded correctly and judiciously. It reiterated that energy security for 1.4 billion people will rest on diversified sourcing and prevailing market conditions. That formulation was necessary but insufficient. India should keep in mind that the next shock will not originate in South Block. It will trigger the moment a buyer in New Jersey cancels an order because Trump altered the list overnight.
-
-In order to torpedo Trumpian traipses, India must arm herself with concrete armoury. A large number of stakeholders feel that the government should forge a permanent institutional framework rather than panic-driven initiatives after each crisis. To start with, the central government may consider constituting a high-powered commission to deal with economic security and sanctions within the Prime Minister’s Office.
-
-Instead of leaving it the individual silos to deal with any emergency, the commission should include ministers from the external affairs, finance, commerce, petroleum and shipping ministries, and the Governor of the Reserve Bank. Even giant corporates dealing with international trade and finance should be made permanent members. Their collective wisdom and might can be used to counter any sudden move as most of them are very well-connected. If America doesn’t see reason, can Indian investors be persuaded to keep their investment plans on hold?
-
-In addition, keeping in view the fast-changing world order, India should adopt multi-sourcing of oil needs as a policy. A thicker strategic reserve would also help, ensuring that a 30-day political deadline set in Washington does not translate into panic in Indian fuel markets. An abrupt, forced reduction in Russian supply would push up the price of every alternative barrel and stoke domestic inflation. Diversification is the sound response; theatrical gestures are not.
-
-Finally, India should minimise the number of choke points through which American jurisdiction can freeze an entire supply chain. That requires accelerating work on non-dollar settlement mechanisms and rupee trade corridors that see genuine use rather than mere announcement. The dollar-based system will remain dominant for years to come. India does not need a fully parallel financial architecture immediately.
-
-None of these preemptive actions amount to a direct confrontation with the US. Unfortunately, America remains one of India’s largest and most valuable export markets. The real choice facing New Delhi is not between defying Washington and submitting to it. But it is definitely between treating each one of Trump’s tirades as a passing diplomatic episode or recognising it as the new operating challenge. Secondary tariffs and discretionary sanctions are no longer rare instruments; they define a standing and coercive method of statecraft. Middle powers that respond only with statements will keep being caught off-guard. Those that build the institutional machinery to anticipate the next salvo will retain more control over their own choices.
-
-India, as the fastest growing economy, possesses the means to do this. It has weathered earlier shocks, from technology-denial regimes after the nuclear tests to oil price spikes and previous tariff rounds, without mistaking any single blow for the end of the story. Resilience, however, is not simply a mood or a talking point. The war room ought to exist before the next punitive measures are announced. Otherwise, the truncheon will hit you hard again.
-
-[Read full article](https://www.newindianexpress.com/opinion/columns/pc/2026/Sep/19/trump-using-tariff-as-truncheon)
-
----
-
-### Trump stages tariffs in the theatre of endless wars
-*The New Indian Express · Opinion*
-
-Updated on: 19 Sep 2026, 7:07 pm4 min readCopiedDonald J Trump’s diary is its own theatre of war. Last week, the US President called Russia’s President Vladimir Putin. The “frank” exchange, held soon after American envoys had flown back from Moscow with a truce plan, lasted about an hour. The truce lasted only the weekend; fighting resumed on Monday. Trump has priorities—discussions on his ‘big ballroom’, banning media, demolishing the Kennedy Center, Taiwan, oil in Venezuela and shutting down the AI scare. There is also the task of managing the narrative at rallies for the midterms.
-
-His diary says September 24 is set for a meeting with Chinese President Xi Jinping in Washington. He has not called Modi recently. Perception has it that at the Oval Office, India is more talked about than talked to. In this curious triangle of three men on three continents, Trump is apparently trying to end wars—one that he promised to end in a day and a new one he promised he wouldn’t start.
-
-By Friday, one more entry closed on his diary: HR 5334, the Lindsey O Graham Sanctioning Russia and Iran Act of 2026. The Act, named for a senator who died before he could sign his idea, passed the US House on September 16 by 262-159 votes. The law, which the President signed on Friday evening, has 200-plus sections providing for punitive action and some delectable exceptions. Section 114 curiously says it shall not apply on import of low-enriched uranium into the US.
-
-The Graham law sanctions Russia. It extends the Iran Sanctions Act by five years. It authorises tariffs of up to 100 percent on the five countries buying the most Russian oil, India one of them. China, on the same shipping data, is the other—usually the bigger one. The crowning assumption is that barrels need no passport, whereas tariffs can be targeted. Read as a Russia law, it is a blunt instrument. Read as three-way triangulation, it becomes a possible weapon of peace.
-
-On the face of it, the US Congress has armed the President with an economic weapon designed for extraction. The question is: can the threat of tariffs bend Russia’s will or China’s? The record thus far is far from inspiring. The week Trump spoke with Putin, China and Russia vetoed the US at the UN Security Council on a move that would have authorised UN experts to keep monitoring sanctions on Iran.
-
-There is much discussion about the impact of the Graham law on India’s imports from Russia. Thus far, India maintained its strategic autonomy navigating past sanctions, exploring the geographies of hydrocarbons—from Venezuela to Iran and Russia to Venezuela—all in the interest of an economy hosting over 1.4 billion people. Can the US force China, the largest customer of Russia and Iran, to stop buying oil or gas from either? Beijing clearly qualifies ahead of Delhi for action under the Graham law.
-
-Context is critical for the design of objectives and divining outcomes. The law stipulates that the President impose the levies within 30 days of enactment. In theory, much is possible. In reality, the spectrum of possibilities is vividly vast. You could argue China holds over $600 billion of American debt, that China can choke production lines across sectors—from rare earths to medicine inputs. It is true that China has the cards. It is equally clear that China will not have to play them.
-
-Threats and decisions are defined by circumstance and availability of choices. There is the economic context—and then there is the geopolitical framework. The data points on the economic landscape are flashing red and amber. The biggest economic indicator is also political. Consider prices at gas stations across the US—gasoline is averaging above $4.2 a gallon and diesel over $6.2. The rising tag is showing up in opinion polls in the run to midterms—in one, 84 percent of Democrats, 73 percent independents and 66 percent of Republicans concurred Trump’s tariffs have raised prices. A Cato Fall 2026 survey finds 75 percent say tariffs will matter.
-
-Prices are determined by supply and demand. This week, Brent nudged towards $110 a barrel as attacks on pipelines by the Houthis forced Saudi Arabia to cut production and cancel shipments to Europe. Shrinking supply has consequences. India has explained that if it had ceased to buy from Russia, global crude prices would have shot up to $200. India is one of the largest refiners and suppliers of diesel to Europe—any coercive threat will cut output and drive global prices higher.
-
-The geopolitical context, particularly after the BRICS Summit in New Delhi, suggests the US will walk the pebbles gingerly. The published agenda for the Xi-Trump meeting is about extension of the Busan and Beijing détente—trade truce, rare earths, Taiwan and AI. What isn’t on the agenda matters more than what is. The US would like an off-ramp to end the war with Iran and also the war in Ukraine. The pathway to any breakthrough will be paved with the presidential authority for waivers under the Graham law. And China has the heft—material and political—to influence Iran and Russia.
-
-None of this lands in a vacuum. This week, the US Fed—under new Chair Kevin Warsh—hiked interest rates to 3.75-4 percent the day the House voted. The national debt passed $40 trillion in August, growing near $7.35 billion a day. A government fighting political risks of inflation does not get to squeeze the global oil trade for free. It is choosing to pay for this law twice—once at the pump, once at the ballot.
-
-Author of The Gated Republic, Aadhaar: A Biometric History of India’s 12 Digit Revolution, and Accidental India
-
-[Read full article](https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Sep/19/trump-stages-tariffs-in-the-theatre-of-endless-wars)
 
 ---
 
