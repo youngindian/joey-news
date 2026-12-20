@@ -1,3 +1,712 @@
+## 20 December 2026
+
+### Mamata Banerjee's brother Babun opens tea stall near her home, says jhalmuri next
+*Tapas Sengupta · general*
+
+The long-running feud within the Banerjee family in West Bengal has resurfaced, this time over a tea stall opened by Mamata Banerjee's younger brother, Babun Banerjee, near the former chief minister's residence in Kolkata. Located at the entrance of a lane off Harish Chatterjee Street, where Mamata's residence is situated, the shop has been named 'Kaka Tea Stall' — an apparent dig at her nephew, Abhishek Banerjee.
+
+The tea stall opened on Friday evening and began selling different varieties of tea soon after. Explaining the choice of name, Babun took an indirect swipe at his nephew, accusing him of using the Banerjee family name to amass wealth.
+
+"Using his aunt's name, the nephew has earned crores of rupees from everything, including bricks, sand and coal. Now, if a poor boy opens a small tea stall by the roadside to support his family, what harm does it cause anyone?" Babun said.
+
+He maintained that running a tea stall was an honourable way of earning a livelihood, adding that small businesses could help ordinary families sustain themselves. He also claimed that customers visiting his outlet would get the best taste of West Bengal.
+
+### BABUN PLANS JHALMURI OUTLET, TAKES DIG AT NEPHEW
+
+Babun is already considering expanding his small business venture. He said he plans to open another outlet in the same lane, this time selling popular Bengali street food, jhalmuri.
+
+Drawing a parallel with Prime Minister Narendra Modi's earlier visit to a jhalmuri shop in Jhargram, Babun said he wanted to follow the example of ordinary people who earn a living through small food businesses.
+
+In a pointed, lighter remark, he suggested that the proposed outlet might not be called 'Kakar Jhalmuri' but could instead be named 'Bhaipor Jhalmuri' – another apparent reference to his nephew.
+
+### BABUN'S RELATIONS WITH BANERJEE FAMILY STRAINED
+
+Babun's latest venture comes against the backdrop of his strained relationship with his elder sister, Mamata Banerjee, and the wider family. Their differences had become evident during Mamata's tenure as West Bengal chief minister.
+
+The political change in the state has also brought Babun closer to the new dispensation. Chief Minister Suvendu Adhikari recently attended a Kali Puja organised by Babun's club. The visit was followed by Babun publicly praising Adhikari and expressing his desire to be known as his brother.
+
+Speaking about his relationship with the new chief minister, Babun said that while he might have many brothers, he wanted to remain Suvendu Adhikari's brother.
+
+\- Ends
+
+---
+
+### Rescuers reach deepest point of Bengal mine blast site; 35 bodies recovered so far
+*Anil Giri · general*
+
+Rescue teams reached the bottommost point of the blast-hit Chinakuri No. 3 underground coal mine in West Bengal's Asansol on Sunday and recovered one more body, taking the total number of bodies retrieved and shifted to hospital to 35, according to an official press bulletin issued today.
+
+The rescue and recovery operation, which entered its eighth day, is continuing with teams from Mine Rescue Services, the Indian Army and the National Disaster Response Force (NDRF) working inside the underground mine.
+
+Three mine rescue teams are currently deployed underground, while three more teams are on standby at the surface. The teams are working at the bottommost point of the mine.
+
+The latest recovery comes after authorities confirmed that 42 people had died in the blast, with rescue operations continuing to recover those still underground.
+
+### ARMY DIVERS ASSIST IN SEARCH OPERATIONS
+
+Army divers are assisting mine rescue teams in searching the flooded sections of the underground mine, as waterlogging has emerged as a major challenge in the operation.
+
+The installation of a pump inside the mine is also underway with the assistance of Army personnel to tackle waterlogging in the underground passages. Rescuers are attempting to reach areas where the remaining workers are feared trapped.
+
+An official statement issued on Saturday night said a total of 130 mine rescue teams had worked underground since the explosion on December 13.
+
+### SIX ARRESTED IN CONNECTION WITH BLAST
+
+Meanwhile, six individuals, including a director of the private firm Innovative Mining Projects (IMPPL), have surrendered before the Asansol court.
+
+The accused face charges 
+
+Investigations are underway into possible links between the private operator and the government agency. The company's founder-promoters remain missing.
+
+\- Ends
+
+(With PTI inputs)
+
+---
+
+### Direct tax collections in FY27: Net receipts climb 12.16% to ₹19.07 lakh crore, while refunds surge 23.8% | Mint
+*Shivam Shukla · economy*
+
+## India’s net direct tax collections increased 12.16% to ₹19.07 lakh crore in FY27 as of 17 December 2026. Gross collections rose 13.91%, while income tax refunds jumped 23.8%. Advance tax collections also recorded 14.35% growth year-on-year.
+
+India’s direct tax collections increased in FY27, with net receipts reaching ₹19.07 lakh crore by 17 December 2026, despite a sharper rise in income tax refunds. (AI-generated image only for representational purposes)
+
+In an important development, India’s net direct tax collections increased 12.16% year-on-year to ₹19.07 lakh crore, as of 17 December 2026. In a direct comparison, this figure stood at ₹17.01 lakh crore in the corresponding period last year, as detailed in the data released by the Income Tax Department.
+
+These numbers, which explain the direct tax collection data for FY 2026-27, were announced by the Income Tax Department through its official X account on 18 December 2026. Moreover, these figures and metrics cover gross collections, refunds, net collections, along with advance tax receipts.
+
+In its post, Income Tax India mentioned:
+
+_“Data on Gross Direct Tax (DT) collections, Refunds, Net Direct Tax (DT) and Advance Tax collections for FY 2026-27 as on 17.12.2026 has been released. The data is available on the national website of Income Tax Department at the following link:_ _https://t.co/hB9fgCm68a__”_
+
+## The complete tweet can be viewed below
+
+## **Gross direct tax collections and refunds**
+
+It is interesting to note that gross direct tax collections rose 13.91% to ₹22.80 lakh crore as of 17 December 2026, compared with ₹20.02 lakh crore in the corresponding period of FY26. Thus showcasing robust numbers.
+
+Still, refunds also increased at an even faster pace, rising 23.80% to ₹3.73 lakh crore, in comparison with ₹3.01 lakh crore a year earlier. As a consequence of these factors, net collections stood at ₹19.07 lakh crore.
+
+The complete details of the same are elaborated upon below:
+
+**Tax collection indicator**
+
+**FY26**
+
+**FY27**
+
+Gross collections
+
+₹20.02 lakh crore
+
+₹22.80 lakh crore
+
+Refunds
+
+₹3.01 lakh crore
+
+₹3.73 lakh crore
+
+Net collections
+
+₹17.01 lakh crore
+
+₹19.07 lakh crore
+
+## **Advance** **tax collections rise 14.35%**
+
+The advance tax collections rose by 14.35% to ₹9.02 lakh crore from the figure of ₹7.88 lakh crore reported in the corresponding period last year. Not only that, but corporate advance tax collections grew 16.81% to ₹7.09 lakh crore, whereas non-corporate advance tax collections increased 6.07% to ₹1.92 lakh crore.
+
+These numbers and metrics clearly indicate continued growth in direct tax receipts during FY27. Still, the higher growth in refunds in comparison with gross collections is also showcased in the slower increase in net collections.
+
+In summary, this data provides a comprehensive snapshot of the central government’s direct tax revenue position as of December 2026.
+
+_Note: All figures are cumulative up to 17 December of the respective financial year and are reported in the department's dataset in ₹ crore._
+
+### About the Author
+
+Shivam Shukla
+
+Shivam writes on personal finance, equity markets, and mutual funds. He has previously contributed to several leading publications, including Moneycontrol. He can be reached at shivam.shukla@htdigital.in
+
+---
+
+### What a rare parade invite reveals about India-Sri Lanka ties
+*Biman Mukherji · business*
+
+Sri Lanka’s president is set to appear as guest of honour at India’s Republic Day parade next month, a rare invitation that analysts say reflects Colombo’s growing tilt towards New Delhi and away from Beijing.
+
+Anura Kumara Dissanayake is expected to attend the celebrations on January 26 that mark the day India’s constitution took effect in 1950. Delhi has not formally announced the visit, but Sri Lanka’s Foreign Minister Vijitha Herath confirmed to Indian media that Dissanayake had accepted Indian Prime Minister Narendra Modi’s invitation.
+
+Only two Sri Lankan leaders have been “chief guest” at an Indian Republic Day parade before: prime minister Sirimavo Bandaranaike in 1974 and president J.R. Jayewardene in 1988.
+
+---
+
+### 9 killed after fire breaks out at furniture warehouse in Gujarat’s Surat
+*India Today News Desk · general*
+
+At least nine workers died after a massive fire broke out at a sofa warehouse in Gujarat's Surat district early Sunday morning. The workers, who were sleeping inside the warehouse when the fire erupted, died due to suffocation caused by heavy smoke that engulfed the premises, officials said.
+
+According to the Surat Collector, the authorities received information about the blaze at around 7.58 am, following which fire brigade teams rushed to the spot.
+
+Around a dozen fire tenders were deployed to bring the blaze under control. During the rescue operation, firefighters evacuated several workers from the warehouse and rushed them to Surat's New Civil Hospital for treatment.
+
+However, nine of them could not be saved. The workers reportedly suffered severe breathing difficulties after the warehouse filled with thick smoke, leading to a lack of oxygen. Officials said the victims had no apparent external injuries and died due to oxygen deprivation.
+
+The Surat Collector said nine people were taken to the hospital by fire brigade personnel following the incident. The deceased were mostly migrant workers from other states.
+
+The Chief Medical Officer (CMO) of Surat's New Civil Hospital said around nine people were brought to the hospital between 8.30 am and 9 am. They had no visible injuries, but had died due to a lack of oxygen, the official said.
+
+The exact cause of the fire is yet to be ascertained. Firefighters and other emergency personnel were involved in the rescue and firefighting operations at the site.
+
+_This is a developing story. It will be updated._
+
+\- Ends
+
+---
+
+### BJP National Executive Meet Day 2: PM Modi, Union Ministers Arrive; Nitin Nabin To Address Concluding Session
+*Vani Mehrotra · general*
+
+PM Modi arrived for Day 2 of the BJP National Executive meeting in Delhi. Nitin Nabin will address the concluding session after discussions on social justice and poll strategy.
+
+[Read full article](https://www.news18.com/india/bjp-national-executive-meet-day-2-pm-modi-nitin-nabin-bjp-leaders-ws-l-10475187.html)
+
+---
+
+### Bengal coal mine disaster prompts review of private mining contract, safety audits
+*Reuters · business*
+
+Officials walk in front of a mountain-like pile of coal as search and rescue operations continue for trapped miners after an explosion at the Chinakuri No. 3 Colliery near Asansol, West Bengal, December 19, 2026. | Photo Credit: SAHIBA CHAWDHARY
+
+Eastern Coalfields Ltd (ECL) is seeking ‌to suspend the contract of the private company operating a ​coal mine where an explosion killed 50 workers, and will review ⁠its arrangements with private operators, its chairperson said on Saturday.
+
+The Chinakuri mine in the eastern state of West Bengal, where the blast occurred last Sunday, is operated by ‌Innovative Mining Projects Pvt Ltd under a revenue-sharing arrangement with ECL, a subsidiary of Coal India, the world’s largest coal miner.
+
+## Costly absence
+
+Nearly 100 ‌coal mine workers have died in accidents in India this year, almost ‌triple ⁠the number in 2022, prompting trade unions and experts to ⁠call for an end to private operators running state-owned mines, _Reuters_ reported on Friday.
+
+ECL notified Innovative Mining of its intention to suspend its contract after the operator failed to contact ​ECL following the incident, despite being best ‌placed to assist with rescue and recovery efforts and support affected families, Chair Satish Jha told _Reuters_.
+
+“They would have been the best people,” Jha said, adding that Innovative Mining had not turned up to help.
+
+Innovative Mining ‌did not respond to _Reuters_’ requests for comment.
+
+Jha said ECL’s immediate ​priorities were rescue operations, assistance to families and a thorough investigation.
+
+The company will review its mine developer and operator (MDO) arrangements ⁠once rescue and recovery operations are completed, taking into account the findings of a high-level inquiry ordered by the coal ministry, Jha said.
+
+The MDO model ‌allows smaller private operators to develop and operate mines on behalf of either Coal India or its subsidiaries like ECL.
+
+## Fresh safety audits
+
+ECL management will also conduct fresh safety audits across all its underground mines following the disaster, Jha said, in addition to audits usually carried out annually by the mines safety regulator.
+
+ECL would also consider mapping the entire extent of underground workings, including areas ‌where mining is not currently taking place, and monitoring them through a live dashboard, he ​added.
+
+Last Sunday’s explosion initially left about 60 workers trapped. Rescuers have so far located 50 bodies but around eight workers are still ⁠missing.
+
+Jha said the Chinakuri mine could potentially resume operations despite the disaster, as ⁠it remained an important national coal resource.
+
+“It is workable, but that decision has to be a high-level decision,” he said, adding that ‌any future operations would require greater mechanisation, monitoring and safety measures.
+
+The Chinakuri mines have had deadly accidents in the past. An explosion at Chinakuri ​No. 1 and No. 2 in 1958 killed 176 miners.
+
+Published on December 20, 2026
+
+---
+
+### CM Vijay assures new houses for homeless families in Kolathur
+*PTI · business*
+
+Tamil Nadu Chief Minister S. Joseph Vijay | Photo Credit: ANI
+
+Chennai Tamil Nadu Chief Minister C Joseph Vijay has directed officials to provide temporary accommodation to residents of Bharat Rajiv Gandhi Nagar in Kolathur, who are facing eviction from an encroached area, and subsequently construct houses for homeless families at Mullai Nagar near their present locality.
+
+According to an official release on Saturday, representatives of residents living in the encroached portion of Bharat Rajiv Gandhi Nagar, met the chief minister at the Secretariat on December 19 and explained their livelihood-
+
+After hearing their grievances, the CM said that the government was required to carry out the eviction in accordance with the orders of the Madras High Court.
+
+However, considering the livelihood concerns of the affected families, he directed officials to immediately allot temporary houses to them in Tamil Nadu Urban Habitat Development Board (TNUHDB) tenements at Manali, Ernavur and Kargil Nagar.
+
+As a subsequent measure, he also instructed officials to provide newly constructed houses through the TNUHDB at Mullai Nagar, near Bharat Rajiv Gandhi Nagar, to families who do not have houses.
+
+The chief minister further directed officials to provide free bus passes immediately to students from the affected families to enable them to commute to school until construction of the new tenements is completed.
+
+He also ordered that existing family ration cards be transferred to the new addresses without delay on a priority basis.
+
+Officials were instructed to consider other assistance required by the affected residents and extend it on a priority basis.
+
+Published on December 20, 2026
+
+---
+
+### Best Smartphones of 2026
+*Sheldon Pinto · technology, mobile*
+
+We take a closer look at the best smartphones we reviewed this year
+
+[Read full article](https://www.gadgets360.com/mobiles/features/best-smartphones-of-2026-12468373)
+
+---
+
+### The call that changed everything: Two Indian scientists and a fight against superbugs
+*Sumi Sukanya Dutta · general*
+
+Dr Mahesh Patel remembers the date, the call and, most importantly, the question that followed. It was August 12, 2010.
+
+The phone call came from Dr Habil F Khorakiwala, founder-chairman of Mumbai-headquartered Wockhardt, on a day when news about an alarming form of antibiotic resistance was splashed across the front pages of all national dailies.
+
+For Patel, who had spent decades trying to discover new antibiotics – first at German chemical firm Hoechst’s discovery research centre whose mandate was to identify novel drugs from natural sources like plants and soil – and then Ranbaxy, the news was not just another scientific development.
+
+A resistance mechanism carrying the name of India's capital, New Delhi, was identified as having made some of medicine's most powerful antibiotics ineffective. The implications for patients in intensive care units were frightening.
+
+Khorakiwala wanted to understand why the news was splashed on the front pages of every major national daily. Patel explained that this was no ordinary case of bacteria becoming resistant to a drug.
+
+The enzyme, called New Delhi metallo-beta-lactamase (NDM), could destroy carbapenems – last-resort antibiotics doctors often turn to when other treatments fail in case of deadly infections.
+
+Khorakiwala, always invested in scientific ideation himself, left Patel with a question – can something be done about it?
+
+The conversation set in motion a research programme that would consume years of work, challenge established scientific thinking and eventually produce Zaynich, a novel antibiotic combination discovered and developed by Wockhardt.
+
+Patel, 76, and now the company's scientific mentor and formerly its chief scientific officer, would pursue the challenge alongside Dr Sachin Bhagwat, Wockhardt's chief scientific officer, from the company’s Aurangabad-based R & D centre, where at one point, they were struggling to even recruit scientists required for the project.
+
+Bhagwat had been part of the company's antibiotic discovery programme since its beginning in 1997-98. The two scientists had already worked together for years – their collaboration starting at Ranbaxy in Delhi.
+
+They would now take on one of the most difficult problems in modern medicine.
+
+Zaynich, a combination of cefepime and zidebactam, last year received US Food and Drug Administration approval and was launched in India this week, following approval by the Central Drugs Standard Control Organisation (CDSCO).
+
+It is the first novel antibiotic discovered and developed fully by an Indian pharmaceutical company to secure this regulatory milestone in the US.
+
+The achievement is a scientific first for Indian drug discovery. It is also the culmination of an unusually long corporate bet on antibiotics – a field from which several global pharmaceutical companies had retreated.
+
+### A NAME THAT TRAVELLED
+
+NDM was first described scientifically in 2008, after researchers identified the enzyme in a Klebsiella pneumoniae bacterium isolated from a Swedish national of Indian origin who had received medical treatment in New Delhi. The enzyme was named after the city.
+
+The issue drew wider attention in August 2010, when a report in The Lancet documented the spread of NDM-producing bacteria across India, Pakistan and the UK, which were prominently displayed in Indian newspapers, alarming the government and millions of readers.
+
+Subsequent reports about the detection of bacteria carrying the resistance gene in environmental samples, including water, added to public anxiety. The name also triggered an uncomfortable debate about India's international image.
+
+Carbapenems such as meropenem and imipenem had become crucial weapons against serious bacterial infections. They were often used when other antibiotics could not be trusted. NDM-producing bacteria could make these drugs ineffective by producing an enzyme that breaks them down.
+
+The usual scientific response would have been to develop a molecule that blocks the enzyme. But the inhibitors available at the time, including older drugs such as clavulanic acid and sulbactam, could not neutralise NDM. Even newer inhibitors such as avibactam did not adequately address this particular mechanism.
+
+The researchers at Wockhardt realised that trying to develop an inhibitor for every new resistant enzyme would be an endless pursuit. Bhagwat said this was evident when they tested newer inhibitors in their own labs and found that if they are not able to comprehensively inhibit the few thousand beta-lactamases prevalent then in 2011, how would they tackle such evolving enzymes now numbering more than 12000?
+
+The team needed a different way to attack the bacteria.
+
+### A DIFFERENT TARGET
+
+The answer lay not in trying to disable NDM, but in targeting an essential -to-survive part of the bacterial cell itself. “We studied meticulously the work being done in antibiotic research worldwide and understood what not to do – which would then help us identify what we could actually do,” Bhagwat said.
+
+The scientists focused on a protein called penicillin-binding protein 2, or PBP2, which plays a crucial role in building and maintaining the bacterial cell wall. Without a functional cell wall, bacteria lose their structural integrity and eventually die.
+
+The researchers wanted to develop a molecule that could bind strongly to PBP2 but would not belong to the beta-lactam class, the family that includes penicillins and carbapenems.
+
+The reasoning was that a non-beta-lactam molecule would not be vulnerable to the same enzymes that destroy many existing antibiotics. Bhagwat and team developed elegant microbiological screening assays specially designed to detect PBP2 binding new chemical entities.
+
+(Left to right) Sachin Bhagwat, Habil F Khorakiwala, Mahesh Patel
+
+The search produced zidebactam, initially designated WCK 5107, when Bhagwat and team, on one fine morning, saw potent PBP2 binding effect in all the key Gram negative pathogens. These organisms include Escherichia coli, Klebsiella pneumoniae, Pseudomonas aeruginosa and Acinetobacter. Patel's chronology places its identification on August 2011, just over a year after Khorakiwala's call.
+
+It was a promising discovery, but the scientists still had to demonstrate that the molecule could work against the many other ways Gram-negative bacteria defend themselves. Their additional outer membrane makes it harder for many antibiotics to enter. They can also produce enzymes that destroy drugs, pump them out, prevent their entry or alter the targets to which they bind. Several of these mechanisms can exist in the same bacterium.
+
+To overcome all these mechanisms, Bhagwat and colleagues spent nearly two years to identify a enabling partner, among half a dozen antibiotics, for zidebactam which turned out to be cefepime – the combination became Zaynich.
+
+Zidebactam offered a different approach. Cefepime binds to other penicillin-binding proteins (PBP) such as PBP3 and PBP 1 involved in cell-wall formation, while zidebactam binds to PBP2. Working together, the two attack the bacterium's cell-wall building machinery at different points.
+
+Crucially, zidebactam does not have to inhibit NDM directly. It can help enhance antibacterial activity against bacteria carrying the enzyme by attacking a different, essential target.
+
+That was the scientific proposition. Convincing the wider medical community would take much longer.
+
+### WINNING OVER SCEPTICS
+
+In 2012, Wockhardt brought six infectious-disease experts from the US and Europe to Chicago for a three-day meeting to present the early findings. Patel and Bhagwat presented the data with Khorakiwala listening to the discussions with his characteristic attention and focus. The experts were initially intrigued as the proposed mechanism was unusual enough to invite scepticism.
+
+Could a molecule that did not directly block NDM really help overcome this resistance? Would the laboratory results translate into successful treatment in patients?
+
+Patel and Bhagwat knew that a promising mechanism was not enough. The team had to build evidence through laboratory experiments, animal studies and clinical trials.
+
+Bhagwat was closely involved in screening molecules, designing laboratory tests and developing the experimental framework that helped identify the clinical dose which could be studied in clinical trials. A microbiologist by training, Bhagwat had also worked on tuberculosis during his doctoral research at the Central Drug Research Institute in Lucknow. He and Patel had worked together for decades, first at Ranbaxy and later at Wockhardt.
+
+The team treated negative results as part of the discovery process rather than something to be hidden. Bhagwat recalls that failed experiments often helped them understand what was not working and rethink the approach.
+
+The development programme eventually included nine Phase 1 studies to assess safety and pharmacokinetics – how the drug is absorbed, distributed and eliminated by the body. The researchers also tested the Zaynich against nearly one lakh bacterial isolates collected through global surveillance studies over three to four years.
+
+Bhagwat said more than 95% of the tested isolates were susceptible to the drug. The exercise was important in establishing that the molecule's potential was not limited to resistance patterns seen in India but could address AMR globally.
+
+Clinical studies followed, including research involving carbapenem-resistant infections. These are among the most difficult cases doctors encounter because carbapenems are often used when other antibiotics are no longer reliable.
+
+In such situations, doctors may have to turn to older antibiotics such as colistin and polymyxin. These drugs cause significant kidney toxicity. Bhagwat cited renal toxicity rates of up to 50% with these drugs in the treatment settings he was discussing.
+
+The researchers reported clinical efficacy above 90% in the difficult patient populations studied. Bhagwat said such outcome in critically ill patients with sepsis, septic shock, and comorbidities showed that the enhancer mechanism of zidebactam was manifesting well in patients. The significance of such high clinical cure rates showed that Zaynich did not just clear the infection but also stalled the progression of sepsis and multi-organ dysfunction by its rapidity of action, which otherwise itself could lead to mortality.
+
+### PATIENTS WHO CAME BACK FROM A BRINK
+
+One of the most emotionally demanding parts of the programme was the compassionate-use initiative, which made the investigational drug available to seriously ill patients who had no safe and effective treatment options left.
+
+Bhagwat and team coordinated the programme for four years. He recalls that he might have received more than 500 calls and many mails/messages for emergency use of Zaynich for critically ill patients.
+
+However, for many patients the antibiotic could not be made available in time due to the prior requirement of transporting the infecting bacteria from hospital to R&D center to demonstrate in the lab that the underlying pathogen is susceptible to Zaynich and therefore, the antibiotic would benefit the patient.
+
+As a result, many patients did not survive to be able to receive Zaynich. This was emotionally the most painful aspect for Bhagwat. Ultimately, Zaynich was supplied to around 85 patients, including patients in the US, Malaysia and France, as well as India.
+
+Families and treating doctors were often anxious, waiting to know whether the drug could be made available. For the research team, these requests brought the work out of the laboratory directly into the hospital ICUs where the consequences of antibiotic resistance were being felt.
+
+Bhagwat recalls having spent hours and hours on calls with the treating team on each compassionate use case to help guide the treatment decisions.
+
+Another, emotionally draining experience was to talk to families to not only give them Zaynich but also hope.
+
+Compassionate use set a reversal of a familiar pattern. Indian patients have often had to wait for access to new medicines developed in Western countries. In this case, doctors in the US and other countries were seeking an experimental antibiotic developed by an Indian company for patients who had run out of viable options.
+
+That experience gave the Wockhardt scientists a glimpse of what their work could mean beyond scientific publications and trial results.
+
+The urgency is reflected in the global burden of antimicrobial resistance. A landmark analysis published in The Lancet estimated that bacterial AMR was directly responsible for 1.27 million deaths worldwide in 2019 and associated with nearly 4.95 million. Gram-negative pathogens such as E. coli, Klebsiella, Acinetobacter and Pseudomonas are among the major contributors to this burden.
+
+In India, AMR which is further exacerbated by wide misuse of antibiotics, takes nearly 5 million lives each year – 3000 every day, one every 29 seconds.
+
+Zaynich is intended to address serious infections caused by difficult-to-treat Gram-negative bacteria, considered to be behind 60–70 % deaths in Indian ICUs.
+
+Its current approved indication, however, is more specific: complicated urinary tract infections in adults, including acute pyelonephritis. The company is pursuing further studies to expand its use into other serious infections and has said that doctors can use it in other seriously ill patients as they deem fit.
+
+### THE BET BEHIND THE SCIENCE
+
+The story of Zaynich is also the story of why Wockhardt stayed in antibiotic research when much of the global pharmaceutical industry was moving out.
+
+Khorakiwala, a pharmacist by training who went on to earn a master's degree in pharmaceutical science from Purdue University and study at Harvard Business School, founded Wockhardt in 1967. He wanted to build a research-led pharmaceutical company rather than remain confined to manufacturing and reverse engineering.
+
+In the late 1990s, when several Indian companies were beginning to explore original drug discovery, Wockhardt chose antibiotics. Khorakiwala believed that rising resistance would make new antibacterial medicines increasingly necessary, even as multinational companies reduced their investment in the field.
+
+It was a difficult commercial proposition. Developing a new antibiotic is scientifically complex, expensive and uncertain. Unlike medicines for diabetes or cancer, which may be prescribed for years, antibiotics are generally used for short courses. That limits the potential for recurring sales and makes it harder to recover the investment in research and development.
+
+Wockhardt nevertheless committed to building a dedicated discovery programme. Not only the top leadership of the Discovery team, the chairman gave mid and even relatively younger scientists room to attend international conferences, interact with global experts and pursue science.
+
+‘Most importantly, he gave us freedom to pursue science,’ Bhagwat told India Today Digital.
+
+A relatively small research group eventually grew into a team of more than 130 scientists. Bhagwat said that his own experience taught him that if rigorously trained and effectively hand-holded, post graduates and PhDs from tier 2 and even tier 3 towns with modest backgrounds could be groomed into high-quality scientists.
+
+Scientists at Wockhardt R & D Centre in Aurangabad, Maharashtra I Pic by special arrangement
+
+This approach helped the team to mitigate the initial disappointment of not being able to attract talent from Indian metro cities and from abroad to relocate to Aurangabad.
+
+Continuity was another advantage. Patel and Bhagwat had worked together for around 35 years. Bhagwat says years of laboratory experience create knowledge, know-how and insights that cannot always be captured in notebooks or electronic records. It is passed on through high-quality daily interactions and hierarchy free discussions on experiments and publications with younger scientists.
+
+The company's antibiotic portfolio has also grown beyond Zaynich.
+
+Wockhardt developed Emrok, the brand name for levonadifloxacin, an antibiotic used against Gram-positive bacterial infections including those caused by MRSA, a very hard-to-treat pathogen. It also developed nafithromycin, marketed as Miqnaf, for community-acquired bacterial pneumonia.
+
+Both emerged from the company's research programme in recent years.
+
+But taking a novel antibiotic from discovery to international markets requires money on a scale that is difficult for a single Indian company to sustain.
+
+Wockhardt had initially hoped to develop Emrok and Miqnaf for global markets, but financial constraints forced it to focus on India. Zaynich was a programme the company was determined to take through global clinical development. It raised around Rs 1,500 crore through two qualified institutional placements to support the effort.
+
+The FDA approval is therefore not just a scientific milestone. It is the result of a long and expensive corporate commitment to a field where commercial returns are far from guaranteed.
+
+CAN ZAYNICH CHANGE WOCKHARDT?
+
+The commercial question now is whether Zaynich can become the breakthrough product that changes Wockhardt's business fortunes.
+
+The comparison with Augmentin, one of India's biggest antibiotic brands, is useful in understanding the scale of the opportunity – but also the difference between the markets. Augmentin, GSK's combination of amoxicillin and clavulanic acid, is a widely used oral antibiotic for common infections.
+
+It ranked third among India's pharmaceutical brands, with sales of around Rs 965 crore for the 12 months to September 2026, according to Pharmatrac data.
+
+Zaynich is not competing for that same prescription market. It is an intravenous antibiotic intended for use in hospitals against serious, difficult-to-treat infections. It is not a substitute for Augmentin, nor is it meant to be used for routine infections. Its role is closer to that of a reserve treatment when resistance has narrowed the available options.
+
+That positioning creates a different commercial opportunity. The number of patients who need such a drug may be smaller than the population using common oral antibiotics, but the clinical need is acute and the consequences of having no effective treatment can be severe.
+
+Wockhardt has priced Zaynich at Rs 10,400 per vial in India. A typical course may require several vials a day over seven to 10 days, making affordability, hospital access and reimbursement important factors in its uptake. The company is in discussions with the government on expanding access through public healthcare schemes.
+
+It has also indicated plans for a US commercial launch in April 2027.
+
+Khorakiwala has told investors and press that Zaynich could generate peak annual sales of $1.5 billion to $2 billion over the next five to six years.
+
+Many industry analysts see it as an ambitious forecast, noting that success will depend on wider regulatory approvals, hospital formulary access, physician confidence, pricing and the ability to ensure that the drug reaches patients who genuinely need it.
+
+The company expects the initial launch and market-building costs to weigh on its finances before the product begins making a positive contribution.
+
+And its ambition goes beyond one medicine – it still has a pipeline of other novel candidates. One is WCK 6777, now known as Odrate, a once-daily injectable combination of ertapenem and zidebactam.
+
+Its proposed advantage is the possibility of treating some serious infections outside the hospital, allowing stable patients to receive intravenous antibiotics through outpatient services rather than remain admitted for the entire course.
+
+Wockhardt is also working on oral treatments for Gram-negative infections, where options remain limited.
+
+The company's broader ambition is to build a global portfolio of novel antibiotics rather than depend on one launch. Zaynich could provide the financial and scientific validation needed to support that strategy. But it will have to earn its place in hospitals, one patient and one carefully justified prescription at a time.
+
+But those watching space also say that the achievement is also a reminder of what long-term research can deliver when a company is willing to stay with a difficult problem.
+
+\- Ends
+
+---
+
+### The latest wedding flex? Getting a gorilla to embarrass the groom
+*Anand Singh · general*
+
+## From wedding dance floors to viral Instagram Reels, men in gorilla suits are giving a whole new meaning to the term 'party animal'. What some dismiss as cringe has grown into a business of its own. And the trend is helping young Indians earn a living and spawning an entire industry around gorilla costumes.
+
+People spend months, sometimes years, planning their weddings. Imagine the couture clothes, the romantic music, the carefully curated buffet worth thousands of rupees per plate. And then, suddenly, there is ape sh\*t. A nine-foot gorilla appears at the venue.
+
+Sketch the scene and it might look like an absurdity straight out of a Salvador Dali painting. A black gorilla, or worse, a silverback, roaming around in a carefully choreographed setting of an Indian wedding. I'm sure you've come across one by now, if not at a wedding, then definitely on Instagram Reels.
+
+Cosplayers have long been a part of Indian celebrations, entertaining children at birthday parties, weddings and even making appearances at shopping malls. But then someone took a leap of faith and decided to bring a gorilla to the party. Things haven't been quite the same since.
+
+For the "sophisticated" lot, a gorilla at a life event like a wedding might be a cringefest. And it might well be. But what some dismiss as cringe has grown into a phenomenon, spawning an industry with an ecosystem and economics of its own. More importantly, it's helping young Indians earn a living, pay for their education, and support their families.
+
+The monkey business has become lucrative enough for costume importers and sellers to advertise it as an employment opportunity. Delhi-based party supplies and mascot shop owner, Swastik Arora, for instance, has claimed in his Instagram Reels that performing for just three hours a day could fetch someone as much as Rs 45,000 a month.
+
+Take, for instance, Piyush Parmar, a 22-year-old gorilla cosplayer from Indore, who spends his days preparing for recruitment into the Madhya Pradesh Police and his evenings, during the wedding season, performing as an ape. "I give every performance my 100%. I don't just wear a gorilla costume and stand around. I run, do push-ups and try to make the performance as energetic as possible," Parmar tells India Today Digital.
+
+The money might not be much. Parmar charges around Rs 2,500 to Rs 3,000 for three hours of performing as a gorilla. But it's enough to make him financially independent. With his father paralysed and his mother running the family laundry business, the gorilla act helps Parmar pay for his studies, support himself entirely and even put aside some money for his family.
+
+Parmar is not the only gorilla in the game. Performers have to compete for their territory. There are dozens of others like him in Indore alone, who charge lesser — around Rs 1,000-1,500 for three hours. Their acts, however, are no match for his, claims Parmar.
+
+One thing is certain, though — this is the gorilla era of Indian weddings.
+
+### HOW DID THE GORILLA TREND START?
+
+The mischievous gorilla at weddings and other social gatherings has become a social media phenomenon too. And the trend is not confined to India. Social media is also awash with videos of gorillas gatecrashing weddings in neighbouring Pakistan, many of which have gone viral.
+
+Exactly when it began in India is difficult to establish. But people in the business say the trend has been around for roughly one-and-a-half to two years, with the ongoing wedding season giving it another push.
+
+An Instagram Reel caption captures the appeal of gorillas rather neatly — "_Chaar rishtedaar kam bulaao, lekin apni shaadi mein gorilla zaroor bulaao_" (Invite a few less people, but definitely call the gorilla to your wedding).
+
+There is a growing business ecosystem behind these performances too. Event companies and costume sellers are importing realistic gorilla suits, primarily from China, while some traders say local manufacturing has also begun. The costumes are bought by performers and event organisers, who hire them out for weddings, birthdays and other private functions.
+
+Suhana, a salesperson and manager at Swastik Party Shop Delhi's Rohini, tells India Today Digital that the owners had been in the events business for more than 13 years but had started selling gorilla costumes only about a year ago. "We are sitting idle in the shop right now, but that is not because there is no business. Everything has been sold out, and our fresh stock is expected to arrive on Monday," she adds.
+
+The surge in demand for gorillas at Indian weddings and other events has also changed the way the business operates. Earlier, importing costumes from China was expensive because orders were smaller. Now, with demand rising, sellers are placing bulk orders.
+
+"We can sell around 250-300 costumes within a couple of weeks. At the moment, all our gorilla costumes are sold out because of the wedding-season demand," Suhana says.
+
+A premium gorilla costume costs approximately Rs 16,000. According to Suhana, a buyer can recover that investment through roughly 10 bookings, or about 30 hours of work.
+
+### WHAT IT TAKES TO BE A GORILLA AT AN INDIAN WEDDING
+
+Inside the gorilla costume is a human being, just like you and me, who, as Indore-based cosplayer Piyush Parmar tells India Today Digital, spends around three hours in the suit at events. A small viewing window allows the performer to see outside, while a fan inside provides some ventilation. While the suit can feel quite cosy in winter, performing in it during summer can be difficult, say sellers, who have received requests from performers for better ventilation.
+
+For Parmar, being a gorilla is serious work. He's been at it for three years. When wedding bookings are fewer, he focusses on preparing for police recruitment and helping his mother with household chores. Parmar hopes his mother can retire soon. She runs the family's laundry business, which his father can no longer manage due to paralysis.
+
+Parmar now promotes his gorilla act on Instagram, where he has over 5,000 followers. But he has performed at far more events than his Instagram Reels would suggest. For a long time, he didn't have a functioning mobile phone to record his performances.
+
+His energy has earned him appreciation from clients. "They have told me that I should never think of this as a small job. They say they have rarely seen someone perform with this kind of energy," he says.
+
+Parmar doesn't take breaks either. If hired for two hours, he spends the entire two hours inside the costume. His gorilla act has also earned him recognition from the very people he hopes to work alongside one day, the Police department. "I was invited to perform at a police event featuring several cartoon characters, including a gorilla. The Police Commissioner was present as a guest," recalls Parmar.
+
+Already performing with considerable energy, Parmar had another reason to raise his game when the Commissioner arrived. He walked up to the stage, still dressed as a gorilla, and saluted the officer. The gesture impressed the Commissioner, who invited him on stage and felicitated him.
+
+At an award ceremony organised as part of a police campaign, a senior officer had specifically asked Parmar for an energetic performance. Having delivered one and changed out of his costume, Parmar was in for a surprise. His video was being played on a giant screen before an audience of police officers. "It had around a million views then. Now it has crossed 10 million views on social media," Parmar tells India Today Digital, proudly.
+
+Aspiring to be a policeman, these recognitions have reinforced his belief that there's nothing embarrassing about being a gorilla. There are, of course, occupational hazards. Children at private functions sometimes chase him around and tug at his costume. Parmar takes it all in his stride.
+
+### WHO WANTS A GORILLA AT THEIR WEDDING?
+
+Sellers say enquiries are pouring in from across India, including smaller towns and villages, pointing to how far the craze has spread.
+
+Mukesh Rai, who runs Event Products, a shop in Delhi's Rohini, has been selling gorilla costumes for about a year. He estimates that he sells around 100-150 suits a month. A significant proportion of those walking into his shop, he says, come from rural areas.
+
+Rai says the demand for these costumes has grown considerably over the past year. While families and event organisers with a penchant for elaborate celebrations had already embraced the trend last year, what is fuelling the business now, he says, is interest from India's villages.
+
+Rohini-based Suhana, too, says the gorilla act has found particular favour with the middle class. "Affluent wedding audiences might find the act embarrassing or cringe," she adds.
+
+When asked why middle-class and lower-middle-class families would invite something as absurd as a gorilla to an otherwise deeply emotional and traditional occasion like a wedding, an independent social researcher told India Today Digital, "Take the example of a wealthy family bringing a Mercedes or a BMW, or an open car, for the _baraat_. It is a way of showing their class and what they can afford. I think the gorilla, too, is a statement for a certain class. It is not just about entertainment. It is also about being part of a trend while standing out among relatives and the community by doing something fun and unusual. The absurdity is its USP."
+
+But there is another reason why the gorilla has found takers across such diverse social backgrounds, which might be the changing nature of social media itself.
+
+The independent social researcher India Today Digital spoke to points to how the democratisation of mobile internet has changed who gets to create trends and participate in them.
+
+"At one point, social media was dominated by scenic Reels from destination weddings, largely put up by a certain class of people. But with cheap mobile internet becoming widely accessible, the people making Reels and setting trends now come from very different social backgrounds. Having a gorilla at a wedding gives families an opportunity to make a fun Reel. Who knows, something they capture might even go viral," the researcher says.
+
+However, there is another side to this trend, too. Some people hire gorilla performers to embarrass friends or pull a prank on someone.
+
+Instagram Reels and YouTube Shorts featuring such pranks are rife on social media, particularly at birthday parties. A group of friends might hire a gorilla to surprise the birthday boy or girl, turning an otherwise ordinary celebration into a rather hilarious spectacle.
+
+The performers are generally hired for one to three hours.
+
+But the sellers are not entirely certain how long the gorilla craze will last.
+
+Suhana believes the trend is unlikely to disappear immediately.
+
+Even if gorillas go out of fashion, she expects another act to take their place.
+
+Rai, meanwhile, is a bit sceptic about this trend though. "Who knows, the trend could fade just next season, and that the business would return to other event-
+
+### A WEDDING TO REMEMBER, COURTESY OF A GORILLA
+
+The gorilla might be an unlikely addition to a traditional Indian wedding, but its popularity says something about the changing nature of celebrations.
+
+Social media has made it possible for an act at one function to become an idea replicated at hundreds of others.
+
+The attraction is perhaps its unpredictability.
+
+Whether guests consider it hilarious or cringe-worthy, it is difficult to ignore an eight-foot character running around a wedding venue.
+
+And for the person inside the costume, the spectacle has a different meaning altogether.
+
+Piyush Parmar is not particularly concerned about whether people find the job unusual. He is working towards a day when he hopes to be remembered in a uniform instead of a costume.
+
+\- Ends
+
+---
+
+### Over 600 arrested in France as cost-of-living rallies disrupt Christmas shopping
+*Reuters · general*
+
+## Police arrested 662 people and fired tear gas as cost-of-living protests spread across France. The unrest disrupted Christmas shopping and deepened concerns among retailers, hotels and luxury businesses.
+
+France protests: 662 arrested as cost-of-living rallies disrupt Christmas shopping rush (Photo: Reuters)
+
+Police arrested hundreds and fired tear gas on Saturday in an effort to contain protests over the cost of living that hit cities across France, disrupting one of the busiest shopping days of the year.
+
+An estimated 73,000 people took to the streets, including 5,500 in Paris, said the Interior Ministry, which earlier announced the deployment of 70,000 police and security forces to maintain public order.
+
+No serious incidents of violence or looting were reported, and television footage showed groups of mainly peaceful protesters ranging from a few dozen to a few hundred marching in several cities in the afternoon, including Marseille and Lyon.
+
+"Mission accomplished," Interior Minister Laurent Nunez told an evening press conference, but cautioned police would stay "extremely vigilant" going into the night as some potential troublemakers were still out on the streets. Police had arrested 662 people, the minister added.
+
+### STREET VIOLENCE SHOCKED NATION
+
+France has been on high alert since scenes of street violence on October 17 shocked the nation, sparking a debate about police shortcomings and a lack of foresight.
+
+Authorities have banned political demonstrations and gatherings in large parts of the country this weekend.
+
+Earlier this week the interior minister said he was bracing for more looting after online calls to take to the streets and disrupt public life in places such as Paris, Lyon, Marseille and Nantes just as the Christmas holidays get under way.
+
+Student-led protests swept across France in September and October, with pupils demanding the renovation of school buildings, more teachers and university reforms. The demonstrations later expanded into broader protests over the cost of living, drawing in trade unions and political activists.
+
+Turnout at recent protests has fallen sharply since the October peak, authorities have said, adding that they are concerned mostly about violence and looting from delinquents with no clear political agenda.
+
+Police banned a protest march planned for Saturday in Paris, but allowed a static gathering in the city's east, far from the main shopping districts. At that gathering, a few hundred peaceful protesters were heavily guarded by police supported by a helicopter overhead.
+
+Protester Fabien Delangle said he found it "disgraceful" for France that the movement was barred from the city centre. "It means silencing people who are seeking to express themselves," he said.
+
+### SCUFFLES AND MAKESHIFT BARRICADES IN CENTRAL PARIS
+
+Around the same time, some brief scuffles broke out in Paris' northern Montmartre neighbourhood. Footage posted on social media and aired by broadcaster BFM TV showed a group of mainly young protesters — some waving Palestinian flags — being stopped by the police.
+
+Protesters later filled the streets around the Place de la Republique and Canal St. Martin, with some of them erecting makeshift barricades, throwing over public trash bins and ripping off Christmas trees decorating public buildings.
+
+Reuters witnesses also saw groups of people marching towards the centre in the Opera neighbourhood, where many high-end boutiques and department stores are based.
+
+Earlier on Saturday, shops and banks were boarding up their windows in anticipation of another tense day. On the Champs-lyses, one of the world's most famous shopping streets, police vans with flashing lights were seen in front of the barricaded luxury boutiques of brands including Boss and Bulgari.
+
+Analysts and executives fear further unrest will harm business during one of the year's busiest shopping weekends, with business owners across France already grappling with a drop in international visitors after images of recent unrest travelled around the globe.
+
+High-end hotels in Paris are offering rooms at reduced prices after many travellers cancelled trips, Reuters reported on Friday, with analysts saying the fall in tourists will hurt sales of luxury groups like LVMH, Kering and Hermes.
+
+\- Ends
+
+---
+
+### Shots fired outside Delhi designer's home, wanted gangster claims responsibility
+*Anshul Singh · general*
+
+Unidentified assailants opened fire at the house of a fashion designer in west Delhi’s Punjabi Bagh area, firing several rounds, police said. No one was injured in the incident.
+
+The shooters targeted the house of Mayank Chawla. In a similar incident, shots were fired outside the fashion designer's office earlier this year.
+
+Following that incident, he was provided with police security. However, shooters fired around eight to 10 shots at his house late Saturday, December 19.
+
+The bullets struck the glass railings of the house's balcony. The fresh shooting is suspected to be an attempt to intimidate Chawla over an extortion demand.
+
+Chawla claimed he had received a phone call demanding extortion money some time ago. However, the police were unable to immediately establish any link between the alleged extortion call and the firing.
+
+Foreign-based gangster Deepak Nandal's criminal syndicate has purportedly claimed responsibility for the firing in a social media post.
+
+However, Delhi Police could not immediately confirm the authenticity of the claim. Nandal is reportedly wanted in more than a dozen cases in India.
+
+A police team reached the spot soon after receiving information about the firing outside Chawla's home.
+
+Deputy Commissioner of Police (West) Hareshwar V Swami said the team was inspecting the scene and that an investigation into the incident was underway.
+
+Police collected CCTV footage from the area and launched a probe to identify those involved in the shooting and ascertain the motive behind the attack.
+
+The firing is the latest in a series of incidents targeting business establishments in west Delhi, with extortion demands and suspected gang involvement featuring prominently in several investigations.
+
+\- Ends
+
+(With additional inputs from PTI)
+
+---
+
+### Asansol Coal Mine Tragedy: Suvendu Adhikari Reviews Rescue Efforts, Meets Injured Workers | News18
+*News · general*
+
+West Bengal Chief Minister Suvendu Adhikari chaired a high-level review meeting to assess rescue operations following the deadly explosion at the Chinakuri No. 3 underground coal mine in Asansol. He also visited injured workers at the hospital and enquired about their health and treatment.The meetin...
+
+[Read full article](https://www.news18.com/videos/india/asansol-coal-mine-tragedy-suvendu-adhikari-reviews-rescue-efforts-meets-injured-workers-news18-10475172.html)
+
+---
+
+### Could AI job cuts slow Bengaluru home sales? Here's how IT workforce layoffs could impact the housing market | Mint
+*Jocelyn Fernandes · economy*
+
+## Finance content creator Sharan Hegde warned that AI-
+
+Finance content creator Sharan Hegde warned that AI-
+
+Could artificial intelligence impact the housing market in India? Finance content creator Sharan Hegde believes so, cautioning that especially in tech jobs driven cities like Bengaluru, AI is the risk “no one is pricing in”.
+
+Speaking to NDTV Profit, Hegde warned that growth in Bengaluru's housing market is largely based on purchases by techies — many of whom have taken on 20-year home loans based on their salaries but may have not factored in possible layoffs due to AI.
+
+He noted that in 2021, 65% of new homes cost less than ₹1 crore, compared to less than 10% today and demand for such properties largely comes from techies on high paycheques. “At a time when it's becoming increasingly difficult to predict what their jobs will look like five years from now”, Hegde warned that layoffs could cut demand or force them to sell if they become unable to repay the loans.
+
+## Enough people can afford these homes… only worry is…
+
+In a post on social media platform X (formerly known as Twitter), Hegde noted that purchasing power has improved. “80,000 unsold homes in Bengaluru sounds crazy until you realise that in 2017, there were nearly 1.2 lakh unsold homes. Homes are also selling much faster today”.
+
+He added that in 2017, it would have taken 42 months to clear the unsold inventory, which in 2019 took 15 months and “today, it's still 15 months”.
+
+He however again expressed worry based on possible layoffs in the tech industry. “Clearly, enough people can afford these homes and are confident enough in their future earnings to take on 20-year home loans. My only worry is what happens to Bengaluru's housing market if we see large-scale layoffs in the tech industry.”
+
+## Not an unfounded worry?
+
+In another post on the impact on AI on jobs, Hegde noted that his own team's size has remained unchanged since 2024. “My team size has stayed at 160 for the last two years. If they leave, we aren’t even replacing them with fresh younger talent coz the team has already figured out how to automate their work. The only jobs we now hire for are sales, writers and AI builders,” he stated.
+
+The numbers across tech companies also show that headcount is down. NDTV Profit noted that India's six largest IT companies saw workforce number reduced by around 3% year-on-year in October 2026, from 8,22,144 the previous year to 7,97,722 this year. It cited data from staffing firm Xpheno on combined jobs at HCLTech, Infosys, LTIMindtree, TCS, Tech Mahindra and Wipro.
+
+Further, data on housing across eight major cities for April-June quarter this year by PropTiger showed that sales fell 6% to 91,729 units in the due to low demand, compared to 97,674 units in the same quarter last year, with buyers being cautious amid global uncertainties.
+
+The consultant attributed the dip in sales to cautious sentiments among prospective homebuyers amid geopolitical concerns and the likely impact of AI on job scenario. According to the report, sales declined in six cities — the Mumbai Metropolitan Region (MMR), Delhi-NCR, Bengaluru, Pune, Kolkata and Ahmedabad.
+
+_**Disclaimer:** This story is for educational purposes only. The views and recommendations made above are those of individual analysts or broking companies, and not of Mint. We advise investors to check with certified experts before making any investment decisions._
+
+---
+
+### Trump questions AG Blanche in heated call over collapse of ‘grand conspiracy’ probe targeting officials who investigated him - The Economic Times
+*ET Online Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print · general*
+
+US President Donald Trump expressed anger during a heated telephone call with Attorney General Todd Blanche and other officials last week over the collapse of a promised prosecution targeting former officials who investigated him, according to a CNN report.
+
+The more than 30-minute conversation exposed growing frustration within the administration over Trump's stalled efforts to pursue cases against former officials, including former FBI Director James Comey and former CIA Director John Brennan, as well as those involved in the 2023 search of his Mar-a-Lago residence.
+
+The investigation, which was described as a potential "grand conspiracy" involving officials who had pursued Trump, has effectively collapsed despite months of subpoenas and grand jury proceedings in southern Florida and Washington, DC, people familiar with the matter told CNN.
+
+The call followed months of internal disagreements over the September removal of Joe DiGenova, the former top prosecutor who had led the investigation in South Florida. According to people familiar with the conversation, Trump first asked DiGenova about the circumstances behind his departure before bringing Blanche and Bill Essayli, the top federal prosecutor in Los Angeles, into the call.
+
+DiGenova blamed Justice Department headquarters for mishandling the investigation, saying it had failed to provide adequate resources and pushed for charges before there was sufficient evidence. Blanche rejected his explanation, accusing him of making excuses.
+
+Senior counsel Boris Epshteyn attempted to defend Blanche, prompting DiGenova to question whether Epshteyn had ever prosecuted a case in federal court, CNN reported.
+
+Trump did not openly side with either official but pointed to his longstanding association with DiGenova, saying, "Something went wrong down there. Joe wouldn't leave for no reason".
+
+The dispute comes as the Justice Department has begun withdrawing subpoenas and limited immunity agreements involving several prominent individuals, including former FBI agents who participated in the Mar-a-Lago search.
+
+Although department officials have since distanced themselves from the "grand conspiracy" theory, Blanche had previously acknowledged that prosecutors were examining the possibility. In an interview with Maria Bartiromo in May, he said investigators were looking at "whether that's one conspiracy that continued from 2015 to 2016 all the way up to 2023."
+
+Blanche and other officials have continued to assure Trump that individual investigations are still underway, the report said.
+
+However, three attempts to indict Comey have failed to move forward. Two cases were dismissed by courts, while a Washington, DC, grand jury rejected a classified leaks case last week. Separately, an investigation into alleged false statements by Brennan is being shifted from Florida to the Washington, DC, area.
+
+The investigation linked to the Mar-a-Lago search continues in Miami under Essayli's supervision.
+
+A Justice Department spokesperson told CNN that Blanche does not discuss his calls with the president. The White House did not respond to a request for comment, while DiGenova, Essayli and a spokesperson for Epshteyn declined to comment.
+
+
+---
+
 ## 19 December 2026
 
 ### Hormuz war insurance costs rise after latest wave of attacks
