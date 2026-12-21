@@ -1,3 +1,510 @@
+## 21 December 2026
+
+### What happens to your body when you spend an entire winter breathing Delhi's polluted air?
+*Biju Mathew · regional*
+
+Delhi's air exposes residents to particles that can harm lungs, worsen asthma and strain hearts. Hospitals report rising respiratory complaints during Delhi pollution episodes, especially among children and older people. Indoor pollution can exceed outdoor levels, with cooking, ventilation and infil...
+
+[Read full article](https://timesofindia.indiatimes.com/city/delhi/what-happens-to-your-body-when-you-spend-an-entire-winter-breathing-delhis-polluted-air/articleshow/136911484.cms)
+
+---
+
+### 20 years on, Gole Market revamp faces another hurdle
+*Vibha Sharma · regional*
+
+Museum Unlikely To Open Before End Of 2027
+
+[Read full article](https://timesofindia.indiatimes.com/city/delhi/20-years-on-gole-market-revamp-faces-another-hurdle/articleshow/136911761.cms)
+
+---
+
+### upGrad invests ₹38 crore in medical AI start-up Lymph Labs, its first venture investment
+*PTI · business*
+
+##### CRUDEOIL   7,557.00
+
++ 28.00
+
+##### SILVER   152,444.00
+
++ 1,027.00
+
+##### CRUDEOIL   7,557.00
+
++ 28.00
+
+##### CRUDEOIL   7,557.00
+
++ 28.00
+
+1.  Home 
+2.  Companies 
+
+## Early pilots of the platform through the web and WhatsApp drew around 3,700 registered doctors, 1,150 daily users and 8.5 lakh queries in September 2026, with no paid marketing, upGrad says
+
+Updated - December 21, 2026 at 11:04 AM.
+
+| New Delhi, December 21
+
+The public launch is planned for early 2027. | Photo Credit: Dado Ruvic
+
+Skilling and workforce development company upGrad on Monday said it has invested ₹38 crore in Lymph Labs, a deep-tech AI start-up building a medical evidence platform for Indian doctors, marking its first venture investment and its entry into healthcare.
+
+Early pilots of the platform through the web and WhatsApp drew around 3,700 registered doctors, 1,150 daily users and 8.5 lakh queries in September 2026, with no paid marketing, the company said in a statement.
+
+The public launch is planned for early 2027. The investment will go towards Lymph Labs' engineering and clinical teams, compute, and further development of its proprietary retrieval systems and models.
+
+The start-up will continue to be led independently by its founding team, the statement said.
+
+On the platform, verified doctors can ask clinical questions in plain language. It surfaces relevant evidence from peer-reviewed journals, clinical trials and Indian treatment guidelines, and links each answer to its source.
+
+According to the statement, India has over 15 lakh registered allopathic doctors, citing Indian Medical Register figures shared by the Ministry of Health and Family Welfare in July 2026.
+
+It said doctors find it difficult to locate the right information or guideline in the few minutes between patients.
+
+Published on December 21, 2026
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+---
+
+### Russian attacks kill five, injure 10 in Zaporizhzhia; Ukraine awaits €9.8 billion EU aid
+*ET Online · business*
+
+Russian attacks on the Ukrainian city of Zaporizhzhia killed five people and wounded 10 on Sunday (December 20), local officials said. Two people were killed and three wounded when a Russian-fired Shahed drone struck a market, damaging trading stalls, a nearby residential building and a car, and sparking a fire that emergency workers later extinguished. The two people killed at the market were an elderly married couple who worked there. Meanwhile, Ukrainian President Volodymyr Zelenskyy said on Sunday (December 20) that Ukraine expects to receive €9.8 billion in EU funding this week, with most of the amount earmarked to meet Kyiv’s defence spending needs for the year.
+
+---
+
+### Consumer durables industry bets on 2027 recovery after margin squeeze, TV slump; AC prices set to rise
+*PTI · business*
+
+The appliances and consumer electronics industry is banking on demand recovery and profitability in 2027 after a difficult year marked by soaring component costs, supply-chain disruptions, weak television sales and subdued festive-season demand, even as manufacturers prepare another round of 5-8 per cent price revisions in January.
+
+Companies raised product prices several times during 2026 to offset higher input costs, but have been unable to fully pass on the increases to consumers, squeezing operating margins. The pressure has been particularly acute in televisions, where surging memory and display panel prices have pushed up manufacturing costs and kept retail prices elevated.
+
+The industry expects easing commodity prices, particularly copper, stabilising component costs and improving supply chains to support a recovery next year. However, further price increases could weigh on volumes, making affordability a key determinant of demand.
+
+Room air-conditioners, refrigerators and washing machines are expected to remain important growth drivers, but the outlook varies considerably across product categories. While refrigerators and washing machines recorded growth of around 10-12 per cent, television shipments are estimated to have declined 9-10 per cent in 2026.
+
+"2026 has been a year of evolving macroeconomic and environmental challenges for the consumer durables industry," said Kamal Nandi, Business Head, Appliances Business, Godrej Enterprises Group.
+
+The appliances and consumer electronics industry, estimated to be worth ₹3.5-4 lakh crore, excluding mobile phones, will remain watchful of the evolving macroeconomic environment and its impact on consumption, while focusing on portfolio expansion, technology-led innovation, manufacturing capabilities and wider market reach, he said.
+
+LG Electronics India Co Chief Sales and Marketing Officer Sanjay Chitkara described 2026 as a "year of transition" for the consumer durable industry.
+
+While demand remained healthy overall, the market faced uneven seasonal demand, elevated commodity costs and currency volatility. Goods and Services Tax (GST) rationalisation supported affordability, even as consumers increasingly shifted from basic functionality towards premium, energy-efficient and connected products, he said.
+
+"AI-enabled, smart and energy-efficient solutions will increasingly shape consumer expectations, while a strong omni-channel presence and deeper reach across Tier II and III markets will be critical to unlocking demand," Chitkara said.
+
+Daikin India Chairman and Managing Director Kanwaljeet Jawa expects the market to grow by at least 12-15 per cent in 2027, driven by a combination of higher volumes and price increases.
+
+Manufacturers faced considerable pressure on their balance sheets in 2026 as they could not fully pass on rising input costs. Material costs rose by an average of 21-22 per cent, while companies raised product prices by only around 15 per cent, leaving a 6-7 percentage point gap, Jawa said.
+
+Even after the proposed price increases of around 6 per cent in January, some of the cost gap could remain, potentially necessitating another round of increases in March, he pointed out.
+
+"One difficult year should not demoralise the industry. Despite lower margins, most companies have recorded volume growth. Companies could not fully pass on the cost increases because of existing commitments and annual contracts. The situation is expected to improve next year, with the industry likely to see better margins in 2027," Jawa said.
+
+Air-conditioners are increasingly becoming a necessity rather than a discretionary purchase, he said.
+
+Blue Star Managing Director B Thiagarajan also expects profitability to improve in 2027, arguing that a margin recovery is essential for the industry's ability to invest and expand.
+
+"Operating margins, which were earlier in the range of 8-8.5 per cent, have now fallen below 5 per cent for most companies. Therefore, margins have to recover. Otherwise, companies will not be able to expand, generate employment or invest in R&D," he said.
+
+"We are not looking for margins to rise to unprecedented levels; they need to return to their earlier levels," Thiagarajan added.
+
+On the planned January price increases and the possibility of another round in March, he said absorbing higher costs was no longer sustainable, and price revisions were necessary to protect business viability.
+
+"Of course, such price increases may have some impact on volumes, but companies cannot help it. They cannot continue absorbing these additional costs," he said.
+
+## TELEVISION MARKET REMAINS THE BIGGEST CONCERN
+
+The television segment has emerged as one of the weakest categories, with rising memory and printed circuit board (PCB) costs disrupting production economics and pushing up retail prices.
+
+Haier Appliances India CEO NS Satish said the LED television segment was witnessing a contraction in volumes, while other major categories, including refrigerators and washing machines, were growing at around 10-12 per cent.
+
+In value terms, LED televisions are expected to grow by around 4-5 per cent, while refrigerators and washing machines could expand by 10-12 per cent, he added.
+
+Satish expects television volumes to remain under pressure as there is no immediate resolution to memory and PCB-
+
+However, in value terms, the segment could grow by around 5-7 per cent, supported by consumers upgrading to better products and the availability of affordability schemes, he said.
+
+Counterpoint Research Co-founder and Vice-President of Research Neil Shah estimated that India's television shipments would decline by 9-10 per cent in 2026, as memory and panel costs kept prices elevated through the year.
+
+Larger-screen televisions of 55 inches and above proved relatively more resilient.
+
+"We expect India's TV shipments to be flat in 2027. Brands absorbed most cost increases this year, and that room is running out. Prices should only steady around mid-2027, so the first half stays weak. A flat year assumes memory and panel costs stop rising," Shah said.
+
+The outlook suggests that a recovery in television demand could take longer than in other consumer durable categories, particularly if component prices remain elevated and manufacturers continue passing on costs to buyers.
+
+Noida-based SPPL, which holds licences for brands, including Kodak, Thomson and Blaupunkt, said 2026 saw a widening divergence between value and volume growth, with higher product prices lifting revenues without a corresponding increase in unit sales.
+
+The unprecedented surge in memory prices, with DDR3 and DDR4 costs rising by more than 400 per cent, significantly increased manufacturing costs and disrupted the industry's pricing structure, SPPL said.
+
+"Looking ahead, 2027 will be a testing year for the industry. Sustainable growth will largely depend on the stabilisation of component prices, improved consumer affordability and the industry's ability to restore demand. Price stability will be critical to rebuilding volumes and driving the next phase of growth," SPPL Director Avneet Singh Marwah said.
+
+## RECOVERY WILL DEPEND ON AFFORDABILITY AND COST STABILITY
+
+The industry's prospects in 2027 will hinge on whether easing input costs translate into lower cost pressures and improved margins, or whether manufacturers continue to rely on price increases to protect profitability.
+
+The outlook is particularly significant for air-conditioners, where higher prices, changes in energy-efficiency norms and weather-dependent demand have affected sales momentum. Manufacturers are expecting better performance next year, but affordability and the intensity of summer demand will remain important variables.
+
+For televisions, the prospect of stabilising memory and panel prices by the middle of 2027 offers some relief, although the expected flat shipment growth indicates that a meaningful volume recovery may take time.
+
+Meanwhile, the continued expansion of refrigerators and washing machines, along with consumer preference for premium, energy-efficient and connected appliances, could support overall industry growth.
+
+The central challenge for manufacturers will be to restore profitability without pricing products beyond the reach of consumers. After absorbing much of the cost inflation in 2026, companies are increasingly signalling that further price increases are unavoidable, even if they affect sales volumes.
+
+Published on December 21, 2026
+
+---
+
+### ₹3.25-cr scheme approved to upgrade 13 boats for deep-sea fishing in Andamans
+*PTI · business*
+
+##### CRUDEOIL   7,557.00
+
++ 28.00
+
+##### SILVER   152,444.00
+
++ 1,027.00
+
+##### CRUDEOIL   7,557.00
+
++ 28.00
+
+##### CRUDEOIL   7,557.00
+
++ 28.00
+
+1.  Home 
+2.  News 
+3.  National 
+
+## The scheme will provide financial assistance of ₹17.50 lakh to each beneficiary, covering 70% of the prescribed unit cost
+
+Updated - December 21, 2026 at 11:00 AM.
+
+| Sri Vijaya Puram, Dec 21
+
+FILE PHOTO: Fishing boats moored to land | Photo Credit: LAHIRU HARSHANA
+
+Andaman and Nicobar Islands Lieutenant Governor Dr Dinesh Sharma has approved a ₹3.25-crore scheme to upgrade 13 mechanised boats for deep-sea fishing, an official said on Monday.
+
+The initiative is aimed at strengthening the fisheries sector and enhancing fishermen's income in the islands, he said.
+
+The scheme, approved under the Raising and Accelerating MSME Performance (RAMP) programme, will provide financial assistance of ₹17.50 lakh to each beneficiary, covering 70 per cent of the prescribed unit cost, the official said.
+
+The initiative is expected to promote tuna fishing, create additional income opportunities for local fishermen and facilitate better utilisation of the islands' vast marine resources, he said.
+
+The move will strengthen the capacity of traditional fishing communities to venture into the deep sea and tap emerging opportunities in the marine fisheries sector.
+
+The initiative is also expected to contribute to the overall development of the fisheries sector in the Andaman and Nicobar Islands by encouraging modernisation of fishing vessels and expanding the scope of commercial fishing activities, the official added.
+
+Published on December 21, 2026
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+---
+
+### Maharashtra Approves 309-Hectare IT Park In Pune's Purandar Near Proposed International Airport
+*Arun Dhital · politics*
+
+A high-powered land acquisition committee of the Maharashtra government has approved a proposal to develop an information technology (IT) park on 309.56 hectares of government land.
+
+The land lies in Chambli, Kodit Budruk and Kodit Khurd villages in Purandar taluka of Pune district. The decision came at a recent meeting chaired by the principal secretary of the industries, investment, services and mining department.
+
+The proposal has now gone to the Maharashtra Industrial Development Corporation (MIDC) for further administrative processing.
+
+The decision comes as Pune's existing IT hubs, mainly Hinjewadi and Kharadi, deal with heavy traffic, infrastructure problems and a shortage of land for expansion.
+
+Shiv Sena MLA Vijay Shivtare had been pushing for the proposal. He had earlier announced a plan to offer land in Purandar to help Pune's IT sector grow.
+
+He also reportedly made the IT park one of his main conditions for pulling out of the Lok Sabha election. He raised the matter with then chief minister Eknath Shinde, deputy chief minister Devendra Fadnavis and late deputy chief minister Ajit Pawar.
+
+The park is expected to become more strategically important with the proposed Purandar international airport and the planned Aerocity in the region. Along with local industrial zones, these projects could make Purandar a key hub for IT, services and allied industries.
+
+Ashish Shelar, Maharashtra IT minister, said, "The Maharashtra government is committed to developing new industrial and IT hub beyond established urban centres. The proposed IT park in Purandar is an important step towards expanding Pune's industrial and technology ecosystem."
+
+"With the proposed international airport, Aerocity and supporting infrastructure, Purandar has the potential to emerge as a major investment destination. This project will attract leading IT companies, encourage new investments, generate employment opportunities for local youth, and contribute to the balanced economic development of the region," Shelar added.
+
+**Please click here to add** _**Swarajya**_ **as your preferred and trusted news source on Google**
+
+---
+
+### Refund woes double in a year: 51% of online shoppers report failed returns
+*Business Standard · business, entrepreneur, finance*
+
+51% of those surveyed could not get many of their returns or refunds processed in the last 12 months
+
+[Read full article](https://www.business-standard.com/finance/personal-finance/refund-woes-double-in-a-year-51-of-online-shoppers-report-failed-returns-126122100207_1.html)
+
+---
+
+### Woman dangles from 16th floor as fire engulfs Gurugram building, falls to death
+*Neeraj Vashistha · general*
+
+A fire broke out at Gurugram's ILD Grand residential society, triggering panic among residents and raising serious concerns over the complex's fire safety arrangements. Residents have accused the society management of failing to maintain firefighting equipment, claiming that the systems had remained non-functional for several months.
+
+The blaze continued for more than two hours, with firefighting efforts struggling to bring it under control, according to residents.
+
+The incident claimed the life of a 42-year-old woman, Farhana, who was found dangling from a window grill at 16th floore.
+
+Her husband and child sustained injuries and were shifted to a private hospital for treatment.
+
+### RESIDENTS BLAME SOCIETY MANAGEMENT OVER FIRE SAFETY LAPSES
+
+Residents of ILD Grand have levelled serious allegations against the society management, claiming that fire safety equipment had not been functioning for several months. They alleged that the equipment had not been repaired or made operational despite the lapse being known.
+
+Residents believe the failure of the firefighting systems may have contributed to the severity of the incident and hampered efforts to control the blaze.
+
+According to residents, the fire continued to rage for more than two hours, and firefighting efforts had not succeeded in bringing it under control at the time of the update.
+
+The delay in controlling the blaze has further fuelled concerns over the preparedness of the society's fire safety infrastructure.
+
+\- Ends
+
+---
+
+### Dense fog? No problem: Soon, flights at Noida International Airport will land anyway; here’s how | Mint
+*Sounak Mukhopadhyay · industry, economy*
+
+## Noida International Airport is nearing CAT III clearance, which would enable suitably equipped aircraft and qualified pilots to land in extremely low visibility. 
+
+Dense fog? No problem: Soon, flights at Noida International Airport will land anyway; here’s how**(AI image)**
+
+Noida International Airport is likely to receive Category III (CAT III) operational clearance soon. The permission will allow suitably equipped aircraft to land during extremely-dense fog. Aircraft with qualified pilots can land even when visibility is extremely low. The system uses radio signals and computer guidance to support safe landings.
+
+Airport officials said the Airports Authority of India (AAI) has installed the necessary equipment. The certification process is underway with the Directorate General of Civil Aviation (DGCA), HT reported.
+
+The upcoming approval is particularly important during the winter season. Dense fog frequently affects flight operations across the National Capital Region (NCR).
+
+Noida Airport has a 3,900-metre runway equipped with an Instrument Landing System (ILS). It also has a complete Aeronautical Ground Lighting system to support CAT III operations.
+
+The ILS helps pilots follow the correct approach towards the runway. It provides both horizontal and vertical guidance during landing.
+
+This becomes particularly useful when pilots cannot see the runway clearly due to fog. However, both the aircraft and its crew must meet the required certification standards.
+
+According to airport officials, the required navigation and surveillance equipment was already in place. They are working towards securing the necessary permission. Until the certification process is complete, operations will follow existing visibility limits prescribed by DGCA.
+
+The airport is also coordinating with airlines and other agencies to prepare for winter. Teams are monitoring visibility, checking navigation equipment and ensuring proper runway lighting. They are also working to provide timely updates to passengers.
+
+## Fog issue at Delhi-NCR airports
+
+At least five flights were cancelled at Noida International Airport on Thursday, December 17. Officials attributed the cancellations to poor visibility caused by fog.
+
+Delhi's Indira Gandhi International Airport also faces frequent disruptions during winter mornings. Even with CAT III operations, dense fog can slow down air traffic. Consequently, flights may face delays and occasional cancellations.
+
+The India Meteorological Department (IMD) has forecast moderate to dense fog across Delhi on Monday, December 21. Very dense fog is expected in Noida and western Uttar Pradesh. Noida and nearby areas may experience very dense fog through December 21 and 22.
+
+North India's winter fog season officially extends from December 15 to February 15. Early morning and late-night flights remain particularly vulnerable to disruptions during this period.
+
+Airlines, including IndiGo and Air India, have issued winter travel advisories. Passengers should check their flight status via airline apps before leaving for the airport.
+
+Travellers should also allow additional time to reach the terminal. Poor visibility can affect road travel across Delhi, Noida and Gurugram.
+
+### About the Author
+
+Sounak Mukhopadhyay
+
+Sounak Mukhopadhyay covers trending news, sports and entertainment for LiveMint. His reporting focuses on fast-moving stories, box office performance, digital culture and major cricket developments. He combines real-time updates with clear context for everyday readers. <br><br> Sounak brings newsroom experience across breaking news, explainers and long-form features. He has a strong emphasis on accuracy, verification and responsible storytelling. His work tracks audience behaviour, celebrity influence and the business of sport and cinema. He helps readers understand why a story matters beyond the headline. <br><br> Sounak has contributed to widely read digital publications. He continues to build a body of journalism shaped by consistency, speed and editorial clarity. He is particularly interested in the intersection of media, popular culture and public conversation in contemporary India. <br><br> At LiveMint, he writes daily coverage as well as analytical pieces that interpret numbers, trends and cultural moments in accessible language. His approach prioritises factual depth, balanced framing and reader trust. The reporting aligns with modern newsroom standards of transparency and credibility. <br><br> Outside daily reporting, he explores storytelling across formats including podcasts, filmmaking and narrative non-fiction. Through his journalism, Sounak aims to document the rhythms of modern entertainment and sports while maintaining rigorous editorial integrity. <br><br> Sounak continues to develop audience-focused journalism that connects speed with substance in a rapidly-changing information environment. His work seeks clarity, trust and lasting public value in every story he reports.
+
+---
+
+### UP cop salutes late husband's photo, breaks down at passing-out parade
+*India Today Trending Desk · general*
+
+## Asha Yadav walked up to her husband's photograph, placed on a chair on the parade ground, and saluted it in her newly earned uniform. She then placed her cap in front of the photograph and embraced it while fighting back tears.
+
+UP cop salutes late husband's photo, breaks down at passing-out parade
+
+New Delhi,Dec 21, 2026 10:54 IST
+
+A woman police constable in Uttar Pradesh's Shahjahanpur broke down after saluting a photograph of her late husband during her passing-out parade, in an emotional moment that has gone viral on social media.
+
+Asha Yadav walked up to her husband's photograph, placed on a chair on the parade ground, and saluted it in her newly earned uniform. She then placed her cap in front of the photograph and embraced it while fighting back tears. The poignant moment left those present visibly emotional.
+
+For Asha, the passing-out parade was more than the culmination of nine months of police training. It was also a moment to honour a dream that her husband, Shailendra, could not live to witness.
+
+Asha married Shailendra on December 12, 2020. He was a 2018-batch police constable posted at the Gunnaur police station in Sambhal.
+
+However, their happiness was short-lived. Just two and a half months after their wedding, on February 27, 2021, Shailendra died of cardiac arrest while on duty, leaving Asha to cope with the loss soon after their life together had begun.
+
+Nearly six years after his death, Asha secured a police job under the dependent-of-deceased-employee quota. She subsequently underwent nine months of training at the Shahjahanpur Police Lines.
+
+Following the passing-out parade, when family members gathered for photographs, Asha brought her husband's picture to the parade ground and paid him a salute in her uniform.
+
+In a poignant turn, Asha has now been posted to Sambhal, the same district where her husband was once stationed.
+
+\- Ends
+
+(With inputs from Vinay Pandey)
+
+---
+
+### Inside details of what happened when Samudrayaan dived into the ocean
+*Sibu Tripathi · general*
+
+Imagine lowering a machine weighing several tonnes into the ocean, watching it disappear beneath the surface, and then waiting as it descends hundreds of metres into a world where pressure builds relentlessly and even the smallest failure could become catastrophic.
+
+For the engineers behind India's Samudrayaan mission, this was not just another experiment. It was the moment they tested whether an entire deep-sea exploration system could withstand the conditions it was designed to operate in.
+
+The trial took place at 500 metres underwater, with Matsya6000, India's planned human-rated deep-sea submersible, undergoing an uncrewed test of its integrated systems. The objective was to establish whether the assembled vehicle could maintain watertight integrity under pressure and whether its emergency mechanism could bring it back towards the surface if something went wrong.
+
+"We wanted to ensure that the entire system, as a whole, was proven for its full-rated 50-bar pressure," Prof Balaji Ramakrishnan, Director of the National Institute of Ocean Technology (NIOT), told IndiaToday.in.
+
+The trial was a critical milestone in the journey towards India's planned 6,000-metre human deep-sea dive.
+
+### FROM DRY LABORATORIES TO THE OPEN OCEAN
+
+The road to the 500-metre trial began much earlier, with a series of controlled experiments designed to test individual systems before bringing them together.
+
+The first stage involved dry laboratory testing at NIOT's campus. Engineers then moved to harbour trials, including experiments conducted in January and February 2025, when the team tested selected components and their integrity in a water environment.
+
+The next extensive round of harbour testing took place through September and October 2026. The testing schedule was so demanding that engineers and technicians remained away from there familes for days aboard the research vessel even through Diwali.
+
+"We wanted to do some extensive testing. The entire full system for the 500-metre dive was ready," Ramakrishnan said.
+
+Samudrayaan is India's first deep-ocean submersible. (Photo: NIOT)
+
+The team tested the watertight integrity of junction boxes, battery enclosures, control systems and the spherical crew cabin. Engineers also examined hydrostatic stability, checking how the submersible behaved at the surface and at shallow depths when its weight distribution or tilt changed.
+
+One important exercise involved simulating failure scenarios. What happens if one tank fills with water while another remains empty? What if a pump stops functioning? How would the resulting imbalance affect the vehicle's stability?
+
+These tests helped engineers understand how the submersible would respond to conditions beyond the ideal operating environment.
+
+### THE MOMENT MATSYA DISAPPEARED
+
+The 500-metre trial was different because it tested the entire system together.
+
+Although individual components had already been tested for higher pressure requirements, some in NIOT's hyperbaric chamber and others at manufacturing facilities, the assembled submersible had not undergone a complete integrated test at its rated 50-bar pressure.
+
+The vehicle was lowered in stages from Sagar Nidhi, a research vessel designed for ocean exploration, initially at intervals of approximately 50 metres. At every stage, engineers checked the watertight integrity of the crew sphere and other mission-critical enclosures.
+
+The trial was a critical milestone in the journey towards India's planned 6,000-metre human deep-sea dive. (Photo: NIOT)
+
+The team then conducted two cycles of descent and ascent, taking the system down to 500 metres and bringing it back to around 50 metres before repeating the process.
+
+This was deliberate.
+
+"The repeated cycles exposed the system to changing pressure conditions, allowing engineers to assess how components behaved not just during a single descent but through repeated loading and unloading," the NIOT Director added.
+
+The trial was conducted using the crane aboard the research vessel, marking the first time the team handled the complete system using the vessel's own equipment.
+
+It was also an exercise in developing operational procedures: where the ropes had to be held, how the submersible should be lowered and which direction it needed to be handled in.
+
+### TESTING THE EMERGENCY ESCAPE
+
+One of the most important experiments involved Matsya-6000's emergency drop-weight mechanism.
+
+The submersible is designed to remain neutrally buoyant. To descend, additional weight is attached. In an emergency, the system can release that weight, allowing the vehicle to become positively buoyant and rise towards the surface.
+
+At 500 metres, the team tested this mechanism using commands transmitted from the research vessel through underwater acoustic telemetry.
+
+There were no wired command connections between the ship and the submersible at depth. The emergency command was sent from the surface, received underwater and executed successfully.
+
+"The water integrity and the emergency drop mechanism both were successful. There was absolutely no glitch," Ramakrishnan said.
+
+For the team, these were the two primary objectives of the experiment, and both were achieved.
+
+### THE NEXT CHALLENGE: WHAT IF MATSYA6000 GETS STUCK?
+
+The next experiment is designed to address another critical emergency scenario.
+
+What happens if the submersible reaches the seabed but cannot rise on its own?
+
+NIOT plans to test an emergency flotation and recovery mechanism using a dummy frame of equivalent weight. A release mechanism on the submersible will deploy a float that rises to the surface. The research vessel can then use the system to recover the vehicle.
+
+The team tested the watertight integrity of junction boxes, battery enclosures, control systems. (Photo: NIOT)
+
+The test is important because the emergency drop-weight mechanism addresses the situation where the submersible can rise freely. The flotation system is intended for a scenario where it may be unable to lift itself off the seabed.
+
+### THE ROAD TO INDIA'S FIRST AQUANAUTS
+
+Before the first human dive, Sagar Nidhi will undergo a major upgrade. Its existing crane is not human-rated and will be replaced with a human-rated crane. The vessel will also require deck strengthening to accommodate the heavier equipment.
+
+The docking and retrofitting process is expected to take around 60 days, followed by load tests and harbour trials.
+
+NIOT is targeting April 2027 for the first crewed 500-metre dive, after these preparations are completed.
+
+The Matsya-6000 during fabrication at NIOT, Chennai. (Photo: Sibu Tripathi)
+
+Three scientists have already been identified for the mission and have undergone medical tests. One of them is former Indian Navy submarine pilot JP Singh, who is now part of NIOT's scientific team.
+
+The 500-metre experiment has demonstrated that critical systems work under pressure. But the journey to 6,000 metres will require further qualification, emergency testing and human-rated operations.
+
+For Samudrayaan, the deepest challenge is not simply reaching the ocean floor. It is proving that the people inside can safely return.
+
+\- Ends
+
+---
+
+### Bank holidays this week: Where will banks remain closed - check statewise list
+*Shivanghi Payal · business*
+
+Bank branches in parts of India will observe closures from Dec. 23 to 25 this week for Christmas and regional events. Chandigarh and Nagaland locations shut Wednesday for Christmas and municipal election-related observances, while branches in Meghalaya, Mizoram and Nagaland close Thursday. Nationwid...
+
+[Read full article](https://timesofindia.indiatimes.com/business/india-business/bank-holidays-this-week-where-will-banks-remain-closed-check-statewise-list/articleshow/136910978.cms)
+
+---
+
+### Gold steadies as dollar weakens ahead of US inflation data
+*Bloomberg · business*
+
+Gold steadies as dollar weakens ahead of US inflation data, with prices near $3,660 amid a 15% yearly drop and ongoing rate-hike expectations.
+
+[Read full article](https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data)
+
+---
+
+### Gold prices today: Yellow metal steadies as Dollar weakens ahead of Christmas, US Inflation data - what analysts say | Mint
+*Livemint · economy*
+
+Gold prices were subdued on Monday after a week of losses and rose as much as 0.9% before erasing the advance to trade near $3,660 an ounce. Spot gold was little changed at $3,655.64 per ounce by 0406 GMT, after falling nearly 2% last week.
+
+US gold futures for February delivery fell 0.1% to $3,672.80.
+
+Despite clawing back some losses earlier in December, bullion is down around 16% for the year and heading for its worst annual performance since 2013. Elevated energy prices from the US-Iran war have contributed to sticky inflation, pushing central banks to tighten policy and reducing the appeal of precious metals relative to yield-bearing assets.
+
+## Fed in focus
+
+"The Fed’s expected rate hikes next year are still acting as a handbrake on any serious advance in gold... Broadly, gold is likely to operate in the $3,550-$3,800 range near term," said Tim Waterer, chief market analyst at KCM Trade, told Reuters.
+
+"Core PCE is the key data point this week. A flat or softer print would cast doubt on how sustainable the Fed’s current hawkish phase is and could lead the market to dial back expectations for two to three rate hikes next year. That would be constructive for gold from a yield standpoint."
+
+Among other metals, spot silver rose 0.3% to $43.02, platinum gained 0.2% to $1,327.93 and palladium climbed 0.7% to $929.54 per ounce.
+
+The precious metal has lost about 15% this year and is heading for its worst annual performance since 2013.
+
+Investors now await the US Personal Consumption Expenditures (PCE) price index, due on Wednesday.
+
+## Gold, silver to remain volatile
+
+In India, gold prices on Monday were marginally lower at ₹1,25,525 per 10 grams for 24-carat gold, while silver was trading flat at ₹1,51,498 per kg.
+
+Domestic and global commodities markets will remain closed on December 25 on account of Christmas.
+
+"Gold and silver are likely to remain volatile, with a cautious to sideways bias, as markets track US economic data, Federal Reserve's commentary, the dollar and crude oil prices," Ajay Parmar, Head of Alternate Investment at brokerage platform Jainam told PTI.
+
+The November PCE inflation data, scheduled for December 23, along with jobless claims, will be the key triggers for bullion prices, he said.
+
+On the Multi Commodity Exchange, gold futures for the February contract declined ₹1,967, or 1.54 per cent, over the past week to settle at ₹1.25 lakh per 10 grams. Silver for March delivery fell ₹2,207, or 1.44 per cent, to ₹1.51 lakh per kilogram.
+
+"Gold and silver witnessed a volatile week and the primary reason behind the weakness has been the US Federal Reserve's hawkish policy outlook, following its recent 25-basis-point rate hike and indications that further monetary tightening could be required in 2027," Gaurav Garg, Head of Research at brokerage platform Lemonn told PTI.
+
+### About the Author
+
+Livemint
+
+For about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on all the listed companies on BSE and NSE, startups, mutual funds, Union ministries, geopolitics, and untapped human interest stories from around the world, helping our readers to stay informed on the latest developments around the globe. Our Coverage Areas 1. Companies: Comprehensive news and analysis on listed and unlisted companies, corporate announcements, corporate chatter, C-suite, business trends, hiring alerts, layoffs, work-life balance, world's top billionaires and richest and more. 2. Personal finance: Insights into mutual funds, small savings schemes like - PPF, SSY, post office savings scheme, stock to watch, personal loans, credit cards, top bank FDs, real estate, income tax and more. 3. Politics: Comprehensive coverage of general elections, state elections and bypolls, Lok Sabha, Vidhan Sabha, Parliament, PMO, PIB, finance ministry, home ministry, among other union ministries and government departments. 4. National News: From metro cities like Delhi, Mumbai, and e to untapped stories from rural India, we cover human interest, health, education, crime and courts, and law and order, among other areas of public interest. 5. Economy: In-depth analysis of India's macro and micro-economic indicators like- GDP, inflation, forex, fiscal deficit, current account deficit, interest rate cycle, economic recovery, RBI circulars, indirect taxes, GST, Insolvency and Bankruptcy imports, exports and everything that impacts Indian economy. 6. Geopolitics: Well-rounded and deeply researched coverage on US News, Oval Office European Union, Ukraine Russia War, middle-east crisis, royal families and global leaders like - Donald Trump, Vladimir Putin, Kim Jong Un, Xi Jinping and premiers of other leading economies in the world. Meet the Team 1. Gulam Jeelani, Political Affairs Editor 2. Sugam Singhal, Senior Assistant Editor 3. Chanchal, Assistant Editor 4. Sanchari Ghosh, Chief Content Producer 5. Pratik Prashant Mukane, Chief Content Producer 6. Sayantani Biswas, Chief Content Producer 7. Ravi Hari, Deputy Chief Content Producer 8. Garvit Bhirani, Deputy Chief Content Producer 9. Akriti Anand, Senior Content Producer 10. Jocelyn Felix Fernandes, Senior Content Producer 11. Swastika Das Sharma, Content Producer 12. Mausam Jha, Content Producer 13. Riya R Alex, Trainee Content Producer
+
+
+---
+
 ## 20 December 2026
 
 ### Mamata Banerjee's brother Babun opens tea stall near her home, says jhalmuri next
