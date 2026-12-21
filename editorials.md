@@ -1,10 +1,214 @@
 # Editorials
 
-_Last updated: 2026-12-20 06:56 UTC_
+_Last updated: 2026-12-21 07:43 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
 
+## 21 December 2026
+
+### Population policies need clarity, sensitivity, realism
+*The Hindu · Opinion*
+
+In a recent judgment of the Supreme Court of India, Mangala Bhimrao Ingle vs The Additional Commissioner, Amravati Division and Others (November 4, 2026), relating to the two-child norm for elections to local bodies, there was a reference to an earlier judgment, Javed vs State of Haryana (2003). The earlier judgment had upheld the two-child norm, whereas the recent judgment did not, in view of the demographic transition (below-replacement-level fertility). This interesting observation on population control/stabilisation and related issues raises questions about the myths and realities of population programmes.
+
+Myths and misconceptions abound on the population issue globally, and more so in India. An elitist, middle-class mentality of self-righteousness and blame-shifting fuels this. The reality of the population issue is either not internalised or is deliberately distorted or glossed over. The call for authoritarian population control becomes louder and louder, resulting in quick-fix solutions (such as the two-child norm) which become counterproductive, anti-poor and anti-women, with long-term adversity. The myths of population explosion and population-size phobia result in high levels of poverty, low per capita income, low economic growth, depletion of resources and environmental pollution.
+
+Malthusians and non-Malthusians concerned with the population issue in India from the 1930s onwards led to the national programme of family planning (1952), reached a crescendo during the Emergency years (1975-1977), making it deeply unpopular. China’s imposition of a ‘one-child policy’ in 1979-80 also proved counterproductive, leading to several social and family problems, including an adverse sex ratio at birth.
+
+The global perspective began to change gradually as family sizes grew smaller, leading to population decline or fertility below the replacement level in some regions, including India. The paradigm shift from ‘population control’ to ‘population and development’ — encompassing gender equity, equality and justice, quality of care, reproductive rights, and the primacy of women’s health and rights — gained prominence with the 1994 International Conference on Population and Development. It provided a realistic dimension to the resolution of population problems at all stages of demographic transition.
+
+Reiteration and re-emphasis of the myths and realities around the population problem remain a sustained advocacy and awareness task for the government, judiciary, demographic-health institutions, academia and civil society. Here are a few suggestions.
+
+[Read full article](https://www.thehindu.com/opinion/lead/population-policies-need-clarity-sensitivity-realism/article71838716.ece)
+
+---
+
+### DC Edit | Witch Hunt Through FIR on Sonia?
+*Deccan Chronicle · Editorial*
+
+The registering of an FIR against former Congress president Sonia Gandhi following a complaint that her name was found in the 1980 and 1983 electoral rolls will take place after a Delhi court ruled that the police act in the matter. However, given the fact that the issue is arising now 46 years after the event lends it the looks of a wild goose chase.
+
+The Congress is accusing the ruling BJP of making a brazen attempt to defame their leader while the BJP asserts that the party’s moral position on “vote chori” was unsustainable if a prominent leader of the Congress herself had made a false claim to enrol herself as a voter when she was a citizen of Italy and hence ineligible to vote in India.
+
+The most basic evidence needed to pursue any case against Ms Sonia Gandhi would lie in the filing of a Form 6 for enrolment as a voter to the Delhi election authorities, tendered in 1980 or earlier. In the absence of such evidence, the presence of the intending voter’s name on the poll rolls could even be termed accidental, attributable perhaps to overzealousness on the part of election officials in updating the list of voters in the residence of Rajiv, the son of the then Prime Minister Mrs Indira Gandhi.
+
+Any enquiry by the police with the Election Commission in this regard would have to ferret out facts from events that took place nearly five decades ago. If they cannot prove that grounds exist for prosecution they would have to say so. Otherwise, it will become all too apparent that this is only a kite flying exercise which is nothing short of a political witch hunt timed to embarrass her after the release of Ms Sonia Gandhi’s memoirs that seem to have struck a chord with the general public.
+
+The history of several cases pursued as political vendetta points to their eventual dismissal in the higher courts of law. But they will remain in the public memory for long given the average speed at which any case is concluded. Given the current state of crores of voters missing from the national poll rolls, a pliant Election Commission, too, may be unduly burdened with doing more by way of investigation in this bizarre case of the inclusion of an ineligible voter in a time long gone by.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-witch-hunt-through-fir-on-sonia-2015912)
+
+---
+
+### Suresh Subrahmanyan | The Singer, Not the Song
+*Deccan Chronicle · Opinion*
+
+The cloistered world of Carnatic music has girded up its loins to gather for the Margazhi season in Chennai, long regarded as the Mecca of this art form. There are those who may cavil at my choice of Mecca as the ultimate hallmark of Carnatic music’s spiritual home, but then, we don’t choose our aphorisms. Year after year, experts write and speak on different aspects of our brand of classical music. These can at times be repetitive, but frankly, who can remember what some columnist wrote something yesterday, leave alone a year ago.Nevertheless, one scratches one’s head, burns the midnight oil and attempts to come up with something original, if not unusual. If it sounds vaguely familiar, dear reader, do not fret. After all, our musicians have been purveying Kalyani and Todi ever since the world began, and we take it in our stride. We fly-by-night hacks slave away to reinvent the wheel, to try and impart a different spin on the subject. It is what it is.With that preliminary pourparler, my take on how we lay members of the audience learn to appreciate Carnatic music in its infinite variety, both in terms of the fare on offer and the way musicians interpret this time-honoured art form. This pertains to finding an intelligent answer to that hoary old chestnut – ‘To truly appreciate Carnatic music, is it necessary to understand the lyrics?’ I can already sense several gnarled veterans shifting uneasily in their seats at my effrontery. As we all know, our revered pastime is both lyrical and interpretative, and both are of equal importance. I am necessarily confining my observations to vocal performances.While I yield to no one in my shared conviction that the lyrics impart meaning, emotion and substance to a composition, a full-fledged kutchery consists of many improvisational parts that must gel seamlessly – the raga delineation, the neraval and the swara prasthara where the performer’s uniqueness comes to the fore.This brings me back to the primary raison d’etre for this reflection. Namely, how vital is it to understand the lyrics, irrespective of the multi-lingual offering, to truly appreciate Carnatic music? I speak more from the listening audience’s point of view rather than the performer’s perspective. How well the performer understands the lyrics is also largely dependent on his (her) mother tongue. That said, some performers take care to imbibe the lyrical meaning of krithis in any language. Hats off to them. However, dare I suggest they are the exceptions rather than the rule.Which brings me to the nub of this contemplation. I have been listening to Carnatic music since I was ‘mewling and puking in my mother’s arms,’ to paraphrase one of Shakespeare’s smart gags. The tunes would subliminally enter my sub-conscious, there to remain forever. As I grew to man’s estate, the tunes never left me, even if the words did. In any case, the venerated ‘Sangita Pitamaha,’ Semmangudi Srinivasa Iyer would render a Tyagaraja composition in his favourite raga Karaharapriya or Sriranjani, the lyrics barely discernible due to his unique style of nasal resonance. No one, not a soul, thought any the less of the great doyen’s enunciation or how he presented the song. On the contrary, the elders would, in awed tones, frequently say, ‘Karaharapriya and the 22nd Melakarta is Semmangudi’s family heirloom.’Far be it from me, therefore, to adduce a false tenet that lyrics are unimportant. Perish the thought. Telugu kritis were truly sundara Telengu when the likes of M. Balamurali Krishna or Nedanuri Krishnamurthy rendered them. My limited point being that it is not a sine qua non. Even today, I do not follow the lyrics of many songs in a language that is foreign to me.
+
+Listen to Nessun Dorma rendered by Luciano Pavarotti from the Italian opera Turandot. Can’t follow a blessed word, but get goosebumps as the soaring orchestration and Pavarotti’s amazing vocal flights soar.As a youngster, I learnt Carnatic music from some well-known gurus. Strictly as a hobby. I cannot remember a single occasion when they translated the lyrics to edify me. On the other hand, they would take great pains to explain the ‘beauty spots’ of the raga at particular points in the song that needed emphasising to bring out the true contours of the song and the raga. Musicality reigned supreme. Then again, I have heard some performers enunciate every single word, clear as a bell, fully seized of the meaning. Yet they were unlistenable!In recent years, unsavoury incidents regrettably involving established musicians egregiously crossing the Rubicon in their behaviour towards students has understandably led to a wail of collective furore and righteous anger. The point has been repeatedly made that the inherent divinity of Carnatic music, as envisaged by the great master composers, is no guarantee that the performers are devoid of human frailties. That is a no-brainer. To err is human. To err on a crassly deviant or immoral scale is inhuman. They should face the...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/suresh-subrahmanyan-the-singer-not-the-song-2015919)
+
+---
+
+### A step forward, but not far enough
+*Deccan Herald · Editorial*
+
+Karnataka’s proposal to ban elephants from public processions, private celebrations, and festivals, while exempting the Mysuru Dasara, is a welcome response to growing concerns over animal welfare and public safety. Forest Minister Ramalinga Reddy’s announcement follows criticism of Operation Gaja, suspended after a tusker died during relocation, and incidents highlighting the dangers of placing captive elephants in crowded, noisy environments, often with inadequate preparation.
+
+During the 2021 Srirangapatna Dasara, howdah elephant Gopalaswamy panicked amid firecrackers, loud music and crowds, running amok. In 2024, Dasara elephants Dhananjaya and Kanjan clashed within the Mysuru Palace premises despite supervision. In October, a tusker, Somanna, panicked during a Shivamogga Dasara procession after barely a week’s preparation. Fortunately, none of these incidents resulted in casualties, but they show that acclimatisation, training, and veterinary supervision, though essential, cannot eliminate unpredictable behaviour under stress.
+
+Karnataka: Experts warn 'Aane Dhamas' will be glorified elephant enclosuresThe proposed exemption for Mysuru Dasara rests largely on tradition and preparation. The Jamboo Savari is central to the festival’s identity, attracting visitors while preserving a centuries-old ceremonial practice. Elephants selected for the event undergo weeks of acclimatisation, health monitoring, and training.
+
+Critics argue that even well-trained animals are exposed to crowds, noise, bright lights, and prolonged standing while carrying ceremonial loads. Preparation may reduce risks, but cannot eliminate the welfare concerns associated with using elephants in public spectacles.
+
+Experiences elsewhere reinforce the need for caution. In Kerala, elephant rampages at temple festivals have repeatedly caused deaths and injuries. Firecrackers, crowd pressure, proximity between elephants, and lapses in control can quickly turn celebrations into emergencies. Even experienced mahouts cannot always prevent panic once an animal is distressed. The proposed regulations must, therefore, extend beyond processions to cover elephants housed in temples, mutts and, private institutions through periodic health monitoring and enforceable welfare standards.
+
+Around 45 countries have banned or restricted the use of animals in circuses, reflecting changing public expectations about animal welfare. While these restrictions do not directly address religious processions, they underline the need to reconsider the use of animals for public entertainment. The government must translate its announcement into a clear and consistent regulatory framework, without discretionary permissions that invite political pressure.
+
+The Mysuru Dasara’s cultural significance deserves respect, but tradition alone cannot settle questions of animal welfare and public safety. A gradual transition towards alternatives, including mechanical elephants, deserves serious consideration. Protecting people and treating animals humanely are complementary responsibilities of a modern society, and public policy must reflect both.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/a-step-forward-but-not-far-enough-4261721)
+
+---
+
+### A trade deal for turbulent times
+*Deccan Herald · Editorial*
+
+The Free Trade Agreement signed by India and the European Union (EU) on December 16 marks a major success of trade diplomacy. Described by both sides as the ‘mother of all deals’, for its scope and size, the agreement binds two of the world’s two major economic regions, representing nearly two billion people and a quarter of the world’s gross domestic product (GDP). It also reaffirms rules-based trade amid rising protectionism, disrupted supply chains, and weakening World Trade Organization norms.
+
+Negotiations began in 2007, and the agreement is expected to take effect in mid-2027. It will eliminate or reduce tariffs on over 99% of Indian exports by trade value and over 96% of European shipments to India.
+
+India, EU sign landmark free trade deal; tariffs to be cut on most goodsThe deal has been described as a win-win agreement. India’s labour-intensive sectors such as textiles, leather, marine products, and gems and jewellery will receive zero-duty access to the EU market, eliminating tariffs of up to 17%. This should help Indian exporters compete with regional rivals such as Bangladesh and Vietnam.
+
+India now accounts for only about 2.63% of the EU’s $289 billion in textile and garment imports. India’s IT and engineering sectors will benefit from greater access to the developed EU market. European automobiles, machinery, chemicals, and spirits will benefit from phased tariff cuts. India’s sensitive agriculture-related sectors such as dairy, poultry, and cereals have, however, been shielded from imports from the much more developed EU farm industry.
+
+Challenges remain. The EU’s Carbon Border Adjustment Mechanism (CBAM), which prices carbon emissions embedded in imports, could constrain Indian steel, aluminium, and cement exports. But there are some provisions to cushion its impact whose effectiveness will have to be tested. Compliance costs, non-tariff barriers related to labour standards, and regulatory restrictions concerning deforestation, pesticide use and other environmental matters may adversely affect trade, especially for small- and medium-sized enterprises.
+
+A dedicated Rapid Reaction Mechanism is proposed to be set up to address concerns arising from measures or regulations that may cause disruption to trade. It should also be noted that low or no tariffs do not by themselves ensure more exports. Businesses will have to increase productivity and competitiveness to make use of the tariff advantage provided by trade deals. That is true of all trade deals signed by the country in the last fortnight. The deals also signal that India has adopted trade liberalisation as a growth strategy.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/a-trade-deal-for-turbulent-times-4261720)
+
+---
+
+### Why Mumbaikars pay for projects they never wanted
+*Deccan Herald · Opinion*
+
+For the first time since it was set up 153 years ago, Mumbai’s municipal corporation, the wealthiest in Asia, plans to borrow Rs 50,000 crore from foreign agencies, some of it at market rates.
+
+That this comes at a moment when the BMC’s reputation is at its lowest, is only a coincidence. If anything, it shows how little the body responsible for ensuring the basic civic necessities of the city’s residents cares for their opinions. This indifference to citizens becomes clear when one analyses the reasons why the BMC needs to borrow. Existing projects which have strained its resources beyond limits, as well as proposed projects for which it needs funds have faced fierce opposition from Mumbaikars.
+
+In the first category lies the extension of Mumbai’s Coastal Road to the suburbs; in the second are included a desalination plant, two dams to supply drinking water to the city, and concretisation of city roads.
+
+While these sound beneficial to Mumbaikars, this time, it's not the usual environmental NGOs who are opposing them. These projects are being opposed by those most affected by them.
+
+'Roads cleaned before VIP guests' arrival but not for Mumbaikars': Bombay High Court raps BMCIt’s not that these residents want to cling on to an older, peaceful lifestyle in an ever-modernising metropolis. What these protesters, ranging from upper middle-class urbanites to villagers to fisherfolk, oppose is the loss of livelihood and damage to their health, which will result from these projects.
+
+What about the benefits to the rest of Mumbai? Leaving aside the assumption that some unfortunate sections must sacrifice for the ‘larger good’, the premise that these projects will benefit most Mumbaikars is itself questionable.
+
+The project which has eaten most into the BMC’s vast reserves is the extension of Mumbai’s Coastal Road. Built at a cost of around Rs 15,000 crore, this dream project of every party that has ruled Mumbai has achieved its target: cutting down travel time for the minority that uses private transport. As a favour to the majority who do not travel by cars/taxis, two buses have been allowed to ply on the Coastal Road, at 40-minute intervals.
+
+Apart from the damage done to the original ‘Queen’s Necklace’ with which Mumbai was identified, the Coastal Road — and now its extensions — have had more serious consequences, affecting the livelihood of Mumbai’s original inhabitants, its fisherfolk, damaging the environment by large-scale tree cutting, and making this coastal city more vulnerable to inevitable submersion by the sea thanks to land reclamation and the cutting of mangroves. Recently, fisheries minister Nitesh Rane told the Assembly that the presence of fish — again, something that Mumbai is known for — was declining thanks partly to ‘increasing human intervention in the sea’.
+
+Mumbai water cut: BMC turns up heat, warns of criminal action against electric pump usersLoans are also being sought for Phase III of Mumbai’s road concretisation. Touted by then Chief Minister Eknath Shinde as a permanent cure for potholes, the number of tree falls and resultant deaths; heat waves hitherto unknown in coastal Mumbai; and air pollution as several roads were taken up simultaneously, have all gone up since concretisation started in 2023. Leaving aside the question of whether concretisation is the right solution in a monsoon-heavy city, the decision to embark on Phase III when Phase II remains incomplete, as well as the quality of newly concretised roads, has reinforced the average Mumbaikar’s perception that it is not the BMC that assigns work to contractors, but the other way around.
+
+Even the three proposals aimed at increasing water supply to Mumbai present more risk than gain. The desalination plant will again destroy the livelihoods of fisherfolk. Interestingly, the BJP had opposed it when the Maha Vikas Aghadi government was planning it.
+
+The MVA government, taking a cue from two cyclones that hit Maharashtra’s coast in June 2020 and May 2021, shelved the Gargai and Pinjal dam projects, which involved the felling of 3 lakh trees, diversion of around 1,800 hectares of forest land (including inside a wildlife sanctuary), and submergence of 17 villages, of which 11 have rejected the proposals.
+
+The revival of these destructive proposals by the Mahayuti government reveals a story not of concern for Mumbaikars, but a callous lack of concern for those who will undoubtedly suffer if these projects are implemented.
+
+Mumbai loses 34 % of its water through theft and leakage. The frenzied construction of towers by private builders incentivised by government policy, has become a new drain on Mumbai’s underground water. The Coastal Road extensions will only benefit a minority, at the cost of the majority.
+
+These policy decisions conform to a definition of ‘development’ that only harms the majority. The BMC wouldn’t need foreign loans if it changed this definition to benefit the majority. But with ‘Infra Man’ Devendra Fadnavis at the helm, that’s unlikely to happen.
+
+Jyoti Punwani is a senior journalist.
+
+(Disclaimer: The views expressed above are the author’s own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/why-mumbaikars-pay-for-projects-they-never-wanted-4261949)
+
+---
+
+### Women have a seat at the table. Do they have a say?
+*Deccan Herald · Opinion*
+
+Women’s visibility has increased significantly in India’s public spaces, yet everyday rules governing nomination, promotion, recognition, and leadership shape who gets into positions of authority.
+
+She spends years working for a political party, planning campaigns, and building a local following, yet never receives a ticket to contest and win a seat. She builds a long legal career but rarely reaches the apex of the judiciary. She may occupy a board seat while remaining far removed from the executive decisions that determine the company's direction.
+
+None of these outcomes requires an institution to exclude her openly. Inequality can take shape through everyday choices like who gets recommended, whose work is noticed, who is given responsibility, and whose career is worth investing in.
+
+A table for millennial women in Bengaluru sparks meaningful dialoguesIndia’s debate on women’s representation mainly focuses on getting women into institutions, but what really happens after they enter? Who directs their career trajectories, and why do these processes continue to generate disparate results?
+
+Electoral politics provide a clear starting point. Earlier this year, an analysis by the Association for Democratic Reforms and National Election Watch revealed that out of 51,708 candidates contesting for Lok Sabha, state, and Union Territory elections, only 5,095 were women — roughly 10% of all candidates. Political participation, however, is more than contesting elections. Women conduct political campaigns, mobilise voters, create local connections, and support party organisations. Yet these contributions do not necessarily give them equal power in candidate selection or party leadership.
+
+The judiciary paints a different picture. Only three of the 33 working Supreme Court judges were women. Among 813 high court judges, 116 were women, accounting for ~15%.
+
+These figures highlight the disparity. The routes to judicial leadership are not identical. High court judges are drawn from both the subordinate judicial service and the Bar, while appointments to the Supreme Court follow a separate collegium process. How many women enter these routes? How many reach the stages from which elevation becomes possible? The absence of consistent data tracking these transitions limits meaningful institutional scrutiny.
+
+Corporate India provides a good example of the distinction between holding a position and having control. Under the Companies Act, 2013, certain types of companies are required to appoint at least one woman director, thereby promoting greater inclusion of women on company boards. This has helped establish women's presence in boardrooms, but board representation and executive leadership are not interchangeable.
+
+A 2026 CFA Institute and CFA Society India report examining 300 Indian publicly listed companies found that women's board representation remained between 18% and 19% across the three financial years studied. Women accounted for approximately 12.4% of key managerial personnel in the latest year studied. Almost two-thirds of the companies had no woman in a key managerial position. The figures point to a gap between formal representation and access to senior management.
+
+The conditions for professional advancement are also shaped outside the workplace. India's Time Use Survey 2024 found that 41% of women aged 15-59 participated in unpaid caregiving activities for household members, compared with 21.4% of men. Among those undertaking such activities, women spent an average of 140 minutes a day on unpaid caregiving, against 74 minutes for men.
+
+The night the Pandava women took revengeThis unequal distribution of time can affect professional opportunities. Advancement may depend on accepting demanding assignments, travelling, maintaining networks, and being available beyond conventional working hours. When domestic responsibilities remain disproportionately concentrated on women, meeting these expectations can become difficult. The disadvantage may not appear in recruitment rules or promotion policies, but it can influence whose career is seen as uninterrupted and whose availability is taken for granted.
+
+Sociologist Joan Acker's 1990 essay, Hierarchies, Jobs, Bodies: A Theory of Gendered Organizations, offers a framework for understanding this contradiction. Acker argued that organisations which appear neutral can reproduce gender inequality through their everyday structures and assumptions. The ideal worker is often imagined as someone whose time is unrestricted and whose professional commitments can take precedence over other responsibilities. Such expectations are rarely written as rules, yet they can shape how competence, commitment, and leadership potential are assessed.
+
+This complicates the question of merit. Who is considered ready to lead? Whose assertiveness is interpreted as confidence, and whose is interpreted as difficult behaviour? Who receives assignments that bring visibility, mentorship, and access? These judgements may appear individual, but repeated across an organisation, they can shape the distribution of opportunity.
+
+Addressing this requires institutions to look beyond recruitment and appointment figures. Political parties must examine who participates in candidate selection and how resources are distributed. Judicial institutions need better data on professional progression and appointments. Companies must look not only at board composition but also at executive leadership, remuneration, and access to career-defining responsibilities.
+
+Representation is important. It makes people’s stories known, brings their experiences into public discussions, and lets them participate in decision-making. Nevertheless, representation does not automatically translate into influence, just as appointment does not necessarily confer authority. An institution’s commitment to equality is not measured by how many women step into its premises, but by whether they are provided with an equal chance to influence what happens within it.
+
+(Vaishnavi Roy is an author who explores contemporary social issues, human behaviour and well-being.)
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/women-have-a-seat-at-the-table-do-they-have-a-say-4261987)
+
+---
+
 ## 20 December 2026
+
+### Danger sign: on the law and order downslide in Punjab
+*The Hindu · Editorial*
+
+The murder of Mohali District Congress Committee (DCC) president Kamal Kishore Sharma on December 16, right outside the Punjab Congress Bhavan in Chandigarh, was shocking in itself. That this murder is the latest in a series of killings, and death threats, in the State of Punjab, which is under an Aam Aadmi Party (AAP) government, and the Union Territory of Chandigarh, whose police is under the direct control of the Union Home Ministry, is deeply unsettling. While Chandigarh bears direct responsibility for security at the crime scene, it does not automatically absolve the Punjab police of the responsibility to act on any credible threats reported within its jurisdiction. Close aides of Mr. Sharma have said that the Punjab police had urged him to be cautious about his safety; the police, however, denied having any official threat inputs regarding Mr. Sharma before his killing. The allegations require independent verification, but the deteriorating law and order situation in the State and the Union Territory is not a matter of debate, but a verifiable fact. In 2022, the AAP government established an Anti-Gangster Task Force to make Punjab a gangster-free State. The Punjab Police’s ‘Gangstran Te Vaar’ anti-gangster campaign, launched on January 20, 2026, has seen the arrest of 91,530 individuals.
+
+In Punjab, the AAP government has faced law-and-order and governance challenges since coming to power in 2022. An early flashpoint came just two months into its term, on May 29, 2022, with the high-profile daylight murder of singer Shubhdeep Singh Sidhu, known as Sidhu Moosewala. The murder occurred a day after the government had scaled down his security, putting the AAP government on the back foot over its governance record. The AAP regime has seen a series of targeted killings, gangster-related murders and shootings in public places, exposing gaps in the State’s security system, raising serious concerns about failures in intelligence gathering and threat assessment and the lack of a proactive approach. In early 2026, Punjab saw a spate of targeted killings and gang-related murders, with at least six incidents reported in the first eight days of January. Some of these cases have pointed to a gangster-terrorist nexus and cross-border organised crime. Investigations suggest that many of the killings were targeted attacks planned by gang leaders based overseas and carried out by their accomplices in Punjab and neighbouring States. The targets include non-resident Indians, businessmen, Punjabi singers and sportspersons, particularly ‘kabaddi’ players. According to data compiled by the Institute for Conflict Management, in 2025, Punjab recorded 21 targeted killings. As the State heads towards what looks like a heated election season, the State and the Centre must act decisively to ensure that crime is controlled, and that the Assembly elections take place in an environment free of fear and violence.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/danger-sign-on-the-law-and-order-downslide-in-punjab/article71838121.ece)
+
+---
+
+### Talent hunt: on the IPL mini-auction in Goa
+*The Hindu · Editorial*
+
+The latest Indian Premier League (IPL) mini-auction, held at Arossim in Goa, again revealed the championship’s robust financial health. The 10 franchises collectively spent ₹223.25 crore while picking 68 players. Interestingly, Sri Lankan pacer Matheesha Pathirana became the league’s most expensive buy at ₹28 crore as Mumbai Indians stretched its budget to include the seamer. Despite having Jasprit Bumrah in its ranks, the former IPL champion was keen to strengthen its fast-bowling department. It is another matter that Pathirana will only get ₹18 crore, the limit stipulated for overseas players, while the excess ₹10 crore will be deposited in the BCCI player welfare fund. With 2027 marking the IPL’s 20th edition, most teams have fresh core units, and the quest for cricketers with the X-factor is on the rise. For instance, Chennai Super Kings has moved on from M.S. Dhoni, who will now be the team’s mentor. Among the few players remaining from the inaugural edition in 2008, Virat Kohli continues to play for Royal Challengers Bengaluru while Rohit Sharma has returned as the skipper of Mumbai Indians after Hardik Pandya moved to Punjab Kings. Kolkata Knight Riders picked Ben Stokes, indicating a possible leadership role for the former England captain.
+
+The IPL is not just about seasoned international players, and this was reiterated when rookie Siddharth Joon was picked by Lucknow Super Giants (LSG) for ₹19.75 crore. Joon, yet to play at the senior level, is an explosive wicketkeeper-batter and his six-hitting spree in the Delhi Premier League encouraged the IPL’s talent scouts to enlist his services. The 20-year-old caused a fierce bidding war between LSG and Delhi Capitals, before the former prevailed. However, even as the IPL strengthens its roots, the league is close to a tipping point. Marco Jansen, Mitchell Marsh and Liam Livingstone opting out of the IPL at the very last minute forced many franchises to recalibrate their plans. Marsh and Livingstone preferring to ply their wares in the Pakistan Super League has obviously whipped up a storm. Marsh and Livingstone are of course free to exercise their commercial choices, but they should have kept their Indian franchises in the loop. As multiple leagues evolve in the cricketing world, players will make some hard decisions. The IPL administrators should shed their monopolistic mindset and accept that cricketers too will seek greener pastures.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/talent-hunt-on-the-ipl-mini-auction-in-goa/article71838136.ece)
+
+---
+
+### DC Edit | Antyodaya First: Is BJP Changing Tack?
+*Deccan Chronicle · Editorial*
+
+The new focus areas outlined in the BJP’s 10-point social and economic resolution adopted at the meeting of its newly constituted national executive committee appears to suggest that the party is planning to introduce a course correction in the way it has been running the government at the Centre in the last 12 years. The theme appears to be the welfare of the last man, Antyodaya, an idea that quintessentially belongs to the Gandhian economic theory and promoted by proponents of the idea of welfare state.
+
+The party resolution focuses on Antyodaya, poverty alleviation, reaching the last mile, women’s empowerment, youth development, social justice and inclusive growth; it also seeks to ensure that those who have moved out of poverty do not slip back into it. Every point is important if the political masters are serious about the goal they have set for themselves and the country but they will have to take a deeper relook at the way governance is conducted in the country if they were to achieve them.
+
+The resolution is silent on the growth mantra which often fills the air when the BJP leaders meet. The first salvo on that slogan was fired recently by none other than Prime Minister Narendra Modi when he questioned the country’s business czars about the lack of creation of employment opportunities and better salaries for the working class. Mr Modi was mindful of the hard reality that the favours his government has granted the corporates have not produced the results he had wanted. The trickledown theory the right-wing economists always push has not worked and the benefits are being shared among the multi-millionaires instead. The government expected them to build a better economy on the largesse it had extended to them in such a manner that the people at the bottom would also benefit. The Prime Minister and the BJP have now realised that the upper crust used the opportunity to fatten itself but refused to carry out their end of the bargain, leaving the government holding the baby. It is still required to feed 80 crore Indians on free rations despite retaining the tag as the world’s fastest growing large economy. And the unemployment data is unsettling despite corporates coming out with sterling results. Hence the emphasis on welfare and reaching the last mile.
+
+While it is welcome that the government has realised that it alone can take the steps needed to reach the last man in the queue, if it is really serious, it must go back to the board room and chalk out strategies that will build the economy brick by brick in such a way that the young generation gets a chance to design and make a future for itself. This will invariably call for more government investment in education, especially higher education, and health and infrastructure. This must be an anti-thesis to whatever the BJP has stood for; but will be a worthwhile exercise if India were to become Viksit Bharat in 20 years. The NDA government may take a leaf out of the Chinese experiment to achieve its goals. It doesn’t matter if a cat is black or white as long as it catches mice.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-antyodaya-first-is-bjp-changing-tack-2015900)
+
+---
 
 ### Old Pride, Postmodern Prejudice! Only on Netflix
 *Deccan Chronicle · Opinion*
@@ -44,6 +248,66 @@ Unlike some commentators, I was not bothered by some roles being played by Black
 One redeeming feature to me was the despicable George Wickham, only because the actor made a good transition from charming to revealing his true nature. Because even ...
 
 [Read full article](https://www.deccanchronicle.com/opinion/columnists/old-pride-postmodern-prejudice-only-on-netflix-2015644)
+
+---
+
+### Quick Roadmap To Restore Hyderabad’s Urban Glory
+*Deccan Chronicle · Opinion*
+
+Sometime in the early 2000s Chandrababu Naidu, then chief minister of united Andhra Pradesh tasked the consulting firm McKinsey & Co with producing a “Vision 2020” for the state. Through the era of planning, from the state’s inception in the 1950s till the turn of the century, Andhra Pradesh was always in the middle of any ranking of Indian states. The endeavour was to push the state up into the ranks of the top five. Before the McKinsey report was made public the state government sent me a draft seeking my comments. I had several to offer but my most important one was that the document read more like a “Vision for Hyderabad” rather than for the state as a whole. The neglect of the development of large parts of the state was one reason for its eventual break-up.
+
+Over the past quarter century both united Andhra Pradesh and, subsequently, Telangana, have seen considerable development under successive governments, headed by different political parties. One thing remains common to all. Successive state governments have continued to place greater emphasis on Hyderabad’s metropolitan development, especially its physical expansion, than on the rest of the state. Fact is that Telangana’s rank today as the state with the second highest per capita income is mainly on account of the wealth and incomes generated within the Greater Hyderabad and adjoining regions. All other districts remain far behind and need to catch up.
+
+Part of the reason for this is the fact that the metropolitan region has become home to rapidly growing IT, biotech and defence industries and several educational, training and research institutions. More recently a home to what are called global capability centres. A real estate boom has also been fueled by Dollar incomes. To sustain this momentum chief minister Revanth Reddy has launched a ‘Future City’ seeking the metropolitan region’s southward expansion.
+
+First-time visitors to the city are often in awe because Hyderabad, including the greater Hyderabad region, has developed better than many other cities. Hyderabad has also long been a welcoming city. The city’s cosmopolitanism and linguistic plurality, with historical roots going all the way to the tenure of the last reigning Nizam, Mir Osman Ali Khan, complement its reasonably good weather the year round. Hyderabad is great, but can become greater. The question then is, what will it take to become greater?
+
+First and foremost, the time has come for the state government to relieve Hyderabad of its demographic burden. There has been an overcrowding of the city that has made it a very noisy and increasingly polluted one. The constant honking in a dense traffic, loudspeakers from a multiplicity of mosques and religious functions, the screeching sirens of police vehicles escorting ministers and all manner of VIPs around town have made Hyderabad a very noisy city.
+
+Excessive construction activity has made air pollution an emerging challenge.
+
+To relieve Hyderabad of this pressure not only does the city deserve better urban governance but also alternative urban centres that can attract some activity away. Warangal is a fit candidate for further urban development. Better connectivity to Hyderabad can make Warangal a satellite city, offering space for new industries.
+
+A second, perhaps an even more urgent priority, for Hyderabad is for an upgradation of what may be referred to as 20th century Hyderabad. The urban space from Secunderabad cantonment to the north, Moula Ali to the east, Falaknuma Palace to the south and the Golkonda Fort to the west. This was the Hyderabad I grew up in. It isn’t in good shape. So much of the attention of the state government and urban local bodies has been on the development of Cyberabad and the newer and newer areas integrated into the city’s expansion in the 21st century, that 20th century Hyderabad has been neglected.
+
+This is partly to do with the fact that the state has been welcoming new industries and businesses and they all seek land. Then there is also the vested interest of real estate companies. The real estate boom spawned by Hyderabad’s rapid growth has been well documented and written about. Every chief minister since Mr Naidu has had his favourites in the real estate business. The caste composition of these businesses shows the timeline of political support.
+
+The city’s newly rich display their wealth unabashedly. Hoardings near the airport inform you that the largest number of India’s high net worth individuals (HNIs) are resident in Hyderabad. Mercedes, BMW and other luxury brand dealers have long recorded higher sales in Hyderabad than even Mumbai. But all these fancy vehicles, including the dozens of SUVs of ministers and their minions, drive on increasingly poorly maintained roads.
+
+Potholes are a national challenge, but Hyderabad deserves better. If roads are bad, footpaths are either absent or unwalkable. Walking is anyway viewed by Indian elites and middle classes as something the poor do....
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/quick-roadmap-to-restore-hyderabads-urban-glory-2015887)
+
+---
+
+### The Tiger, The Tranquilliser And The Test Of Coexistence
+*Deccan Chronicle · Opinion*
+
+The successful capture of a 12-year-old tiger that escaped from the wildlife rehabilitation facility at Vandalur is more than a happy ending to an eight-day search. It is a case study in wildlife conservation, public safety, administrative accountability and animal rights. The tiger was eventually tranquillised and captured alive. But the controversy raised a fundamental question, i.e., must protecting human beings necessarily mean killing a potentially dangerous animal?
+
+The circumstances were challenging. The tiger had been captured in the Nilgiris following attacks that killed two people. Considered unsuitable for release into the wild because of its physical condition and damaged canine teeth, it was transferred to Vandalur for rehabilitation. Its escape triggered a major search. Residents were anxious, while forest officials struggled to locate the predator in dense vegetation.
+
+The arguments for shooting the tiger were not without merit. Tranquillisation is neither instantaneous nor risk-free. A darted animal may travel considerable distances before the sedative takes effect, disappear into inaccessible vegetation or become dangerous while partially sedated. Public safety and rescuers’ protection were paramount. Those advocating lethal action argued that the state could not gamble with human lives.
+
+Conservationists, however, questioned whether killing should become the default response. The tiger was an endangered, protected animal already in government custody. Its escape raised questions about institutional security and administrative responsibility. Should an animal pay with its life for a failure of the institution entrusted with its care? The Madras High Court intervened, directing authorities to make every possible effort to capture it alive rather than resort prematurely to lethal action. Its eventual capture demonstrated that a humane outcome was possible, although the operation was far from straightforward.
+
+The episode offers an important lesson — compassion cannot mean ignoring human danger, but public safety need not automatically mean killing wildlife. Responses must be guided by scientific assessment, professional capability and proportionality.
+
+The larger context is significant. Project Tiger, launched in 1973, is among India's most remarkable conservation achievements. The national tiger estimate rose from 1,411 in 2006 to 3,682 in 2022. India now holds approximately 70% of the world’s wild tigers. This is a remarkable reversal, although habitat fragmentation and human-animal conflict remain serious challenges.
+
+The tiger is deeply embedded in India's civilisational imagination. Associated with strength, courage and sovereignty, it occupies a prominent place in folklore, tribal traditions and religious symbolism. Goddess Durga's association with the tiger is its most recognisable cultural expression. Protecting this predator means preserving not merely biodiversity but an important part of India's cultural inheritance.
+
+India's achievement is extraordinary when viewed through its wider wildlife portfolio. It supports the world's largest wild tiger population, the only remaining wild population of Asiatic lions and substantial leopard populations. Project Cheetah has attempted to restore the cheetah through the introduction of African animals. Extinct in India since 1952, the cheetah is not indigenous to today's Indian wild landscape, but its reintroduction represents an ambitious conservation experiment. Few countries can claim such an assemblage of the world’s great cats.
+
+Yet the real test of conservation increasingly lies beyond forest boundaries, on India's urban streets, in the contentious debate over community dogs. Here, too, two legitimate concerns collide. Millions of Indians feed and care for neighbourhood dogs, which have become part of their communities. Article 51A(g) of the Constitution calls upon citizens to show compassion for living creatures, while the Prevention of Cruelty to Animals Act, 1960, protects them against cruelty.
+
+But children, senior citizens, pedestrians and delivery workers also have legitimate claims to safe public spaces. Dog bites and rabies are genuine public-health concerns. Rabies is almost invariably fatal once symptoms develop, although timely post-exposure treatment can prevent the disease.
+
+The answer cannot be to dismiss frightened residents as insensitive to animals. Equally, indiscriminate killing, poisoning or cruelty cannot constitute responsible urban governance. India's Animal Birth Control Rules, 2023, provide a framework based on sterilisation, vaccination and management of community dogs. The Supreme Court's December 2026 interventions have highlighted the need to protect vulnerable public spaces while strengthening municipal capacity.
+
+The underlying problem is governance failure — inadequate sterilisation, incomplete vaccination, insufficient veterinary facilities, poor waste management and ineffective mechanisms for addressing...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/the-tiger-the-tranquilliser-and-the-test-of-coexistence-2015895)
 
 ---
 
@@ -22295,271 +22559,6 @@ The writer is a strategic affairs columnist and senior political analyst based i
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/will-himachal-and-kashmirs-apple-industry-survive-ftas-bitter-harvest-4154524)
-
----
-
-## 21 September 2026
-
-### Serious escalation: On the U.S., Russia Sanctions Act and India
-*The Hindu · Editorial*
-
-The U.S. Russia Sanctions Act, now signed into law by President Donald Trump, and its resultant impending tariffs, present a new and substantially different escalation of tensions between the U.S. and India. The law provides the U.S. President the authority to levy tariffs of up to 100% on countries such as India that import large quantities of Russian oil and gas. This is more serious than the penal tariffs that Mr. Trump had levied earlier. The escalation last year of reciprocal tariffs to 50% on India’s import of Russian oil was based on an Executive Order, and could be rescinded through the same method. This latest Act has been passed by the U.S. Congress and so carries a higher order of legal permanence and authority. Mr. Trump will have to justify in writing to Congress any waiver he wants to provide. The 50% tariffs hit Indian exports to the U.S. hard, but the impact was somewhat mitigated by exporters sharing the cost with their American customers. That was, however, a financially devastating and unsustainable bid to retain customers. Sharing a 100% tariff will be impossible for India’s largely micro, small and medium enterprises (MSME) exporters. The 100% tariffs are also over and above the 10% ‘forced labour’ tariffs and the 50% Section 232 tariffs on steel and aluminium. Indian exports to the U.S. will simply become too uncompetitive should these new tariffs come to pass. India has three options before it: cut Russian oil imports, retain those imports and bear the tariffs, or convince the U.S. to implement a low tariff using the “up to 100%” phrasing of the law.
-
-Continuing with Russian oil imports and bearing the tariffs would be a significant blow to India’s export ambitions and MSMEs. The U.S. is India’s largest export destination, accounting for about 20% of its total goods exports. In any case, historical data have shown that India has usually complied with U.S. pressure to cut oil imports from particular countries, including from Russia, vocal claims of strategic autonomy aside. Finding other sources will be difficult. Russia accounted for more than 51% of India’s oil imports as of July 2026, while supplies through the Strait of Hormuz remain constrained. India will have to chivvy countries such as Oman to hasten their expansion of alternative ports. The price of oil remains well above $100 a barrel, meaning finding favourable deals with new suppliers will be increasingly difficult. Union Commerce Minister Piyush Goyal will have much to do during his planned trip to the U.S. at the end of this month for the G-20 Trade Ministerial. There are still 30 days before the U.S. can levy its tariffs. India’s ability to secure a low rate will be a true test of Prime Minister Narendra Modi’s friendship with Mr. Trump.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/serious-escalation-on-the-us-russia-sanctions-act-and-india/article71488040.ece)
-
----
-
-### India’s NGOs at a new funding crossroads
-*The Hindu · Opinion*
-
-When the first Foreign Contribution Regulation Act (FCRA) was passed in 1976, a government of a different political hue was in power from the one that has now proposed the more fierce FCRA Amendment Bill, 2026. But the underlying political apprehensions were similar — the fear that foreign powers could destabilise the country by funding civil society organisations (non-governmental organisations or NGOs). In the present case, there is also an unstated fear of religious conversions by Christians and other religious minorities. The Bill is yet to be enacted because of strong reactions by the Opposition parties and several civil society groups, particularly Christian organisations.
-
-What are the concerns over the FCRA Bill?The government claims that the flow of foreign funds into India’s NGO sector operates as a vast, intricate and opaque web. Under the banners of development, human rights and social welfare, thousands of crores of unmonitored capital pour into the country every year. Much of this money deliberately bypasses state accounting mechanisms and finds its way into politically charged campaigns, highly selective local advocacy, and aggressive proselytisation and religious conversion networks.
-
-Proposed legislation, the concernsUnder the proposed legislation, if an FCRA certificate is cancelled, surrendered or automatically lapses, foreign contributions and all assets created from them would vest in a government-appointed “designated authority”. The organisation can recover the assets if registration is restored within the prescribed period. Permanent vesting will occur only if registration is not restored within that period. The Bill also provides for revision and an appeal to the District Judge.
-
-If a fresh certificate is not obtained within the prescribed period, the assets could be sold or transferred to a government department, with the proceeds going to the Consolidated Fund of India. However, during the provisional-vesting period, restoration of registration results in the return of assets and unused foreign contribution.
-
-Constitutional faultlines in FCRA BillNGOs, especially Christian organisations, which the government says receive a larger proportion of the funds among religions associations, are worried that the legislation may not be religion-neutral and that, ultimately, the real sufferers would be the beneficiaries served by such charitable organisations, which have established and operate numerous schools, hospitals, old-age care homes and similar institutions. As some leaders from the northeast and tribal areas have pointed out, such institutions are sometimes the largest or only providers of these services in many areas.
-
-Already, the FCRA registrations of 22,496 NGOs have been cancelled since 2015, leaving about 14,466 active registered associations eligible to receive foreign contributions (Ministry of Home Affairs data, September 2026). In fact, the amounts received are larger than those in 2006-07 (₹12,289.6 crore from private international donors), the last year for which data were available when this writer wrote the book, Foreign Aid for Indian NGOs: Problem or Solution? (2010).
-
-So why the protests? The fact is that different sources of funding have a differential impact on organisations and their effectiveness because, as the saying goes, “He who pays the piper calls the tune”.
-
-Though in total, the volume of foreign aid to NGOs is small compared with government budgets, and only a small proportion of NGOs receive such aid, it is highly valued because it is not only an alternative source of funding but also more flexible than government funding, with fewer restrictions on how it can be used. It is generally tailored to an NGO’s needs through discussions between the NGO and the donor.
-
-The book, Foreign Aid for Indian NGOs, which is based desk research and interviews with several NGOs, large and small, suggests that while a few organisations felt that foreign aid had adverse consequences, such as encouraging the adoption of ideas and practices from abroad that were unsuited to Indian conditions, most felt that foreign funds had contributed to India’s development and, in particular, to the growth of the voluntary sector. They had brought in new ideas, techniques, technologies and organisational improvements. In the absence of adequate government funding and private philanthropy, foreign aid had played a positive role.
-
-Need for funding diversityToday, however, given political events in neighbouring countries and elsewhere in the world, and without being privy to the secret sources of information that the government has about the destabilisation role played by foreign money, it is difficult to pass a definitive judgment on the need for and value of foreign aid today.
-
-Opinion | FCRA Bill 2026, a threat to civil society organisations
-
-There can be no doubt that a vibrant and independent civil society is necessary for a healthy democracy and for preventing the abuse of unrestrained political power by any one section of society. Plural sources of funding are also necessary to ensure that civil society is not dependent on any one source.
-
-But equally, one can question whether foreign funds are the only answer to the needs of civil society today. First, the voluntary sector is more developed now. Second, the situation regarding foreign aid itself has changed. Bona fide foreign donors are themselves moving away from giving to India because of their own economic difficulties and the perception that India, which is aiming to become the world’s third-largest economy, no longer needs aid from them.
-
-Third, the domestic non-government funding environment has also improved. According to the Forbes 2026 list, there are 3,332 billionaires in the world, of whom 229 are in India, giving it the third-largest number after the United States and China. The amount they donate to philanthropy has also increased. According to the India Philanthropy Report by Bain & Company, private philanthropy was projected to reach ₹1.43 lakh crore ($16 billion) in FY 2025. In addition, there is retail giving of about ₹37,000 crore annually.
-
-The downside is that, according to the same report, demand is growing faster than supply, with projections indicating that the gap could reach ₹18 lakh crore ($210 billion) by 2030.
-
-Moreover, new philanthropists, especially entrepreneurs and technology leaders, are shifting away from traditional areas towards ecosystem building, scientific research, higher education and complex institutional support.
-
-This is undoubtedly good news for social and economic change, but bad news for NGOs delivering traditional education, health and social welfare services.
-
-A glimmer of hope for such NGOs is that, following the Companies Act, 2013, which made corporate social responsibility (CSR) spending compulsory for companies above a certain size, CSR spending by such listed companies was ₹22,563 crore in FY25, up 17.5% (latest CRISIL report).
-
-Since many companies do not have the internal competency to undertake social development, they rely on NGOs as partners. Although many companies are moving into environmental and other emerging areas, many still find the traditional areas of health, education and rural development more meaningful.
-
-A new opportunitySo if, in the ultimate analysis, the government does decide to limit foreign funding, the future need not be bleak if Indian domestic philanthropy steps up to fill the gap.
-
-However, indigenous donors, and the government in particular, must become more responsive to the needs of NGOs, learn from foreign donors some of the practices that made their aid so sought after, and engage in more serious dialogue on funding practices, as distinct from development issues, to improve those practices and address the dissatisfaction on both sides. Ultimately, it is the innate generosity that is dormant in hundreds of dedicated Indians that will change the dynamics of development in India, not foreign aid, which at best can be the cherry on the cake.
-
-Pushpa Sundar is the author of several books on philanthropy, with the latest title being ‘Giving with A Thousand Hands: The Changing Face of Indian Philanthropy’.
-
-[Read full article](https://www.thehindu.com/opinion/lead/indias-ngos-at-a-new-funding-crossroads/article71488462.ece)
-
----
-
-### DC Edit | Campus Evils: Cheating, Caste
-*Deccan Chronicle · Editorial*
-
-The death by suicide of a student at IIT Bombay, one of India’s premier education institutions, has once again brought allegations of caste discrimination into focus. The tragedy deserves a thorough and impartial investigation, since the student’s family has accused the invigilator of making a casteist slur.
-
-However, the circumstances of the case are important. The student was allegedly caught using a mobile phone during an examination and uploading the question paper to ChatGPT — an examination fraud. According to IIT Bombay, faculty members counselled him after the incident and assured him that his academic career would not be jeopardised. Yet, the student ended his life by suicide. His family has alleged that he had been subjected to caste discrimination for months, leading to the police registering a case that includes provisions of the Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act.
-
-This incident brings to the fore two issues — caste discrimination and examination fraud. It is important that the country acts against one of them. Caste prejudice has been one of the major problems at premier institutions.
-
-It is real enough to demand institutional attention, and it cannot and should not be an excuse for examination fraud. Students entering IITs through reservation — typically with lower ranks — have regularly been socially excluded on campuses, defeating the very purpose of affirmative action.
-
-At the same time, equality cannot mean different standards of academic conduct. Cheating, plagiarism or unauthorised use of artificial intelligence during examinations must invite the same disciplinary process irrespective of a student’s caste, religion, gender or economic background. The death at IIT Bombay should not induce fear among examination invigilators, as it will give a death blow to education in India.
-
-The IITs must, therefore, ensure robust and independent mechanisms through which students can report caste discrimination without fear of retaliation. If any student requires remedial classes, IITs must offer them.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-campus-evils-cheating-caste-1989150)
-
----
-
-### DC Edit | How Regional Parties Are Being Wiped Out
-*Deccan Chronicle · Editorial*
-
-The reports that have been coming out of several states, the latest being West Bengal, for some time now will cause consternation and deep distress in the minds of all those who believe in electoral democracy in the country. They show a disturbing pattern of administrative arbitrariness and ad-hocism, irreverence to basic norms of electoral practices and a concerted effort to discredit, dismember and disarm political parties which do not conform to the ideals of the party in power at the Centre.
-
-The events that are unfolding ahead of the October 6 byelections to the West Bengal Assembly are disturbing. The split in the All-India Trinamul Congress with rebel MPs joining a political non-entity and later parading themselves along with the NDA members form part of a script which is not very familiar in the Indian political theatre. But if that is not enough, the Election Commission has now frozen the name and election symbol of the Trinamul Congress and allotted new names and symbols to the factions led, respectively, by party founder Mamata Banerjee and the rebels. The basis for the Election Commission’s decision is not known. The Supreme Court had only last week asked the EC why it chose to recognise one faction of the Shiv Sena and allot the symbol “bow and arrow” to it instead of freezing it. It appears that the EC has different criteria for deciding similar cases in different states.
-
-The fast-paced developments related to the byelections send a more menacing signal. The Trinamul Congress candidate in the Nandigram Assembly bypoll withdrew his nomination once the time for filing nomination papers was over, leaving the party no time to field another. Left with little options, the Trinamul Congress then opted to support the Congress candidate. Yet by no stretch of imagination could one anticipate that the Congress candidate would then be arrested in a 19-year-old case and remanded to judicial custody till October 3, but these indeed happened. Unless the higher courts intervene, they will have little or no time to campaign in the election.
-
-If the Congress candidate for Nandigram was arrested, the Trinamul Congress candidate for Rejinagar bypoll announced his withdrawal from the contest alleging, among many things, that the police were terrorising his supporters. He, however, later decided to stay in the fray.
-
-Finally, the Leader of the Opposition in the Lok Sabha summed up this trend that is being seen across the country when he said, “First the Shiv Sena, then NCP, and now Trinamul Congress. Every time, the same pattern — the BJP and the Election Commission join forces to split a party. Then its election symbol is snatched away.” This trend, if sustained, and repeated successfully, has the potential to end electoral democracy in the country.
-
-The elections to the West Bengal Legislative Assembly were held this year after deleting the names of about 90 lakh people from the voters’ list after a special intensive revision (SIR) conducted by the EC. It was revealed only recently that over 37 lakh appeals against deletion or inclusion of names in those rolls under the SIR remain pending. The poll panel told the Supreme Court last week that tribunals have disposed of only about 1.02 lakh of the 38.20 lakh appeals filed so far.
-
-It’s a testing time for Indian democracy. It is also time for its stakeholders to wake up and stand up for it.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-how-regional-parties-are-being-wiped-out-1989139)
-
----
-
-### Iran, Not Arch, Will Become Donald Trump’s Lasting Legacy
-*Deccan Chronicle · Opinion*
-
-Work on Donald Trump’s arch begins in Washington DC this month. Fashioned on Paris’s Arc de Triomphe, this 250-foot structure is ostensibly meant to mark the 250th year of American independence from England, but it is really a monument to Trump.
-
-He fancies himself as the greatest American President in history and there are two reasons why. The first is political. Trump was an outsider who captured the Republican Party 10 years ago and has retained his grip on it. America’s two parties choose their candidates based on internal elections called primaries. Individuals publicly endorsed by Trump have a higher than 90% chance of defeating their Republican rivals. It is not their policy positions or their background that matter to Republican voters as much as their publicly expressed loyalty to Trump. This is what has given him ownership of that party.
-
-This is a remarkable achievement because the Republicans fancy themselves as ideological and as conservative, neither of which Trump is. One could argue that under this ideological facade they were always bigots and Trump merely took away the facade. This is likely true but let us credit him with the achievement because it is real. The Republican Party today is the party of Trump.
-
-Astride this organisation, Trump contested three elections and won two. The second victory of 2024 was truly astonishing given how thoroughly and justly he had been demonised after stoking violence at the end of his first term. This is the first of his achievements.
-
-He does not offer it necessarily as a reason for his greatness but Trump has survived one assassination attempt and two other failed attacks. This also likely feeds into his sense of being a man of history.
-
-The second reason he offers concerns governance. He points to what he sees as his success on immigration and on the economy. Indians are familiar with his actions on the former: jailing, shackling and deporting undocumented people, unleashing the entity known as ICE on American cities and attacking the institution of the H-1B visa.
-
-On the economy his claim rests on a record high stock market, his tariff policy, the sustained investments by the largest companies in AI, and the low levels of unemployment. Here the record is less settled but will become clearer with time. He still has two years in office.
-
-If we limit his achievements to these, it is possible that he comes out as one of the more successful figures of American politics. A maverick who dominated a major party like nobody before him and who was in office at the time of the most extraordinary technology revolution. In that sense, having a Trump monument in the capital like Washington, Jefferson and Lincoln have, may not be outlandish.
-
-Unfortunately, none of the above will be what his legacy will be first associated with and he already knows that. Trump will be linked forever with his murder of Ayatollah Khamenei and the global chaos that has since followed. The war in Iran is a strategic failure of the sort that Afghanistan was not and even Vietnam was not. Limping home from both those defeats, America’s legions returned to a country whose power and influence was undiminished.
-
-This is different. I am not referring to the damage done to the economy of the world by this war of stupidity, which is separate. The price of energy will likely eventually come down, if nothing else because of the fact that renewables are becoming as convenient as fossil fuels. China and its innovations will force the world away from petroleum products over this decade and the next. That is clear.
-
-It is the American grand strategy that Trump has unwittingly taken his hammer to. America’s physical presence in the Gulf is one casualty. The visuals, published in America’s media, of its bases shattered by Iranian missiles and drones, revealed to the world what the Gulf nations already know. Saudi Arabia, Bahrain, Kuwait, Qatar and the UAE will not in future depend on a military power that cannot protect itself against Iran. Jordan is currently being battered.
-
-The Gulf basing network allowed America to efficiently resupply its navy in a way it now cannot. It relies on an island thousands of kilometres away to fuel ships blockading Iran.
-
-Allies in the Pacific have noted the failure in the Gulf also. America’s carriers meant to protect Taiwan, Japan, Philippines and Korea have been redeployed away from China’s geography.
-
-Trump’s threats to withdraw forces from Europe have not yet materialised. But the mere expression of that intent has changed the relationship permanently. For the entire world and its nations, America’s word carries less weight now. A peace treaty signed by its President himself was violated almost immediately. He cannot concede defeat and he doesn’t know how to win. There are only bad and worse options before him.
-
-None of this is visible in Trump’s language, as may be expected from a charlatan. “The war is very complete, pretty much,” he said on 10 March. It ...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/iran-not-arch-will-become-donald-trumps-lasting-legacy-1989422)
-
----
-
-### Operationally, It’s Already Tata Sons Sans The Tatas!
-*Deccan Chronicle · Opinion*
-
-Warfare experts cite a minimum differential in conventional firepower of three times for an attacker to overwhelm a defender. New versions of defensive warfare evolving in Ukraine have increased this differential to 20 times in favour of the defender. Corporate wars are different. Cash is king. But the laws of collegiality, relationships and voting power matter more.
-
-Consider the curious case of the Tatas. Despite holding majority shares in Tata Sons, via two Tata Trusts, board incumbents from the Ratan Tata years have revolted against the only Tata presently on the board of this holding company, which controls publicly listed Tata group companies with a market value of Rs 26 trillion.
-
-Ratan Tata’s anointed heir is Noel Tata, his half-brother — same father but different mothers. Noel, like Ratan, chairs both Tata Trusts. But he is only one of the two Tata Trusts nominees in Tata Sons. The other is Venu Srinivasan. Tata Sons, founded in 1868, when India was still a British colony, became a symbol of national pride, taking Indian capital overseas by acquiring Corus Steel and Jaguar Land Rover in the UK under Ratan Tata — an early case of reverse capital flow. Today, Noel Tata’s eminence in the group aligns with the frequently seen phenomenon of Indian “turtles” returning to a globalised India. Noel is an Irish national whose karmabhoomi is India.
-
-“Revolt of the subalterns.” How does one explain the happenings in the September 17, 2026, board meeting of Tata Sons? Two propositions were put to vote.
-
-First, reappointing chairman N. Chandrasekaran for a further five years after his term ends in February 2027.
-
-Second, listing the company as directed by the Reserve Bank of India way back in 2022 and reiterated on September 11 this year by rejecting the Tata Sons’ three-pronged argument as to why Tata Sons should be exempt from the regulatory requirements for an upper-level NBFC and core investment company.
-
-First, there are no public funds invested in it. Second, it invests only in Tata Group companies. Third, the dividend income earned is used to fund the charitable activities of the Trusts which own Tata Sons. All three distinguish it from a normal investment company.
-
-The “revolt within” might have been precipitated by the RBI’s public rebuff of Tata Sons’ representation against listing. Alternatively, it might have been incited by the undue haste shown by Noel in trying to gain the upper hand within Tata Sons, less than two years after Ratan Tata’s death in October 2024. Noel is at the cusp of his 70s and time is not on his side. The Tata Group companies have a history of powerful “satraps” outside the Tata family managing them. Ratan Tata succeeded JRD Tata in 1991. He spent six years consolidating his control over the Group companies — replacing ageing “satraps” like Rusi Modi, the larger-than-life chairman of Tata Steel, and Darbari Seth, the legendary chairman of Tata Chemicals, and establishing uniform governance systems across Group companies.
-
-Noel is also less institutionally empowered than Ratan Tata was. The latter was chairman of both Tata Trusts and chairman of Tata Sons. When he retired in 2012 from Tata Sons chairmanship, he retained control of both Tata Trusts with a 66 per cent share in Tata Sons, ensuring that the new Tata Sons chair — Cyrus Mistry — would remain sufficiently collaborative. This was not to be and differences arose. In 2022 the articles of association were amended to require compulsory separation between the chairpersons of Tata Sons and the Tata Trusts.
-
-Noel inherited a depleted “empire”. He is chairperson of both Tata Trusts but only jointly represents the Tata Trusts as a nominee director in Tata Sons with Venu Srinivasan. If they vote differently, effectively cancelling each other’s votes, the casting vote rests with the chairperson Tata Sons.
-
-In the September 17, 2026, Board meeting of Tata Sons, Noel Tata was isolated. Chairperson N. Chandrasekaran abstained (aptly) from the proposal for his own re-appointment. Four other directors voted for reappointment. Noel Tata voted against. He reasoned that this matter had already been decided earlier when the chairman said he was not available for reappointment. Second, Noel pointed out that the appointment process required that the board appoints a committee which recommends appointment of a chairperson to the board. This procedure, mandatory even for reappointment, was not followed.
-
-On whether Tata Sons should go public and list — as directed by the RBI — reports differ on whether chairperson N. Chandrasekaran abstained or voted for the proposal. If the chairperson voted for listing, it would automatically overrule the tie between the two nominees of Tata Sons — Venu Srinivasan for and Noel Tata against — in line with the Tata Trusts resolution that Tata Sons must remain private. Noel feels fresh resolutions from Tata Trusts, supporting listing are necessary before the matter is reconsidered. If the chairman abstained, ...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/operationally-its-already-tata-sons-sans-the-tatas-1989406)
-
----
-
-### Fake cancer drugs expose dangerous gaps in healthcare system
-*Deccan Herald · Editorial*
-
-The seizure of fake, expired, and mislabelled cancer drugs and ICU injections in Bengaluru has exposed a disturbing vulnerability in the healthcare system: medicines meant to save lives can enter hospitals through apparently legitimate channels.
-
-The racket, allegedly spread across more than 90 hospitals, clinics, and pharmacies, involved repackaging cheap or expired formulations, counterfeit labels, and discounts of up to 50%.
-
-The drugs were sourced or manufactured across states — Telangana, Himachal Pradesh, Haryana, and Maharashtra — before being processed at a secret hub and distributed across Bengaluru.
-
-Such a network points to a serious failure of inter-state regulatory co-ordination. A rigorous probe into every link in the chain must now follow the arrests and seizures.
-
-The immediate concern is the patients who may have received these medicines. For a cancer patient coping with fear, pain, and uncertainty, discovering that a life-saving drug may have been counterfeit can inflict a second trauma.
-
-An ineffective or contaminated injection can allow the disease to progress or cause unexpected toxicity and infection. The consequences can also be indirect. If a patient fails to respond to treatment, doctors may wrongly conclude that the disease has become resistant, and prescribe stronger, more intense therapies. Hospitals must urgently identify all patients who received the affected batches and arrange clinical evaluation.
-
-Truth about blood cancer remission: Why relapse happens and how to monitor it?Those requiring corrective treatment must not be left to bear the consequences of a failure they did not cause. Equally important is to establish how institutional safeguards were defeated.
-
-A discount of 50% on expensive cancer or ICU medicines should have triggered scrutiny, not procurement. Yet forged invoices and licences, professional packaging, and off-channel procurement reportedly enabled supplies to pass routine checks.
-
-The episode raises questions about whether hospitals verify batch numbers with manufacturers, restrict purchases to authorised distributors and independently authenticate high-value medicines.
-
-The Centre has mandated QR codes or barcodes on critical drugs. The failure of hospitals to scan them — a step that could have exposed fraud at the purchase stage — points to negligence or even collusion that warrants a thorough investigation.
-
-Patients and families who have suffered harm also need legal assistance to pursue claims and seek appropriate compensation.
-
-The investigation must be meticulous enough to withstand judicial scrutiny. Every person who manufactured, repackaged, financed, transported, supplied or knowingly enabled the distribution of counterfeit medicines must be identified and prosecuted.
-
-This is not merely a drug-control failure. It is a breach of the trust on which medical treatment rests. Restoring that trust requires accountability, patient care, and safeguards that make it far harder for profit-driven criminal networks to turn vulnerable patients into victims.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/fake-cancer-drugs-expose-dangerous-gaps-in-healthcare-system-4153175)
-
----
-
-### India denounces US’ ‘blackmail’ law
-*Deccan Herald · Editorial*
-
-India has responded strongly to the passage of the Sanctioning Russia and Iran Bill, known as the Lindsey O Graham Bill, by the United States Congress.
-
-The legislation authorises US President Donald Trump to impose tariffs of up to 100% on countries such as India and China for buying Russian oil. The External Affairs Ministry said the Bill could have implications for bilateral ties and asserted that India will take all necessary measures to protect its trade and economic interests.
-
-The government said it is “firmly committed to ensuring energy security for its 1.4 billion people through diversified sourcing” and will work closely with industry bodies to mitigate the fallout. The statement also flagged the Bill’s impact on global energy markets.
-
-The Trump administration has weaponised tariffs against other countries, including allies, to serve its own ends. India has faced such measures before, and its responses were cautious and carefully worded to avoid offence, even attempting to placate the US for fear of escalation.
-
-Iran warns against new escalation by US and alliesUS President Donald Trump signs Russia sanctions Act; India, China could face 100% tariffs With the trade deal under negotiation, the US a major partner, a large Indian diaspora in the US, and a strong security relationship, New Delhi may have felt compelled to tread lightly. But, the Trump administration has shown little regard for policy stability or niceties, preferring to dictate terms with arrogance and an assumed right to lead the world and impose its will on others, right or wrong.
-
-The proposal to punish other countries for buying oil from Russia is a flagrant violation of international norms and conduct. If Russia attacked Ukraine, why should other countries be blamed and made to pay the price? Ironically, this is being done when the US has attacked Iran and is waging a war with bigger consequences for the world, and has exempted itself from the working of the new law.
-
-For the last many decades, the US has been among the world’s biggest aggressors and violators of international laws. The Graham Bill is not an aberration; it had bipartisan support in Congress and is US law now.
-
-India should stand its ground and refuse to succumb to US pressure and blackmail. It has clearly articulated the implications and consequences of the US move. It should stick to the words and protect its interests. If there is no resistance, it can lead to more pressure and demands.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/india-denounces-us-blackmail-law-4153170)
-
----
-
-### Dara Singh’s remission drama and the burning that still scars India’s conscience
-*Deccan Herald · Opinion*
-
-The Dara Singh remission saga ended in an anti-climax. Just when everything seemed set for the premature release of the man sentenced to life for burning alive Australian missionary Graham Staines and his sons in 1999, came the surprise decision against his release.
-
-The official reason for the turnaround seems flimsy. Provocative slogans were raised on August 15 by his supporters outside the jail where Singh is lodged, making the Sentence Review Board uneasy about the effect of his release on the communal situation.
-
-Did the Odisha government need this demonstration to gauge the impact of the premature release of a man whose name will forever be synonymous with the burning alive of children aged 10 and six, along with their father, only because the latter was a Christian missionary? It’s far more likely that the Odisha government either didn’t care about the message sent out by his release, or it wanted to signal support for Singh. After all, Chief Minister Mohan Charan Majhi had joined the dharna by TV producer Sudarshan Chavhanke (whose programmes have been stopped by courts for promoting communal hatred), after the latter was prevented from meeting Singh in jail.
-
-Odisha rejects Dara Singh’s remission plea in Staines murder case, Supreme Court informed This was in 2022, when Majhi was in the Opposition. It’s no coincidence that in less than a month of Majhi becoming chief minister, Singh approached the Supreme Court for remission of his sentence, which had been denied five times earlier.
-
-In his petition, Singh expressed regret at his crimes, describing them as arising out of “the fervour of youth”, as he was “overwhelmed by distress at the barbaric deeds inflicted upon India by the Mughals and the British.”
-
-Can Singh’s claim be taken seriously? Not only was he almost 40 when he committed the three crimes for which he is undergoing concurrent life sentences, but two of the three were a result of careful planning. The Justice Wadhwa Commission of Inquiry into the Staines’ murder revealed that after deciding to kill Staines for his alleged missionary work among tribals, Singh mobilised villagers to help him. He instructed them to prevent local residents from interfering, and even bought red forehead bands for his team. After setting fire to the van in which Staines and his sons were sleeping, Singh and his men stood there, pushing the victims back when they tried to get out of the burning jeep. Only when they were completely charred did Singh blow his whistle and the team disappeared.
-
-Father Arul Doss’ killing was similarly planned and executed. Hunted down while he slept, the priest was shot with arrows and the church in which he’d been sleeping burnt.
-
-'You can’t keep it lingering': Supreme Court raps Odisha govt over delay in Dara Singh’s remission pleaIt was only the third murder, of cloth trader S K Rahaman, that could be described as having arisen out of rage. But Rahaman’s only fault was that he refused to give a donation demanded by two Hindus. That was enough for Singh to attack him with an axe. The postmortem recorded six fatal blows; he was then set on fire.
-
-This is the man for whom the Supreme Court told the Odisha government: “Let him also celebrate Independence Day.” Upholding his life sentence in 2011, the same court tried to explain Singh’s deed as being motivated by Staines’ conversion activity, remarks that led to such outrage that the Bench had to expunge them.
-
-The inquiry commission report of their fellow judge, Justice D P Wadhwa, clearly mentioned that though Staines preached the Gospel, he did not convert anyone. He was more involved in curing tribals afflicted with leprosy. His efforts resulted in the stigma of leprosy being removed to such an extent that locals began buying milk from the leprosy ashram. Moreover, Justice Wadhwa, then a sitting Supreme Court judge, found no evidence of either mass or forced conversion in the district where Staines worked. Whatever conversions had taken place had been a result of sick tribals getting cured by prayer after medicines had failed.
-
-Ironically, a juvenile convicted along with Singh, released after nine years in a juvenile home, voluntarily converted to Christianity two years back ‘for inner peace’.
-
-When he killed Staines, Justice Wadhwa noted, Singh had 10 cases against him, mostly for attacking Hindu and Muslim cattle traders. Even after the Staines’ murder, described by then President K R Narayanan as “belong(ing) to the world’s inventory of black deeds”, the police took a year to catch him, while he went around giving TV interviews and committing two more murders.
-
-Such was the protection this Bajrang Dal member enjoyed under a Congress government. Now there’s an RSS-led government at the state and Centre. One can only hope that Dara Singh continues to remain behind bars.
-
-Jyoti Punwani is a senior journalist.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/dara-singhs-remission-drama-and-the-burning-that-still-scars-indias-conscience-4153551)
 
 ---
 
