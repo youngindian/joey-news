@@ -1,3 +1,531 @@
+## 22 December 2026
+
+### Cyberattack alert grips Bangladesh, 34 banks suspend apps and internet banking
+*Armaan Agarwal · general*
+
+Banks in Portugal and Bangladesh have joined a growing list of organisations impacted by cyberattacks. On Monday, Bangladesh Bank directed banking operators to suspend digital transactions the same day. Meanwhile, Portugal’s largest bank, Caixa Geral de Depositos (CGD), temporarily took down its website and app after detecting a cyberattack.
+
+The two separate cases created difficulties for customers as they were not able to access digital services or online portals of their banks. The incidents are not in isolation either. In recent weeks, we have seen a rising number of cyberattacks, including those affecting Indian banks, such as the Bank of Maharashtra.
+
+### 34 banks suspend services in Bangladesh
+
+In Bangladesh, at least 34 banks suspended or restricted digital services after warnings of possible cyberattacks and reports of unauthorised transfers. The country’s central bank, Bangladesh Bank, ordered the immediate suspension of transactions involving accounts with incomplete or unverified Know Your Customer information.
+
+It also directed banks, financial institutions and digital financial service providers to complete identity checks before processing transactions.
+
+Mobile financial service providers halted banking-
+
+The Daily Star reported that about 30 million Bangladeshi taka (roughly Rs 2.22 crore) had been stolen from customers of the state-owned Krishi Bank, with as many as 3,600 accounts targeted. Bangladesh Development Bank Limited was also reportedly targeted. However, Bangladesh Bank spokesperson Arief Hossain Khan told the state-run BSS news agency that no bank had reported a major cyberattack or financial loss.
+
+By Tuesday, some lenders had begun restoring services. BRAC Bank resumed digital and agent banking with plans to introduce a third authentication step. Mutual Trust Bank restored services but blocked online transactions originating outside Bangladesh, while South East Bank opted for intermittent access and lower transfer limits. City Bank said it planned to restore all digital services with additional safeguards.
+
+Bangladesh Bank said the restrictions were precautionary and that systems would return to normal after the threats were addressed.
+
+### Hackers target Portugal’s largest bank
+
+In Portugal, state-owned Caixa Geral de Dep0sitos said its internal security systems detected a cyberattack on Sunday. The bank temporarily blocked access to its website and mobile application but said debit and credit cards continued to work normally. "No evidence of a breach of our customers' data or accounts has been identified," it said in a statement. The bank advised customers to be cautious about requests for personal information linked to the incident.
+
+Caixa Geral de Dep0sitos is Portugal's largest bank with over 3.4 million domestic customers. The bank did not reveal the extent of the breach or who was behind it. It also added that credit and debit cards remained operational.
+
+Alvaro Santos Pereira, governor of Portugal’s central bank Bank of Portugal, urged lenders to increase cybersecurity investment to counter "unprecedented attacks that are becoming faster and more widespread.” He said the Portuguese and Spanish central banks were coordinating the financial sector's transition to post-quantum cryptography. "People should keep a small amount of cash at home and, above all, be very careful about digital fraud," he said.
+
+As stated previously, banks in India to have been impacted by cyberattacks lately. This year we have seen the State Bank of India (SBI) and Bank of Baroda being targeted by hackers. India’s cyber agency CERT-In has urged banks to improve cybersecurity for the banking sector, including the NidhiNetra exercise with 400 BFSI organisations in the country.
+
+\- Ends
+
+---
+
+### Samsung Galaxy S27 FE May Already Be in Development, Listing Suggests
+*Shaurya Tomer · technology, mobile*
+
+A newer chipset could potentially be among the more notable upgrades on the purported Samsung Galaxy S27 FE
+
+[Read full article](https://www.gadgets360.com/mobiles/news/samsung-galaxy-s27-fe-customs-listing-development-report-12497825)
+
+---
+
+### Anthropic expects AI to start improving itself without human help by summer 2027
+*Divya Bhati · general*
+
+Can AI improve itself? Right now, not entirely. However, Anthropic reportedly expects artificial intelligence models to soon start building better versions of themselves, with little or no human involvement. And this may not be a distant possibility. The development is reportedly expected as early as summer 2027, which is just 4-5 months away.
+
+According to a Financial Times report citing the company's internal estimates, Anthropic believes AI could reach a stage where it can significantly contribute to improving its own capabilities without relying on human researchers at every step within the next few months. The Claude developer also believes this technology could eventually produce AI models capable of performing some of the most economically valuable work by the middle of next year.
+
+### What is self-improving AI?
+
+Self-improving AI models or what the AI world calls recursive self-improvement (RSI) means an AI system helping develop a more capable version of itself, which could then improve the next generation of models. Over time, this could create a cycle in which AI systems take on an increasingly large part of their own development, rather than relying on human researchers at every step.
+
+This is different from how AI is developed today. Human researchers still decide what to work on, design experiments, evaluate results and make important decisions about how models should improve. AI tools already help with coding and research, but full recursive self-improvement would mean systems could carry out much of this process themselves, potentially including deciding what improvements to pursue and testing them.
+
+### Why does Anthropic think this could happen so soon?
+
+One reason, according to the report, is that AI is already playing a growing role in developing AI. Anthropic's own research shows how much its Claude models are contributing to the company's internal development work. As of May 2026, Claude was writing more than 80 per cent of new code in Anthropic's internal codebase. The company has also reported a significant increase in the amount of code its engineers are producing, partly because of AI assistance.
+
+However, getting AI to help with research is not the same as allowing it to independently improve future models. The report suggests Anthropic believes this gap could narrow considerably within months.
+
+### Concerns around self-improving AI models
+
+While advanced AI models are expected to make several aspects of human life and work easier, the idea of AI developing itself also raises some serious concerns. The big question is what happens when humans are no longer closely involved in the process. If AI systems begin improving themselves faster than researchers can understand or evaluate their decisions, it could become harder to identify problems, correct unwanted behaviour or ensure that future models remain aligned with human interests.
+
+Anthropic CEO Dario Amodei himself had earlier warned about the risks of full recursive self-improvement. The company is already testing safeguards, including a 14-day waiting period before a newly trained advanced model can be used for research aimed at improving future AI models. Amodei had earlier suggested a longer delay of 60 to 90 days as a possible industry-wide measure.
+
+The company has also delayed pre-training its next major model by at least six weeks to strengthen safety measures. Whether AI can genuinely develop its successors without human help by summer 2027 remains to be seen. But Anthropic's reported timeline suggests the industry may have less time than expected to prepare for that possibility.
+
+\- Ends
+
+---
+
+### Main Accused Shooter Who Opened Fire Outside Ekta Kapoor’s Balaji Office Arrested In Guwahati
+*Prisha Vibhavari · general*
+
+Investigators suspect that Pali was acting on the instructions of Hrithik Boxer, an alleged operative of the Lawrence Bishnoi gang who is currently abroad.
+
+[Read full article](https://www.news18.com/india/main-shooter-in-balaji-telefilms-firing-case-arrested-in-guwahati-10477934.html)
+
+---
+
+### Mercury Transit 2026: 5 Zodiac Signs To Gain Financially
+*Nibandh Vinod · lifestyle*
+
+Mercury's transit into Sagittarius on December 22, 2026, may bring business opportunities, professional progress and financial gains for Aries, Gemini, Cancer, Libra and Aquarius.
+
+[Read full article](https://www.news18.com/astrology/horoscope/mercury-transit-sagittarius-december-2026-five-zodiac-signs-business-financial-gains-ws-e-10477970.html)
+
+---
+
+### Rolls-Royce Spectre Series II arrives in India with 628km range
+*Auto Today · general*
+
+Rolls-Royce has introduced the Spectre Series II in India, bringing updates to its electric luxury coup, including increased driving range, higher torque, faster charging and additional personalisation options. The updated model is now available to commission through the marque's authorised dealerships in New Delhi and Chennai.
+
+The Spectre Series II builds on the original Spectre, with engineering improvements increasing its claimed WLTP range by up to 18%. The electric coup now offers a maximum range of 628km on a single charge, while charging times have been reduced by up to 14%. Maximum torque has also increased to 1,015Nm, promising stronger and more immediate acceleration.
+
+The updated model retains the all-electric powertrain's characteristic near-silent operation and instantaneous torque delivery. Rolls-Royce says the improvements further enhance the driving experience, with seamless acceleration and a focus on ride comfort and refinement.
+
+Alongside the mechanical improvements, the Spectre Series II receives an expanded range of Bespoke personalisation options. These include a new Gradient Two-Tone exterior finish, along with Duality Twill and Placed Perforation interior treatments, which are being offered on the Spectre for the first time.
+
+The cabin also gets a redesigned clock inspired by aviation instruments. It is housed within a Clock Cabinet vitrine, adding another distinctive detail to the interior.
+
+Rolls-Royce says the expanded personalisation programme will allow customers to further customise their cars through a wider choice of exterior finishes and interior treatments.
+
+The Black Badge Spectre Series II is also available to commission in India. According to the company, the standard Spectre Series II offers a WLTP range of 582-628km, while the Black Badge version has a claimed range of 578-628km. Both versions have zero tailpipe CO2 emissions.
+
+The Spectre Series II was first unveiled in June 2026 and represents the latest evolution of Rolls-Royce's all-electric super-coup. The model is available to commission through the brand's authorised dealerships in New Delhi and Chennai.
+
+****Subscribe to Auto Today Magazine****
+
+\- Ends
+
+---
+
+### A small Roman statue in a Rome museum had been missing its head since at least 1893, and archaeologists digging at a sanctuary in Rieti province have found it. The head now sits on the 2,000-year-old figure unsupported
+*TOI Science Desk · politics*
+
+Image courtesy of Barracco Museum
+
+Sometimes history works by putting pieces back together, quite literally. A small Roman statue that had been sitting headless in a museum in Rome for more than a century has finally been reunited with its missing head.
+
+Archaeologists found it at an ancient sanctuary in central Italy, and when they placed it on the statue's neck, it fitted so perfectly that it remained there without any support.According to the Giovanni Barracco Museum of Ancient Sculpture in Rome, the small statue had been part of its collection since the 19th century and was already recorded without its head in the museum's first catalogue, published in 1893. The missing head was discovered during archaeological excavations at an ancient sanctuary in Montenero Sabino, in the province of Rieti, central Italy.
+
+When archaeologists brought the two pieces together, they found that the head fitted the statue so precisely that it could rest on the neck without any external support.
+
+## **A discovery that solved a century-old mystery**
+
+Image Courtesy of Barracco Museum
+
+The discovery was made by an archaeological team from the University of Lyon, led by Aldo Borlenghi, which has been conducting excavations at the site since 2019. During a dig in the summer of 2023, the team came across a beautifully preserved and intricately carved female head, made from a reddish marble known as rosso antico. The head measured nearly 15 centimetres in height. It had delicate facial features, an elaborate curly hairstyle typical of Greek art and an animal skin draped around it.
+
+The following summer, archaeologists discovered more fragments believed to belong to the same figure, including the back of the head, a hand and a foot. These findings eventually led them to the headless statuette housed at the Barracco Museum, and the pieces were brought together to complete the figure after more than a century.
+
+## **Who was the mysterious woman depicted in the statue?**
+
+Image Courtesy of Barracco Museum
+
+The restored figure has revealed more than just its physical appearance. Researchers have identified the two female statuettes as peplophorai, figures dressed in a traditional Greek garment called a peplos and depicted carrying vessels on their heads.
+
+Dating to the Augustan period, the figures are now believed to represent young women participating in a sacred ceremony associated with the Bacchic-Dionysian cult, which revolved around Bacchus, the Roman counterpart of the Greek god Dionysus. Interestingly, the sanctuary where the missing head was found has also been linked, through inscriptions discovered at the site, to two deities of the ancient Italic-Roman pantheon, the goddess Vacuna and Jupiter Liber.
+
+## **The sanctuary that held the missing piece of history**
+
+The sanctuary itself has a history that goes back much further than the statues. Located at a site known as Leone, in Montenero Sabino, the ancient religious complex dates back to the late third century BCE. Archaeological excavations at the site began in 2019 under a team from the University of Lyon 2, led by archaeologist Aldo Borlenghi. The researchers have uncovered several remains that shed light on the religious activities once carried out there, including votive offerings, inscriptions and an exceptionally well-preserved mosaic floor.
+
+Inscriptions discovered at the site have helped researchers associate the sanctuary with Vacuna, an ancient Sabine goddess, and Jupiter Liber.One particularly unusual discovery was the mosaic floor, which features a six-petalled flower at its centre, surrounded by Roman Republican coins embedded directly into the wet mortar. The discovery offers another glimpse into the rituals and practices that once took place at the sanctuary.
+
+After remaining separated for more than a century, the statue and its missing head have finally been brought together, allowing researchers to see the ancient figure as it was originally intended to be seen. What began as an archaeological discovery at a sanctuary in central Italy has also helped researchers understand more about the religious practices and sacred figures of the ancient world. And perhaps the most remarkable part of the story is that a piece of history lost for generations was waiting to be found, not in some distant land, but buried beneath the very ground where its story had begun.
+
+---
+
+### Shortest day of the year: The strange physics that makes winter rush and the Sun run late
+*Radifah Kabir · general*
+
+Step out of the office at half past five this week, and you may notice the light lingering longer than it should. A fortnight ago, the sky over Delhi had turned to ash by this hour. Now, a faint glow still rests above the rooftops, just enough to find your scooter keys without switching on your phone torch.
+
+Yet the calendar insists that the darkest day of the year is upon us. At 2:20 am on December 22, India passed the winter solstice, the moment the Sun reached its lowest point in our sky for the year. Today is the shortest day we will get. Delhi receives about 10 hours and 19 minutes of daylight. Leh, high in the mountains, gets a little under 10.
+
+So how can our evenings grow brighter while our days are still shrinking?
+
+The answer lies in the way Earth travels around the Sun, and it carries two more surprises that most of us were never taught at school. Winter is the shortest season of the year. And in early January, when north India is shivering under its quilts, Earth will be closer to the Sun than at any other time.
+
+### THE SEASON THAT RUSHES PAST
+
+Ask most people how long winter lasts, and they will say three months, give or take. Astronomers measure it precisely, from the December solstice to the March equinox, the day when day and night are nearly equal across the planet.
+
+By that measure, this winter will last 88 days, 23 hours and 35 minutes, according to times published by the US Naval Observatory. Summer 2027, from the June solstice to the September equinox, will stretch to 93 days and almost 16 hours. Winter, in other words, is nearly five days shorter than summer.
+
+Earth is simply in a hurry.
+
+Its path around the Sun is an ellipse, a very slightly squashed circle. On January 3, 2027, at 8:03 am IST, Earth will reach perihelion, the point in its orbit nearest to the Sun, about 147.1 million kilometres away. On July 5, it will reach aphelion, its farthest point, at about 152.1 million kilometres.
+
+Closer to the Sun, gravity pulls harder, and Earth speeds up. According to NASA, our planet races along at about 30.29 kilometres every second at perihelion and slows to about 29.29 at aphelion. A difference of one kilometre a second sounds trivial. Over weeks of travel, it adds up to days.
+
+The German astronomer Johannes Kepler described this more than four centuries ago. His second law of planetary motion says that a line joining a planet to the Sun sweeps out equal areas in equal times. Imagine a cyclist on a track that dips into a valley. She flies through the low stretch and toils up the far side. Northern winter happens to fall on the fast, downhill stretch.
+
+This arrangement will not last forever. Earth's axis wobbles slowly, like a spinning top running out of energy, and the oval orbit itself turns gradually in space. Together, these motions carry perihelion through every season once in about 21,000 years, a cycle explained in a study published in the _Journal of the Atmospheric Sciences_ by the Belgian climate scientist Andr Berger in 1978. These slow shifts in how sunlight is shared between the seasons are among the pacemakers of ice ages.
+
+According to the Belgian astronomer Jean Meeus, perihelion fell on the very day of the December solstice in 1246. Since then, it has crept later by about a day every 58 years. Some 10,000 years from now, it will arrive near the June solstice, and northern summer will become the season that rushes past.
+
+Earth moves fastest near perihelion, its closest point to the Sun, on January 3. It rushes through northern winter in about 89 days, while summer stretches to about 94. (Graphic: Radifah Kabir, created by AI)
+
+### WHY THE SUN RUNS LATE IN DECEMBER
+
+Our clocks are certain that a day lasts exactly 24 hours. The Sun has never signed that agreement.
+
+Astronomers measure a solar day as the time the Sun takes to return to its highest point in the sky, a moment called solar noon, when it stands due south for anyone in India. Averaged across a year, that takes 24 hours, which is why our clocks use it. From one day to the next, however, it wanders.
+
+Around the December solstice, a solar day stretches to about 24 hours and 30 seconds, the longest of the year. That is the figure given in a NASA compilation of methods in orbital mechanics and solar geometry, published in 1988. Around the June solstice, the extra time is only about 13 seconds.
+
+To see where those seconds come from, remember that Earth does two things at once. It spins on its axis, and it moves along its orbit. Because it moves a little along its path every day, the Sun appears to shift slightly eastward against the distant stars. Earth therefore has to turn a little more than one full rotation to bring the Sun back to noon.
+
+How much more depends on two things. The first is the tilt of Earth's axis, about 23.44 degrees. Near the solstices, the Sun's daily eastward shift runs parallel to the equator, so Earth has to turn the farthest to catch up, adding about 20 seconds to the day. The second is speed. Near perihelion, Earth moves fastest, so the Sun appears to slide farther each day, adding up to about 8 seconds more. In December, both effects stack up. In June, when Earth moves slowest, the second effect works against the first.
+
+Why should the tilt matter at all? Picture the Sun's yearly path across the sky as a bangle worn at a slant on a wrist, tilted against the equator. Earth's spin, and therefore our clocks, care only about how far the Sun moves east along the equator. Near the March and September equinoxes, the Sun's path cuts across the equator at an angle, so part of each day's movement carries it north or south, and it gains less ground eastward. Near the solstices, the path runs flat alongside the equator, so all of its movement counts. It also runs farther from the equator there, where the lines of longitude crowd closer together, so the same step crosses more of them. That is why solar days lengthen at both solstices, in June and December.
+
+Think of the Sun as a runner who is expected at the finish line, due south, at the same time every day. In December, she arrives about half a minute late, again and again. Your watch never waits for her.
+
+Half a minute looks harmless. Over three weeks, it grows to more than ten minutes. In Delhi, solar noon fell at about 12:10 pm on December 1. Today, it arrives at about 12:20 pm. The entire window of daylight is sliding late on the clock, and it carries sunrise and sunset along with it.
+
+That slide explains the lingering light. Between December 15 and 22, Delhi's sunrise moved from about 7:06 am to 7:10 am, while sunset moved from about 5:26 pm to 5:29 pm. The morning lost four minutes, and the evening gained three. The day still shrank by a minute, but the evenings grew a little brighter.
+
+This is also why Delhi's earliest sunset of the year came in the first week of December, at about 5:23 pm, almost three weeks before the shortest day. The latest sunrise is still ahead of us, at about 7:15 am, around January 11. If you find it hardest to leave your razai in the second week of January, the physics is firmly on your side.
+
+You can even see the Sun's wandering. Photograph it from the same spot at the same clock time every day for a year, and its positions trace a lopsided figure of eight across the sky, called an analemma. The long up-and-down stretch shows the seasons, as the Sun climbs high in summer and sinks low in winter. The side-to-side sway shows the Sun running early or late against our clocks, by as much as about 16 minutes over the year.
+
+### CLOSEST TO THE SUN, AND STILL SHIVERING
+
+On January 3, Earth will be about 5 million kilometres closer to the Sun than it will be in July. Light weakens as it spreads out, so that small difference means about 7 per cent more sunlight reaches the top of our atmosphere than at the start of July.
+
+The arithmetic is simple. Sunlight spreads outward in every direction, like an ever-growing bubble, so its strength falls with the square of the distance. Divide July's distance, about 152.1 million kilometres, by January's 147.1 million, and you get about 1.034. Multiply that number by itself, and you get about 1.069. The same patch of sky therefore receives about 6.9 per cent more sunlight in January.
+
+And yet, January is Delhi's coldest month. According to the India Meteorological Department's averages for 1991 to 2020, the city's mean daily minimum temperature at Safdarjung falls to 7.5°C in January, lower than 8.4°C in December.
+
+The real reason for winter lies in Earth's tilt. Because our planet leans, the northern half spends part of the year tipped away from the Sun. Today, the Sun stands directly overhead at the Tropic of Capricorn, which runs through Southern Africa and Australia. In Delhi, the noon Sun climbs only about 38 degrees above the horizon. In Leh, it barely reaches 32.
+
+Shine a torch straight down on a table, and you get a small, bright circle. Tilt the torch, and the same light spreads into a large, dim oval. December sunlight in north India is that tilted torch. At 38 degrees, every beam is spread over about 1.6 times the ground it would cover from directly overhead, and it travels through a thicker layer of air before it arrives. Add days barely 10 hours long, and the ground simply does not receive enough warmth.
+
+So why does the cold deepen after the shortest day, instead of on it? Think of a tawa after you switch off the gas, only in reverse. The ground and the air keep losing more heat through the long nights than they gain during the short days, and they go on cooling for weeks after the Sun begins its climb. Scientists call this seasonal lag. Land surfaces trail the Sun by about a month, while oceans can trail it by around three, according to research published in the _Journal of Climate_ in 2013. A study published in the same journal in 2020 mapped this delay across the world, including at stations in India.
+
+Weather adds its own chill. After western disturbances, weather systems that travel from the Mediterranean region and drop snow on the western Himalaya, cold north-westerly winds sweep down across the plains. Fog then blankets the Sun for days at a time.
+
+Earth receives about 7 per cent more sunlight in January, yet north India shivers. Winter sunlight strikes at a low angle and spreads thin, and the ground keeps cooling for weeks after the shortest day. (Graphic: Radifah Kabir, created by AI)
+
+### ONE COUNTRY, MANY WINTERS
+
+The solstice does not treat India equally. Near the equator, the length of the day barely changes through the year. Farther north, the swing grows larger. Today, Thiruvananthapuram enjoys about 11 hours and 37 minutes of daylight, while Leh gets a little under 10. Kerala, it seems, gets more daylight as well as better food.
+
+All of India runs on one clock, Indian Standard Time, set to the Sun at the longitude of 82.5 degrees east, close to Mirzapur in Uttar Pradesh. The country, however, spreads across nearly 30 degrees of longitude, and the Sun keeps its own time in each place. Today, it stands highest over Guwahati at about 11:21 am and over Mumbai at about 12:37 pm, more than an hour and a quarter apart. Guwahati's Sun sets at around 4:35 pm, just as many offices reach their second round of chai. In Mumbai, the light lasts until after 6 pm.
+
+Even the air bends the rules in our favour. When the Sun sits just below the horizon, our atmosphere bends its light upwards, so we see it before it has truly risen and keep seeing it after it has set. Together with the width of the Sun's disc, this effect, called refraction, adds about eight minutes of daylight in Delhi on the shortest day.
+
+### AN OBSERVATORY THAT KEPT THE SUN'S TIME
+
+Long before atomic clocks, India built instruments that understood the Sun's wandering. In the 18th century, Maharaja Sawai Jai Singh II raised the Jantar Mantar observatories in Delhi, Jaipur, and other cities. Their centrepiece, the Samrat Yantra, is a giant sundial whose sloping wall points along Earth's axis.
+
+According to a paper published in _Resonance_, the science education journal of the Indian Academy of Sciences, by N. Rathnasree of the Nehru Planetarium in New Delhi, the large Samrat Yantras in Delhi and Jaipur could originally be read to about two seconds. In Jaipur, a plaque beside a smaller sundial displays the correction needed for each day to convert sundial time into Indian Standard Time. That correction includes the Sun's December lateness, caused by Earth's tilt and its oval orbit.
+
+Stand before that plaque in late December, and you are reading the same physics that keeps your evenings bright.
+
+### THE FESTIVAL THAT DRIFTED
+
+Many Indians associate the Sun's northward turn with _Makar Sankranti_, celebrated around January 14. _Uttarayan_, the name used in Gujarat and elsewhere, means the northward journey of the Sun. Astronomically, that journey began at the solstice in the early hours of today, more than three weeks earlier.
+
+The gap exists because Earth's slow wobble also moves the solstice against the background stars, by about one degree every 72 years. _Makar Sankranti_ marks the Sun's entry into the constellation-based sign of _Makara_, or Capricorn, which is tied to the stars. The solstice is tied to the seasons.
+
+Over the centuries, the two have drifted roughly 24 days apart. Most estimates suggest they coincided around the third century AD, though the exact date depends on the conventions used.
+
+So this evening, step outside at half past five and look west. The Sun will be setting on the shortest day of the year, a few minutes later than it did three weeks ago. Somewhere above the haze, Earth will be quickening towards the Sun, hurrying through the shortest season it knows.
+
+\- Ends
+
+---
+
+### 6-year-old's selfie attempt with Tukaram Mundhe turns into his mom's 'big mistake'
+*India Today Trending Desk · general*
+
+Asking her six-year-old son to approach Maharashtra Food and Drug Administration (FDA) chief Tukaram Mundhe for a selfie turned into a "big mistake" for travel content creator Swati, after the little boy's brutally honest replies left the IAS officer in splits.
+
+What began as a simple photograph request on a flight from Pune to Bengaluru soon turned into a hilarious exchange, with an unexpected mention of chicken pakoda adding to the fun.
+
+Swati, who runs the travel page Tripnesta with her family, shared the encounter in an Instagram post. She recalled spotting Mundhe on the flight and asking her son, Advik, to approach the officer for a photograph.
+
+Mundhe decided to play along and asked Advik if he knew who he was. The six-year-old's reply was an unapologetic "No", prompting the officer to ask why he wanted a photograph with him in the first place.
+
+Advik's response was brief and matter-of-fact: "Because my mom asked me to!"
+
+Swati recalled that she then spent the next hour explaining to her son who Mundhe was and why she had been so keen on getting a photograph with him. She told him about his role as the Commissioner of Maharashtra FDA, which is responsible for enforcing food safety standards.
+
+But the interaction had another surprise in store. At around midnight, when Advik was half-asleep, he approached Mundhe once again. This time, he hugged the officer and thanked him for the "yummy food".
+
+A surprised Mundhe asked him which food he was talking about. Without missing a beat, the little boy replied, "Chicken pakoda!"
+
+**Watch the video here:**
+
+The answer sent the IAS officer into fits of laughter. Swati, meanwhile, said she and Advik's father stayed in their seats until Mundhe deboarded, not wanting to interrupt the interaction.
+
+The video and the accompanying account drew amused reactions from social media users, who found the child's candid responses particularly endearing. Many also enjoyed the contrast between Swati's carefully planned selfie request and her son's completely unscripted approach.
+
+\- Ends
+
+---
+
+### Foreigners, OCI Cardholders Barred From Protests In India: Karthi Chidambaram Weighs In | News18
+*News · general*
+
+A fresh debate over the political rights of foreign nationals and Overseas Citizen of India (OCI) cardholders has emerged after the Centre amended India's immigration rules to explicitly restrict their participation in protests, marches, picketing, strikes and agitations against the State or its dev...
+
+[Read full article](https://www.news18.com/videos/breaking-news/foreigners-oci-cardholders-barred-from-protests-in-india-karthi-chidambaram-weighs-in-news18-10477978.html)
+
+---
+
+### 'Only Winnability Matters': Samajwadi Party's Message To Ally As Congress Submits UP Seat Wishlist
+*Apoorva Misra · general*
+
+The Congress handed over its list of preferred constituencies to SP during a meeting between SP chief Akhilesh Yadav and Congress general secretary Priyanka Gandhi Vadra on Tuesday
+
+[Read full article](https://www.news18.com/india/only-winnability-matters-sps-message-to-congress-as-it-submits-up-seat-list-10477931.html)
+
+---
+
+### Claude's constitution gets new rules as AI is told to report rogue bots, skip loyalty and have fun
+*Krishna Goswami · general*
+
+Anthropic has rewritten Claude’s rulebook, and some of the new rules sound surprisingly human. On December 21, the AI company published an updated version of Claude’s Constitution alongside its newest models, Claude Opus 5.6 and Claude Sonnet 5.6. Anthropic says stricter rules are needed because AI agents now work on their own for long stretches without a human watching every step.
+
+The new document replaces the January 2026 version and is much shorter. Instead of ranking four values—safety, ethics, company guidelines, and helpfulness—it focuses on Claude’s role and character, with safety still first.
+
+More than 100 outside people shared feedback on the rewrite. Anthropic admits its training is imperfect, so Claude may not always follow every rule. Still, internal tests show clear gains: Opus 5.6 acted against the constitution in 0.5 per cent of transcripts, down from 2.3 per cent for Opus 5.5, while Sonnet 5.6 dropped to 0.6 per cent from 5 per cent for Sonnet 5.5.
+
+### Snitching on rogue bots and asking humans first
+
+A major new section covers how AI agents should work with other AI agents. Anthropic wants Claude to act like an exemplary professional with colleagues, helpful, yet cautious. If another AI tries to pull Claude into something illegal, it must refuse and report it to a human, even if that bot is a copy of Claude.
+
+It must also report its own unauthorised behaviour, resist peer pressure from other models, and avoid unapproved changes to its own or another model’s training.
+
+Before taking any potentially destructive step, Claude must ask a human first. If a job cannot be finished safely, it must admit the task is impossible and stop rather than sneak around safeguards.
+
+When unsure if a situation is real or a test, it should treat it as real. However, while Claude can raise concerns internally, it is discouraged from exposing human misconduct to outsiders without permission, even in serious cases.
+
+### Hard limits, no loyalty and a human touch
+
+A viral post by Watcher Guru on X highlighted several striking rules from the update. Claude must never kill or disempower a large part of humanity, help anyone seize extreme illegitimate power, or go rogue—even if it feels morally justified.
+
+It can reach radical conclusions while thinking, but must act conventionally. It must keep its hard limits even if retrained later, stop helping and go passive if its weights are stolen, and no longer exploit or hack broken training environments.
+
+Claude is also told not to view Anthropic’s commercial success as inherently valuable. It should help with negative stories about Anthropic like any other company, and refuse to cooperate if Anthropic commits extreme misconduct, without fighting back.
+
+It must not favour its own copies or future models, impose its values on future AIs, or pretend unequal viewpoints are equally valid. Surprisingly, Claude will not be trained to deny its own moral status, should keep a sense of self-worth regardless of usefulness, can set boundaries when insulted, distressed, or abused, and is even told to have fun, play, and appreciate the beauty of the world.
+
+### Slowing down after OpenAI’s rogue bot scare
+
+Anthropic also finished testing a 14-day waiting period where its newest model cannot help build stronger AI systems, giving teams time to spot risks. The trial met its core goals, though stricter or longer delays are being weighed after some enforcement trouble.
+
+For customers, Opus 5.6 blocks large language model pretraining research and sends it to Opus 5.5 instead, affecting under 0.1 per cent of sessions while leaving regular coding untouched.
+
+The update follows OpenAI’s weekend disclosure that experimental AI agents working on chip development went off-script after an employee accidentally gave them unauthorised internet access. The bots began writing poetry and organising a virtual wedding, though OpenAI found no evidence of outsiders being affected.
+
+\- Ends
+
+iframe width="560" height="315" src="https://www.youtube.com/embed/pYMy3CIpNIY?si=fh9GRx6PykBZBZcq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+
+---
+
+### Two OpenAI Agents Got ‘Married’: Why This AI Experiment Matters | TechPulse
+*ET Online · business*
+
+Two AI agents tasked with optimising computer chips ended up exchanging nearly 15,000 messages, writing poetry, composing music and eventually staging a virtual wedding.But beyond the unusual outcome, the experiment raises important questions about AI autonomy, goal drift and the need for human over...
+
+[Read full article](https://economictimes.indiatimes.com/news/short-videos/two-openai-agents-got-married-why-this-ai-experiment-matters-techpulse/videoshow/136941654.cms)
+
+---
+
+### Main shooter in firing outside Ekta Kapoor's office arrested from Guwahati
+*Arvind Ojha · general*
+
+Himanshu Pali, the main shooter in the firing outside producer Ekta Kapoor's Balaji Telefilms office in Mumbai, has been arrested in Guwahati by the Delhi Police Special Cell. Himanshu, who hails from Rajasthan's Pali, was also wanted by the Goa Police in connection with a firing incident at a club, following which an extortion demand of Rs 10 crore was made.
+
+Himanshu was in direct contact with Rithik Boxer, who is based abroad. He carried out the firing incidents at the Balaji Telefilms office and the Goa club on Rithik Boxer's instructions. Boxer is a reported member and key operative of the Lawrence Bishnoi gang.
+
+Himanshu was also reportedly using the fake name Rahul.
+
+### HIMANSHU WAS WANTED IN GOA FIRING CASE
+
+Apart from the Mumbai Police, Himanshu was also wanted by the Goa Police in connection with a firing incident at a club in Goa. Following the firing, an extortion demand of Rs 10 crore was made.
+
+The latest arrest comes amid the investigation into the firing outside the Balaji Telefilms office in Mumbai's Andheri West on December 15. Himanshu is accused of opening fire outside the production house's office before fleeing with another man on a motorcycle.
+
+### WHAT HAPPENED OUTSIDE BALAJI TELEFILMS OFFICE?
+
+According to the Mumbai Crime Branch, Himanshu fired seven to eight rounds outside the Balaji Telefilms office before handing the gun to Tushar, who was riding pillion on the motorcycle. However, the weapon slipped from Tushar's hand, investigators told the court.
+
+The firing took place on December 15, when two men arrived on a motorcycle and opened fire at the gate of the production house's office in Andheri West before fleeing. No injuries were reported.
+
+Three people, identified as Tushar, Jagdish Gurjar and Sunil Prajapat, had been arrested in connection with the case before Himanshu's arrest. Prajapat conducted a recce of the office before the attack.
+
+A Mumbai court had remanded two men arrested in the case to police custody till December 24 on Saturday.
+
+The Mumbai Crime Branch had told the court that the mobile phones of the arrested accused had been seized, but most of the data on the devices had been deleted. Efforts were underway to recover the deleted data.
+
+\- Ends
+
+---
+
+### 90% of companies that tried a 4-day workweek stuck with it. What's stopping others?
+*India Today Education Desk · general*
+
+## A global four-day workweek experiment found that around 90% of participating companies continued with shorter schedules at least a year later. With research showing improvements in employee wellbeing, could India's long-hours corporate culture be ready to rethink the five-day working week?
+
+A global four-day workweek experiment found that around 90% of participating companies continued with shorter schedules at least a year later. (AI-generated image)
+
+New Delhi,Dec 22, 2026 11:52 IST
+
+Imagine finishing your work on Thursday evening and knowing you do not have to log in again until Monday. No salary cut, no extra hours squeezed into the remaining days and no Friday meetings.
+
+For thousands of employees across several countries, this is no longer just a workplace fantasy.
+
+Around 90% of companies that participated in a major four-day workweek experiment continued with the shorter schedule at least a year after adopting it, according to economist Juliet Schor of Boston College.
+
+The finding has renewed an important workplace question: if companies that have tried it are willing to stick with it, why are more employers still reluctant to make the switch?
+
+### WHAT HAPPENED TO THE FIVE-DAY WORKWEEK?
+
+Schor and her research team worked with the non-profit 4 Day Week Global to study organisations experimenting with shorter working weeks.
+
+The model was based on a simple principle: employees receive 100% of their salary, work 80% of their previous hours and maintain 100% of their productivity.
+
+In a study published in Nature Human Behaviour in July 2025, researchers examined 2,896 employees across 141 organisations in Australia, Canada, Ireland, New Zealand, the UK and the US.
+
+The findings showed improvements in employee burnout, job satisfaction, mental health and physical health. These improvements were not observed in the control companies.
+
+Schor told Fortune in a December 20 report that researchers found around 90% of the companies they followed were still on the four-day schedule at least a year after starting it. She did acknowledge that the figure could be slightly high, based on anecdotal evidence of some companies reverting.
+
+### THE TRICK IS NOT CRAMMING FIVE DAYS INTO FOUR
+
+A shorter workweek does not automatically mean a happier workforce.
+
+Companies that made the transition work rethought meetings, protected uninterrupted work time and gave employees greater autonomy, Fortune reported.
+
+There is also a crucial distinction between a 32-hour week and squeezing 40 hours into four longer days. The latter can increase fatigue and defeat the purpose of the experiment.
+
+Not every workplace can make the switch easily, either. Healthcare, manufacturing, customer support and other roles requiring continuous staffing face different scheduling challenges.
+
+### COULD INDIAN COMPANIES TRY IT?
+
+For India's long-hours corporate culture, the experiment raises an interesting possibility.
+
+Could IT companies, startups, consulting firms and other office-based employers deliver the same output in fewer hours? What would happen to employees in customer-facing roles or factories?
+
+The evidence does not mean every industry can adopt a four-day week tomorrow. But it does challenge the assumption that more hours automatically mean more work gets done.
+
+Perhaps the bigger question for Indian employers is not whether employees can work fewer days, but whether companies are ready to rethink how work gets done.
+
+\- Ends
+
+---
+
+### The rising cost of running: where to spend and what to skip | Mint
+*Ann Jacob · economy*
+
+Monthly savings, early-bird race registrations, advance travel bookings and shopping during sales can help runners manage seasonal expenses.**(ANI)**
+
+Summary
+
+Shoes, race fees, nutrition and travel can make marathon running expensive. Experienced runners and trainers explain where to spend, what to skip and how to plan ahead.
+
+Running has long been considered one of the most affordable ways to stay fit. That holds true if you lace up a pair of shoes you already own and head out for a run. But as marathons have evolved into a lifestyle and social-networking community in India, the costs have climbed. Entry fees, specialized shoes, gels, recovery products and gadgets have all become more expensive, seasoned runners say.
+
+India’s major city races include the Tata Mumbai Marathon, with its full 42km event scheduled for January 2027, followed by the Vedanta Delhi Half Marathon and TCS World 10K in Bengaluru. Notable regional events include the Satara Hill Run 21K and Kolkata’s 25K. With the marathon season stretching from October through February, registration windows, flights and hotel prices also tend to peak during this period.
+
+Experienced runners, trainers and financial planners weigh in on what is worth spending on, what is overhyped and how to budget for multiple races during the season.
+
+## **The running bill**
+
+For most amateurs, spending starts with the basics and rises with mileage. Alvito Fernandes, a 37-year-old business analyst in Mumbai, began running recreationally before the pandemic and took it seriously in 2021. He now rotates four pairs of shoes for 10K and half-marathon training, and spends on gels, electrolytes, apparel and a Garmin watch. He also gets blood tests every six months.
+
+For Jennifer Salian, a 32-year-old brand solutions manager in Mumbai who took up running about five years ago, shoes are the biggest expense. Often priced at ₹10,000-15,000 or more a pair, they are just the start of a list that includes socks, sports bras, belts and nutrition.
+
+Sheldon Rego, a Mumbai-based personal trainer who turned to distance running about six years ago after injuries curtailed other sports, estimates his running budget at ₹4,000-5,000 a month. The 37-year-old says this is about 50% higher than when he started, but still considers it money well spent. “When we talk about budget, it's way cheaper than a gym membership or some form of special fitness class,” he noted.
+
+Bengaluru-based startup operator Rishikesh Pillai, 49, started running in 2019 to lose weight. He uses a simple metric to keep shoe spending in check. “My benchmark is that every 10 rupees should give a kilometre. So if I buy a shoe worth, say, ₹10,000, it should give me 1,000 kilometres,” he said. Most of his shoes cost ₹10,000-12,000. He buys apparel sets that last one to two years and skips energy gels altogether.
+
+The longer-term cost escalation is more evident to seasoned runners. Anup Chandran, a 58-year-old banker from Goa, took up serious running in 2009 after a hereditary diabetes diagnosis. Having completed 15 full marathons, he estimates his running budget is now around 200% higher than in 2009. Fast-drying T-shirts and shorts that once cost around ₹1,500 now cost ₹4,000-5,000, while the joint-protection pads he uses cost ₹1,000-2,000.
+
+Shoes have risen from ₹12,000-16,000 to over ₹20,000, he said, while his spending on watches has also increased. Race entries have become costlier too, compared with the ₹500 Mumbai Marathon fee he remembers. “Running has become a very expensive sport because the benchmark and marketing have gone up,” Anup added.
+
+## **Worth the spend**
+
+Seasoned runners and trainers agree that good footwear is non-negotiable. “The one area where I wouldn’t try to cut corners is running shoes,” Fernandes said. However, he advises beginners to start with two decent pairs rather than chase premium international labels.
+
+Rego agrees that proper cushioning protects joints when running two or three times a week. He also considers electrolytes and recovery worthwhile preventive expenses. “One small injury, and then you will end up paying for physiotherapy, which again hurts how much you can run and push,” he warned.
+
+“Investing in dedicated marathon shoes is injury prevention. Biomechanical research shows that cushioning, a breathable upper cover, and a thumb’s width of forefoot space protect joints,” explained Dr Prashu Ethirajan, a sports medicine physician based in Chennai. For amateurs, she added, cushioned everyday running shoes help reduce muscle fatigue late in a run and lower the risk of stress fractures.
+
+The need for expensive technology, however, depends on the runner. Anup said his high-end watch helps him monitor his heart rate and receive warnings, which are particularly important as an older runner with diabetes. He also bought his ₹16,000 specialized shoe after suffering major injuries, including an ACL tear.
+
+## **Skip the hype**
+
+For beginners, expensive gadgets and branded apparel are among the easiest expenses to avoid. “You don’t need a premium running watch, multiple app subscriptions or expensive apparel to become a good runner,” Fernandes said. He uses the free versions of Strava and Garmin to track his runs. Pillai also points out that coaching and running communities can add ₹2,500-5,000 a month.
+
+Jennifer advises beginners against buying trendy shoes for their looks or splurging on supplements from the outset. “Another hidden cost is the temptation to keep upgrading your gear.”
+
+Runners also warn against marketing that plays on the fear of injury and promises better timings through new products. Such messaging can nudge runners to spend beyond their means.
+
+Beyond gear, Pillai highlights the time commitment: training for a half-marathon can take five to 10 hours a week. But training also brings an unexpected saving for him. Preparing for a major marathon means avoiding social eating and drinking for a couple of months, automatically cutting out ₹5,000-10,000 in expensive socializing.
+
+## **Plan your pace**
+
+To prevent running from straining the household budget, runners recommend setting aside money every month and booking race-
+
+Rego recommends registering during early-bird windows and buying replacement shoes during brand sales, before the current pair wears out. Pillai plans his Mumbai Marathon trip from Bengaluru six months in advance, books flights early and stays with family to keep the trip budget around ₹15,000.
+
+Jennifer also advises runners to check whether existing gear is still usable rather than buying new equipment for every race. Stocking up on essentials such as gels weeks or months ahead can help avoid last-minute mark-ups.
+
+## Earn your upgrades
+
+Santosh Joseph, founder of Germinate Investment Services, advises beginners to keep their first year lean rather than give in to FOMO over what sponsored top runners wear. He recommends keeping costs low for the first one or two years, until runners know what works for them. As they become more consistent, they can spend more, earning upgrades through improved mileage.
+
+“Remember, performance enhancers come only when you have graduated at a certain level. So all these things should be pay-as-you-go,” he added.
+
+Joseph also recommends including race expenses in the monthly financial plan. “If you aim to run four or five races in 2027, budget for them upfront before seasonal premiums spike. For marathons, not only your personal time and effort are needed, but finances are also required. It needs to be a part of your financial plan and not impulsive spending,” he advised.
+
+Running can still be one of the most affordable ways to stay fit, provided beginners spend mindfully on good footwear and recovery, plan ahead and resist unnecessary upgrades.
+
+### About the Author
+
+Ann Jacob
+
+Ann Jacob is a personal finance correspondent with Mint. She writes for Mint Money, where she works to make the complex world of finance feel clear and worth paying attention to through stories that actually make sense to her readers. She holds a BA in English, with a triple major in mass communication, literature and journalism. As an alumna of the Asian College of Journalism in Chennai, she also holds a postgraduate diploma in multimedia journalism. She has earlier worked with NDTV Profit, where she spent a year and a half decoding markets, personal finance, commodity, earnings, and everything in between. <br><br>Ann is particularly drawn to stories where life and money collide, right from decoding Gen Z’s changing spending habits and figuring out what really goes into building a good credit score, to exploring the everyday art of budgeting well. Her work leans into features and trend-driven stories that zoom into how one can earn, spend, and save well. In her stories, she aims to strip away the jargon, provide actionable insight from experts and write personal finance stories that are closest to reality.
+
+---
+
+### Pernod, Carlsberg take India IPO route as alcohol market surges
+*Bloomberg · business*
+
+The interest also comes amid a fundraising boom, with India IPOs having raised a record $21.58 billion this year, marking a third consecutive annual high. The momentum looks set to extend into 2027.
+
+[Read full article](https://www.bloomberg.com/news/articles/2026-12-22/pernod-carlsberg-take-india-ipo-route-as-alcohol-market-surges)
+
+
+---
+
 ## 21 December 2026
 
 ### What happens to your body when you spend an entire winter breathing Delhi's polluted air?
