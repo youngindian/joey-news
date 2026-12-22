@@ -1,8 +1,130 @@
 # Editorials
 
-_Last updated: 2026-12-21 07:43 UTC_
+_Last updated: 2026-12-22 07:51 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
+
+## 22 December 2026
+
+### Not a molehill: on what constitutes the Aravalli
+*The Hindu · Editorial*
+
+A Supreme Court-appointed committee has thrown its weight behind independent investigations that found that the way the Aravalli hills were defined effectively opened large tracts to plunder by mining that could vitiate the air, water and land far beyond the stretch of the hills. The committee’s assessment mapped 14,992 landforms across five States and a Union Territory. Of these, 14,148 — 94.4% — did not meet the ‘100-metre criterion’. Under this criterion, a hill is defined by the vertical difference between its highest point and the lowest contour encircling its base. A landform qualifies as an Aravalli Hill only if this difference is at least 100 m with no requirement that the hill be 100 m above sea level. Under the accompanying rule, intervening land between qualifying hills is included if they are no more than 500 m apart. It stretches credulity that these criteria passed muster by a previous committee that included senior Union Environment Ministry officials and experts in areas ranging from geology to forestry. The scientific principle that the high-powered committee deployed to arrive at its conclusions was that hills and ridges alone did not constitute the Aravalli landscape but also foothills, valleys, catchments, aquifers and wildlife corridors. Therefore, any scientific assessment that forms the basis of a rational policy to permit mining must rely on criteria that account for this interconnectedness.
+
+Another far-reaching recommendation is to constitute a permanent statutory body for the Aravalli landscape, supported by an integrated management plan prepared by the Indian Council of Forestry Research and Education (ICFRE), an autonomous body of the Environment Ministry. It also calls for stronger regulation of mining, cumulative impact assessments, action against illegal mining, and monitoring of mines alongside crushers, processing facilities and transport networks. The geological and ecological questions apart, the question of what constitutes the Aravalli has practical implications for private mining companies and government-backed organisations such as the Uranium Corporation of India Ltd. — the latter having frequently resorted to the “national and strategic interest” to claim greater leeway for mining operations. No scientific criteria on what is or is not Aravalli can collectively satisfy miners and those concerned with environmental depredation; however, the far greater challenge lies in execution. A vast number of India’s environmental challenges are what they are, not for the lack of scientific appraisal, but because there is no monitoring system that implements these criteria. Bodies set up in the future to monitor the Aravalli must be cognisant of this.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/not-a-molehill-on-what-constitutes-the-aravalli/article71841530.ece)
+
+---
+
+### Selection bias: J&K Assembly and Lieutenant Governor’s nominations
+*The Hindu · Editorial*
+
+Jammu and Kashmir Lieutenant Governor Manoj Sinha exercised special powers under the J&K Reorganisation Act, 2019, to nominate five members to the otherwise 90-member J&K Assembly. The move came 30 months after the National Conference (NC) won the 2024 Assembly election, the first to be held in Jammu and Kashmir as a Union Territory (UT) after more than six years of central rule. The party is battling an internal rebellion and also facing a changed numerical composition of the Assembly. While the two nominated seats for women were part of the Reorganisation Act passed by Parliament in 2019, the amendments made to the Act in 2023, following the exclusive delimitation exercise in J&K, included two additional categories: Kashmiri migrants, with two seats, and Pakistan-occupied J&K (PoJK), with one seat. Except for the BJP, J&K’s regional parties, as well as the Congress and the Left, have protested the move. After these nominations, the majority mark has shifted from 45 to 48 for the NC — it has 41 members and the support of five members of the Congress, one from the CPI(M) and five independents. The BJP, with 29 seats, remains the second-largest party in the House, and has publicly expressed its desire to install J&K’s first-ever Hindu Chief Minister. In the NC, 17 MLAs are rebelling against the Chief Minister.
+
+The erstwhile State of J&K has witnessed a series of changes, both in its geographical boundaries and its administrative set-up, since 2019. From the most powerful State of the Union of India until 2019, by virtue of Article 370 and State Subject laws, J&K now has a Chief Minister who, without Statehood, is the weakest in the Union. He functions without the mandatory Transaction of Business Rules, as mandated by the J&K Reorganisation Act, making it hard to address governance issues with a cohesive policy. In the absence of the Rules, the domains of the Lieutenant Governor, Council of Ministers and Chief Minister remain fluid and to the advantage of the all-powerful Lieutenant Governor. These nominations, such as the delimitation of constituencies earlier, evidently tilt the scales of public opinion through administrative measures. The 2022 delimitation added seven seats, of which six went to the Jammu division against one to the Kashmir division, and restricted Muslim-majority seats. Nominating minorities or particularly underrepresented communities is a tool available to manage representation fairly and as a counterbalance to the majority of numbers. However, when that tool is deployed to undermine the people’s will or to promote the sectional interests of a party or group, that is anti-democratic. J&K’s sensitive politics could be handled better through fair representation of all communities, including and particularly the Hindus, who are a minority. If foul is fair, then the rules need to change.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/selection-bias-jk-assembly-and-lieutenant-governors-nominations/article71841582.ece)
+
+---
+
+### India’s military culture — the story often overlooked
+*The Hindu · Opinion*
+
+A recent exchange with a senior serving air force officer got me musing about a question he had raised: does India’s long period of suffering military conquest and colonial rule point to the lack of a strategic military culture in its civilisation?
+
+India’s history of invasions, dynastic upheavals, and eventual colonial subjugation has prompted the widespread notion that Indian civilisation lacked a strategic military culture. This thesis, popularised by 19th-century British administrators eager to justify imperial rule over what they portrayed as a passive, other-worldly society, and inadvertently reinforced in the 20th century by readings that conflated Mahatma Gandhi’s philosophy of non-violence with the entirety of the Indian past, does not survive historical scrutiny. India’s vulnerability to external conquest stemmed from recurring political fragmentation across a vast subcontinent and an assortment of technological and institutional weaknesses, not from an absence of strategic thought or martial capacity.
+
+Indeed, classical Indian civilisation produced some of the earliest and most sophisticated treatises on statecraft and warfare in human history, alongside formidable empires capable of projecting power across a vast region. Nearly two millennia before Machiavelli composed The Prince, Kautilya authored the Arthashastra, an encyclopaedic manual of realist statecraft rooted in Matsya Nyaya, the “law of the fishes”, in which the strong inevitably devour the weak unless checked by sovereign order. Alongside Kamandaka’s Nitisara and the Dhanurveda texts that codified weaponry, martial training, and complex battlefield formations, the Arthashastra demonstrated that ancient Indian thinkers possessed a cold-eyed mastery of geopolitics, logistics, intelligence, and economic power. Nor was this merely theoretical.
+
+The Mauryan Empire fielded one of the largest standing armies of the ancient world, successfully checking Seleucid expansion into the subcontinent. Centuries later, the Guptas repelled the Hunas; the Gurjara-Pratiharas and Rashtrakutas contained Arab expansion beyond Sindh for 300 years; and the Cholas maintained a blue-water navy that projected Indian military and commercial influence across the Bay of Bengal to challenge the Srivijaya Empire in Southeast Asia. This is hardly evidence of an absent military culture.
+
+Kautilya wrote not merely for a general in the field, but for the Vijigishu — the sovereign ruler tasked with building, administering, and expanding an entire state. Across 15 exhaustive books, the Arthashastra treats warfare and diplomacy not as isolated emergencies, but as permanent, interwoven instruments of domestic governance and economic power. Where Sun Tzu’s The Art of War, in China, treats economics largely as a logistical constraint, warning that prolonged campaigns exhaust the state, Kautilya places the treasury (Kosha) at the very foundation of national security, arguing that wealth sustains the army (Danda), which in turn secures the territory.
+
+[Read full article](https://www.thehindu.com/opinion/lead/indias-military-culture-the-story-often-overlooked/article71842165.ece)
+
+---
+
+### A deadly disregard for road safety
+*Deccan Herald · Editorial*
+
+The findings from the recent Road Accidents in India 2025, a report by the Ministry of Road Transport and Highways, are as revealing as they are grim.
+
+The country recorded 5.03 lakh road accidents and 185,000 deaths during the year, the highest-ever toll. That translates into 21 lives lost every hour. Accidents rose by 3.3% over the previous year, and fatalities went up by 4.3%. Rural areas accounted for 71.5% of the fatalities. As many as 75.6% of accidents on national highways were attributed to over-speeding.
+
+Over 75% of them occurred in clear weather and 66.5% on straight roads. Two-wheeler riders accounted for 47.7% of the fatalities. The largest number of accidents was caused by rear-end collisions, followed by head-on collisions. National highways accounted for over 30% of the accidents, while carrying about 40% of the road traffic.
+
+Road accidents in India claimed 1.85 lakh lives in 2025: MoRTHThe findings call into question many common notions about road accidents. Poor weather, difficult terrain, or bad roads are often considered causes of road accidents. But the report shows that over-speeding, negligence, lack of road discipline, and poor enforcement of rules account for a major share of them.
+
+The reason for the occurrence of more fatalities on rural roads than in cities may be that facilities for treatment, including hospitalisation, are inadequate in rural areas. That is a pointer to the uneven health facilities in India. According to the report, Uttar Pradesh has the highest number of fatalities and Tamil Nadu has the largest number of accidents.
+
+What emerges is that there is a pervasive culture of non-compliance seen on the roads in the form of wrong-side driving, jumping signals, reckless overtaking, over-speeding, lack of respect for signage, and refusal to wear helmets. Yet, road infrastructure, laws, and regulations must also anticipate human error and minimise its consequences. Enforcement of rules and road safety receive far less attention than they deserve. Safety has been allocated just Rs 400 crore, or 0.13%, in the ministry’s Rs 3,09,875 crore budget for FY2027.
+
+The allocation is all there is for road safety programmes, accident relief facilities, research, training, and databases. Pedestrians, too, account for a major share of the fatalities, yet their right to safe roads and footpaths is routinely ignored by the authorities. India has the dubious distinction of having the highest number of road accidents and fatalities. It is a collective failure and a largely avoidable waste of human lives and resources.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/a-deadly-disregard-for-road-safety-4262973)
+
+---
+
+### Congress must walk its social justice talk
+*Deccan Herald · Editorial*
+
+Former Chief Minister Siddaramaiah’s demand that the D K Shivakumar government implement Karnataka’s Social and Educational Survey report raises a crucial question: how long can the State postpone its commitment to social justice? Pending for over six months, the report tests the Congress’ commitment to backward classes.
+
+The immediate controversy concerns a high court interim order. Siddaramaiah disputes the government’s contention that the court stayed the report’s implementation, arguing that it only directed the protection of respondents’ personal information, not withholding aggregated findings and recommendations.
+
+Shivakumar wants further legal clarification. Caution is understandable, but it must not become another excuse for indefinite delay. Karnataka has already conducted two extensive surveys. The first, undertaken in 2015 under the H Kantharaj Commission, remained unimplemented for years. Resubmitted in 2024 by the commission headed by K Jayaprakash Hegde, it was set aside in 2025, with the government citing outdated data, following opposition from influential communities.
+
+A fresh survey conducted under Madhusudan Naik covered approximately 5.86 crore people. After spending hundreds of crores of public funds on these exercises, the State cannot let another report languish. Moreover, revising backward-class lists every 10 years is a legal obligation, not merely an election promise.
+
+Hariprasad pulls up Minister Tangadagi as Congress MLCs corner govt over delay in Karnataka caste census report Politically influential Vokkaliga and Lingayat groups have opposed the surveys, alleging undercounting, methodological flaws, and discrepancies in sub-caste classification. Findings that challenge perceptions of their numerical strength could also affect their political influence and reservation claims.
+
+While legitimate objections deserve consideration, they cannot justify suppressing the findings. Lingayats and Vokkaligas have accounted for the largest share of chief ministers and total years in office, even though backward classes, Dalits, and minorities make up the vast majority of the state's population.
+
+The delay is unjust to the most marginalised communities. Significantly, the survey has assessed degrees of backwardness within backward classes, providing a basis for identifying those suffering the greatest deprivation. This distinction is crucial because better-organised groups within these classes can corner reservation and welfare benefits, leaving the most disadvantaged inadequately represented in education and public employment. Reports suggesting that the survey recommends raising backward-class reservations from 32% to 42% underline its significance, although any revision must withstand constitutional and judicial scrutiny.
+
+The government must place the report before the Cabinet, publish its aggregated findings, address legitimate objections, and implement legally sustainable recommendations. The Congress cannot champion caste-based social justice nationally while allowing political considerations to obstruct it in Karnataka. Social justice cannot remain an electoral promise repeatedly sacrificed to political expediency.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/congress-must-walk-its-social-justice-talk-4262978)
+
+---
+
+### Hidden cost of losing an IPL player
+*Deccan Herald · Opinion*
+
+How much did it cost Punjab Kings to lose Marco Jansen? A glance at the auction figures might suggest that the franchise saved money. Punjab had retained the South African all-rounder for Rs 7 crore. After he announced his retirement from the Indian Premier League (IPL), the franchise bought New Zealand fast bowler Trent Boult for ₹5.2 crore. Any accountant can work out the difference. Instead, ask the coach what it cost him.
+
+Ricky Ponting, the Punjab Kings head coach, has expressed his disappointment over the disruption to his plans. One can understand why. Boult brings considerable skill with the new ball. But who will score the runs that Punjab might have expected from Jansen lower down the order? Finding those runs could mean changing somebody else’s place in the side. A single departure can reopen several decisions that the coach thought he had settled.
+
+Much of the discussion around the recent overseas exits has centred on whether the Pakistan Super League (PSL) can challenge the IPL. For a franchise trying to build a balanced side, a more pressing question remains. How much confidence can it place in its own retention list?
+
+Consider two decisions that attract much the same headline. A cricketer declines to enter the auction. Another withdraws after his franchise has retained him. Both will be missing when the tournament begins. Only in the second instance might a team have allowed a suitable alternative to go elsewhere. The timing of the decision gives it an economic cost that the auction figures will never fully capture.
+
+Marco Jansen left Punjab Kings in the lurch, haven't heard from him: PBKS head coach Ricky PontingThe player, too, has a calculation to make. Australia’s Mitchell Marsh, whom Lucknow Super Giants had retained, cited family considerations when he announced his IPL retirement. He had recently become a father for the second time and opted to play in the shorter PSL. Jansen said he wanted to manage his workload and spend more time at home. At 26, he is nine years younger than Marsh. It would be convenient to explain away both departures as the natural winding down of long careers.
+
+What would an extra fortnight at home be worth to a professional cricketer? The answer will vary considerably depending on whether he has just returned from a lengthy tour, is nursing an injury or has a newborn at home. An auction is remarkably efficient at discovering what 10 franchises are willing to pay for a player. It tells us very little about what that player is willing to give up for another fortnight away.
+
+Indian businesses should recognise the predicament. Imagine a Bengaluru software company bidding for an overseas assignment. Its proposal names a senior architect who has handled the client’s systems for years. The company wins the order. Only then does someone ask whether she can spend the next three months abroad. She has an elderly parent to care for and can manage a fortnight at a time. At what point did the company acquire a staffing problem?
+
+Most managers would date it to the day she declined the assignment. I would date it to the day the firm submitted its bid. A conversation about travel, held a few weeks earlier, might have allowed two colleagues to share the assignment. By the time the client expects her on site, the same arrangement may look like a broken promise.
+
+There is a fair objection here. Surely a professional who has committed owes the team the courtesy of honouring it? Indeed, a player who foresees a difficulty has a responsibility to communicate it promptly. His decision can affect the prospects of a teammate who was released, as well as those of the franchise. Equally, a system that makes it difficult to voice a doubt early may have to deal with a withdrawal later.
+
+Is this a crisis for the IPL? A handful of departures hardly establishes a trend. The record Rs 28 crore bid for Sri Lanka’s Matheesha Pathirana at the mini auction shows how keen franchises remain to secure exceptional overseas talent. Whether that talent will consistently be available for the full season is a separate question.
+
+IPL 2027 | Gurnoor brar joins Punjab Kings, Suryansh Shedge moves to Gujarat TitansThe IPL could begin by publishing a simple annual account of how many retained players subsequently withdrew, how close to the auction they did so and the broad reasons, with personal details kept confidential. Separate injuries and changes in national duty from scheduling difficulties known in advance. Compare the figures over several seasons. A rise in late, avoidable withdrawals would give the governing council a sound basis for intervention.
+
+Franchises could also put one question to their coaches before finalising retentions. If this player becomes unavailable tomorrow, which other player would we regret releasing today? The answer may well be an Indian cricketer who has spent much of the season on the bench. Giving him a few meaningful opportunities could be the least expensive insurance a franchise buys.
+
+The auction hammer makes enough noise to tell us when a player has been sold. The quieter moment comes weeks earlier, when a coach sits across from a cricketer and asks how much of the coming summer he can honestly promise. The quality of that conversation may decide how much the winning bid is worth.
+
+Ranjith Krishnan is Associate Professor, CHRIST University, Delhi NCR
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/hidden-cost-of-losing-an-ipl-player-4263241)
+
+---
 
 ## 21 December 2026
 
@@ -23,6 +145,38 @@ Reiteration and re-emphasis of the myths and realities around the population pro
 
 ---
 
+### DC Edit | Congress Joins Punjab’s Freebie Race
+*Deccan Chronicle · Editorial*
+
+As the Congress eyes a chance to wrest power from AAP, the Punjab polls assume added importance for the national party that is now confined to ruling in three of five states in the south with a share of power in Tamil Nadu and Jharkhand, besides being the ruling party in Himachal Pradesh.Nothing kindles the competitive spirit of offering freebies like basic electricity units for all meters and giveaways like monthly allowances for women belonging to lesser income groups than a state poll that comes invariably with hope for the challengers thanks to perceived failures of the ruling party, which in Punjab’s case runs into a lax law and order scenario and a seemingly free run for drug peddlers.Not being the ruling party heading into polls, the Congress cannot obviously back the promise with actual giveaways like doles to women and interest-free loans for women entrepreneurs. Take the example of UP which, following the lead set by Bihar in 2025 which gave
+
+Rs 10,000 to 75 lakh women before the polls and costing the exchequer
+
+Rs 7,500 crore, is promising the same
+
+Rs 20,000 to three crore women in two instalments of
+
+Rs 10,000 each, besides collateral-free loans up to
+
+Rs 10 lakh. Considering women make up nearly half the electorate, this is considered a shrewd strategy which can, however, also be viewed as a subtler form of cash-for-votes. What it does to the state’s finances does not seem to bother political parties that think nothing of running the state into debt.Competitive granting of freebies has become a national political pastime, and Congress is not a new player to this, but the party has been increasingly sucked into the game of freebies, promising to give money and electricity away in a kind of Faustian bargain that can empty the treasuries rather quickly. The Congress would, however, love dearly to take a good stab at power in a state that it had once ruled for several decades after Independence and for two terms in the new millennium.It is a different matter that, from 2022 the fiscal weight of freebies has reached unprecedented levels, with 12 states together budgeting nearly
+
+Rs 1.7 lakh crore in a single budget cycle of 2026, or roughly 0.5 per cent of the country’s GDP.
+
+And if farm loan waivers, free grain and transport are added to cash allowances, the subsidy bill is around
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-congress-joins-punjabs-freebie-race-2016174)
+
+---
+
+### DC Edit | Now, Modi Must Turn His Promises Into Prosperity
+*Deccan Chronicle · Editorial*
+
+If politics is the art of the possible, then Prime Minister Narendra Modi must be the most consummate artist on that count across the world. Mr Modi most often talks about what is behind and what is ahead, and has the knack to make people believe that achhe din aane wale hain, that is, the good days are ahead. The Prime Minister has of late produced a decent portfolio of achievements including the three landmark trade deals with the United States, the European Union and Canada, which according to him, will open up a market of a cumulative size of `1,500 lakh crore. It’s an invitation to make money and be rich, he would tell the people and would want the BJP to go to the young people to urge them to make the most of the opportunities they will provide. The Women’s Reservation Bill will guarantee that one third of all the seats in the Lok Sabha and state legislative Assemblies will be filled by women, giving the women of the country a historic opportunity to be part of the national decision-making process. Between these two of the latest achievements of his government, Mr Modi has laid the groundwork for the country’s economic take-off, goes the claim. “We have a wealth of ideas, an abundance of capabilities, and the strength of millions of workers. Now, from here, we must look ahead to the next 25 years,” he would exhort the members of the newly-constituted national executive of the BJP. Theoretically, Mr Modi has scripted the best recipe for the BJP to win crucial elections in states, especially in the bigger ones such as Uttar Pradesh and Gujarat which will elect new Assemblies in 2027. His part of the job is done, and it is for the party and the people to make use of them, the Prime Minister seems to argue. “We now have new goals to pursue, new paths to explore and a world of opportunities ahead of us,” he told them, while blaming the previous governments for keeping the capabilities of the young people of India locked.This is not the first time that Mr Modi has laid out his plans for the future of the country and its people. His arrival in 2014 was marked by promises of large-scale development, which later got amplified when the government went in for demonetisation of large value currencies. He is never tired of announcing to the world that India is the mother of democracy and that this country is all ready to harvest the demographic dividend. However, by some quirk of fate, the ‘acche din’ is still far away for a substantial number of people who feed themselves on the government’s largesse; the democratic institutions and processes including elections face a serious crisis of credibility while unemployment has become a national issue. Maybe it is that the people are unable to grab the opportunities but the government also has some responsibility to help them rise to the level expected of them. It would do the BJP, the government and the country good if the government made a discreet enquiry into what stops the people from benefiting from the new windows being opened up for them.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-now-modi-must-turn-his-promises-into-prosperity-2016156)
+
+---
+
 ### DC Edit | Witch Hunt Through FIR on Sonia?
 *Deccan Chronicle · Editorial*
 
@@ -37,6 +191,24 @@ Any enquiry by the police with the Election Commission in this regard would have
 The history of several cases pursued as political vendetta points to their eventual dismissal in the higher courts of law. But they will remain in the public memory for long given the average speed at which any case is concluded. Given the current state of crores of voters missing from the national poll rolls, a pliant Election Commission, too, may be unduly burdened with doing more by way of investigation in this bizarre case of the inclusion of an ineligible voter in a time long gone by.
 
 [Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-witch-hunt-through-fir-on-sonia-2015912)
+
+---
+
+### Aakar Patel | Nivedita Passes Savarkar’s Test of Hindutva, Why Not Sonia?
+*Deccan Chronicle · Opinion*
+
+I will attempt in this column to define Hindutva as Savarkar saw it, because many readers might not be familiar with it. In a later piece, I will try and connect this to how the RSS sees it and how this fine government of New India has operationalised it. But today let us focus on Savarkar, the author of the work Essentials of Hindutva. What follows is a summary of his theory as he saw it.Hindus were defined not as the followers of what is known as the Hindu faith but as those who collectively had three things in common: land, shared ancestry and culture. Culture (sanskriti) comprised religious festivals and their associated rites and rituals.This is why Sikhs, Lingayats, Jains and atheists were Hindus, but not Muslims or Christians. Shared culture did not include music, food, language, art, clothing, dance, poetry, architecture, medicine, science and such things.India’s Muslims were disloyal citizens by birth because one’s ‘holy land’ was always a greater draw than their homeland. For this reason, Muslims must surely prefer Mecca to India in their love and allegiance. German Americans had been disloyal to the United States during the First World War. Similarly, African Americans were more loyal to Africa than America (yes, Savarkar thought this).Muslims and Christians could not be recognised as Hindus and, therefore, real Indians because India was not their holy land as well. Their holy land was Arabia or Palestine. Their mythology and godmen, ideas and heroes were not of India’s soil. Consequently, their names and outlook were foreign and their love was divided.A Hindu could thus lose caste but not lose his Hindutva. On the other hand, the Muslim could never gain it through action because he was disqualified at birth. All who loved India and were locally descended possessed two of the most essential requisites of Hindutva. But the third, which was devotion to India, could never be felt by Muslims. Muslims could not feel Indian culture because Indian culture was sanskriti. All that was best and worth preserving in India was sanskriti and it was because of it that Hindus were a nation — they had a common sanskriti, which was civilisational culture. For this reason, even if a Muslim would come to love India as much as a Hindu, he could not be recognised as a Hindu. The celebration of Dussehra, Diwali, Rakshabandhan, the Jagannath Rath Yatra, the Kumbh Mela and Baisakhi were sanskriti and were common to Hindus, Sikhs and Jains. This was the only form of sanskriti that qualified as being culture. And it was because Muslims did not participate in these that their culture was not sanskriti and not Indian.Bohras and Khojas were patriotic and loved India. They were recent converts and shared common blood with Gujarati Hindus. Even their personal law was influenced by Hindu law. So they satisfied the essential conditions of common land and ancestry. However, they stood disqualified because they did not regard India as their holy land. We can have Sanatan Dharma, Sikh Dharma, Jain Dharma, Buddhist Dharma but not Islam Dharma or Isai Dharma.This is the message of Savarkar. His Hindutva is not an ideology — it is a theory of exclusion. Savarkar frames the etymology such that Indian means Hindu and Hindu can never mean Muslim or Christian.His rules mean that even the Muslim who knows more about the Hindu faith and custom through scholarship than most Hindus can never be acceptable as Indian. On the other hand, the Hindu, even the atheist, or the believer who betrays his nation, who prefers another land and its passport, will always be Indian. Savarkar does not accommodate the Christian or Muslim who is agnostic or atheist or the one born Christian or Muslim who knows little or nothing about his faith, much less his holy land. Being born into a faith or not born into one is all there is to belong to the Indian nation that he has imagined. Savarkar writes up a contradiction that is not resolvable. But then he himself resolves it for an Irishwoman, who was devoted to Swami Vivekananda.He writes: “In one case alone it seems to offer some real difficulty. Is, for example, Sister Nivedita a Hindu?” He accepts she is Irish and fails his first test of fatherland, but says that if India had been free “we” would have given her citizenship. “So the first essential may, to some extent, be said to hold good in her case,” he says, because she adopted India and “truly loved it”. Nivedita did not marry an Indian. Savarkar gives her a pass here also, saying: “But although this second essential failed either way to hold good in her case, the third important qualification of Hindutva did entitle her to be recognised as a Hindu. For she had adopted our culture and come to adore our land as her holy land. She felt she was a Hindu and that is, apart from all technicalities, the real and the most important test.”Who administers this test Savarkar speaks of? Hindutva disqualified Sonia Gandhi, who was constitutionally qualified to hold the...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/aakar-patel-nivedita-passes-savarkars-test-of-hindutva-why-not-sonia-2016192)
+
+---
+
+### Gurjit Singh | India Can Democratise Global Mineral Chains
+*Deccan Chronicle · Opinion*
+
+The global race for critical minerals is reshaping international trade, investment and supply chains. Lithium, cobalt, nickel, graphite and rare earths are now central to diplomacy as well as the energy transition, advanced defence, space and the digital economy. Whoever controls these minerals — and the chains that turn them into finished goods — will wield growing economic and strategic leverage.A recent OECD report on critical minerals, international trade and economic security underscores the risks of concentrated production, processing and trade, calling for early diversification and stronger international cooperation. Yet it also poses a harder question of developmental justice for the Global South: will emerging supply chains foster a fairer economic order and a just transition, or simply swap one set of dominant economies for another? This is an important question of developmental justice for the Global South.China’s dominance of critical mineral supply chains is not merely a consequence of its geological resources. It is the result of decades of investment in mining, refining, processing, infrastructure and manufacturing. Backed by industrial policy and technological advances, China’s position across most critical mineral supply chains has given it considerable influence over global supply and costs. The OECD report indicates that Chinese export restrictions on critical minerals have increased fivefold since 2009, creating further vulnerabilities in international markets.The United States, European countries, Japan and Australia are now seeking alternative sources and partnerships to reduce their dependence on China, a dependence they had earlier encouraged. This has become an issue of national and economic security. Countering Beijing, however, should not mean re-concentrating supply chains inside the G7. Chains must stay diversified, competitive and open to emerging economies.Major reserves of critical minerals are located in Africa, South America and Southeast Asia, making these regions central to the global energy transition. The Democratic Republic of the Congo (DRC), Zambia, Zimbabwe, Namibia, South Africa, Chile, Argentina, Brazil and Indonesia are particularly important. Yet, the colonial pattern of international trade has generally relegated these countries to exporting raw materials, while value addition through refining, processing, technology development and intellectual property ownership remains concentrated in developed economies. Left unchecked, new deals could repeat the colonial extractive model under China or other major economies. Real developmental gains require moving into midstream and downstream segments.Resource-endowed countries must therefore seek partnerships that go beyond supplying minerals. As reflected in the African Union’s approach to critical minerals, these partnerships should promote domestic value addition, technology transfer, capacity building, local employment and a fair share of economic returns. Equally, these benefits must not be cornered by oligarchs in national capitals. They must also reach local mining communities, which should benefit from fair environmental practices, infrastructure development and welfare measures.Global trade rules also need room for nuance. The OECD report highlights the risks associated with export controls and protectionist sentiments. Developing countries must retain the policy space to govern their natural resources and build domestic economies. It would be inequitable to deny the Global South the industrial policy instruments that G7 countries and China themselves employed during their development.The experiences of the DRC and Indonesia with cobalt and nickel, respectively, illustrate this dilemma. Both have sought to encourage domestic processing after initially entering into agreements with Chinese companies. They are now attempting to move up the value chain. How they reconcile these ambitions with international trade norms will influence the success of their critical mineral policies.India is well placed to shape this emerging architecture. Its growing industrial base, engineering capabilities, electric vehicle market, ambitious renewable energy targets, and demand for batteries and advanced electronics make it a key participant in critical mineral supply chains.The National Critical Mineral Mission, approved in January 2025, provides a framework for developing domestic exploration, mining, processing, overseas acquisitions and recycling. India’s ambitions, however, must extend beyond securing mineral supplies for its own requirements. First, it needs to build partnerships with resource-rich countries across the Global South. KABIL has begun lithium exploration in Argentina, while Indian private companies such as Lohum have begun exploring opportunities in Zimbabwe. Similar arrangements are being considered in Indonesia, the DRC and other countries. These partnerships should incorporate local processing, capacity...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/gurjit-singh-india-can-democratise-global-mineral-chains-2016208)
 
 ---
 
@@ -22245,320 +22417,6 @@ The writer is a journalist and faculty member at SPJIMR; Syndicate: The Billion 
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/tata-sons-boardroom-battle-what-changed-between-august-12-and-september-17-4155828)
-
----
-
-## 22 September 2026
-
-### Presumed ineligible: On the Election Commission of India’s SIR process
-*The Hindu · Editorial*
-
-Not one eligible elector should be left out of the electoral rolls. This statement appears in nearly every document released by the Election Commission of India (ECI) as part of the ongoing SIR process, and the Supreme Court of India, which is hearing petitions challenging the SIR, has also used this refrain. Yet, according to an ECI counter-affidavit filed in the Court, by early September 2026, out of more than 38 lakh appeals submitted to SIR appellate tribunals in West Bengal, just over 1,22,000 appeals were disposed of (a disposal rate of just 3.2%) and 1,13,943 electors were added back to the rolls (an inclusion rate of nearly 93%). This suggests that the claims/corrections phase in the West Bengal SIR — during which judicial officers deployed for verification deemed 27 lakh of the 60 lakh electors flagged for “logical discrepancies” to be ineligible — was deeply flawed. More than 22 lakh of those found ineligible have since appealed, and ECI data show that more than nine in 10 cases decided by the tribunals have ended with the electors back on the rolls. If these “inclusion” and “disposal” rates hold, the majority of the 27 lakh electors should not have been ineligible in the first place and are now struggling to get back on the rolls — an indication that massive disenfranchisement preceded the West Bengal Assembly polls. With municipal elections in the State approaching, the ECI must speed up the appellate process and restore eligible electors to the rolls.
-
-In Phase 3 of the SIR, The Hindu’s analysis found that in 24 out of Delhi’s 70 constituencies, the draft roll now records fewer electors than those who voted in the February 2025 Assembly election. Such large-scale deletion cannot hold unless there was a major migration process in the capital region or large numbers of voters were never ordinarily resident in Delhi. A more plausible answer is that the enumeration itself has struck off actual voters. The process puts the onus of proving eligibility on the elector, and the ECI’s dropping of enumeration forms at homes has not translated into full enumeration. Requiring electors to link themselves to rolls drawn in the early 2000s then manufactures “discrepancies” even when documents are valid. In Delhi, this “mapping” has put 13.79 lakh electors under notice with a further 19.33 lakh flagged for “logical discrepancies” on undefined grounds. While hearing the Bihar SIR petitions, the Court had intervened sharply to stop eligible voters from being struck off. Its permissiveness in the year since, towards an insouciant ECI has allowed disenfranchisement on a scale that will remain a black mark on the jurisprudence of universal adult franchise in India. As the Court hears petitions on Delhi and West Bengal, it must compel the ECI to reverse course.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/presumed-ineligible-on-the-election-commission-of-indias-sir-process/article71491681.ece)
-
----
-
-### Unsafe space: On the U.S. and ‘on-orbit space control weapons‘
-*The Hindu · Editorial*
-
-Although the U.S. military doctrine was openly considering offensive and defensive space control by 2025, the admission on September 14 by U.S. Air Force Secretary Troy Meink, and confirmed by Space Force chief Gen. Douglas Schiess, that the country has deployed “on-orbit space control weapons” to “defend against hostile adversary action” is cause for concern. Satellite systems increasingly underpin communications, energy, and financial networks and many commercial systems serve civilian and military users. To that end, the U.S., Russia, China, and India, among others, have been developing counter-space capabilities while contributing to the technological and strategic environment rendering earth orbit the next major battlefield. The increasing military use of commercial satellites can endanger the protections they enjoy under international humanitarian law even as this law is underprepared for satellites being highly interconnected and often dual-use. That said, the details that justify the need for orbital defence systems also make poorly specified weapons a potential cause of instability. Mr. Meink described the weapon as defensive, but U.S. military doctrine defines “space control” as encompassing both offensive and defensive operations.
-
-Compounding the consequences of confusion when two steerable satellites approach each other without understanding the other’s intentions — including due to future autonomous satellites running artificial intelligence models onboard — is the lack of policy details. What constitutes “hostile action” and what the weapon can do remain unclear. While the Outer Space Treaty does not ban weapons in orbit per se, Article IV prohibits nuclear weapons or other weapons of mass destruction in orbit — a fluid line considering the centrality of satellite-based networks for contemporary society and the ability of conventional weapons to render damage en masse; its Article III also requires space activities to comply with international law. But when an autonomous, dual-use orbital asset operated by a commercial entity initiates an unwanted defensive strike, the existing rules, including the Liability Convention, cannot be applied straightforwardly to determine accountability. The rules have become too coarse for what contemporary technologies, and the declining esteem for a rules-based world order, warrant. The U.N. Open-Ended Working Group on the ‘Prevention of an Arms Race in Outer Space’ should offer governments an opportunity to address the disclosure. The U.S. government should also reveal the particulars of the weapons it has deployed, and enter into a multilateral governance arrangement that defines exact thresholds of action and escalation.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/unsafe-space-on-the-us-and-on-orbit-space-control-weapons/article71476527.ece)
-
----
-
-### The arithmetic of Tamil Nadu’s growth ambition
-*The Hindu · Opinion*
-
-At the NITI Aayog meeting on June 11, 2026, Tamil Nadu Chief Minister C. Joseph Vijay announced the goal of transforming Tamil Nadu into a $1.5 trillion economy by 2035-36. A similar view has also been expressed by others.
-
-Tamil Nadu’s Gross State Domestic Product (GSDP) was ₹35.29 lakh crore in 2025-26. To achieve the target of $1.5 trillion in 10 years, Tamil Nadu would have to increase the size of its economy to ₹172.56 lakh crore by 2035-36, registering a 4.9-fold increase. This calculation is based on the assumption that the exchange rate of one dollar in terms of rupees will appreciate by 2% per annum from its present level, touching ₹115.38 per dollar in 2035-36. This implies that achieving the target would require a nominal growth rate of 17.2% and, assuming inflation of 5%, a real growth rate of 12.2% per annum continuously for 10 years.
-
-[Read full article](https://www.thehindu.com/opinion/lead/the-arithmetic-of-tamil-nadus-growth-ambition/article71492353.ece)
-
----
-
-### DC Edit | Athletes All At Sea In Japan’s Asiad
-*Deccan Chronicle · Editorial*
-
-Japan is known for all things high-tech — automobiles, electronics, management and their clockwork precision — over the years. This time though, the watch seems to have slipped a bit at the 20th Asian Games currently on Aichi-Nagoya.
-
-From accommodation for participating athletes and officials to mixing up of national anthems (especially those of arch-rivals North and South Korea) to logistics, the issues have been more than a handful. And the organisers can’t seem to get a grip while grappling with them.
-
-With a view to cutting costs/ cots, they decided to put players up in containers and a cruise ship, which were termed “worst ever” by officials of the South Korean contingent and deemed “a little tighter” by none other than International Olympic Committee president Kirsty Coventry.
-
-Athletes, more so the basketballers have been complaining of beds being short at the temporary accommodation, which also witnessed leaking sinks and soaked floors. Then there is a cruise ship docked in Nagoya, on which around 4,000 athletes and officials are housed. It’s reportedly 300 metres long, weighs over one lakh tonnes and has 1,500 cabins. Many of these athletes feel they have been thrown into the sea.
-
-That sinking feeling and sea sickness spilled onto the field of play and claimed its first victim. India’s Mixed Martial Arts fighter Varun Sanyal was forced to withdraw from the Games without competing after exhaustion and dehydration caused him to pass out during a sauna session at his cruise ship accommodation.
-
-Japan surely could’ve done better. These are the third Asian Games it is organising — after Tokyo (1958) and Hiroshima (1994). Japan has also hosted five Olympic Games — three summer, including one during the Covid years, and two winter editions — so far. Apart from these big ticket events, the country co-hosted the 2002 Football World Cup alongside South Korea, which was a smashing success.
-
-Three days into the fortnight-long Asiad, Japan still has time to summon the spirit and expertise of the Games gone by, infuse fresh energy into Nagoya and win itself a medal on the organisational front.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-athletes-all-at-sea-in-japans-asiad-1989457)
-
----
-
-### DC Edit | Voters Cannot Be Termed Discrepancies, EC Must Act
-*Deccan Chronicle · Editorial*
-
-An election commissioner, a former deputy prime minister, a chief minister and a former chief minister and a mass of people who hold or have held responsible constitutional positions in the country and have voted in several elections in Delhi have now joined crores of other Indians across the country who have been asked to explain the reason why their names should not be deleted from the electoral rolls. This is a reflection of the callous and mechanical way the Election Commission of India (ECI) has gone about conducting the special intensive revision of the electoral rolls, striking at the roots of democracy and constitutional principles.
-
-The EC has invented a new tool called ‘discrepancies’ (it was ‘logical discrepancies’ in West Bengal) to deny people their basic right as citizens of this country: the right to vote. The Supreme Court itself had once remarked that some of the ‘discrepancies’ the EC talks about, such as minor variations in the spellings in surnames or age differences between parents and children, are very normal and natural in Indian conditions. But the EC, out on creating an electoral roll on diet, would cut the names for reasons that are valid as well as ridiculous. It is on the EC to ensure that all names which belong to the category of absent, shifted, dead, and duplicate (ASDD) are removed from the voters’ lists but it has gone far beyond its brief in pruning the document.
-
-About six crore names have been removed from the electoral roll in the first year of the SIR. In Delhi, one in every three voters has been made to look like non-Indian, despite the assurance by the officials that system-generated notices were being issued to voters with discrepancies to correct their data and that no name can be deleted without giving the voter an opportunity to be heard and a proper speaking and appealable order. “The (Election) Commission reiterates its firm commitment to a transparent, participative and inclusive revision process, ensuring that ‘no eligible citizen is left out while no ineligible person is included in the electoral roll’.” The principle and position behind the action sound reasonable and logical but the actions that followed the reiterations do not.
-
-The name of a person gains an entry into the electoral roll following a prescription mandated by law. The EC can decline an application if the applicant does not satisfy the conditions. That is, every entry has been vetted through a process in which the EC and the applicant was a part. Hence it must be incumbent on the EC to explain why a person’s name should not be on the list, and not for the voter to explain why her name should be there. A contrarian view is undemocratic, but unfortunately, the EC has taken such a position.
-
-Whether a chief minister gets to vote or not does matter; so do the cases with very ordinary people whose only stake in the process is that they are all citizens of this country. The country belongs to them and they belong to this country. The EC should not be allowed to play nasty games in that organic and natural bond.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-voters-cannot-be-termed-discrepancies-ec-must-act-1989442)
-
----
-
-### 13 Crore Lamps  Of ‘Blessings’,  But Who Bore The Expenses?
-*Deccan Chronicle · Opinion*
-
-Decades ago, before India’s Independence, a Hollywood movie Gaslight captured the imagination of the masses. It was a story about the dimming of the lamps in an American household that allowed a husband to fool his wife. On September 17, 2026, as the nation celebrated the 76th birthday of Prime Minister Narendra Modi through ‘Aaashirwad Ka Diya’, or lighting of the lamps, there was no fooling around. It was an attempt to convince the masses, or the loyalists, that the BJP’s stranglehold was intact. It started as the party’s campaign, a call by the BJP’s president Nitin Nabin to light 25 crore diyas to mark Mr Modi’s 25 years in public life, from being Gujarat’s chief minister to an undisputed national leader. It quickly transformed into a mass event that was pushed and pulled by dozens of important civil servants across the nation.
-
-Chief secretaries, district collectors, district magistrates and deputy commissioners led the campaign in several states. There were reports of 13 crore diyas that were lit nationally. Of these, 5.9 crore were ignited in Uttar Pradesh in its 75 districts, 1.5 crore in Chhattisgarh, and nearly 80 lakh in Haryana. Four chief secretaries in Assam (Ravi Kota), Bihar (Pratyaya Amrit, Haryana (Anurag Rastogi), and West Bengal (Manoj Agarwal) reportedly reviewed the event, and later communicated the successes to the upper echelons. Gorakhpur DM Deepak Meena, Rajnandgaon collector Jitendra Yadav, Thane collector Krishna Panchal, and Sonipat’s DC Neha Singh were involved. The cost of the diyas, ₹1 each, as well as the expenses due to oil, wicks, transport, mobilisation, publicity, venues, and official manpower, may total up to ₹50-75 crore. These are unofficial estimates, and no one knows who bore the costs, Centre or states. This lack of information may turn out to be brighter than the collective flames of the diyas.
-
-Yogi’s trusted civil servants
-
-For decades, the bureaucracy in Uttar Pradesh was scripted through the narratives of caste, cadre, and proximity to power. Under chief minister Yogi Adityanath, another layer was added, i.e., the concentration of key responsibilities with a small group of trusted senior civil servants. Chief secretary Shashi Prakash Goyal is the senior-most serving IAS officer and principal coordinating authority. With him is Sanjay Prasad, additional chief secretary, information and public relations, who is also identified by the state’s prosecution department as additional chief secretary, Home. Deepak Kumar is the infrastructure and industrial development commissioner. He is aided by Alok Kumar, additional chief secretary, and the duo together complement roles that enables the CM to fulfil his economic priorities.
-
-When it comes to law and order, Rajeev Krishna is the director general of police, and is aided by senior officers such as Dhruva Kant Thakur, Jai Narayan Singh, Alok Singh, and Binod Kumar Singh. The latter occupy commands of Home Guards, economic offences, PAC, CID, cybercrime, and emergency response. The IPS state structure was drastically changed on September 19, 2026, when 35 officers were transferred across Commissionerate, districts, and specialised units, in cities such as Lucknow, Kanpur, Agra, Prayagraj, Gautam Buddh Nagar, and Varanasi. Tongues have started wagging that there is undue concentration of the Thakur community at the operational command level of the police force, particularly in the SHO/CO chain. Some astute observers link the changes, and concentration to the forthcoming assembly elections that are likely to be held in February-March 2027.
-
-Who is the ‘Shah’ of Delhi’s bureaucracy?
-
-Delhi has grappled with an unusual administrative paradox. It has an elected government, which is headed by the chief minister, BJP’s Rekha Gupta today. Yet, the bureaucracy answers to the Union Home ministry, which controls the bureaucratic cadre. Hence, in January 2026, it moved MCD commissioner Ashwani Kumar to Jammu and Kashmir, and inculcated Sanjeev Khirwar and Santosh D. Vaidya in Delhi. Chief electoral officer R. Alice Vaz was moved to Jammu and Kashmir, as was the case with IPS officer Mangesh Kashyap. On 24 February, 2026, the Home ministry shifted Sushil Singh to Mizoram, K.C. Surender to Puducherry, and Pranjal J. Hazarika to Jammu and Kashmir. This led to a Centre-Delhi confrontation, and the event happened days after Rekha Gupta took oath as the new CM. When the officers were not relieved by Delhi, the Home ministry declared them as “stand relieved” on April 15, and ordered them to join the new postings. A pertinent message went across. The AGMUT cadre, or the joint All-India Services cadre comprising Arunachal Pradesh, Goa, Mizoram, and Union Territories (including Delhi), reported to the home ministry. Thus, May 2026 witnessed a larger bureaucratic shuffle of 42 officers from Delhi — Ashish Chandra Verma, ACS finance and revenue, went to Jammu and Kashmir; Anil Kumar Singh, ACS environment and forest, followed him; Sudhir...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/13-crore-lamps-of-blessings-but-who-bore-the-expenses-1989742)
-
----
-
-### All Hail Modi’s New Pain-for-gain Plan!
-*Deccan Chronicle · Opinion*
-
-Willingly or reluctantly, light the lamps, the light of which dispels darkness to reveal the menace and the majesty of the helmsman. The pan-India coordinated celebration of the Prime Minister Narendra Modi’s birthday ( hope he has a certificate that can be verified by the Election Commission’s army of functionaries), is the anti-thesis of the coordinated darkness called by Rabindranath Tagore on October 16, 1905, as a collective public rebuke to the plan to divide Bengal.
-
-Praying for the longevity of the Prime Minister is a signal in code; crucial elections in Uttar Pradesh, Gujarat, Punjab, Uttarakhand, Himachal Pradesh, Goa and Manipur are due within the next five months. Organised and coordinated lighting of lamps is part of voter engagement, signifying the role of Modi as the guardian spirit who can repel the “Bharat Todo Gang,” a rather ugly euphemism for parties in Opposition to the Bharatiya Janata Party.
-
-Such slogans — Nonstop UP, Yaad Rakhega UP — are spreading fast on social media, with new influencers and a new media cell of the party hard at work. The combination of a barrage of positive messages for the BJP and negative ones that demonise the Opposition —
-
-from the Samajwadi Party to the Congress and everyone else in-between in UP, and versions of this in other states — means the BJP is leaving no stone unturned and nothing chancy will be allowed to happen, to turn curated victory into unexpected defeat.
-
-There are good reasons for the BJP to work harder on its victories in the election-bound states than ever before; the Cockroach Janta Party, which is not a political party at all, delivered a challenge to the political establishment, specifically the BJP and Mr Modi’s regime, by stripping off all the layers of obfuscation that hid the abysmal governance and its failures for all to see, nationally and globally. The young men and women and their older supporters, travelled to Jantar Mantar in July mostly from the Hindi heartland.
-
-Unemployment, joblessness, depressed wages, exploitative contracts on the one hand, an education system that had been rigged by money and policy failure to cheat merit and hard work of access to opportunities, recruitment scams, quota scams and many more killer maladies have turned a section of Gen Z into spontaneously igniting in protest. The little explosions, across mostly North India, are also signals that the BJP and its helmsman have failed the 18 years to 29 years youth bulge or the demographic dividend.
-
-That the little insurrections have not turned into a prarie fire of the fast moving, uncontrolled kind is no reason for the BJP to be sanguine that the immediate danger of a Gen Z eruption is over. Across the world, there is a growing awareness that the uncategorised Gen Z is politically active and needs special attention.
-
-That being the case, it is inexplicable by the usual standards of rationality, of why the Modi regime has decided to inflict more pain on the pettiest of retailers and smallest of businesses by setting new rules for UPI transactions from October 15. It is also mystifying why the Modi regime has turned an already functioning system of subsidised LPG cylinders to certain categories of people into a race to renew credentials that qualify the recepient for the discount, including a large number of women beneficiaries, brought under Mr Modi’s flagship, albeit malfunctioning, Ujjwala Yojana.
-
-Could it be because the Modi regime or the BJP’s think tanks and masterminds have rediscovered one of Utilitarian sage Jeremy Bentham’s principles that run along the “No pain-No gain” axis? The negative utilitarian argument, simplified, is that governments sometimes need to inflict pain, like demonetisation, or setting limits and adding taxes on UPI transactions, or renewal of KYCs but only electronically, and Special Intensive Revisions of electoral lists that question the status of New Delhi’s chief minister Rekha Gupta and ex-chief minister Arvind Kejriwal and about 15 crore other Indians. The reason for inflicting pain, or compelling voters to endure the chaos is justified by the outcomes, namely that a “much worse catastrophe” awaits “down the line”.
-
-Viewed from the BJP’s perspective the “much worse” part of Bentham’s theory is obvious. The Opposition is the avoidable “catastrophe.” In the run-up to the election, in UP, the narrative is being developed of the Congress being “Muslim League 2.0”, an epithet that was lobbed against it by Mr Modi in February labelling it “Muslim League-Maoist Congress”. He explained the branding; “Just as the Muslim League hated India and was responsible for Partition, the Congress is acting in the same manner. Like the Maoists who have hatred for democracy, the Congress trespasses anywhere.”
-
-The Congress is not the punching bag and unifying spectre it was in 2014. It has re-emerged as an alternative site for taking up issues that have riled the nation. From being the butt of BJP-Modi’s crude jibes — “Pappu”,...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/all-hail-modis-new-pain-for-gain-plan-1989728)
-
----
-
-### Beyond Bengaluru: Can CM Shivakumar turn Cabinet outreach into delivery?
-*Deccan Herald · Editorial*
-
-The recent Cabinet meeting in Mangaluru is a welcome assertion that governance cannot be confined to Bengaluru. Cabinet meetings have been held in places such as Belagavi, Kalaburagi, and Male Mahadeshwara Hills.
-
-Taking the Cabinet to the districts matters because it signals that regional aspirations deserve a hearing at the highest level, rather than occasional attention from the capital.
-
-Chief Minister D K Shivakumar’s plan to hold 10 to 12 such meetings across the state is significant because it would make regional needs a more integral part of decision-making. The Mangaluru meeting has given fresh impetus to the idea of ‘Beyond Bengaluru’.
-
-The Cabinet approved projects worth Rs 32,611 crore, with substantial allocations for coastal infrastructure, rural development, and public services.
-
-The package includes a 343-km coastal ferry system, the Rs 6,925-crore Manki multipurpose port and shipyard, a feasibility study for a Mangaluru water metro, and expansion of the Karwar airport. Healthcare also received attention, with proposals for Kidwai and Jayadeva facilities in Mangaluru and Rs 425 crore for the Puttur Medical College.
-
-A new Coastal-Malnad Karnataka Tourism Policy and the proposed fisheries and blue economy university point to the coast’s wider economic potential. The decision to recognise Tulu as an additional administrative language in Dakshina Kannada and Udupi responds to a long-standing cultural demand.
-
-'Cabinet meeting in Bengaluru doesn't serve the purpose': DK Shivakumar visits Malnad region, speaks to locals on Kasturirangan panel reportThe proposal to rename Dakshina Kannada as Mangaluru district will now go through public consultation. Both decisions have political significance.
-
-The run-up to the Cabinet meeting itself became a political spectacle, with a roadshow through Mangaluru in a region where the Congress has struggled electorally. It won only two of the 13 Assembly seats in Dakshina Kannada and Udupi in 2023, while the Bharatiya Janata Party (BJP) cornered 11; both Lok Sabha seats are also held by the BJP. With the next Assembly election due in 2028, the outreach has an electoral dimension.
-
-The coast was once celebrated for its enterprise, trading networks, and entrepreneurial energy, with the potential to rival Mumbai in economic dynamism.
-
-Its association in recent years with communal tensions and vigilantism has damaged some of that inheritance. Investment needs confidence and social stability; a reputation for conflict can deter both investors and talent.
-
-The government has put forward an ambitious package.
-
-But announcements are only the beginning; the real test will be their implementation. It is now up to the people of coastal Karnataka to demand delivery and ensure that the region’s future is not held hostage to divisive politics.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/beyond-bengaluru-can-cm-shivakumar-turn-cabinet-outreach-into-delivery-4154528)
-
----
-
-### UCC rollout: A code for discord
-*Deccan Herald · Editorial*
-
-Union Home Minister Amit Shah’s announcement that all 21 states governed by the National Democratic Alliance (NDA) will have a Uniform Civil Code (UCC) before the next Lok Sabha election is notable for its timing.
-
-Implementation of the UCC has been one of the Bharatiya Janata Party (BJP)’s stated objectives, along with the construction of the Ram Temple in Ayodhya and the abrogation of Article 370.
-
-The code is likely to be an important electoral plank in 2029, alongside contentious projects such as the delimitation of parliamentary constituencies.
-
-The UCC, which proposes a single set of laws for personal matters such as marriage, inheritance, and property rights – irrespective of religion, caste, or gender – has remained an ideal ever since the Constitution was framed. It envisages a uniform and secular code based on equality and social justice, making a compelling case for its rollout.
-
-However, the UCC envisaged by the BJP and implemented by the party’s governments in some states is not secular in its intent and threatens to emerge as a majoritarian assertion masked by broad narratives about uniformity.
-
-The code is not uniform, as the BJP governments in different states have enacted laws with different provisions. Uttarakhand was the first state to implement the UCC.
-
-BJP’s allies on board on UCC in UPSubsequently, Gujarat, Assam, and Madhya Pradesh passed the relevant legislation. It could be argued that the Centre opted for state-enacted laws because it lacked the parliamentary majority to pass a national law.
-
-The provisions in force and awaiting implementation have another feature that contradicts their stated spirit of uniformity – they leave out large segments of tribal populations, many of whom follow their own customs and practices. This exemption is the BJP’s way of avoiding a political alienation of these groups. The code, which criminalises violations, cannot be termed civil. It also comes with stipulations that impinge on the right to equality and the freedom of choice.
-
-A legal framework that is neither uniform nor civil and violates the constitutional rights of large sections of people will not promote justice, unity, or other ideals. Opposition parties and bodies, including the All India Muslim Personal Law Board (AIMPLB), have criticised the move, raising many credible concerns.
-
-Even NDA allies such as the Janata Dal (U) and the Telugu Desam Party (TDP) have reservations about the rollout. The possibility of the Narendra Modi government, which is on the back foot, deploying a polarising administrative tool to offset its electoral anxieties is real.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/ucc-rollout-a-code-for-discord-4154527)
-
----
-
-### IIT Bombay | A student gone, a teacher accused, an institution in doubt
-*Deccan Herald · Opinion*
-
-On September 18, a professor at IIT Bombay was invigilating a midsemester exam for a course he teaches. He noticed a student using a phone and reported it, which is what anyone who has sat through IIT exams would expect an invigilator to do. By that evening, the student was found dead.
-
-What followed has been hard to keep up with. On September 19, the student’s parents alleged that their son had faced caste harassment for months, and the professor was named in an FIR under the SC/ST (Prevention of Atrocities) Act. Around one in the morning, with students gathered outside, the director told them he would resign. Then on September 21, the Board of Governors met. The institute said the director had not resigned. It apologised for parts of its own earlier statement about how the student died. It removed the professor from his post as dean of administrative affairs while the investigation goes on. It also accepted an 18-point list of demands from the students.
-
-Student suicide: IIT-Bombay Prof was only discharging his duties, says IIT-Delhi Faculty Forum The obvious thing first. A 20-year-old student is gone, and his parents will carry that for the rest of their lives. Their allegations deserve a proper investigation. The professor deserves the presumption of innocence that any of us would want. There’s no reason why saying both should put one in a tight spot.
-
-But something shifted on September 21 that should make everyone a little more careful. The institute's first account of what happened, the one many of us quoted over the weekend, has now been partly withdrawn by the institute itself. Today we know less than we thought we did. That alone should slow down the verdicts, whichever way people are leaning.
-
-The bigger question is about the institution.
-
-India has spent 70 years building a handful of institutions that the world takes seriously. The IITs are among them. What holds them together isn't the campus or the budget. It's an unwritten understanding. Teachers set the standards and enforce them. Students accept those standards as fair. The government and the street give the institution room to run its affairs. That understanding only lasts till people trust the institution to handle a crisis fairly on its own. This week, that trust was tested.
-
-In some ways IIT Bombay handled it well. The director's future went to the board, which is where it belongs, and wasn't decided by something said to a crowd in the middle of the night. Moving someone out of an administrative role while a police investigation is on is what most serious organisations would do. It was limited to the deanship, and the institute said anything further would wait for the investigation.
-
-IIT Bombay student suicide | Director has not resigned, clarifies institute; apologises for earlier statement amid row In other ways it didn't. When an institution must take back its account of a student's death within three days, people stop believing what it says. Autonomy runs entirely on being believed. The suspension came as an email to students in the middle of a protest, with no reasons attached. Some will read that as giving in. Others will read it as an admission of guilt. It is probably just what happens when there is no clear process that anyone can see and trust.
-
-That gap costs everyone. If a teacher can end up in an FIR and out of a job within days of reporting a phone in an exam hall, many teachers will simply stop reporting. Nobody will announce it. They'll look away, mark a little more generously, and let the borderline cases go. That won't make campuses fairer. It will make the degree mean less. A degree that means less hurts most the students who are counting on it to open doors that their family background couldn't.
-
-Autonomy must be earned. Four students have died on that campus in a single year. Whatever this investigation finds, that is a failure. Think of a young person who topped their district, arrives at an IIT, and suddenly finds themselves 287th in a class of 300. That is a very lonely place to be, and our system has never done enough to catch people when they fall. Much of the students’ demands are what the institute should have offered without being asked: a psychiatrist available round the clock, an interim investigation report by September 30 and a final one by October 15, and a real say in the committees that affect them. It should not have taken days of protest to get there.
-
-What we need right now, more than verdicts, is some empathy in both directions. A student from a small town who feels invisible, and a teacher who is now afraid that doing their job could end their career, are not enemies. Both have been let down by an institution that couldn't reassure either of them.
-
-Let's hold IIT Bombay to its own deadlines. Make the inquiry independent, bring in people from outside, and publish what it finds. Give the professor a fair process and give the student’s family real answers. Don't punish students for protesting peacefully. Build a system for complaints and discipline that works so that next time they turn to it first.
-
-We don't have many institutions like this. It took decades to build, and they are a part of India’s higher education system that the world genuinely respects. We can afford to lose an argument. We can't afford to lose them.
-
-Pravin Kaushal is a tech and social entrepreneur and Programme Director (Eastern India) at WHEELS Global Foundation. X: @ipravinkaushal.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/iit-bombay-a-student-gone-a-teacher-accused-an-institution-in-doubt-4154835)
-
----
-
-### UPI MDR row is a case of mispricing and making the wrong party pay
-*Deccan Herald · Opinion*
-
-The government believed it had smartly killed two birds with one stone.
-
-Customers, buyers, and transferors (P2P, P2M, all) were not to pay any MDR charges.
-
-A cocktail of MDR charges on merchants/service providers was intended to protect small and public businesses — no charge on transactions up to Rs 2,000, a flat Rs 5 on essential services like fuel, railways, 0.2 per cent on mutual funds, brokers etc., and 0.4 per cent on remaining transactions. Small vendors were given additional protection — no MDR charge if transactions above Rs 2,000 did not exceed Rs 1 lakh a month.
-
-An MDR on UPI transactions (similar to debit card payments) is a valid levy for the service providers (fintech pay applications, infrastructure providers, etc.) to recover their costs. That said, a lot of people are up in arms against this move. Customers fear that the MDR charges would be passed on to them by sellers through higher prices on goods. Retailers, share brokers, and others protest being saddled with additional costs which cannot be legally recovered.
-
-Given this, it’s worth looking at whether the MDR charge of 0.4% is a correct levy. Should it be imposed on merchants? Is there a better alternative?
-
-MDR charges are excessive
-
-The MDR charge will be shared among four parties. The issuing bank (the bank holding the customer’s UPI account) gets 40 per cent. The acquiring bank (which sets up the merchant’s QR/payment gateway and processes the UPI payment) gets 30 per cent. Together, the banks take 70 per cent of the MDR charges — 0.28 per cent out of 0.4 per cent.
-
-The UPI app providers (PhonePe, Paytm, GPay, and others) who run the interface between the customer’s smartphone and the bank account) will get 20 per cent (or 0.08 per cent of the MDR charge). Finally, the infrastructure service providers (who oversee the technology, fraud prevention, and related functions) will get 10 per cent (or 0.04 per cent of the MDR charge).
-
-Much of the political uproar has been directed against the UPI app interface providers, as about 78% of the total volume of UPI transactions go through foreign-owned companies, like Walmart (owns PhonePe) and Google (owns GPay). The allegations of succumbing to pressure from the United States, however, are disingenuous. These service providers get only 0.08 per cent MDR, which is justified for enabling them to recover their costs. Likewise, 0.04 per cent MDR paid to infrastructure and service providers is also justified.
-
-The issuing and receiving banks have been given the bigger chunk. The issuing banks don’t incur an expense while a debit is made electronically from the accounts held by them. Additionally, they hold deposits of customers, which gives them a good positive carry (difference between interest they pay to account holders and interest they receive on lending these funds). Thus, there is no justification for the issuing bank to be paid any MDR charge. The receiving banks that receive the funds and benefit from a positive carry would be more than compensated if they get 0.04% of the MDR (i.e. 10 per cent of the levy of 0.4 per cent for setting up the transaction system at the merchant end).
-
-RBI absorbs Rs 2.90 lakh crore via two VRRR auctions amid surplus liquidityThe government, the RBI, and the NPCI could justifiably reduce the MDR charges by 60 per cent, eliminating the 40 per cent share of the issuing bank and 20 per cent share of the receiving bank, thereby lowering the levy from 0.4 per cent, 0.2 per cent or Rs 5 to 0.16 per cent, 0.08 per cent or Rs 2 respectively.
-
-From October 15, the MDR charges will fall on the merchants, though they incur no cost if the same transaction is in cash.
-
-The cash system operates without the customer or the merchant bearing any cost. The financial cost of the cash system (printing of currency notes, minting of coins, paying to custody bank branches for storing and issuing) is borne by the RBI. In FY2025, the printing and distribution of currency notes cost Rs 6,373 crore. In FY2026, it was Rs 4,875 crore.
-
-The UPI digital payment system is an alternative to the cash system. Today, the RBI bears no cost of the digital payment system. The MDR is the cost of maintaining the rupee digital payment infrastructure, and the RBI must bear this cost.
-
-Industry estimates suggest that the total MDR collections at rates made applicable by the NCPI are likely to be between Rs 15,000 crore and Rs 21,000 crore annually; let us take it at an average of Rs 18,000 crore.
-
-By reducing the MDR by 60%, the total cost could be brought down to Rs 7,200 crore. The RBI, which annually earns more than Rs 2.5 lakh-crore in surplus and bears the cost of the cash system of about Rs 6,000 crore, can easily bear this cost of Rs 7,200 crore.
-
-This will relieve all merchants of not only the financial burden of MDR but also of accounting hassles of maintaining transaction records to determine whether receipts from transactions above Rs 2,000 exceed Rs 1 lakh in a month or not, and other associated hassles.
-
-The UPI has been a grand success in India, though the cash system also thrives. Excessive MDR charges will put the burden wrongly on small retailers and service providers, which will not only stymie UPI’s progress but also revive cash. Reduce MDR to 0.16 per cent and let the RBI bear it.
-
-Subhash Chandra Garg is former Finance & Economic Affairs Secretary, and author of ‘The Ten Trillion Dream Dented’, ‘Commentary on Budget 2026-2027’, and ‘We Also Make Policy’.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/upi-mdr-row-is-a-case-of-mispricing-and-making-the-wrong-party-pay-4154858)
-
----
-
-### Will Himachal and Kashmir’s apple industry survive FTAs, bitter harvest?
-*Deccan Herald · Opinion*
-
-Barely days after the India–New Zealand and India–United Kingdom Free Trade Agreements (FTAs) came into force from September 16 and July 15, respectively, a serious concern has begun spreading across Himachal Pradesh and Jammu and Kashmir’s apple orchards.
-
-While New Delhi views the pacts as a milestone for trade and strategic partnership, orchardists see it as the latest in a series of agreements steadily exposing them to foreign competition.
-
-New Zealand Prime Minister Christopher Luxon said Parliament’s approval of the India–New Zealand FTA on September 16 fulfilled a key government promise. The agreement was signed in April, and the India–European Union pact, which reduced import duty on apples to 20% with quotas and a minimum import price, had already heightened anxiety.
-
-The proposed trade deal with the United States, covering apple imports, could add to the woes of domestic growers. American apples are generally perceived as superior in quality, presentation and consistency, giving them a strong competitive advantage over locally produced varieties. Any surge in imports could, therefore, put further pressure on prices and growers’ incomes.
-
-The issue is not opposition to free trade. It is whether India can pursue global economic ambitions without undermining the livelihoods of nearly 1.5 lakh apple-growing families in Himachal. Similar anxieties have also been raised in Jammu & Kashmir, India’s largest apple-producing region, which produces foodstuffs worth 18–20 lakh metric tonnes annually and supports nearly 3.5 lakh orchardist families.
-
-Apple cultivation is the backbone of Himachal’s rural economy. The state produces six–eight lakh metric tonnes annually, contributes nearly one-fourth of India’s apple output and generates around Rs 6,000 crore, accounting for almost 85% of horticultural income.
-
-Entire districts such as Shimla, Kinnaur, Kullu, Mandi and Chamba depend heavily on the crop, making any sustained decline in prices a direct blow to the hill economy.
-
-According to officials, 51,03,496 boxes of apples reached various markets during the first week of September, compared with 93,71,485 boxes during the corresponding period last year—a sharp decline of 45.5%.
-
-Apprehensions have also emerged in Jammu & Kashmir, India’s largest apple-producing region, where nearly 3.5 lakh orchardist families depend on the crop. The apple economy is estimated to be around Rs 10,000–12,000 crore annually, making horticulture a vital pillar of the region’s rural economy.
-
-Production was around 21 lakh tonnes last year and is estimated at 21–23 lakh tonnes this year. Any fall in prices, rising input costs, inadequate storage and transport bottlenecks could significantly squeeze growers’ incomes and increase their financial vulnerability.
-
-Explained | From luxury cars and Scotch whisky to medical equipment: Here's what gets cheaper as India-UK FTA comes into effectFTAs are only one part of the problem. Climate change has become an even bigger threat. Declining snowfall, reduced chilling hours, hailstorms, and erratic rainfall have reduced productivity, while apple cultivation is steadily shifting to higher altitudes.
-
-Another challenge pertains to production costs that have risen sharply due to expensive labour, cartons, fertilisers, pesticides, and transport. The shortage of controlled-atmosphere stores, grading facilities, pack houses and cold-chain infrastructure often forces growers into distress sales immediately after harvest.
-
-Himachal Pradesh: The crop situation is grave this year, with growers facing a weak market, depressed prices, and mounting input and harvesting costs. Poor returns are threatening the livelihoods of thousands of apple growers, many of whom are struggling to recover production expenses.
-
-Jammu & Kashmir: The situation is equally worrying, as growers confront a sluggish market and subdued prices despite a substantial crop. Rising costs, storage constraints, and uncertain demand are further eroding growers’ margins, adding to concerns over the sustainability of the region’s apple economy.
-
-The cumulative impact of FTAs is the real concern. Imported apples from New Zealand, Europe and the UK enjoy advantages in mechanisation, post-harvest technology, packaging, logistics, and shelf life. As tariff barriers decline, their presence in India’s premium markets is expected to increase.
-
-The issue can potentially reshape Kashmir and Himachal’s political narrative. If farm-gate prices weaken over the next two seasons, the buck will stop at the Bharatiya Janata Party-led central government for sacrificing the interests of farmers in pursuit of global trade agreements.
-
-The BJP, in turn, may defend the FTAs by highlighting their broader economic benefits while arguing that horticultural infrastructure and marketing are primarily the state’s responsibility. Whether apples become a major election issue in future Assembly polls in the two states will depend less on political rhetoric than on what growers actually receive in the mandis.
-
-Free trade is practical and desirable for any growing economy like India. Himachal and Jammu and Kashmir, therefore, must become more competitive. The states should press the Centre for seasonal safeguards so imported apples do not enter during the domestic marketing season. Simultaneously, investment in high-density plantations, climate-resilient varieties, modern storage, grading, packaging, processing and farmer producer organisations must be accelerated.
-
-India needs FTAs to expand exports and strengthen strategic partnerships. But trade liberalisation cannot succeed if politically sensitive sectors are left vulnerable. The real challenge before New Delhi is to ensure that India’s global ambitions do not come at the cost of the orchards that sustain the economy of Himachal Pradesh and Jammu and Kashmir.
-
-The writer is a strategic affairs columnist and senior political analyst based in Shimla.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/will-himachal-and-kashmirs-apple-industry-survive-ftas-bitter-harvest-4154524)
 
 ---
 
