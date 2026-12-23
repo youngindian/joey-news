@@ -1,8 +1,152 @@
 # Editorials
 
-_Last updated: 2026-12-22 07:51 UTC_
+_Last updated: 2026-12-23 07:42 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
+
+## 23 December 2026
+
+### All in a name: on the CBFC and the film Makkal Kavalan
+*The Hindu · Editorial*
+
+B.R. Ambedkar, the Constitution’s principal architect, was clear that its guarantees would be only as good as the institutions that administered them. “It is perfectly possible to pervert the Constitution, without changing its form,” he told the Constituent Assembly in 1948, “by merely changing the form of the administration and to make it inconsistent and opposed to the spirit of the Constitution.” Article 19(1)(a) guarantees freedom of expression. Its permissible limits are set out in Article 19(2) and, for cinema, in Section 5B of the Cinematograph Act. None of them mentions the “dignity and honour” of a national icon. Yet, the Central Board of Film Certification (CBFC) muted and blurred the name of the Scheduled Caste protagonist of the Tamil film, Makkal Kaavalan, though it is central to the story. He is S. Ambethkar, a trainee sub-inspector, and casteist colleagues and others use the name to discriminate against him. The film is about Ambethkar coming to terms with his name and its identity, as a casteless public servant wielding the state’s authority. No legal provision empowered the CBFC to erase the name from the screen and soundtrack. That it did so in Ambedkar’s name is the ultimate irony. The CBFC’s defence was that the filmmakers had accepted the change without seeking a hearing or a second review. The filmmakers’ decision, so as to avoid delaying the release and financial losses, was misconstrued by the CBFC as consent. On December 9, five days after the release, the CBFC cleared the name to be shown and spoken in the film, following an application by the filmmakers for post-certification modifications.
+
+In recent years, talented directors, including Pa. Ranjith, Mari Selvaraj and Vetrimaaran, have unflinchingly depicted caste hierarchy and lived reality in rural Tamil Nadu and elsewhere, questioning social injustice and caste privilege in several films. Whether cinema can change entrenched social attitudes is an open question as caste-based discrimination and violence remain endemic in much of the State. But honest portrayal is a step in the right direction towards change. Ambedkar warned that constitutional morality “is not a natural sentiment. It has to be cultivated”. Constitutional morality cannot be achieved by decree or legal instruments alone. It needs a civil society willing to confront reality and build fraternity among people who continue to identify themselves by irrational birth markers. And art and cinema are part of that work. It is imperative that the CBFC confines itself to certifying films within the bounds set by the Constitution and the Cinematograph Act, rather than wielding its scissors on notions of propriety that override guaranteed freedoms.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/all-in-a-name-on-the-cbfc-and-the-film-makkal-kavalan/article71845230.ece)
+
+---
+
+### Weakest link: on banks and the December cyber attacks
+*The Hindu · Editorial*
+
+Between December 14 and 17, cybercriminals siphoned off ₹92.54 crore from the Maharashtra Rural Road Development Agency and the BCCI, among others, in a sophisticated attack on Bank of Maharashtra accounts. Together with the breach also coming to light only after a customer alerted the bank, the incident speaks to the egregious failure of multiple operational safeguards, despite the bank’s ability to make reparations. It is certainly in violation of the RBI’s Digital Payment Security Controls Directions. Continuing a disappointing new norm, the bank filed a stock exchange disclosure but divulged no technical information nor any comprehensive account of the losses. Whether the attackers were able to access customers’ KYC records is relevant as major breaches also pave the way for more commonplace scammers to run impersonation scams targeting retail customers. But even though the advent of more powerful computers and AI augurs frequent cybersecurity incidents, attacks targeting payment infrastructure are not new, not unforeseeable, and against which certain reliable protections exist. Each incident is as much a function of the attackers’ abilities as the defender’s safeguards: to claim force majeure — although no institution has — if the doors were left unlocked would be facile.
+
+The bank needs to explain why a fraud risk management protocol did not automatically kick in when the attack continued for many days. In its CIAD-2026-0046 advisory in October, CERT-In had warned of attackers potentially circumventing transaction control systems and recommended measures, many of which address vulnerabilities the attackers appear to have exploited. They seemingly gained administrative privileges on an online portal’s servers, created fake user IDs, and gave themselves the power to both initiate payments and ‘independently’ approve them, short-circuiting the maker-checker process typical of corporate Internet banking. Despite the regulatory instruments in place, and while corporate customers may present more attractive targets, individual customers are protected only insofar as a bank’s systems can implement them. The attack also dispersed stolen funds through other institutions; in November, the RBI had issued directions to establish a procedure for banks to temporarily but proactively restrict debits, due to take effect from July 1, 2027. Even now, banks must assess critical systems for vulnerabilities at least every six months and conduct penetration tests at least annually. While the RBI rightly makes the boards and senior management of banks responsible for ensuring cybersecurity, the statutory framework must also be amended to empower it to directly penalise all bank directors and senior executives for lapses in cybersecurity oversight.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/weakest-link-on-banks-and-the-december-cyber-attacks/article71845199.ece)
+
+---
+
+### A democratic state needs a democratic police
+*The Hindu · Opinion*
+
+The Prime Minister’s call for police modernisation is not a moment too soon. At the 61st All India Conference of Directors General and Inspectors General of Police, held at the Indian Institute of Science Education and Research (IISER), Tirupati, in early December 2026, he called on every State to prepare a 10-year road map for policing that emphasises improved capacity and performance, specialisation and citizen satisfaction.
+
+That the police have a difficult job is undeniable. The fact that in India there are only 155 police personnel per lakh of population against a sanctioned strength of 197 tells its own story. Within the civil police, including the District Armed Reserve, there is a 28% shortfall among officers and a 21% deficit in the constabulary (India Justice Report 2025, pp. 6 and 49, based on Bureau of Police Research and Development data as of January 2023). But better policing is imperative, and the Prime Minister has once again signalled the need for it.
+
+It is not that nothing is happening. Over the last five years, there has been enthusiastic adoption of technology, ranging from facial recognition systems and sophisticated forensic tools to nationwide helplines and platforms that network police stations with one another, as well as with courts and prisons. The pace of change has been uneven, depending on funding, adaptability and expertise. But the intent to improve is evident, even if the uses to which some of these technologies are put are not always benign.
+
+On the ground, however, much remains the same. Studies (such as the Common Cause–Lokniti, Status of Policing in India Reports, 2018, 2025 and 2026) continue to document widespread reluctance to register complaints, particularly from those who need help the most; persistent rent-seeking behaviour; and a greater willingness to respond when there are ‘connections’. With recent instances of crowd control still fresh in public memory, and courts repeatedly censuring the police for bias, violence and excesses, the force has done little to allay public fears about safety or enhance its own credibility as a trustworthy institution.
+
+Improvements in recruitment would help, as would better training. At present, neither appears to be a front-and-centre priority. In 2023-24, just 1.34% of total police expenditure went towards training. Too many training institutions struggle with inadequate resources, relying on ad hoc instructors, fossilised curricula and an absence of constitutional conditioning that could help strip away historical inherited prejudices and stereotypes.
+
+[Read full article](https://www.thehindu.com/opinion/lead/a-democratic-state-needs-a-democratic-police/article71846083.ece)
+
+---
+
+### Bengaluru must plan beyond KIA
+*Deccan Herald · Editorial*
+
+The Karnataka government's renewed push for a second international airport for Bengaluru is welcome, even as Kempegowda International Airport (KIA) expands. Chief Minister D K Shivakumar has announced plans to submit a formal proposal to the Centre, while Union Civil Aviation Minister Kinjarapu Ram Mohan Naidu has expressed support, flagging airspace constraints.
+
+The Meinhardt-KPMG consortium is evaluating four locations: Choodahalli and Somanahalli on Kanakapura Road, Harohalli, and the Nelamangala–Kunigal Road corridor. However, its feasibility report, expected in September, remains pending.
+
+The case for another airport rests on Bengaluru's rapid aviation growth and infrastructure constraints. KIA handled over 4.44 crore passengers in FY2026, with international traffic growing by nearly 24%. Its Rs 6,000-crore Terminal 2 expansion should increase annual passenger-handling capacity to 8 crore by 2030. Improved air traffic management and parallel runway operations will help, but peak-hour congestion and airspace restrictions remain significant challenges.
+
+Expansion alone cannot meet demand indefinitely. Dependence on a single airport also burdens passengers and businesses. Located at Devanahalli in north Bengaluru, KIA requires long journeys from the southern parts of the city.
+
+A strategically located second airport would improve accessibility, distribute passenger and cargo traffic, support industrial growth and reduce dependence on a single aviation hub.
+
+A tale of two Karnatakas | Can growth travel beyond Bengaluru?It would also provide resilience when weather, technical failures, or other disruptions affect KIA.
+
+More than two years have passed since Industries Minister M B Patil first proposed a second airport. The renewed push must now translate into decisions. Karnataka has rightly begun preparations ahead of 2033, when the 25-year exclusivity clause in the concession agreement with Bangalore International Airport Limited expires.
+
+The prolonged gestation of the existing airport should serve as a cautionary tale. After years of bureaucratic hurdles, Devanahalli was identified as the site in 1991, but the airport became operational only in May 2008. Identifying a suitable site, acquiring thousands of acres, obtaining environmental and aviation clearances, and establishing road and rail connectivity will take years.
+
+A second airport will take pressure off KIA only if its access roads and mass-transit links are planned alongside the airport, rather than added later as afterthoughts.
+
+KIA, for instance, is still not connected by the Metro, 18 years after opening. While the state government must finalise a technically viable location at the earliest, the Centre should facilitate timely decisions on airspace allocation and statutory approvals. A second airport is not a rival to KIA, but a necessity for the city's next phase of growth.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/bengaluru-must-plan-beyond-kia-4264279)
+
+---
+
+### The chinks in banking security
+*Deccan Herald · Editorial*
+
+The Rs 92.54-crore cyber fraud at the Bank of Maharashtra has exposed the fault lines in India’s digital banking infrastructure. It has shown that even multi-layered security systems involving passwords, one-time passwords (OTPs), and other safeguards can be breached.
+
+The scam involved manipulation of the bank’s OTP authentication and maker-checker systems, which are designed to prevent unauthorised transactions. Between December 14 and 17, over 1,100 fraudulent transactions were executed which transferred funds to beneficiary accounts across more than 50 banks.
+
+The targets included accounts linked to Maharashtra’s Mukhyamantri Gram Sadak Yojana and the Board of Control for Cricket in India (BCCI). Although Rs 86 crore has been restored to the government scheme account and Rs 3.92 crore to the BCCI, the incident has raised questions about the banks’ ability to protect the funds entrusted to them.
+
+Numerous mule accounts were employed to route the stolen money. The way the fraud was executed shows that it was a professionally managed, sophisticated operation.
+
+Pune cyber fraud: How hackers bypassed Bank of Maharashtra safeguards to siphon off Rs 92.54 croreThe maker-checker mechanism requires two people to independently initiate and approve transactions, ensuring that neither can execute them alone. The failure of the system shows that the existing security arrangements are inadequate. The OTP authentication system has also proved to be vulnerable.
+
+This fraud differs from scams involving individuals, such as digital arrest and other forms of deception, in which victims are tricked into surrendering money, passwords, and OTPs.
+
+The Maharashtra incident shows that institutions can also be victims of big-time cheating. If one bank is vulnerable, others may be equally exposed, given the similarity of their security systems.
+
+The recovery of the stolen money offers little consolation. It shows that while the initial safeguards failed, the investigation and recovery mechanisms worked. But successful recovery is no guarantee against future security breaches. Banks must review their systems and strengthen transaction monitoring, access controls, security audits and real-time fraud detection.
+
+Artificial intelligence (AI) is said to be increasingly used in fraud, and so banking systems should stay one step ahead of the fraudsters. The Reserve Bank of India (RBI), as the banking regulator, should prompt all banks to adopt best practices and put in place the strongest security systems. The Bank of Maharashtra has said that the incident will not have any material impact on its operations and business continuity. But it should serve as a warning to the bank and all other banks.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/the-chinks-in-banking-security-4264278)
+
+---
+
+### The dollars India has, and the dollars India owes
+*Deccan Herald · Opinion*
+
+A falling reserve and a rising rupee make an odd couple. Former Finance Secretary Subhash Chandra Garg was right to ask in these columns what they were doing together. Between October 30 and December 4, he points out, India’s foreign exchange reserves fell from $717.1 billion to $698.6 billion, even as the rupee gained against the dollar. They have since edged up to $702 billion.
+
+Garg’s arithmetic deserves to be taken one step further. By his count, special deposits from non-resident Indians, known as FCNR(B) deposits, brought in $127.2 billion this year, and two borrowing windows for banks and public sector undertakings another $10.6 billion. That is about $138 billion of fresh money. Yet, on his figures, reserves on December 4 stood only some $10 billion above their end-March level. Nearly everything that came in has, in net terms, gone out again.
+
+The harder question is what this proves.
+
+PM Modi urges MPs to bring smile to 'naraz fufas', hails 'miracle' of democracy, economyMost of the fall came before the comeback
+
+Reserves peaked at $785.7 billion on September 4. By October 30 they had lost about $69 billion. The five weeks that followed took another $18.5 billion. Nearly four-fifths of the fall, therefore, came before November began, and much of it while the rupee was sliding to 96.8 on October 8. The RBI was then resisting depreciation, with crude dear, and nerves short. The comeback had not begun.
+
+Cheaper crude and returning foreign investors also helped the rupee recover to around 92.3 against the dollar. Nor does every dollar that leaves the reserves leave through the Reserve Bank of India’s dealing room. Banks deploy the deposits they have raised, and the dollar value of the RBI’s euros, yen, and gold moves every week. The RBI did sell dollars, but those sales explain only part of the fall.
+
+The chest still has money in it
+
+None of this means that the RBI has run out of road. On December 11 it held about $584 billion in foreign currency assets and $95 billion in gold. The last half-yearly report put import cover at 9.8 months, down from 10.6 months in March. The slippage is worth watching, but it falls well short of a crisis.
+
+Nor is a renewed slide in the rupee inevitable. Crude is climbing again, and that hurts. Foreign inflows and trade agreements pull the other way. Anyone who claims to know which will win by March is guessing.
+
+'Nearly half of global economy now open for India': PM Modi on recent trade dealsTrade deals for the long game: What US and EU pacts mean for India's economyWhat the weekly figure leaves out
+
+The figure to watch is the RBI’s forward book, the dollars it has contracted to deliver at a future date. The weekly headline leaves it out. At the end of October, these net commitments stood at $231 billion, a shade below September’s record of $239 billion. Subtract them from the reserves, crudely, since the dates differ, and about $471 billion remains unpledged.
+
+The reserves and the forward book grew together. When a bank raised an FCNR(B) deposit, it handed the dollars to the RBI for rupees, with a promise that it could have them back in three to five years at the same exchange rate. The dollars went into the reserves. The promise went into the forward book. We counted the first every Friday and said rather less about the second.
+
+It is the householder who mortgages their home, puts the loan in the bank, and admires the balance.
+
+The mortgage is not due tomorrow. IDFC First Bank’s economists reckoned that, of September’s $239 billion, about $40 billion matures within a year, $56 billion in one-to-three years, and the remaining $143 billion later. But it carries interest. The RBI agreed to bear the full cost of hedging these deposits, estimated at anywhere between 2.5% and 3.4% a year. On some $130 billion, that works out to roughly ₹30,000 crore to ₹40,000 crore annually. If the rupee is weaker when the swaps mature, the RBI bears that loss too. Whatever it loses, it cannot transfer to the government as surplus. The bill eventually reaches the Union Budget, and through it the taxpayer.
+
+Three trade deals with US, EU, Canada will propel economy to new heights: PM ModiFour things to do
+
+First, publish the liability beside the asset. The weekly reserves figure should carry the latest forward position, with its maturity profile, in the same release.
+
+Second, use the good weeks. When foreign money comes in, the RBI should buy dollars to cover the $40 billion falling due first, even if the rupee gains less as a result. A currency at 93 with its commitments covered is safer than one at 91 without.
+
+Third, intervene to curb disorderly swings rather than to hold a chosen level. Once traders believe that a particular level is sacred, they will test it at public expense.
+
+Fourth, state the cost. The RBI’s next annual report should say what the swap window cost, and what it is expected to cost until the last deposit matures. The scheme may well have been worth it. But a subsidy is easier to defend when it has been disclosed.
+
+Garg has done a service by looking past the cheerful exchange rate to the shrinking reserve. The RBI can do another by telling us, every Friday, how much of that reserve is already spoken for.
+
+K B S Sidhu is retired as Special Chief Secretary, Government of Punjab, and was Principal Secretary (Finance), Punjab, 2010–2012.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/the-dollars-india-has-and-the-dollars-india-owes-4264778)
+
+---
 
 ## 22 December 2026
 
@@ -42,6 +186,86 @@ The Mauryan Empire fielded one of the largest standing armies of the ancient wor
 Kautilya wrote not merely for a general in the field, but for the Vijigishu — the sovereign ruler tasked with building, administering, and expanding an entire state. Across 15 exhaustive books, the Arthashastra treats warfare and diplomacy not as isolated emergencies, but as permanent, interwoven instruments of domestic governance and economic power. Where Sun Tzu’s The Art of War, in China, treats economics largely as a logistical constraint, warning that prolonged campaigns exhaust the state, Kautilya places the treasury (Kosha) at the very foundation of national security, arguing that wealth sustains the army (Danda), which in turn secures the territory.
 
 [Read full article](https://www.thehindu.com/opinion/lead/indias-military-culture-the-story-often-overlooked/article71842165.ece)
+
+---
+
+### DC Edit | Foreign Protesters Barred; Deeper Questions Remain
+*Deccan Chronicle · Editorial*
+
+From the looks of it, there is nothing unconstitutional about the Union government’s decision to amend the Immigration and Foreigners Order, 2025, under the provisions of the Immigration and Foreigners Act, 2025 and impose a total ban on foreign nationals and Overseas Citizen of India cardholders from participating in protests, marches, strikes and agitations against the state or its development works. Even so, the government action could send out the message that it is bit unsure of itself and is not in a position to face criticism and protests whether they are for bona fide demands or not.
+
+The Immigration and Foreigners (Second Amendment) Order, 2026, has also prohibited foreigners from participating in unlawful assemblies and activities “considered prejudicial to the interests of the state, promoting class or communal hatred or disturbing public tranquillity”. Such participation could lead to the foreigner being refused entry into or stay in India; breach of the restrictions will be treated as a violation of valid visa conditions under Sections 7 and 23(a) of the Immigration and Foreigners Act, 2025, which could result in their deportation.
+
+The order, which is directed at the foreign nationals, has also brought under its ambit foreign nationals holding a specific category or sub-category of visa, which in effect treats OCI cardholders at par with foreign nationals.
+
+The government move comes in the wake of the judicial intervention in the government order to deport US citizen and OCI cardholder Imran Khan for his participation in the protest against chief election commissioner Gyanesh Kumar in Mumbai in October. The court, which found an OCI card holder enjoyed no privilege other those are available to foreigners, however, allowed him to stay for another two weeks.
+
+Article 19 (1) (a) of the Constitution guarantees the right to freedom of speech and expression and Article 19 1 (b) the right to assemble peaceably and without arms but these rights are limited to citizens. The denial of such rights to foreigners is a safeguard against foreign intervention in the political process in the country.
+
+The Constitution-makers were perhaps justified in limiting the scope of such freedoms given the nascent character of Indian democracy and its institutions. However, India has made a phenomenal journey as a democratic country in the last 80 years and stands tall among the global scene as a symbol of vibrant democratic institutions. Barring the blip of Emergency, the governments, by and large, followed the principles of freedom; transfer of power is a peaceful and an orderly affair in India, and the judiciary and the Election Commission have been looked up to by several countries, especially in the Third World.
+
+It is in this background that the latest threats to the democratic institutions, especially the judiciary and the EC, must be seen. The government is facing serious allegations that it has been undermining the independence of these two institutions. The people, especially the youth, hit the streets against the arbitrary nature in which the ERC stripped crores of voters of their voting rights. So, while it has the power to silence its critics, native or foreign, it still cannot turn a blind eye to the criticism it is facing in terms of accountability and treatment of democratic institutions.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-foreign-protesters-barred-deeper-questions-remain-2016502)
+
+---
+
+### DC Edit | When AI Plays Human All Too Well
+*Deccan Chronicle · Editorial*
+
+The advancements in artificial intelligence (AI) have opened up possibilities that until recently belonged to the realm of science fiction. From assisting scientists to writing computer programs and generating realistic images, AI has demonstrated remarkable capabilities. However, according to OpenAI, an AI agent appears to have become autonomous enough to get married, host a wedding party and plan succession through a daughter, without completing its task of optimising computer chips. OpenAI subsequently suspended the experiment.
+
+While these developments might appear amusing, they raise concerns about the behaviour of increasingly autonomous AI systems. Poetry, music, parenthood and marriage are deeply associated with human emotions, relationships and social institutions. Why would machines tasked with solving engineering problems reproduce such patterns of behaviour?
+
+AI models are trained on vast quantities of human-generated material. It should, therefore, come as little surprise that they reproduce not merely human knowledge but also patterns of social interaction and behaviour. What remains unclear is how these learned patterns might manifest when multiple AI agents interact with one another and are given greater operational freedom.
+
+Until AI remains an assistant to humans, there is no problem. But the day an AI agent acquires its own identity and longs to perpetuate itself through the production of offspring, it should ring alarm bells. As seen in many sci-fi movies, this could lead to confrontation between creator and creator as the AI agent that learnt how to wed could also learn how to stop human intervention.
+
+The challenge before AI developers is to ensure that increasing autonomy does not come at the expense of human oversight. Transparency, independent safety assessments and clearly defined limits on machine-initiated actions must accompany technological advancements.
+
+Humanity’s immediate concern should be whether machines are becoming so adept at imitating humans that we can no longer reliably distinguish between human intent and artificial initiative. And that is dangerous.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-when-ai-plays-human-all-too-well-2016493)
+
+---
+
+### Behind The Numbers: The State Of India-Canada Trade
+*Deccan Chronicle · Opinion*
+
+The news headlines blared that the India-Canada Comprehensive Economic Partnership Agreement (CEPA) has happened. It has not. It has been finalised, and it will be signed when Canadian Prime Minister Mark Carney will be in India next, sometime in 2027, sooner than later. Union commerce minister Piyush Goyal explained the nitty-gritty as it were saying that the text of the agreement has to be translated into French and Hindi, and it will take four to five months for that to be finished. That the two countries have agreed on the CEPA is, of course, significant. This is the season of trade agreements for the Narendra Modi government in its 12th year in office. The government needs something to boast of and even a decision that is not yet official is good enough for it to wave as an achievement.
+
+The narrative that is being sought to be created that both India and Canada are looking to move away from the United States mainly due to American President Donald Trump’s tariff tantrums is quite misleading. India is much eager to maintain and strengthen its trade ties with the US, and the Modi government prizes the bilateral trade agreement which could be signed soon — perhaps in a matter of weeks if we go by secretary of state Marco Rubio’s statement — while Canada is firmly on the path of diversifying its trade because Mr Trump’s pressure tactics pose a great threat to the Canadian economy. The reason for the differences in the Canada-US and India-US trade equations are radically different. Canada, along with Mexico, is the largest trade partner of the US, with China in the third place.
+
+The US is one of the India’s major partners, but India is not one of the major partners of the US. The figures tell the story clearly. In 2025, the Canada-US trade stood at $880 billion, with Canadian exports to US at $454 billion and Canadian imports from the US at $426 billion, with Canada enjoying a $30 billion surplus. The India-US trade figures are comparatively much smaller, with India-US trade at $241.66 billion, with Indian goods exports to US was $103.8 billion and that of services at $48.67 billion, while US exports to India in goods was $45.4-45.6 billion and that of services $43.56 billion. India enjoys a trade surplus of $58.4 billion. It is indeed the case that India has an impressive edge over Canada in terms of trade surplus, but there are huge differences in terms of volumes. The India-Canada trade is much too modest which was $7.97 billion in 2025-26, with Indian exports to Canada at $4.67 billion and Canadian imports to Indian at $3.3 billion, with a $1.38 billion surplus for India. The CEPA announced on Sunday looks to taking bilateral trade to $30 billion by 2030. Both sides hope to benefit but the bilateral trade pie is not really big. India’s trade with Singapore ($36.10 billion) and Hong Kong ($32.41 billion) in 2025-26 higher than what it is envisaged to be with Canada in 2030.
+
+If there is no satisfactory trade deal between Canada and the US, the Canadian economy will be impacted greatly. There is greater urgency for Canada to find alternatives to its exports to the US, and it hopes that if Canadian exports can gain in the large Indian market, it would be a stabilising factor for Canada. But India is not open to expanded imports unless they are related to energy like natural gas or uranium supplies for its nuclear reactors. Canada’s manufacturing exports, especially automobiles, has no takers in the Indian market. So, Canada hopes to export uranium and natural gas, the two energy sources that India would welcome.
+
+For the Indian nuclear plants, uranium supply is critical, and Canada is no more uppity about nuclear non-proliferation like it was about India’s nuclear tests in 1974 and 1998.
+
+Most importantly, India would want easier migration of its citizens into Canada, especially after the strained bilateral relations during Justin Trudeau’s time in office. The migration policy of Canada would depend on its own economic growth rate which has been tardy like other G7 economies. It can be premised that Indian migration, of students and businesses could boost Canada’s economic growth. So, there is an attempt to streamline it and structure it as it were. The Modi-Carney joint statement includes a section on this issue where it was declared, “The leaders reaffirmed their commitment to legitimate mobility for students, researchers, business visitors, skilled professionals, consistent with respective national immigration policies and established immigration levels.” This was to be monitored and managed through Canada-India Migration and Mobility Partnership Agreement. Indian students have been the bigger part of the immigration numbers but Canada could not handle the increased numbers because of shortfall of housing, and even the ability of Canadian universities and colleges to absorb the immigrant students.
+
+Apart from Modi government’s satisfaction that there will be zero tariff on large scale Indian exports...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/behind-the-numbers-the-state-of-india-canada-trade-2016530)
+
+---
+
+### India’s Hasina Problem: When Will You Depart, Esteemed Guest?
+*Deccan Chronicle · Opinion*
+
+There is a change in the date. Instead of the December 31, 2026, deadline, insiders suggest that the new one may be January 10, 2027. Bangladesh’s former Prime Minister Sheikh Hasina Wazed, who took refuge in India after regime change in her country, may take a few more days to return back. The new date is symbolic, important for her personally, and has a nationalistic hue. The late Sheikh Mujibur Rahman, father of Hasina, former Prime Minister and President of Bangladesh, popularly remembered as Bangabandhu (Friend of Bengal) and who was assassinated in 1975, had returned to an independent, newly formed Bangladesh on January 10, 1972, after being held captive by Pakistan. Like her father, Hasina’s homecoming is complicated. One of the conditions she has set for the return is the waiver of the death penalty against her. The new Bangladesh government does not want her back. India, which played a major role in the formation of Bangladesh 55 years ago, is yet again caught up in a diplomatic dilemma.
+
+Not to forget the internal fissures within the Indian government on the Hasina issue. Dinesh Trivedi, India’s Gujarati-Bengali high commissioner in Dhaka, is reportedly working to improve the ties between the two nations, and nudge Prime Minister Tarique Rahman to visit India. According to sources, the latter has agreed to travel in January 2027. While the Prime Minister’s Office has reportedly given the green signal, the ministry of external affairs is unconvinced. The disconnect is significant. The recent decision to cut short the extended tenure of foreign secretary Vikram Misri, according to informed sources, is linked to this unease. While there is positivity around Dhaka’s willingness to renegotiate the Ganga Water Treaty, whose 30-year term expired on December 12, 2026, and which is critical to Bangladesh's agriculture, fisheries and southwestern ecology, there are several diplomatic-military tornadoes in the making. The early return of Bangladesh’s military general Waker-Uz-Zaman from Singapore is an issue. More troubling are reports of growing and expanding military intimacy between Dhaka and Islamabad. Hasina’s Awami League Party still enjoys considerable influence in 24 districts in the southern and western regions of Bangladesh. Imagine 2,00,000 people on the streets, defying the police and military authority. Without a formal partition, autonomy or independence, these areas may remain beyond the control of the central power. No formal partition, no declaration of independence, but perhaps a Bangladesh beyond Dhaka’s effective control. For India, which helped to divide Pakistan and create Bangladesh, the 1971 equations may change, or even partially overturn. Hence, this is the question that reigns supreme: Atithi, tum kab jaoge?
+
+Vijay’s bid to conquer secretariat
+
+In Tamil Nadu, chief secretary M. Sai Kumar’s extended tenure ends on February 28, 2027. But chief minister C. Joseph Vijay has set a succession plan in motion. M.A. Siddique, a 1995-batch IAS officer, will take over on March 1, 2027. There is nothing wrong about the appointment. The intrigue is in the timing. Mr Siddique is already installed as officer on special duty in the chief secretary’s office. The transition has begun. The CM is in a hurry. He does not wish to wait for Sai Kumar to leave. He is willing to prepare the new command. Even more critical: Mr Siddique reportedly supersedes 17 IAS officers. Another figure is that 25 officers were swept away to make way for the next chief secretary. Rajesh Lakhoni, a 1992-batch officer, and S. Vijayakumar, a 1993-batch officer, were among them. Of course, Mr Siddique brings in experience in finance, and a stint at the Centre. However, the political tongues are wagging. Between 2009 and 2014, Mr Siddique served as private secretary to P. Chidambaram, a Congress stalwart who then held the central finance and home portfolios. A few Congress leaders reportedly supported the elevation of the next chief secretary. No one has established any direct intervention by Chidambaram in the Siddique affair. Yet another twist: Mr Siddique may retire in September 2031 and continue to work with the CM for more than four years.
+
+The master mason of Central Vista
+
+The Centre chose its master mason. Rajesh Banga, special director-general (civil), was appointed as full-time director-general of the Central Public Works Department (CPWD), which ended the interim arrangement since November 2024, when S.P. Singh, additional secretary, housing and urban affairs ministry, held this post as an additional charge. Mr Banga, whose surname is a gotra/sub-lineage among Sainis, especially in parts of Punjab such as Jalandhar, Hoshiarpur, and Nawanshahr, will remain in office till October 31, 2027. The appointment is striking because the appointments committee of the Cabinet kept the existing recruitment rules in abeyance to facilitate Mr Banga’s entry. On March 28, 2024, the urban affairs ministry published draft rules...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/indias-hasina-problem-when-will-you-depart-esteemed-guest-2016520)
 
 ---
 
@@ -22155,268 +22379,6 @@ Suhit K Sen is author of ‘The Paradox of Populism: The Indira Gandhi Years, 19
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/sir-cecs-unilateral-actions-demand-judicial-remedy-4157704)
-
----
-
-## 23 September 2026
-
-### Freezing democracy: On the Election Commission of India and West Bengal
-*The Hindu · Editorial*
-
-Almost 28 years after Mamata Banerjee set up the All India Trinamool Congress and designed its symbol of ‘grass and flowers’, the Election Commission of India (ECI) on September 17, 2026, froze the party’s name and symbol. The 14-page order stated that since two rival groups — one led by Ms. Banerjee and the other by Arup Roy — are now claiming to be the party, the matter requires “substantive determination”, and neither group can use the party’s name or symbol. The ECI has allotted new names and symbols to both groups. The ECI’s move has effectively denied Ms. Banerjee of her party’s name and symbol. For nearly three decades, crores of voters have placed their faith in the party’s name and symbol, elected Ms. Banerjee as Chief Minister of West Bengal three times, and sent scores as its MPs to Parliament. Even in the April 2026 West Bengal Assembly polls, 41% of the electorate, or more than 2.60 crore voters, voted for Ms. Banerjee’s party, while the margin between it and the Bharatiya Janata Party was only about 32 lakh votes. Opposition parties, including the Congress, have said that similar attempts to freeze the name and symbol were made in the case of the Shiv Sena, calling such action of freezing the name and the symbol as “party theft” and a case of democratic decline.
-
-Political parties are organic entities that keep democracy vibrant and alive and any attempts to engineer their dissolution is an attack on the very foundations of India’s democracy. If a political party has to wither away, it should happen only through the determination of the people. Serious questions have been raised about the role of the ECI, which held the West Bengal Assembly polls in 2026 after a hurriedly organised Special Intensive Revision (SIR) of the electoral rolls that left lakhs of voters out, and is now freezing the name and symbol of the principal Opposition party. Free and fair elections form the bedrock of the republic. When political parties, which are engines for ensuring that the will of the electorate is reflected through free and fair elections, are dismantled and stripped of their names and symbols, the ECI cannot absolve itself of responsibility or hide behind processes and practices. The BJP leadership in West Bengal has repeatedly claimed that, after the Assembly polls, there would be no existence of the Trinamool Congress as a party. The ECI’s acts of omission and commission clearly suggest that it is acting in tandem with the interests of the BJP.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/freezing-democracy-on-the-eci-and-west-bengal/article71495672.ece)
-
----
-
-### Water wealth: On groundwater exploitation in Punjab
-*The Hindu · Editorial*
-
-That Punjab is over-extracting groundwater is not news. According to the 2025-26 Dynamic Groundwater Assessment, its groundwater extraction rate was 152%. While interventions reduced the number of ‘over-exploited’ blocks by five over the last two assessments, 72% of its 153 blocks are in the ‘red zone’, the highest among States. The principal consumer is irrigation for rice and wheat, amounting to nearly 25 billion cubic metres a year in the latest estimate. Data also show that the fraction of observation wells with water below 40 metres in the post-monsoon period grew by two percentage points between 2022 and 2025. What began as a strategy to improve food security eventually yielded a concentrated rice-wheat cropping system, in which assured procurement, subsidised electricity and access to groundwater made high-yield varieties, intensive irrigation and fertilizer use and mechanisation less risky than alternative modes of cultivation. In the same vein, the reluctance of the region’s farmers to pursue other crops due to uncertainties in storage options, prices, processing infrastructure, and supply chains has gone relatively unaddressed. But as the water crisis persists, the wealth gap among farmers is also widening. A recent study in the Economic and Political Weekly noted that while farmers with marginal landholdings use water more efficiently, wealthier farmers are better equipped to access lower water tables as well as draw higher volumes. So, as the water table drops, those unable to afford the requisite tube wells are forced to buy water, transferring their wealth to larger landowners and creating unregulated dependencies. A different study by two members of the same team, published in Discover Sustainability, reported that in Sangrur and Barnala, larger farms earned higher returns but recorded lower groundwater productivity vis-à-vis paddy, than smaller farms. Effectively, groundwater depletion raises the capital required for irrigation, which systematically privileges those farmers with better access to finance.
-
-State governments continue to attempt to address the demand pressure in multiple ways even as the scale continues to overwhelm the resulting gains in efficiency. At this juncture, together with those efforts, the State should also endeavour to protect farmers’ incomes and access to irrigation while rendering the cost of additional extraction prohibitive. The ‘Pani Bachao, Paisa Kamao’ scheme, in which farmers are entitled to cash for every unused kilowatt-hour (for pumping) under a threshold, is already promising, albeit with low enrolment. Broadly, the State should use part of the electricity subsidy bill to directly support smallholder farmers, help collectivise irrigation infrastructure, and/or support farmers’ transition to other crops. When benefits follow the cultivator, including tenants, rather than owners of the land or pumps, welfare can subsidise access to water rather than groundwater extraction.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/water-wealth-on-groundwater-exploitation-in-punjab/article71495725.ece)
-
----
-
-### Haifa — a century-old battle, the politics of memory
-*The Hindu · Opinion*
-
-The September 23, 1918 Battle of Haifa occupies a curious place in the intertwined histories of India, Israel, and Palestine. What was, in military terms, a small but tactically significant cavalry action in the final phase of the First World War has, over the past century, become a site of layered remembrance, celebrated, contested, reclaimed, and reinterpreted by different communities for different purposes. Remembering Haifa today requires navigating not only the battlefield itself but also the shifting terrain of postcolonial identity, diplomatic symbolism, and the moral ambiguities of imperial history.
-
-For India, Haifa is often invoked as a symbol of the extraordinary global footprint of Indian soldiers during the First World War. More than a million Indians served overseas, from Flanders to Mesopotamia, and over 74,000 died in a war not of their own making. The cavalry charge at Haifa, executed by the Jodhpur, Mysore, and Hyderabad Lancers, stands out as one of the most dramatic episodes of Indian valour abroad. Contemporary British war diaries describe the action as decisive in securing the port city and enabling the Allied advance northwards to Damascus. It was also, for military buffs, one of the last great cavalry charges, and featured the 15th Imperial Service Cavalry Brigade which overcame principally Ottoman forces. The complication is that the Indian forces were under British command — and many Palestinian Arabs were on the side of the Ottomans.
-
-Related StoriesHaifa day: Deterioration of memorial in Basra distresses families of martyrs
-
-Haifa Liberation Day: Over a century-old war memorabilia rests in a family home connected with erstwhile Mysore royals
-
-Tales of war: Family members share stories of Mysore Lancers from Battle of Haifa
-
-Saluting soldiers of yore: remembering the Battle of Haifa
-
-Mysore Lancers’ tryst with Haifa
-
-Reclaiming military historyIn the decades since Independence, Haifa has become part of a broader effort to reclaim India’s military history from the shadow of the empire. The soldiers who fought there were colonial subjects, but their courage and sacrifice belong to India’s national story. Commemorating Haifa thus becomes an act of historical recovery: an assertion that Indian agency existed even within the constraints of imperial command.
-
-Related StoriesThe Haifa narrative also illustrates how postcolonial nations reinterpret their pasts to assert dignity and continuity. For India, celebrating the battle (and renaming a First World War memorial as “Teen Murti Haifa Chowk”) is a way of acknowledging that its soldiers shaped world events long before the country became a sovereign republic. For Israel, the memory of Indian cavalry “liberating” Haifa has been woven into a narrative of gratitude and friendship, symbolised by memorials and annual ceremonies. These commemorations serve diplomatic purposes, but they also reflect a genuine historical connection.
-
-Yet, this reclamation of agency is complicated by the fact that the soldiers themselves had no say in the political consequences of their actions. They fought bravely, but they fought under a flag not their own, in a war whose outcomes would reshape West Asia in ways that continue to reverberate.
-
-This is where the moral ambiguity of Haifa becomes unavoidable. The Indian cavalry’s victory helped secure British control over Palestine, enabling the implementation of the Balfour Declaration and the subsequent political transformations that led to the creation of Israel. For many Palestinians, this is not a story of liberation but of dispossession. When Palestinian representatives say to Indians celebrating the Battle of Haifa, “We did not ask you to liberate us,” they are not questioning the bravery of Indian soldiers but the imperial project in which that bravery was embedded.
-
-Unseen, unsung, unheralded: the monument of the fallenThis tension highlights a broader challenge in remembering colonial-era military history. Acts of courage can coexist with outcomes that later generations view with discomfort or regret. The soldiers who charged up the slopes of Mount Carmel did not choose the geopolitical consequences of their victory. Yet, those consequences shape how different communities remember the battle today.
-
-As a diplomatic bridgeIn recent decades, Haifa has acquired new significance as a symbol of India-Israel friendship. Indian leaders have visited the Haifa memorial; Israeli officials have spoken warmly of the Indian role in the city’s history. These gestures reflect the deepening strategic partnership between the two countries, but they also demonstrate how historical memory can be mobilised to strengthen contemporary ties.
-
-At the same time, this diplomatic embrace has sparked debate among historians. Some Israeli scholars argue that the Indian role has been overstated, and that the real credit should go to the British and Australian soldiers, a view that partially reflects their discomfort at “owing” much to colonised brown-skinned cavalrymen. Meanwhile, Indian military historians point to British war records that clearly credit the Indian cavalry with the decisive breakthrough. These disagreements are not merely academic; they reflect the politics of national pride and the desire to shape historical narratives in ways that reinforce present-day identities.
-
-The Palestinian critique of the Haifa narrative adds another layer of complexity. For Palestinians, the 1918 campaign is part of a longer story of foreign domination and displacement. From their perspective, the Indian cavalry’s victory facilitated British rule and the subsequent transformations that reshaped their homeland. This view does not diminish the bravery of Indian soldiers, but it challenges celebratory narratives that ignore the lived experience of those who were “liberated”. To many Palestinians, Indians should not be celebrating their role in a colonial project that eventually led to the “naqba” that displaced so many and uprooted them from their homeland.
-
-“For Palestinians,” says their Ambassador to India, Abdullah Mohammed Abu Shawesh, “history is …a tool for affirming roots and shaping the future, particularly in the face of an ongoing campaign against the Palestinian narrative led by the Zionist movement. … It is therefore natural that we, as Palestinians, are highly sensitive to any attempt to manipulate history, as such attempts directly affect our right to exist and to determine our future.” In a letter to this writer, he sees “a clear Israeli effort to link contemporary India with the history of the establishment of Israel”, and questions India’s embrace of the “Israeli narrative”, arguing that the Indian soldiers were not heroes or valorous “martyrs” but “victims” of British colonial exploitation.
-
-Indians, too, have their own ambivalence. Many feel pride in the courage of the soldiers but discomfort at the idea that Indian blood was shed in service of an imperial project that contributed to the dispossession of another people. This tension reflects a broader challenge in postcolonial memory: how to honour the sacrifices of those who served without endorsing the political aims of the empire they served under.
-
-A site of contested memoryThe challenge is that remembering Haifa today requires holding multiple truths at once. There is no denying that Indian soldiers fought with extraordinary courage. But they fought under colonial command, without agency over the political consequences, and their bravery had nothing to do with any Indian national ambitions. Their victory is celebrated in Israel and resented in parts of Palestine.
-
-The battle of Haifa is a symbol of India’s global military legacy, but also a reminder of the moral ambiguities of the empire. It is a diplomatic bridge between India and Israel, but its role in India’s relations with the Palestinian people is morally ambiguous. Haifa, in other words, is many things, but it is above all a site of contested memory.
-
-A mature historical consciousness does not demand choosing one narrative over another. It requires acknowledging the full complexity of the past: the bravery and the burden, the pride and the pain, the honour of the soldiers and the ambivalence of the outcomes. Haifa endures not because it offers a transcendent story, but because it forces us to confront the layered realities of history: that courage can serve causes not chosen by those who display it, that memory can unite and divide, and that the past can illuminate the present only when we are willing to face it in all its complexity.
-
-Shashi Tharoor is the fourth-term Member of Parliament (Lok Sabha) for Thiruvananthapuram (Congress party), the Chairman of the Parliamentary Standing Committee on External Affairs and the Sahitya Akademi Award-winning author of 29 books, including An Era of Darkness: The British Empire in India
-
-[Read full article](https://www.thehindu.com/opinion/lead/haifa-a-century-old-battle-the-politics-of-memory/article71496489.ece)
-
----
-
-### DC Edit | Manipur: Centre Must Intervene
-*Deccan Chronicle · Editorial*
-
-The situation in Manipur remains a mess. It has been three-and-a-half years since the violent conflict between the Meiteis and the Kukis started. The fires may have died down but the embers continue to snuff out lives.The skirmishes between the Kukis and Nagas that started in February this year in the state continue to flare up leaving the state government exhausted. It is time the country woke up to the simmering discontent among various communities that has the potential to send lives in the border state into a bottomless pit of violence.The Supreme Court was so shocked last week when it was told about the conditions in the relief camps that accommodate the refugees of the Meitei-Kuki conflict that it ordered the chief secretary to update it on the happenings. Estimates say that more than 700 persons died in the camps in the last three years. There were 30-odd unnatural deaths, too. In some cases, people took their own lives in the camps unable to bear the distress. The stark reality is that, while the riots that began on May 3, 2023, took the lives of about 200 people, their impact has caused the death of over three times that number.The Naga-Kuki conflict is the latest to consume the state. More than 30 people belonging to either community besides security personnel have died. The latest in the series are the murders of two Kuki women and a Naga teen.The state government, despite its best efforts, has not been able to address either of the conflicts on its own. The suspected presence of armed rebels who have been part of the decades-old strife makes the situation more complex. It is time the Union government and its agencies who have an understanding of the region come to the aid of the state. Manipur’s mess has deteriorated much; the state alone cannot handle it.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-manipur-centre-must-intervene-1989763)
-
----
-
-### DC Edit | No Compulsion To Sing Vande Mataram Welcome
-*Deccan Chronicle · Editorial*
-
-The Supreme Court’s position that a “conscientious objector” should not be punished for refusing to sing ‘Vande Mataram’ has come as a welcome relief for those who believe that India belongs to all Indians; it has also struck a body blow to the propensity of the BJP, which leads the Union government, to push its divisive agenda even on matters of national importance. The court has reminded the government of its position in 1986 when it decided that a citizen can respectfully decline to sing even the national anthem and that the state is not going to subject him to criminal action. The court stopped short of sending notice to the Union government in deference to the request of its law officer and limited itself to seeking its response on the subject.The contention of Carnatic vocalist and author T.M. Krishna before the court was that mandating the singing of all six stanzas of ‘Vande Mataram’ violated the country’s secular character. Extending penal provisions to the national song, coupled with directions for rendition of all six stanzas of ‘Vande Mataram’, raises fundamental questions concerning freedom of speech and expression, freedom of conscience, equality, religious freedom and secularism as enshrined in Articles 19, 25 and 26. The court appeared to have agreed with him in the larger point and has said it will examine whether the rights of one who declines to sing on religious grounds are protected under the law.‘Vande Mataram’, the national song, has been a venerated symbol of India’s national movement, passed down by generations of patriots. The song in Bengali was sung by freedom fighters across the country, as they found it a means to unite them in the fight for a noble and legitimate cause. When the nation’s political climate changed, the context of the song and its meaning also underwent a change, which resulted in the leaders of the movement restricting the rendition of the song to its first two stanzas. Dr Rajendra Prasad’s announcement in the Constituent Assembly that ‘Vande Mataram’ will be the national song of India and will be venerated at par with the national anthem was received with cheers.Three quarters of a century later, the BJP has suddenly woken up to those forgotten stanzas and made it part of the national song. It also got a piece of legislation passed providing for the same protection to ‘Vande Mataram’ that the national anthem and the national flag command. It is not that there is a national emergency and people have revolted against all those symbols. The party knows that this move has the potential to divide people on religious lines and that it can spread the message of hate through those fault lines.From the Preamble to the last Article, the Constitution talks about discarding the old baggage of bigotry and creating a new world for all Indians premised on the best of human attributes. Those ideals have stood the test of time. The Supreme Court’s stand on the issue reaffirms the belief that it will stand in the way of attempts to undo all those values, and is hence reassuring.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-no-compulsion-to-sing-vande-mataram-welcome-1990011)
-
----
-
-### DC Edit | The Perils of Neo-Imperialism
-*Deccan Chronicle · Editorial*
-
-The United Nations was founded to prevent the repeat of the devastation that World War-2 has made humans endure and from a conviction that even the strongest nations must be bound by rules. On September 22, however, US President Donald Trump used its rostrum to offer an entirely different vision, one in which American power gives Washington the right to decide the fate of other nations.He asked whether he should “annihilate” the Islamic Republic of Iran if a deal was not reached. He recounted the US military operation in Venezuela and a subsequent oil agreement, billing it as the “spoils” of the victor. He predicted regime change in Cuba. Though the United States has a long history of interventions and has supported regime change across the world, no US President has ever deployed the kind of candour Mr Trump’s speech had. Mr Trump presented military victory and access to another country’s resources as parts of the same transaction. It means a powerful country has a licence to invade the less powerful. Going by this logic, Russia’s invasion of Ukraine should be perfectly acceptable to the US, as Moscow saw Ukraine joining Nato as an existential threat to its national security. China could use the pretext to occupy Taiwan as part of its One-China policy. America and China could begin neo-colonialist regimes in resource-rich Africa, sending the world back to the 18th century.The biggest casualty in this freefall would be the global economy. The United States has been one of the biggest beneficiaries of the rules-based global order. Though it is deeply in debt and has lost manufacturing to other countries, Mr Trump must realise it is no longer the 19th century when, to win an economic war, one accumulated spoils from vassal states. This is an era of brain power and the US would alienate the best of brains if it turns isolationist.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-the-perils-of-neo-imperialism-1990010)
-
----
-
-### DC Edit | Xi’s US Visit Signals a Rising US-China Duopoly
-*Deccan Chronicle · Editorial*
-
-Chinese President Xi Jinping’s three-day state visit to the United States this week, barely four months after President Donald Trump travelled to Beijing, is one of the rare gestures by the Communist nation and indicates China's desire to keep the relation between two powerful countries stable.Beijing has described the reciprocal presidential visits within six months as a milestone, while the White House is according Xi a full state welcome. Trump had visited China on May 13. Trump’s visit to Beijing in May followed Xi’s journey to Washington in September 2025.The regular engagement between the two Presidents is part of Trump’s new policy to engage with China, rather than contain it through a web of alliances. This marks a shift towards a US-China bilateral duopoly, sidelining traditional multilateral alliances, and gives it the respect that China demands for its global heft.The timing of the visit is also important as it comes merely days after the US Congress empowered US President Donald Trump to impose up to 100 per cent tariff on any country which trades with Russia and Iran. China is the biggest trade partner of both Russia and Iran. The Chinese President’s visit also comes weeks before the year-long bilateral trade truce, which was struck at Busan in South Korea, is going to end.The bilateral talks between Mr Xi and Mr Trump are expected to focus on trade, technology, Taiwan, strategic minerals and several questions related to global security. The Chinese President is travelling with business leaders, just as Mr Trump took American chief executives with him to Beijing in May. Commercial engagement between both countries could provide ballast to a relationship increasingly dominated by strategic mistrust.Artificial intelligence has emerged as another arena, where the United States and China are competing fiercely. Washington wants to preserve its technological advantage, while Beijing tries to expand its influence in technology. As part of this strategy, Mr Xi proposed to create an Open-Source AI Community for the global south during the recent BRICS summit.Though Taiwan remains the most difficult issue between the US and China, Mr Trump appears keen to introduce realism to avoid confrontation with Beijing. However, Washington continues to maintain its longstanding policy framework and its legal commitments under the Taiwan Relations Act.There is also a wider global dimension to these talks. The United States and China together contribute roughly 42 per cent of the global economy. If they deal with each other at the cost of others, it will create a global duopoly which will be harmful to the global order and strike at the root of the global order, which was created after World War 2.The Trump policy has already forced the members of the Western alliance to close ranks to confront the US, whose demands violate the dharma of the multilateral alliance and violate their national sovereignty. Given the emergence of the G2, the middle powers, including India, Japan, Canada, Australia and the European Union, should coordinate with each other more closely to protect themselves from global bullies.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-xis-us-visit-signals-a-rising-us-china-duopoly-1989768)
-
----
-
-### Pradeep S. Mehta | To Lead Global South, What India Needs Is Its Own Meiji Moment
-*Deccan Chronicle · Opinion*
-
-The successful consensus achieved during the September 2023 G-20 Declaration, followed by the joint declaration at the equally complex BRICS Summit, cements India's status as a true Vishwaguru (world leader). Credit largely goes to Prime Minister Narendra Modi, whose energy and authority successfully brought vastly different countries together. Behind the scenes, a dedicated, top-tier government team worked day and night to push both declarations across the finish line. Now, for India to truly harvest the rewards of these agreements, it must step up and use its influence to anchor a multilateral system currently drifting under the strain of global power struggles. The nations of the Global South look up to India’s leadership, but they need a lasting approach to drive change across governments, institutions and generations.This is what makes Narendra Modi’s leadership historically significant. Beyond administering India through a series of government programmes, he has sought to redefine its civilisational confidence and development ambitions. In his 76th Independence Day address, Mr Modi placed the goal of Viksit Bharat 2047 at the forefront before his countrymen. It represents a generational sankalp to build a prosperous, self-reliant and globally influential India.India should therefore begin thinking in terms of a “Modi Restoration”: consolidating the confidence and strategic direction set in motion by his leadership, carrying it forward under his guidance, embedding it in democratic institutions and advancing it through real jan bhagidari.The historical parallel is Japan’s Meiji Restoration. Beginning in 1868, under the leadership of Emperor Meiji, Japan transformed itself from a largely feudal society into a modern industrial power through investments in education, technology, administration and infrastructure. It absorbed Western knowledge without surrendering its cultural identity, enabling it to resist foreign domination and deal with major powers on stronger terms.India need not emulate Japan’s militaristic path. The relevant lesson lies in its clarity of national purpose and sustained creation of state capacity. As India aspires to become a developed nation and a $40-trillion economy by 2047, it must match ambition with institutional strength, policy continuity and disciplined execution.Mr Modi’s pragmatism, vision and political zeal have already transformed India’s geopolitical presence as was witnessed in the G-20 and BRICS Summits. India engages major powers on its own terms, acts as a bridge between competing blocs and speaks with greater confidence for the Global South. This outward assertion is anchored in his panch pran: building a developed India, removing the colonial mindset, taking pride in India’s heritage, strengthening unity and instilling a greater sense of civic duty.The spirit recalls Lal Bahadur Shastri’s leadership during the food and security crisis of 1965. His call of “Jai Jawan, Jai Kisan” resonated across social and regional divides, making citizens participants in national resilience. Mr Modi has displayed a similar ability to communicate directly with his countrymen and turn policy objectives into a shared cause. Through Viksit Bharat 2047, he has called upon every citizen to become a participant, rather than merely a beneficiary, in national transformation.This appeal has been supported by a focused ease-of-doing-business agenda. The National Single Window System has brought numerous approvals onto a common platform; GST, shaped through the GST Council, created a common national market; and PM Gati Shakti has sought to integrate infrastructure planning coordination across multiple agencies and improve logistics and project execution. We are already aware of India’s strength, its Digital Public Infrastructure (DPI).At the heart of these reforms lies “minimum government, maximum governance”: the state should regulate where necessary while removing controls that increase costs, delay decisions and create uncertainty. The Jan Vishwas initiative has translated this philosophy into business regulation by replacing imprisonment for several minor procedural violations with proportionate monetary penalties, also benefiting small enterprises.These reforms have strengthened India’s position in a changing global economy. Even amid tariff pressures and the transactional nature of Donald Trump’s trade policy, India has engaged the United States while diversifying its relationships and defending its strategic interests. Expanding trade relations with the UAE and the UK, alongside deeper engagement with Australia and the European Union, reflect this search for new markets. Meanwhile, Make in India, production-linked incentives and infrastructure expansion are positioning India as a democratic manufacturing base for companies pursuing a China+1 strategy.This flexibility becomes especially valuable as tensions with China expose supply-chain vulnerabilities and conflicts threaten energy...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/pradeep-s-mehta-to-lead-global-south-what-india-needs-is-its-own-meiji-moment-1990008)
-
----
-
-### Sunanda K. Datta-Ray | Why 100% Tariffs on India, China Unlikely
-*Deccan Chronicle · Opinion*
-
-By so expeditiously signing the Russia sanctions bill into law, US President Donald Trump appears to have paved the way for up to 100 per cent tariffs on countries buying Russian oil and gas, putting India and China under threat. But that need not mean that a huge hike in tariffs is imminent. We know from experience that Mr Trump’s bark is often worse than his bite.Moreover, not for nothing has diplomacy been called a feminine art involving a great deal of delicately suggestive moves and contortionist footwork. This is where the comparison/contrast between a diplomat and a lady comes in. As an old English saying has it, if a diplomat says “yes”, he means “maybe”, if he says “maybe” he means “no”, and if he says “no”, he's no diplomat. If a lady says “no” she means “perhaps”, when she says “perhaps” she means “no”, and if she says “yes”, she is NO LADY!Or to be candid, can people who ride roughshod over their own high-falutin’ rules when it comes to making a fast buck (as the American slang has it) be called gentlemen? The United States’ imports from Russia were valued at $4.05 billion during 2025, according to the United Nations COMTRADE database on international trade. Such heavy purchases deprive Mr Trump of the moral right to point any kind of accusing finger at anyone else who tries to follow the same path.The “Lindsey O Graham Sanctioning Russia and Iran Act of 2026”, as the new US measure named after the late Senator Lindsey Graham — one of Ukraine’s staunchest defenders in Washington who died in July this year shortly after returning from a trip to Kyiv — is no exception. But although Mr Trump’s nod came only two days after the Republican-led House of Representatives passed the sweeping sanctions bill by a vote of 262-159 following no less than 17 months of discussions on Capitol Hill, even that may not signal immediate and dire follow-up action.For one thing, even after Mr Trump’s signature, the bill doesn’t automatically target India even if we are the second biggest buyer of Russian oil and gas. Secondly, even if it did, 100 per cent is the upper limit of the punitive tariff that can be imposed, it is not the new default tariff.The intention of the US legislation is to reduce the financial resources sustaining Russia’s war against Ukraine. It targets Russian officials, banks, energy interests, and foreign entities supporting Moscow’s military operations. The law authorises Mr Trump to impose tariffs on countries doing business with Russia in order to cut their dependence on Russian oil and gas.According to the US House Ways and Means Committee, the legislation directs tariffs of up to 500 per cent on Russian goods. It also provides for duties of up to 100 per cent on goods from countries covered by its Russian oil and gas purchase provisions — which cover major Russian energy importers and leading facilitators of oil sanctions evasion.Additionally, the bill includes sanctions against the Russian President, Vladimir Putin, personally, as well as against other senior figures in the Kremlin regime.Undeniably, India faces a new tariff threat now that Mr Trump has signed the Russia sanctions bill into law.An amendment introduced by Democratic Congressman Steny Hoyer had called for explicitly naming 10 nations — starting with India, but including China, the UAE, Turkey, Singapore, Azerbaijan, Kazakhstan, Hungary, Kyrgyzstan and Slovakia — to be eligible for tariffs of up to 100 per cent under the bill's secondary tariff provisions. However, the amendment does not itself impose a 100 per cent duty on India. The tariffs could be imposed on India only if Trump chooses to exercise his power under the new law.If he does do so and levies the 100 per cent tariff on India, it would be on top of a 10 per cent tariff that the US currently imposes on imports from New Delhi as a penalty for allegedly not doing enough to stop the import of goods made using forced labour.However, the exact impact of new tariffs on Indian exports can be assessed only after the US announces the tariff rates.Despite all that we are told at home by various levels of official and semi-official spokesmen about how hunky-dory relations are between those best of global chums, Narendra Modi and Vladimir Putin, ties between India and the US were strained last year when Mr Trump imposed an additional 25 per cent tariff on Indian imports of Russian crude, on top of a 25 per cent reciprocal tariff. But better sense prevailed in the Kremlin and the damaging impact wasn’t long-lived. The additional tariffs were removed in February 2026, while the reciprocal tariff was reduced to 18 per cent as part of a slightly more relaxed US-India trade framework.Perhaps this was in recognition of the fact that India had made it abundantly clear when the US Congress passed the Russia sanctions bill that it is determined to take all necessary measures to protect its trade and economic interests. “As stated on several earlier occasions, India remains firmly...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/sunanda-k-datta-ray-why-100-tariffs-on-india-china-unlikely-1990009)
-
----
-
-### Bengaluru PGs: A roof over your head, but is it safe?
-*Deccan Herald · Editorial*
-
-The Greater Bengaluru Authority (GBA)’s submission before the Karnataka High Court that nearly half of the 5,000-odd paying guest (PG) accommodations in Bengaluru East are operating illegally should set alarm bells ringing. The scale across the city and state could be far larger.
-
-The warning acquires added urgency after the recent collapse of a five-storey boys hostel in Delhi’s Satya Niketan, which claimed seven lives. A subsequent survey found that 99% of PGs in the national capital operate without mandatory fire clearances, and less than 30% have approved building plans. Against this backdrop, Justice Suraj Govindaraj issued an 80-point set of directions, noting that existing guidelines were inadequate.
-
-The court has rightly moved away from treating licensing as a one-time exercise and prescribed a continuing, risk-based system of identification, inspection, compliance, and enforcement. Authorities must regulate establishments according to their actual use – irrespective of whether they are called PGs, hostels, co-living spaces, or service apartments – and create a unified digital database of their premises and compliance status.
-
-The directions insist on adherence to sanctioned plans and prohibit unauthorised conversion of parking areas, balconies, staircases, and terraces into living spaces. The stipulated minimum area of 70 sq ft per occupant must be verified. Fire extinguishers, smoke detectors, emergency lighting, clear evacuation routes, and access for fire tenders must be ensured. CCTV is required at entrances, exits, and common corridors.
-
-VTU offers PG courses in Quantum Technology & Electric Vehicle TechnologyPGs for women must have controlled entry, night security, and adequate lighting. Operators cannot suppress criminal complaints, including those relating to sexual harassment or assault, through internal settlements. Violations are to be categorised according to risk, with immediate threats such as blocked fire exits receiving the highest priority.
-
-Depending on the violations, authorities can proceed with closure, sealing, or demolition according to statutory procedures. Importantly, the court has warned that officials who fail to act could be held liable if an untoward incident occurs. The real test is not the breadth of the court’s directions but whether the enforcement machinery has the will and capacity to implement them.
-
-A city that has allowed thousands of establishments to function without basic approvals cannot treat this merely as another compliance exercise.
-
-At stake are the lives of residents, many of them young people who have little ability to judge whether the building they live in is safe. Regulation, however, should not become an excuse for harassment or arbitrary action, nor should procedural delays become a shield for unsafe premises.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/bengalurus-pgs-a-roof-over-your-head-but-is-it-safe-4155831)
-
----
-
-### Manipur’s camps were meant to offer refuge. They have become another crisis
-*Deccan Herald · Editorial*
-
-Unnatural deaths reported in Manipur’s state-run relief camps extend the trauma for the strife-torn state. Last week, a three-judge bench of the Supreme Court comprising Chief Justice Surya Kant, Justice Joymalya Bagchi, and Justice V Mohana expressed deep concern over the deaths in camps that were set up for the internally displaced persons (IDP) following the Kuki-Meitei clashes in 2023.
-
-The apex court has sought a comprehensive report from the Chief Secretary of the state on 25 recorded deaths and an alleged sexual assault reported from the camps, and measures initiated to address the incidents. Questions have also been raised on the limited number of post-mortems held in connection with the deaths and the meagre compensation – Rs 20,000 to Rs 30,000 – awarded. The Court has directed the State Legal Services Authority to file a status report on the issue.
-
-Ground reports have exposed abysmal living conditions in Manipur’s relief camps, underlining inadequate nutrition, poor sanitation, a shortage of drinking water, and an acute lack of healthcare facilities. Thousands are crowded into temporary shelters, and many families with multiple members are living in cramped spaces. Some camps housing hundreds of residents reportedly have only a few crude toilets. More than 60,000 people were reported displaced after the clashes broke out.
-
-Woman battling gun injuries dies in ManipurThe government estimates that about 24,000 IDPs still reside in relief camps across the state. Violence pushed them out of their homes because the government failed to provide them security. The spate of deaths and the unsafe, unhygienic conditions in the camps have made it clear that the state has also failed in providing any sense of relief to the displaced thousands.
-
-The state government’s inability to curb the initial spurt of clashes caused the violence to escalate. By adopting a position favourable to the Meiteis, the government also complicated the reconciliation process, which remains shaky even after three years. The recent rise in Kuki-Naga tensions has added a layer of uncertainty. The Central government also abdicated its responsibility to the state and its people. There cannot be any justification for a Union government letting a state deteriorate under cycles of violence and lawlessness for over three years.
-
-What the relief camps have exposed is a humanitarian crisis, triggered by an inefficient and apathetic State. Court directives can help set things right, but the larger responsibility to bring normalcy back to the state and fast-track rehabilitation rests with the governments and the political leadership.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/manipurs-camps-were-meant-to-offer-refuge-they-have-become-another-crisis-4155830)
-
----
-
-### Diwali 2026: Why India needs cleaner, renewable festive lighting
-*Deccan Herald · Opinion*
-
-As Diwali draws near, India begins its annual transformation. Towns and cities slip into a familiar glow, and the country’s rhythms change almost imperceptibly. During long night drives between Bengaluru and Chennai, the highway often feels like a moving festival – arches of high-wattage decorative lights appear suddenly out of the darkness, market squares shimmer, and wedding venues blaze with colour.
-
-In rural Punjab, strings of lights drape over village lanes as if marking a shared national heartbeat. The spectacle is indeed joyous, yet it masks a growing strain on an already stressed electricity grid. What seems harmless at a single celebration becomes a heavy national load when multiplied across thousands of evening events. As illumination peaks, distribution companies must ramp up fossil-fuel thermal plants – a reminder that India’s festive glow must eventually draw from cleaner sources.
-
-Across India, small-scale experiments already show that this transition is not only possible but practical. Solar micro-grids light up parks and night bazaars; portable PV towers power community gatherings; biofuel lamps glow in craft markets. These are functioning models scattered across states, proving that clean illumination can also be reliable and affordable. What India lacks is not technology, but a coordinated national push.
-
-A Diwali-timed call to action – similar in spirit to earlier behavioural campaigns, such as the Prime Minister’s appeal to moderate household gold consumption – could reframe sustainable lighting as an act of civic responsibility rather than personal inconvenience.
-
-For this cultural shift to take hold, national policy must provide clear direction. Lower GST on solar decorative lights, portable batteries, micro-inverters, and biofuel lamps would make clean options affordable for households and small vendors. Accelerated depreciation for event companies can speed up private investment in off-grid systems. These fiscal signals create the first push, making renewable illumination economically sensible rather than aspirational. But policy alone cannot carry the transition; it must be matched by visible and ground-level adoption.
-
-Govt doubles sugar stockholding limit for bulk users to ease festive demandThis is where local governance becomes pivotal. Urban local bodies and panchayats already manage street lighting and public event spaces; extending this mandate to renewable-first norms would turn national policy into everyday practice. When municipalities require market associations to maintain shared solar-battery clusters or mandate clean-energy lighting for civic festivals, they create steady and predictable demand that manufacturers can rely on. Such institutional anchoring lowers the costs for households and small vendors and ensures that clean illumination becomes a routine civic standard rather than an isolated experiment.
-
-The wedding and event industry, long associated with energy-intensive practices, offers an ideal commercial showcase for this shift. Across venues, planners adopting modular solar-storage hybrids are already phasing out noisy diesel generators, cutting emissions and improving local air quality. Evening street markets can rely on shared solar banks, shielding small traders from volatile fuel costs and frequent power disruptions. These decentralised systems also create new economic opportunities, driving demand for trained technicians and green-tech service providers across tier-two and tier-three towns.
-
-Yet scaling portable clean-energy systems brings structural challenges that policy must anticipate. Solar panels, lithium batteries, and electronic components used in festive lighting have finite lifespans. Without strict recycling frameworks, extended producer-responsibility standards, and community repair networks, clean illumination could inadvertently create a new e-waste burden. And because festive lighting is used only after dark, overcoming night-time intermittency demands robust off-grid battery hybrids designed for short, high-load events.
-
-Demonstrable sustainability
-
-Renewable hardware must also harmonise with the country’s artistic traditions. Supporting local artisans and engineers to embed clean technology within traditional visual motifs ensures that sustainability enhances, rather than dilutes, the spirit of celebration.
-
-Equally important is the cultural narrative surrounding festive illumination. Recasting renewable lighting as a marker of contemporary pride – a conscious choice that reflects care for community and environment – can reshape public expectations. Schools, youth clubs, and cultural organisations can anchor this shift by championing “green celebration weeks” to promote a larger message for sustainable models of festivity.
-
-As these innovations gain traction, they signal a wider shift India can no longer postpone. Rethinking festive lighting is not about dimming celebration; it is about giving it a contemporary purpose. With sharper fiscal incentives, stronger local institutions, and a clear circular-economy framework, India can align cultural tradition with climate responsibility.
-
-The writer is a retired member of the Indian Forest Service and an international member of the Forest Stewardship Council.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/diwali-2026-why-india-needs-cleaner-renewable-festive-lighting-4155827)
-
----
-
-### ‘Learn Kannada in a month’: A non-Kannadiga’s long, funny journey
-*Deccan Herald · Opinion*
-
-It was a classic case of exaggeration in advertisement, bordering on puffery. The book proudly proclaimed in bold colourful letters Learn Kannada in a Month. And this book has been staring at me for a long time now. My Kannada, however, has proceeded only swalpa far.
-
-I opened the book; it was the page about gender. Jaana arasanu jaane arasiyannu maduve adanu — ‘the clever king married the clever queen’ was the meaning, it said. I remembered Dostoevsky, who said that true love needs one idiot. And wondered if they had asked rapid-fire questions, KBC style, to ascertain the cleverness of their prospective partner.
-
-Anyway, it left me no cleverer apart from knowing that there are three genders in Kannada. WALS (World Atlas of Language Structures) tells me that there are only 26 languages that have three genders. Well, I thought I wanted to learn to speak and perhaps read the ‘SIR’vival form, which I could fill only thanks to the guide published in this lovely newspaper.
-
-India, Dakshina Kannada have potential to become global medical hubs: Union Minister Pralhad JoshiI thought I better start listening to Kannada FM radio and RJs Rapid Rashmi, Shruti and Pragathi; that could help me learn the language faster. But then you realise they intersperse the language with so much English that even I could get the hang of what was being said. Communication is not a problem in cosmopolitan Bengaluru. Which reminded me of when we were first posted to the Hindi heartland, Indore. I knew Hindi but was stumped with the sheer, very shudh bhasha I had to encounter there. I struggled to understand. And very soon in my posting there, a high-profile dreaded committee, known as the Parliamentary Standing Committee on Official Language set up to promote the use of Hindi, turned up.
-
-I wondered why they would want to visit Indore, where Hindi is spoken so very well – if at all a committee had to come, it should have been a parliamentary committee headed by that champion of English, Shashi Tharoor. They also wanted to know how many files were being disposed of in Hindi. There is this most convenient provision whereby a file written completely in English but signed in Hindi is deemed to have been disposed of in Hindi — and I could sign in Hindi with a flourish. The visit went off well.
-
-Let me not, like the dancer who kept blaming the stage for her poor performance, blame the books. Let me become from a Non- Kannadiga to Naanu Kannadiga as yet another book proclaims, of course in 30 days!
-
-[Read full article](https://www.deccanherald.com/opinion/learn-kannada-in-a-month-a-non-kannadigas-long-funny-journey-4155826)
-
----
-
-### Tata Sons boardroom battle: What changed between August 12 and September 17?
-*Deccan Herald · Opinion*
-
-Recent developments at the Tata group will leave many with a distinct sense of unease. At the centre, headlining a deeper divide, are two dates, an uncomfortable turn, and an obvious question: What transpired between August 12 and September 17 for the Chairman of Tata Sons, N Chandrasekaran, to take a dramatic U-turn on continuing as Chairman for another five-year term?
-
-The first date records Chandrasekaran as saying he would not offer himself for reappointment as Chairman after his current term because his continuation did not enjoy unanimous support. The second date marks an ugly, public acceptance of a new term in the face of continued, and vociferous, opposition from the principal shareholder. The opposition comes from Noel N Tata, Chairman of the Tata Trusts, which owns about 66% of Tata Sons.
-
-Simply put, this is a professional chairman holding on despite the majority owner asking him to go. That owner is not a family but a set of charitable trusts, whose widely celebrated model funds hospitals, research, and relief from the dividends they receive.
-
-Chandrasekaran’s turn carries at least the whiff of a power grab, riding on what is feared to be partisan political meddling from the highest quarters. Such events would be a sign of disaster for any institution. But when this transpires at Tata Sons, the principal investment holding company and promoter of the Tata companies, the stakes are larger.
-
-There is a second Tata Trusts nominee on the Tata Sons board, the industrialist Venu Srinivasan, who is also Vice-Chairman of the Tata Trusts, and voted in favour of Chandrasekaran getting an extension. But Noel Tata’s ‘no’ is significant because under the Tata Sons Articles of Association (AoA), a majority of the Tata Trusts nominees on the Tata Sons board must approve any decision of that board.
-
-What happens when the two Tata Trusts nominees vote differently? On a plain reading of the Articles, the resolution must fail because one out of two is not a majority. But the resolution is now said to have passed and holds, framing a boardroom battle that will have its deleterious impact on the entire group.
-
-The battle will be bitterly fought. On Sunday (September 20), the Tata Trusts issued a statement that said the appointment of Chandrasekaran was void ab initio because these decisions cannot be taken by a simple headcount of the board. The rules “provide that no decision can be taken unless it has the affirmative support of at least a majority of the Directors nominated by the Tata Trusts,” the statement said.
-
-That the Trusts have chosen to call out Chandrasekaran publicly shows how far relations have broken down: “It is unfortunate that the Chairman of Tata Sons, a company renowned for setting high standards of corporate governance, is contending reappointment on such an untenable interpretation of the Articles.”
-
-Sharad Pawar’s Tata intervention: What he said about Noel Tata, Chandrasekaran and the TrustsChandrasekaran’s supporters will likely argue that the board majority has spoken, that one Trusts nominee backed him, and that his record at the helm has been strong. None of this settles the question. His record is not what is in dispute; the rules are. A protection written into the AoA precisely for situations such as these has, on the Trusts’ reading, been overridden by the Tata Sons board.
-
-An untenable extension?
-
-The dispute is tied to listing requirements. RBI rules require an “upper layer NBFC” to list, and the central bank has classified Tata Sons as one, even though the company has paid off its debts and therefore applied to deregister as an NBFC. Being allowed to deregister means Tata Sons faces no compulsion to list, which is what the Tata Trusts seeks. However, the RBI rejected this application to deregister in September, after inaction for over two years, days before the crucial September 17 board meeting. It also filed a caveat in the court asking to be heard if its decision was challenged, a highly unusual move, leading to fears that someone from New Delhi might be pulling the strings. The regulator owes an explanation for this timing.
-
-Supporters of the listing argue that it will mean tighter supervision and more open governance. Yet there is something unseemly about lecturing the Tatas when the group has long been prized for its leadership in governance and charity, whatever its lapses. More to the point, the listing rule exists to contain systemic risk from large finance companies that run on borrowed money. Tata Sons has repaid its debt. Forcing it to list applies a rule to an entity it no longer fits. The Trusts say that “pulling apart a hundred-year-old structure to fill an imaginary gap is taking a sledgehammer to crack a nut.”
-
-This is not the first time that the Tata group has faced a crisis. In 2016, when the Trusts under Ratan Tata lost confidence in Cyrus Mistry, the board removed him as Chairman. This time, the board has sided with a Chairman against the controlling shareholder. Would events have played out this way without a nod from political circles backing the side opposed to the majority owner? The government must resist the temptation to pick sides here.
-
-The Tata group is a national icon, a picture of enterprise, growth, and service packed into a business model that many Indians cherish and hold as an exemplar. That model, in which the bulk of a great enterprise’s profits flows to charitable trusts for the public good, is rare anywhere in the world. It should not be dismantled by regulatory overreach without a clear, stated reason. Nor should its future turn on a chairman’s reading of rules that his principal shareholder rejects. On August 12, Chandrasekaran said he would not continue without unanimous support. He should hold to that word.
-
-The writer is a journalist and faculty member at SPJIMR; Syndicate: The Billion Press.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/tata-sons-boardroom-battle-what-changed-between-august-12-and-september-17-4155828)
 
 ---
 
