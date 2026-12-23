@@ -1,3 +1,589 @@
+## 23 December 2026
+
+### Important days and dates 2027: Month-wise list of national and international days
+*India Today Information Desk · general*
+
+Important days and dates play an important role in spreading awareness about social issues, historical events, health, education, science and the environment. Observed across India and the world, these occasions highlight important causes, celebrate achievements and encourage people to participate in activities that bring positive changes to society.
+
+The year 2027 will include several nationally recognised occasions, including Republic Day, Independence Day, National Youth Day and National Science Day. It will also feature international observances such as World Health Day, International Women's Day, World Environment Day and World Mental Health Day.
+
+For students, teachers, competitive examination aspirants and general readers, keeping track of these dates can be useful for academic preparation, school activities and general knowledge. Here is the complete month-wise calendar of important national and international days in 2027.
+
+### IMPORTANT DAYS IN JANUARY 2027
+
+-   January 4: World Braille Day
+    
+-   January 12: National Youth Day
+    
+-   January 15: Indian Army Day
+    
+-   January 23: Netaji Subhas Chandra Bose Jayanti
+    
+-   January 24: National Girl Child Day and International Day of Education
+    
+-   January 25: National Voters' Day
+    
+-   January 26: Republic Day
+    
+-   January 30: Martyrs' Day
+    
+
+### IMPORTANT DAYS IN FEBRUARY 2027
+
+-   February 2: World Wetlands Day
+    
+-   February 4: World Cancer Day
+    
+-   February 6: International Day of Zero Tolerance for Female Genital Mutilation
+    
+-   February 10: World Pulses Day
+    
+-   February 11: International Day of Women and Girls in Science
+    
+-   February 13: World Radio Day
+    
+-   February 20: World Day of Social Justice
+    
+-   February 21: International Mother Language Day
+    
+-   February 28: National Science Day
+    
+
+### IMPORTANT DAYS IN MARCH 2027
+
+-   March 1: Zero Discrimination Day
+    
+-   March 3: World Wildlife Day
+    
+-   March 8: International Women's Day
+    
+-   March 20: International Day of Happiness
+    
+-   March 21: International Day of Forests and World Down Syndrome Day
+    
+-   March 22: World Water Day
+    
+-   March 23: World Meteorological Day and Shaheed Diwas
+    
+-   March 24: World Tuberculosis Day
+    
+-   March 30: International Day of Zero Waste
+    
+
+### IMPORTANT DAYS IN APRIL 2027
+
+-   April 2: World Autism Awareness Day
+    
+-   April 5: National Maritime Day
+    
+-   April 7: World Health Day
+    
+-   April 14: Dr BR Ambedkar Jayanti
+    
+-   April 21: National Civil Services Day
+    
+-   April 22: International Mother Earth Day
+    
+-   April 23: World Book and Copyright Day
+    
+-   April 24: National Panchayati Raj Day
+    
+-   April 25: World Malaria Day
+    
+-   April 28: World Day for Safety and Health at Work
+    
+
+### IMPORTANT DAYS IN MAY 2027
+
+-   May 1: International Labour Day
+    
+-   May 3: World Press Freedom Day
+    
+-   May 11: National Technology Day
+    
+-   May 15: International Day of Families
+    
+-   May 17: World Telecommunication and Information Society Day
+    
+-   May 20: World Bee Day
+    
+-   May 21: National Anti-Terrorism Day and International Tea Day
+    
+-   May 22: International Day for Biological Diversity
+    
+-   May 31: World No Tobacco Day
+    
+
+### IMPORTANT DAYS IN JUNE 2027
+
+-   June 5: World Environment Day
+    
+-   June 7: World Food Safety Day
+    
+-   June 8: World Oceans Day
+    
+-   June 12: World Day Against Child Labour
+    
+-   June 14: World Blood Donor Day
+    
+-   June 17: World Day to Combat Desertification and Drought
+    
+-   June 20: World Refugee Day
+    
+-   June 21: International Day of Yoga
+    
+-   June 26: International Day Against Drug Abuse and Illicit Trafficking
+    
+-   June 29: National Statistics Day
+    
+
+### IMPORTANT DAYS IN JULY 2027
+
+-   July 1: National Doctors' Day and Chartered Accountants' Day
+    
+-   July 11: World Population Day
+    
+-   July 15: World Youth Skills Day
+    
+-   July 18: Nelson Mandela International Day
+    
+-   July 26: Kargil Vijay Diwas
+    
+-   July 28: World Hepatitis Day
+    
+-   July 30: World Day Against Trafficking in Persons
+    
+
+### IMPORTANT DAYS IN AUGUST 2027
+
+-   August 1 to 7: World Breastfeeding Week
+    
+-   August 7: National Handloom Day
+    
+-   August 9: International Day of the World's Indigenous Peoples
+    
+-   August 12: International Youth Day
+    
+-   August 15: Independence Day
+    
+-   August 19: World Humanitarian Day
+    
+-   August 29: National Sports Day
+    
+-   August 30: International Day of the Victims of Enforced Disappearances
+    
+
+### IMPORTANT DAYS IN SEPTEMBER 2027
+
+-   September 5: Teachers' Day
+    
+-   September 8: International Literacy Day
+    
+-   September 14: Hindi Diwas
+    
+-   September 15: Engineers' Day and International Day of Democracy
+    
+-   September 16: World Ozone Day
+    
+-   September 21: International Day of Peace
+    
+-   September 27: World Tourism Day
+    
+-   September 29: World Heart Day
+    
+
+## IMPORTANT DAYS IN OCTOBER 2027
+
+-   October 1: International Day of Older Persons
+    
+-   October 2: Gandhi Jayanti and International Day of Non-Violence
+    
+-   October 5: World Teachers' Day
+    
+-   October 8: Indian Air Force Day
+    
+-   October 10: World Mental Health Day
+    
+-   October 11: International Day of the Girl Child
+    
+-   October 16: World Food Day
+    
+-   October 24: United Nations Day
+    
+-   October 31: Rashtriya Ekta Diwas
+    
+
+### IMPORTANT DAYS IN NOVEMBER 2027
+
+-   November 5: World Tsunami Awareness Day
+    
+-   November 10: World Science Day for Peace and Development
+    
+-   November 11: National Education Day
+    
+-   November 14: Children's Day and World Diabetes Day
+    
+-   November 16: International Day for Tolerance
+    
+-   November 19: World Toilet Day
+    
+-   November 20: World Children's Day
+    
+-   November 26: Constitution Day
+    
+
+### IMPORTANT DAYS IN DECEMBER 2027
+
+-   December 1: World AIDS Day
+    
+-   December 2: National Pollution Control Day
+    
+-   December 3: International Day of Persons with Disabilities
+    
+-   December 4: Indian Navy Day
+    
+-   December 5: World Soil Day
+    
+-   December 7: Armed Forces Flag Day
+    
+-   December 10: Human Rights Day
+    
+-   December 14: National Energy Conservation Day
+    
+-   December 16: Vijay Diwas
+    
+-   December 22: National Mathematics Day
+    
+-   December 23: Kisan Diwas
+    
+-   December 24: National Consumer Rights Day
+    
+-   December 25: National Good Governance Day
+    
+
+Important days help bring attention to issues that affect people and communities. They encourage awareness, education and public participation. While some occasions mark important moments in India's history, others focus on global challenges such as climate change, public health, equality and human rights.
+
+These dates are also useful for students preparing for competitive examinations, including UPSC, SSC and other government recruitment tests. Schools, colleges and organisations also use these occasions to conduct special programmes, discussions and awareness campaigns.
+
+_NOTE: This calendar covers major national and international observances, not a complete list of festivals or public holidays. Festival dates and certain religious observances may vary depending on regional calendars and official notifications._
+
+\- Ends
+
+---
+
+### Shobhinaw Satyaa's love advice for Gen Z
+*Unknown · general*
+
+Shobhinaw Satyaas love advice for Gen Z
+
+[Read full article](https://www.indiatoday.in/newsmo/short-videos/shobhinaw-satyaas-love-advice-for-gen-z-3067239-2026-12-23)
+
+---
+
+### Indian bonds stuck in narrow range as oil prices rise above $93
+*PTI · business*
+
+Indian government bonds were stuck in a narrow range amid shallow trading volumes as constant rise in oil prices has led to caution among traders at the fag end of the calendar year.
+
+The benchmark 6.94 per cent 2036 bond yield was at 7.2757 per cent as of 10:00 a.m. IST after ending at 7.2821 per cent. Yields move inversely to prices.
+
+“The benchmark bond yield could settle around 7.30 per cent by tomorrow if oil prices continue their rising trend,” a trader with a private bank said.
+
+Brent crude futures surged more than 3 per cent on Tuesday as fresh geopolitical tensions raised fears of supply disruptions in West Asia, and remained above $93 per barrel in Asian hours.
+
+Yemen’s Houthis targeted Saudi energy infrastructure, while Iran’s Revolutionary Guards said that four tankers in the Strait of Hormuz had caught fire after being hit by explosives.
+
+Sustained elevated oil prices are particularly challenging for India, the world’s third-largest oil importer, as a higher oil bill could widen the current-account deficit, pressure the currency and worsen inflation trajectory.
+
+It could also complicate the Reserve Bank of India’s efforts to bring inflation under control, despite an outsized 50-basis-point increase earlier in the month.
+
+Retail inflation accelerated to 6.17 per cent in November, remaining above the RBI’s upper tolerance limit of 6 per cent for a second consecutive month. The combination of sticky domestic inflation and the risk of a renewed oil-price shock strengthens the case for further monetary tightening.
+
+Back home, persistent shortfall in the banking system is also weighing on investor sentiment. Bank liquidity deficit stayed above ₹3.5 lakh crore ($37.76 billion), close to record high levels.
+
+The shortfall has ballooned from near-neutral levels last week amid twin tax outflows.
+
+## Rates
+
+Overnight index swap rates were also little changed with tepid volumes.
+
+The one-year rate and the two-year rate were not yet traded after ending at 6.5750 per cent and 6.4675 per cent respectively, while the five-year rate was slightly higher at 6.47 per cent.
+
+Published on December 23, 2026
+
+---
+
+### Indian women's team completes clean sweep of South Africa in ODI Series
+*PTI · sports*
+
+India thrashed the hosts by a massive 154-run margin in the third and final ODI to complete a 3-0 series sweep.
+
+[Read full article](https://thebridge.in/women-cricket/india-women-clean-sweep-south-africa-odi-series-58762)
+
+---
+
+### Video shows UP man with gun in Russian army uniform, forced to fight in Ukraine
+*India Today News Desk · general*
+
+## Mahesh Maurya's family has urged the Indian government to bring him home from Russia. His alleged forced deployment highlights the risks faced by overseas job seekers.
+
+A video doing the rounds on social media shows Mahesh Maurya in uniform carrying a firearm.
+
+Maharajganj,Dec 23, 2026 11:28 IST
+
+A 27-year-old man from Uttar Pradesh who travelled to Russia in search of work has allegedly been forced to join the Russian Army and fight in the Russia-Ukraine war, his family told news agency Press Trust of India.
+
+His family has sought the central government's intervention to ensure his safe return. A video circulating on social media shows Mahesh Maurya in military uniform and carrying a firearm, raising concerns about his safety.
+
+Maurya, a resident of Mohaddinpur village in UP's Maharajganj, travelled to Russia through an agent on November 30 to look for a job. According to his family, he told them after arriving that he was safe but that his phone would remain switched off for four to five days.
+
+His elder brother, Rajesh Maurya, told Press Trust of India that the family subsequently lost regular contact with him. However, Mahesh has occasionally managed to communicate with them through calls and messages.
+
+"Even after the video surfaced, we spoke to him. He is repeatedly requesting us to somehow arrange his return. We appeal to the government to ensure his safe return to India," Rajesh said.
+
+Mahesh's wife, Babita Devi, and other family members have also urged the government to investigate the matter and take immediate steps to bring him back. The family alleged that he was being forced to take part in the Russia-Ukraine conflict.
+
+A local police officer told Press Trust of India that police had received information about the video and sent personnel to Mahesh's home. He said the matter was being investigated.
+
+The family has reiterated its appeal to the government to investigate how Mahesh allegedly came to be involved in the conflict and arrange his safe return to India.
+
+\- Ends
+
+---
+
+### Delhi pollution worsens as Ashok Vihar AQI crosses 400, enters severe zone
+*Sushant Mehra · general*
+
+Delhi's air quality continued to deteriorate on Wednesday, with pollution levels remaining in the very poor category for the fourth consecutive day.
+
+Several parts of the capital are struggling with hazardous air, with the Air Quality Index (AQI) crossing 400 in Ashok Vihar, as morning pollution continues to make breathing uncomfortable for residents.
+
+Vehicles pass through the pole-mounted misting systems spraying water to curb air pollution. (Photo: PTI)
+
+Data from 59 monitoring stations across Delhi showed that 34 recorded very poor air quality, while Ashok Vihar entered the severe category with an AQI of 401.
+
+The persistent pollution has left residents with little relief, particularly during the morning hours when exposure to polluted air can be especially uncomfortable.
+
+### ASHOK VIHAR TURNS MOST POLLUTED IN DELHI
+
+Among the monitoring stations, Ashok Vihar recorded the highest AQI at 401, placing it in the severe category.
+
+People move amid smog on a winter day. (Photo: PTI)
+
+Bawana followed with an AQI of 377, while CRRI Mathura Road recorded 352. Other heavily polluted locations included Anand Vihar (347), Dwarka Sector 8 (347), Commonwealth Sports Complex (348), Burari Crossing (342), Dr Karni Singh Shooting Range (341), Badarpur (332), DTU (332) and Chandni Chowk (328).
+
+IIT Delhi also recorded an AQI of 303, indicating that pollution remained above the very poor threshold across several parts of the city.
+
+Other monitoring stations reported relatively lower readings, although air quality remained a concern.
+
+A map shows the AQI levels recorded at other stations near Ashok Vihar. (Photo: CPCB)
+
+IHBAS in Dilshad Garden recorded an AQI of 290, followed by Aaya Nagar at 288, IGNOU Maidan Garhi at 281 and Chhawla at 277.
+
+The IGI Airport Terminal 3 station recorded an AQI of 234, while Burari and the Cantonment area both reported 263.
+
+### POLLUTION PERSISTS FOR FOURTH STRAIGHT DAY
+
+The continued spell of very poor air quality has raised concerns about the health of Delhi residents, particularly children, older people and those with respiratory conditions.
+
+People spending extended periods outdoors, especially during the morning and evening, may experience greater discomfort as pollution levels remain elevated.
+
+Commuters move amid smog during winter. (Photo: PTI)
+
+With 34 of Delhi's 59 monitoring stations reporting very poor air quality and Ashok Vihar entering the severe category, the capital continues to face a prolonged spell of polluted air.
+
+The latest readings indicate that several neighbourhoods remain exposed to unhealthy air, with no significant relief from pollution visible so far.
+
+\- Ends
+
+---
+
+### 3 killed, 15 students injured as school van collides with lorry in Bengal's Nadia
+*Anupam Mishra · general*
+
+Three people, including two schoolchildren, were killed and 15 students injured after a school van collided with a lorry at the Debagram-Katwa crossing in West Bengal's Nadia district on Wednesday morning.
+
+The deceased children have been identified as Liza Khatun (6) and Sadek Sheikh (9). The school van driver, Mithun Sheikh (45), also died in the accident.
+
+Following the collision, several students were rushed to Debagram Rural Hospital for treatment. Those in critical condition were shifted to Shaktinagar District Hospital, where the two children were declared dead.
+
+The accident comes amid a series of incidents in West Bengal's Paschim Bardhaman district, where four workers died after allegedly inhaling carbon monoxide at a private steel plant in Durgapur on Tuesday night.
+
+### 4 WORKERS DIE IN DURGAPUR GAS LEAK
+
+The four workers were carrying out maintenance work at the Shyam Steel Industry when they were exposed to carbon monoxide following a gas leak, an officer of the Coke Oven police station said.
+
+According to BJP MLA Chandra Sekhar Banerjee, six workers had entered equipment used for pollution control when the leak occurred. Four died, while two others were hospitalised.
+
+Banerjee said Chief Minister Suvendu Adhikari had contacted him following the incident and held a conference call with nine MLAs from Paschim Bardhaman to discuss the situation.
+
+He said the compensation package for the families of the deceased had been increased from Rs 14.5 lakh, which was previously provided in cases of accidental deaths at industrial sites, to Rs 20 lakh. The package also includes a job for one family member of each deceased worker and an additional Rs 50,000 to meet household expenses.
+
+The Durgapur tragedy comes days after an explosion at the Chinakuri underground coal mine in the same district, which has claimed at least 42 lives.
+
+\- Ends
+
+With agency inputs
+
+---
+
+### 9 labourers found dead at Odisha home, suffocation from generator fumes suspected
+*Ajay Nath · general*
+
+At least nine labourers from Nayagarh district were found dead inside a rented house in a village of Odisha's Kandhamal district early Wednesday, with police suspecting that they may have died after inhaling exhaust fumes from a generator running inside the premises.
+
+The workers, including some masons, were engaged in construction work in the area and had rented the house for accommodation, according to sources.
+
+Police suspect that the workers were asleep when they inhaled the generator's exhaust fumes and suffocated. However, the exact cause of death is yet to be officially established.
+
+Following information about the incident, senior police officers, including Kandhamal Superintendent of Police Ramendra Prasad, reached the spot.
+
+The SP said the identities and addresses of the deceased, as well as the circumstances surrounding their deaths, would be established through a detailed investigation.
+
+Odisha Chief Minister Mohan Charan Majhi expressed grief over the deaths and announced financial assistance of Rs 4 lakh each to the next of kin of the deceased.
+
+He also ordered an inquiry at the Revenue Divisional Commissioner level to ascertain the circumstances surrounding the incident. The Chief Minister directed officials to conduct a detailed investigation and take strict action against those found responsible.
+
+Meanwhile, Chief Secretary Anu Garg is reviewing the incident in detail on the Chief Minister's instructions.
+
+\- Ends
+
+---
+
+### 'Zomato, Swiggy Looting Customers': Raghav Chadha Flags Hidden Fee Trend By Food Delivery Apps, Demands Transparency
+*Vani Mehrotra · general*
+
+Raghav Chadha has accused Zomato and Swiggy of burdening customers with hidden fees and restaurants with high commissions, demanding transparency in pricing and algorithms.
+
+[Read full article](https://www.news18.com/india/raghav-chadha-zomato-swiggy-hidden-charges-restaurant-commissions-ws-l-10479733.html)
+
+---
+
+### Congress' UP Bucket List Includes Seats SP Won In 2022, Saharanpur Remains Bone Of Contention
+*Apoorva Misra · general*
+
+The Congress has, on record, sought Saharanpur as part of its proposed seat-sharing arrangement with the SP, complicating talks between the allies
+
+[Read full article](https://www.news18.com/india/congress-up-bucket-list-includes-seats-sp-won-in-2022-saharanpur-remains-bone-of-contention-ws-kl-10479728.html)
+
+---
+
+### Samsung reveals Exynos 2700, chip that will power Galaxy S27 in 2027
+*Kazi Nasir · general*
+
+Samsung has officially unveiled the Exynos 2700, its next-generation flagship smartphone processor that could power select Galaxy S27 models next year. The new chipset promises up to 33 per cent faster graphics and AI performance, along with a 19 per cent improvement in CPU performance. Samsung this time has also focused on power efficiency and heat management, two areas that could make a difference during long gaming sessions and other demanding tasks.
+
+### Exynos 2700 brings faster gaming and AI performance
+
+Built on Samsung's second-generation 2nm process, the Exynos 2700 retains a 10-core CPU but comes with a redesigned core arrangement. It now features two Ultra cores, compared to one in its predecessor. Samsung claims the new CPU delivers up to 19 per cent better performance and up to 38 per cent improved power efficiency over the Exynos 2600.
+
+Graphics are handled by the new Xclipse 970 GPU, which promises up to 33 per cent better performance and 40 per cent improved power efficiency. It also supports Samsung's Exynos Neural Super Sampling 2.0 (ENSS 2.0), an AI-powered technology designed to improve game visuals and frame rates.
+
+The improvements are not limited to gaming. The chip's neural processing unit (NPU) is said to offer up to 33 per cent faster performance and up to 50 per cent better power efficiency for agentic AI tasks. In simple terms, this could help future Galaxy phones handle more demanding AI features without using as much power.
+
+The Exynos 2700 also supports camera sensors of up to 320 megapixels, 8K video recording at 30fps and 8K video playback at 60fps. It is compatible with LPDDR5X RAM, UFS 4.1 and UFS 5.0 storage, and displays with up to 4K resolution at 120Hz.
+
+### Samsung is also trying to keep the chip cooler
+
+One of the biggest questions around Exynos processors has been heat. Samsung is addressing this with a new Side-by-Side packaging design, which places the processor and RAM next to each other instead of stacking them vertically. The company claims this reduces thermal resistance by up to 20 per cent compared to the Exynos 2600.
+
+This could help Galaxy S27 phones maintain performance during demanding activities such as gaming, multitasking and video editing. However, real-world tests will tell us how much of a difference the new design actually makes.
+
+Samsung has also announced the Exynos Modem 2700, which supports AI-assisted signal processing and direct satellite connectivity. The modem is up to 16 per cent smaller than its predecessor, while adding support for newer satellite communication standards.
+
+The Exynos 2700 is already in mass production. Samsung has not confirmed the Galaxy S27 models that will use it, but reports suggest the chip could feature in select models in markets such as Europe and South Korea, while other regions may get Snapdragon-powered versions.
+
+\- Ends
+
+---
+
+### India-Bangladesh Border Fencing: West Bengal Makes Land Available For 118 Km Stretch Under New BJP Government
+*Swarajya Staff · politics*
+
+The Bharatiya Janata Party (BJP)-led West Bengal government under Chief Minister Suvendu Adhikari has made approximately 760.52 acres of land available for fencing a 118.16 km stretch of the India-Bangladesh international border since assuming office in May 2026.
+
+The figures were disclosed by Union Minister of State for Home Affairs Nityanand Rai in a written reply in the Lok Sabha on Tuesday (22 December).
+
+West Bengal shares a 2,216.70 km international border with Bangladesh, of which 1,655.53 km has been completely fenced, while the remaining 561.17 km, accounting for approximately 25.3 per cent of the state's international boundary, remains unfenced.
+
+The Centre said efforts are underway to resolve issues affecting fencing along the remaining stretches, expedite construction and deploy appropriate technological solutions in areas where conventional fencing is not feasible.
+
+The latest figures come nearly seven months after the Suvendu Adhikari-led government approved the transfer of land to the Border Security Force (BSF) for border fencing during its first Cabinet meeting on 11 May.
+
+On 20 May, the state government formally began handing over land to the BSF, starting with a 27 km stretch of the international border.
+
+Speaking on Tuesday (22 December), Adhikari said that his government had handed over almost all the land required by the BSF for border fencing within six months of coming to power.
+
+Land acquisition, riverine terrain and concerns raised by residents of border villages have been among the challenges affecting the completion of fencing along West Bengal's international boundary.
+
+The Ministry of Home Affairs further informed Parliament that Rs 4,519.51 crore has been allocated for Border Infrastructure and Management Works during the 2026-27 financial year.
+
+Of this allocation, Rs 1,037.265 crore has been released for infrastructure and management works along the India-Bangladesh border.
+
+The ministry clarified that no separate funds have been earmarked exclusively for border fencing in West Bengal.
+
+However, budgetary provisions have been made for securing stretches where conventional fencing is feasible as well as areas requiring alternative technological solutions.
+
+The completion of border fencing, alongside the deployment of surveillance infrastructure and technological solutions, is intended to strengthen border management and curb illegal cross-border movement and smuggling.
+
+---
+
+### Widespread snow, rain, dense fog as western disturbances begin to roll
+*Vinson Kurian · business*
+
+Snow dusts the Flatirons rock formations in Boulder, Colorado, US December 22, 2026. REUTERS/Mark Makela | Photo Credit: Mark Makela
+
+A strong system over Punjab, two more incoming ones and moisture-laden winds are set to trigger an extended spell of winter weather, with heavy rain and snowfall in the hills, thunderstorms over the plains and dense to very dense fog across northern and eastern India into early next week
+
+Winter is gathering momentum across North India, with three western disturbances, one already influencing the region and two more approaching from West Asia, lining up to bring an extended spell of rain, snowfall, thunderstorms and dense fog.
+
+The India Meteorological Department (IMD) expects the weather to intensify from Friday, with widespread precipitation over the hills of North-West India and adjoining plains continuing into the early days of next week.
+
+## First system already in
+
+The first and closest disturbance was positioned on Wednesday morning as a potent cyclonic circulation over Punjab and adjoining Himachal Pradesh. A second system was approaching as a trough over north-west Afghanistan, while a third, apparently the deepest and strongest of the three, extended from central Iran all the way down to the north-west Arabian Sea, east of Yemen and the Horn of Africa.
+
+The third system is expected to encounter changes in its depth and intensity as it approaches the Indian subcontinent. How much of its present strength it retains, however, remains to be seen. With successive systems approaching, the weather pattern points to an active winter spell across North India, with the western Himalayas facing the prospect of substantial snowfall, the adjoining plains receiving rain and thunderstorms, and fog continuing to disrupt conditions across northern, eastern and north-eastern India well into next week.
+
+## Moisture to fuel rain, snow
+
+The disturbances are being reinforced by circulation and trough features at lower levels. A cyclonic circulation lay over south Haryana, with a trough extending from north Punjab across the circulation, Rajasthan and Gujarat to the north-east Arabian Sea. South-westerly winds associated with these systems are expected to transport moisture, providing the necessary fuel for snowfall over the mountains and rainfall over the adjoining plains.
+
+Further east, cyclonic circulations were positioned over central Assam and east Bangladesh. A lower-level trough extended from north Bihar to the circulation over east Bangladesh through the hills of West Bengal. These features could interact with the incoming western disturbances, helping extend precipitation and fog activity across eastern and north-eastern India even as the main weather action unfolds over the North-West.
+
+## Hills likely to bear the brunt
+
+The most sustained precipitation is expected over Jammu and Kashmir, Himachal Pradesh and Uttarakhand. Jammu and Kashmir are likely to receive isolated to scattered rain or snow on Wednesday and Thursday, before the activity becomes fairly widespread to widespread over the four days beginning Friday. Himachal Pradesh is expected to follow a similar progression, with isolated to scattered precipitation on Thursday and fairly widespread to widespread activity over the following four days.
+
+Uttarakhand is likely to receive isolated to scattered rain or snow for three days beginning Thursday, with fairly widespread to widespread precipitation expected over three days from Sunday. The intensity could be considerable in places. Jammu and Kashmir are likely to experience isolated heavy rain or snowfall on Friday, Saturday and Sunday, with very heavy precipitation possible on Saturday. Himachal Pradesh could receive isolated heavy rain or snowfall for three days from Friday, while Uttarakhand is likely to see isolated heavy precipitation on Sunday.
+
+## Rain, thunderstorms for plains
+
+The adjoining plains will also come under the influence of the disturbances. Punjab is likely to receive isolated to scattered rainfall on Wednesday, followed by fairly widespread to widespread rainfall for five days from Friday. Haryana and Chandigarh could see scattered to fairly widespread rainfall for three days from Friday. Uttar Pradesh and East Rajasthan are likely to receive isolated to scattered rainfall for four days beginning Saturday.
+
+The disturbances could also trigger hailstorms. Isolated hailstorm activity is likely over Punjab and West Rajasthan on Friday and Saturday, extending to Haryana, Chandigarh and East Rajasthan on Saturday. Punjab could also receive isolated heavy rainfall on Saturday and Sunday.
+
+## Dense fog to persist
+
+Fog will remain another major feature of the evolving winter weather, with several states likely to experience dense to very dense conditions over the coming days. In the North-West, dense fog is likely in isolated pockets of Punjab, Haryana, Chandigarh and Delhi on Wednesday. It could return to some parts on Sunday, with dense to very dense fog expected in some areas on Monday and Tuesday.
+
+West Uttar Pradesh is likely to experience dense to very dense fog in many parts on Wednesday, with the intensity and coverage easing to isolated pockets on Thursday and Friday. East Uttar Pradesh could see dense to very dense fog in many parts through Saturday and in some parts on Sunday. Dense fog is likely to persist in isolated pockets on Monday and Tuesday.
+
+## Extends to East India
+
+Bihar is also likely to experience foggy conditions. Dense fog is expected in some parts on Wednesday, while dense to very dense fog could develop in many areas on Thursday and Friday. Isolated pockets are likely to remain affected by dense fog for five days from Friday.
+
+The fog belt will extend well beyond the Indo-Gangetic plains. Dense fog is likely over Himachal Pradesh and Arunachal Pradesh through Thursday; Assam and Meghalaya, and Nagaland, Manipur, Mizoram and Tripura through Friday; West Bengal and Sikkim through Sunday; and Odisha through Tuesday. Rajasthan could experience dense fog for three days from Sunday.
+
+## Cold-day compounds chill
+
+The combination of fog, precipitation and reduced sunshine could sustain cold-day conditions across parts of the hills of North-West. Jammu and Kashmir and Ladakh are likely to experience isolated cold-day conditions for three days from Friday. Himachal Pradesh could see cold-day conditions on Friday and Monday, with severe cold-day conditions on Saturday and Sunday. Uttarakhand is likely to experience isolated cold-day conditions on Saturday, followed by severe cold-day conditions for three days beginning Sunday.
+
+Published on December 23, 2026
+
+
+---
+
 ## 22 December 2026
 
 ### Cyberattack alert grips Bangladesh, 34 banks suspend apps and internet banking
