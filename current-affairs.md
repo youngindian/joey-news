@@ -1,3 +1,682 @@
+## 24 December 2026
+
+### Centre Receives 13 Applications For Consent Managers To Help Citizens Control Use Of Their Personal Data
+*Swarajya Staff · politics*
+
+The Centre has received 13 applications from entities seeking registration as Consent Managers under the Digital Personal Data Protection (DPDP) Act, 2023, as part of its efforts to establish a unified digital ecosystem that gives citizens greater control over their personal data.
+
+The Ministry of Electronics and Information Technology (MeitY) has also launched a dedicated online portal to facilitate the application and registration of Consent Managers.
+
+Union Minister of State for Electronics and Information Technology Jitin Prasada shared the information in the Lok Sabha on Wednesday (23 December), according to a government statement issued on Thursday (24 December).
+
+The Consent Manager framework envisages a common digital platform through which individuals will be able to grant, review, modify and withdraw consent for the processing of their personal data by different organisations, without having to approach each organisation separately.
+
+Citizens will also be able to access records of their consent-
+
+To qualify for registration as a Consent Manager, an entity must be incorporated in India, have a minimum net worth of Rs 2 crore and possess adequate financial, technological and operational capabilities.
+
+Applicants must also demonstrate the integrity of their senior management, maintain independence from organisations processing personal data and put in place safeguards against conflicts of interest.
+
+Registered Consent Managers will be required to develop interoperable platforms that comply with the standards prescribed by the Data Protection Board, while implementing technical and organisational safeguards to protect users' privacy.
+
+Significantly, the framework prohibits Consent Managers themselves from accessing or reading personal data shared through their platforms.
+
+The initiative forms part of the operationalisation of the DPDP Act, 2023, which seeks to protect individuals' digital personal data while enabling its processing for lawful purposes.
+
+**Please click here to add** _**Swarajya**_ **as your preferred and trusted news source on Google**
+
+---
+
+### Astra, Rudram And 114 Rafales, India's Rs 3.25 Lakh Crore Fighter Deal Enters Final Lap: Report
+*Arun Dhital · politics*
+
+India could sign a Rs 3.25 lakh crore agreement with France for 114 Rafale fighter jets by March, with most of the fleet to be built domestically by Dassault Aviation and the Tata Group, _Firstpost_ has reported, citing sources.
+
+Price talks are expected to wrap up in the first half of January. The deal would then need clearance from the Cabinet Committee on Security.
+
+France would supply 18 twin-seat jets ready to fly, the first of them within three years of signing. The other 96 would be made in India, with deliveries starting in 2032. Hyderabad is the likely site for final assembly, though approvals are awaited.
+
+The Indian Air Force would also gain freedom to fit homegrown weapons such as the Astra and Rudram missiles without going to Dassault each time. The arrangement stops short of full source code access, and integration would still require testing and certification.
+
+Other French firms are expected to join through Indian partners. The report pairs Safran with Hindustan Aeronautics Limited, Thales with the Mahindra Group and MBDA with Larsen & Toubro.
+
+With a proposed maintenance and overhaul facility included, the Indian share of the work could reach 80 per cent.
+
+**Please click here to add** _**Swarajya**_ **as your preferred and trusted news source on Google**
+
+---
+
+### Sensex down 600 points: Why no Santa rally on Dalal Street this Christmas
+*Sonu Vivek · general*
+
+Christmas is usually associated with cheer, but Dalal Street has had little reason to celebrate this December. The much-awaited Santa Claus rally has struggled to take off, with benchmark indices facing repeated bouts of selling even as domestic investors step in to absorb the pressure. Rising global borrowing costs, a strong US dollar, persistent inflation, expensive crude oil and uncertainty over foreign investor flows have combined to keep sentiment cautious.
+
+The weakness has become more visible in the final week before Christmas. On Thursday, December 24, the BSE Sensex was trading at 82,413.35, down 551.98 points or 0.67%, at around 11:10 am. The NSE Nifty 50 was down 177.55 points or 0.70% at 25,348.45.
+
+The Sensex has fallen around 1,241 points, or 1.48%, from its December 18 close of 83,654.40. The Nifty has shed around 380 points, or 1.48%, from its December 18 closing level of 25,728.55.
+
+The latest decline comes after a difficult run for Indian equities. The benchmarks had already snapped their two-week winning streak in the previous week, while selling pressure intensified again on December 21 and 22. Although markets recovered some ground on December 23, the gains proved short-lived.
+
+What makes the weakness interesting is that it is not being driven by one single development. Even when crude prices eased and global equities recovered, Indian markets struggled to attract sustained buying. The seasonal optimism associated with a year-end rally has been overshadowed by concerns over the global interest rate outlook, foreign fund flows and the domestic inflation trajectory.
+
+Here are the five key reasons why Santa has struggled to find his way to Dalal Street.
+
+### FIIs HAVE TURNED CAUTIOUS, AND BUYING HAS SLOWED
+
+Foreign institutional investor (FII) activity has been one of the biggest factors influencing the direction of Indian equities this month. While foreign investors returned to Indian shares during the middle of December, their buying momentum weakened sharply towards the end of the month.
+
+According to FII-DII cash market data, FIIs were net sellers of around Rs 2,810 crore in December up to December 23. In comparison, domestic institutional investors (DIIs) were net buyers to the tune of approximately Rs 35,952 crore during the same period.
+
+The daily figures show how quickly foreign investor sentiment changed. FIIs were net buyers in each of the five trading sessions between December 14 and December 18, purchasing shares worth a cumulative Rs 10,393 crore.
+
+However, the trend reversed sharply in the following sessions. FIIs sold equities worth Rs 9,429.67 crore on December 21 and another Rs 2,534.31 crore on December 22. Their combined net selling over these two sessions stood at nearly Rs 11,964 crore.
+
+On December 23, foreign investors returned to marginal buying, with net purchases of just Rs 14.33 crore. This was hardly enough to indicate a meaningful return of foreign buying interest.
+
+The figures suggest that while December began with some improvement in foreign investor participation, the recent selling has wiped out those gains and pushed their month-to-date cash market position marginally into the red.
+
+Domestic institutions, meanwhile, have continued to provide support. Their net purchases of nearly Rs 35,952 crore in December have helped absorb a large part of the foreign selling and prevented a sharper correction.
+
+However, this does not necessarily mean that the market can sustain a rally. Domestic buying can cushion declines, but a consistent return of foreign investment is important for a stronger and more durable recovery, particularly in heavyweight stocks.
+
+The slowdown in foreign participation is also linked to the year-end holiday season, when trading activity typically becomes thinner. With several global markets operating on shortened schedules, institutional investors are less inclined to take aggressive positions.
+
+Dr V K Vijayakumar, Chief Investment Strategist at Geojit Investments Limited, said foreign investors were largely in holiday mode, with net buying of only Rs 14 crore on December 23.
+
+He said that since domestic institutions had sufficient funds and were absorbing significant selling, a sharp market decline appeared unlikely. However, he expects equities to consolidate in a narrow range in the near term.
+
+### FED'S RATE OUTLOOK MAKING GLOBAL MONEY EXPENSIVE
+
+One of the biggest reasons investors are staying cautious is the changing outlook for US interest rates.
+
+Markets had hoped that easing inflation would give the US Federal Reserve room to reduce borrowing costs. However, the latest inflation numbers have complicated that expectation.
+
+US headline Personal Consumption Expenditures (PCE) inflation rose 3.8% year-on-year in November, compared with expectations of 3.7%. Core PCE inflation, which excludes food and energy, stood at 3.4%, also above market expectations.
+
+The readings have reinforced expectations that the Federal Reserve could raise interest rates again in January 2027. Reuters reported that market pricing put the probability of a January rate hike at around 85%.
+
+This matters for emerging markets such as India because higher US interest rates make dollar-denominated assets more attractive. When investors can earn relatively higher returns on US government bonds, the incentive to take risks in emerging markets can weaken.
+
+The movement in US Treasury yields reflects this concern. The 10-year US government bond yield has remained around or above 5%, while the 30-year yield has also moved higher.
+
+For Indian equities, elevated US yields create two challenges. First, they can encourage foreign investors to shift money towards US assets. Second, they increase the cost of capital globally, making investors more selective about the valuations they are willing to pay for stocks.
+
+Vijayakumar has also flagged elevated US bond yields and a strong dollar as important near-term headwinds for Indian markets. He said the US 10-year yield was around 5.02% and the dollar index was above 106.
+
+The possibility of another rate hike by the Federal Reserve is therefore an important reason why investors have been reluctant to chase a year-end rally.
+
+### STRONG DOLLAR, WEAK RUPEE ADD TO INDIA'S PROBLEMS
+
+The strength of the US dollar has emerged as another pressure point for Indian markets.
+
+The dollar index has been hovering around 106, close to its highest levels in nearly two years. A stronger dollar makes emerging market currencies more vulnerable and can encourage foreign investors to move towards dollar-based investments.
+
+The Indian rupee has also faced pressure. It closed at 92.8450 against the US dollar on December 23, after briefly touching 93. The currency had weakened by around 1% over six sessions, according to Reuters.
+
+This is particularly important for India because the country imports a large share of its crude oil requirements. A weaker rupee makes oil imports more expensive in domestic currency terms, even when international crude prices remain unchanged.
+
+It also increases the cost of imported raw materials, machinery and other inputs for companies. This can put pressure on corporate margins and make it harder for businesses to pass on higher costs to consumers.
+
+For foreign investors, a weakening rupee also reduces the returns they earn when converting Indian investments back into dollars.
+
+This creates a difficult combination for equities: foreign investors face currency-
+
+### INFLATION IS MAKING THE RBI'S JOB MORE DIFFICULT
+
+Domestic inflation has added another layer of uncertainty for investors.
+
+India's retail inflation rose to 6.17% in November 2026, up from 6.09% in October. This took inflation above the RBI's upper tolerance limit of 6% for the second consecutive month.
+
+Food inflation was even higher, at 9.04% in November, according to the Ministry of Statistics and Programme Implementation.
+
+The persistence of inflation is significant because it limits the RBI's room to ease monetary policy. If inflation remains above the central bank's tolerance band, expectations of interest rate cuts could weaken and the possibility of tighter monetary conditions could return.
+
+Higher interest rates can affect companies and consumers by increasing borrowing costs. They can also make equities less attractive relative to fixed-income investments.
+
+Rate-sensitive sectors such as banking, automobiles and real estate are particularly vulnerable to changes in interest rate expectations.
+
+Investors are therefore watching not just the direction of inflation but also how the RBI responds to it in the coming months.
+
+For the market, the concern is that inflationary pressures at home and expectations of tighter monetary policy in the US are emerging at the same time.
+
+Crude oil has been another major reason why Indian markets have struggled to find direction this month.
+
+Brent crude prices climbed above $90 per barrel and briefly moved beyond $93, driven by concerns over supply disruptions and geopolitical tensions in the Middle East.
+
+The rise was particularly uncomfortable for India because higher oil prices can increase the import bill, put pressure on the rupee and feed into domestic inflation.
+
+There was some relief on Wednesday, December 23, when Brent crude fell sharply after US President Donald Trump played down the prospect of imminent military action against Iran.
+
+However, the relief has not been enough to change the broader picture. Brent crude was still trading around $89.90 per barrel at 11:14 am on December 24.
+
+The concern is not limited to the direct impact of oil prices. Higher crude can increase transportation, logistics, manufacturing and packaging costs, putting pressure on several sectors.
+
+This is also why oil-sensitive sectors and companies with limited pricing power can come under pressure when crude prices remain elevated.
+
+For India, the combination of expensive oil and a weaker rupee is particularly uncomfortable because it can increase imported inflation and complicate the Reserve Bank of India's policy decisions.
+
+### GLOBAL MARKETS HAVE RECOVERED, BUT D-STREET HASN'T
+
+The weakness in Indian equities is also interesting because global markets have shown signs of recovery.
+
+US stocks advanced on Wednesday, with the Dow Jones Industrial Average rising 0.65%, the S&P 500 gaining 0.82% and the Nasdaq Composite advancing 1.14%.
+
+Asian markets also traded largely higher on Thursday after the US and China extended their trade truce by six months, offering some relief to investors concerned about trade tensions.
+
+However, the global recovery has not removed concerns around inflation, interest rates and technology valuations.
+
+Uncertainty surrounding US restrictions on advanced semiconductor exports to China and the possibility of retaliatory restrictions on rare earth minerals have continued to create volatility in technology stocks.
+
+There are also concerns about whether the enormous investments being made in artificial intelligence infrastructure will generate sufficient returns. This has kept investors selective about technology companies and their valuations.
+
+Indian IT stocks have felt some of this pressure. The Nifty IT index was down 1.25% on Thursday morning, while the Nifty Midcap IT and Telecom index declined 1.61%.
+
+The weakness in IT stocks is important because they are heavyweight constituents of the benchmark indices. Concerns about global technology spending and demand from US clients can affect earnings expectations for Indian IT companies.
+
+So, even when global markets recover, Indian equities may not necessarily follow if domestic investors are dealing with their own combination of foreign fund outflows, currency weakness and inflation concerns.
+
+### WHAT IS HAPPENING ON DALAL STREET ON CHRISTMAS EVE?
+
+The latest market data shows that selling is not restricted to a handful of heavyweight stocks.
+
+At around 11:10 am on December 24, the Sensex was down 551.98 points or 0.67% at 82,413.35, while the Nifty was down 177.55 points or 0.70% at 25,348.45.
+
+Among Sensex constituents, IndiGo was one of the few notable gainers, rising 1.78%. NTPC advanced 0.46%, while Shriram Finance, Kotak Mahindra Bank and Power Grid also traded higher.
+
+On the other hand, Bharti Airtel fell 2.40%, Tech Mahindra declined 2.30%, while Adani Ports and Hindustan Unilever lost 1.93% each. ITC was down 1.28%, while Infosys and HCL Technologies also traded lower.
+
+The sectoral picture was largely negative. The Nifty FMCG index declined 1.47%, followed by the Nifty IT index, which fell 1.25%. The Nifty Auto index was down 1.09%, while the Nifty Realty index declined 1.05%.
+
+The Nifty Midcap 50 and Nifty Midcap 100 fell 0.48% and 0.52%, respectively. Even the Nifty Smallcap 100 was down 0.09%.
+
+This indicates that the selling pressure has spread beyond the benchmark indices, although the declines in smaller stocks were relatively limited.
+
+The market's inability to hold on to gains despite some improvement in global sentiment shows how cautious investors have become.
+
+### CAN THE SANTA CLAUS RALLY STILL ARRIVE?
+
+The absence of a strong year-end rally does not necessarily mean that the broader outlook for Indian equities has turned negative. However, investors may have to wait for a clearer improvement in global and domestic conditions before confidence returns.
+
+Foreign institutional investor activity will remain important. A sustained return of FII buying, rather than a few isolated sessions of inflows, could provide the market with stronger support.
+
+Crude oil prices will also be closely watched. A sustained decline in Brent towards $80 per barrel could ease concerns around India's import bill, inflation and the rupee.
+
+The direction of the US dollar and Treasury yields will be equally important. If global borrowing costs remain elevated and the dollar continues to strengthen, emerging markets could struggle to attract fresh foreign capital.
+
+At home, investors will look for signs that inflation is moderating and that corporate earnings can support current market valuations. Expectations surrounding long-term capital gains tax reforms in the Union Budget and the December-quarter earnings season could also provide fresh triggers.
+
+Vijayakumar believes investors should avoid reacting to every near-term market movement and instead watch how these factors develop in the New Year.
+
+He said large-cap banking stocks, pharmaceuticals, healthcare, stock exchanges and select defence companies were showing resilience and could be relatively better placed during periods of market weakness.
+
+For now, the market is dealing with a combination of expensive global money, a strong dollar, inflation concerns and uncertain foreign flows. Until some of these pressures ease, the seasonal optimism around Christmas may struggle to translate into a sustained rally on Dalal Street.
+
+_**(Disclaimer: The views, opinions, recommendations, and suggestions expressed by experts/brokerages in this article are their own and do not reflect the views of the India Today Group. It is advisable to consult a qualified broker or financial advisor before making any actual investment or trading choices.)**_
+
+\- Ends
+
+---
+
+### Why developing India's 5th-gen fighter jet is a race against time
+*Sandeep Unnithan · general*
+
+The headquarters of the Aeronautical Development Agency (ADA) in Vimanapura, Bengaluru, has a display for special visitors. The quadrangular atrium has neatly arranged displays of line replaceable units (LRUs), sensors, electronics, avionics and wing segments – all the indigenous technologies the DRDO laboratory has developed for fighter jets over four decades – the Light Combat Aircraft (LCA) Tejas Mark 1, the Mark 1A, and the LCA Mark 2. This display is critical to understanding why spiral development is so critical to indigenous defence aerospace capability. Technologies developed for the LCA Tejas Mark 1 in the early 2000s will be carried forward to the Tejas Mark 2 Medium Weight Fighter (MWF), which is expected to make its maiden flight next year. In turn, technologies developed for the Mark 2 will feed into the early variants of the Advanced Medium Combat Aircraft (AMCA). The DRDO laboratory is expected to build the AMCA in partnership with an industrial consortium in the 2030s.
+
+In December 2026, India placed its biggest aerospace bet on the private sector when the Defence Ministry selected a consortium led by Bharat Forge to manufacture flying prototypes of the Advanced Medium Combat Aircraft (AMCA) fighter jet – five flying prototypes and one structural test specimen.
+
+The Bharat Forge-led consortium, which includes public sector BEML and Data Patterns, beat out two other partnerships led by Tata Advanced Systems Ltd (TASL) and Larsen & Toubro to build prototypes of the fifth-generation AMCA Mark 1.
+
+### WHY INDIA NEEDS FIFTH-GEN FIGHTERS?
+
+A fifth-generation fighter aircraft uses stealth technologies to make a 25-tonne aircraft appear the size of a small bird on radars. These aircraft are designed to penetrate enemy airspace guarded by ground-based air defence systems and fighter interceptors. Because they are not easily detected, these fighters have what is called 'first-look, first-shot, first-kill' capability – the ability to fire at the enemy before they are spotted.
+
+This comes through engines powering the aircraft at supersonic speed without lighting afterburners, angles on its structure that reflect radar away from the point of origin, serpentine air intakes which hide the engine face, parallel edges and planar surfaces aligned to scatter radar waves and weapons hidden in internal bays and not carried on external hard points.
+
+As is commonly believed, the jump from a fourth- to fifth-generation fighter jet aircraft is far steeper than the transitions in the previous four generations. This is the reason the US, China and Russia are the only countries to have inducted fifth-generation fighters into squadron service. The IAF plans to acquire eight squadrons of the Mark 1 variants of the aircraft, which will enter service in the mid to late 2030s.
+
+Meanwhile, geostrategic pressures will continue to build on the air force. The IAF has a 28% shortfall in its sanctioned strength of 42 fighter squadrons – 29 squadrons as on date. It has to contend with growing numbers of fifth-generation fighters being inducted by China and, eventually, its ally Pakistan.
+
+### BUILDING A STEALTH FIGHTER FROM SCRATCH
+
+Fighter aircraft are an important part of a seamless network of networked ground- and space-based sensors, radars and missiles to deal with enemy threats. "But can we afford to wait a decade for the AMCA to enter service?" asks Major General GD Bakshi (retired).
+
+The first phase of the AMCA project has strict deadlines for prototype development. BEML CMD Shantanu Roy announced on December 6 that the first prototype would roll out in 2029 and the fifth in 2033. These AMCA Mark 1 design prototypes will be powered by the GE-414 engines. The Mark 2 variants will be powered with stealthy engines developed separately by a HAL-Safran consortium. These engines will enable the aircraft to supercruise – fly at supersonic speeds without using non-stealthy afterburners.
+
+The biggest challenge will be building the aircraft itself, the engines and integrating them. Though only a shell, the prototypes will have the fifth-generation aircraft's stealthy external features. ADA has developed nearly 70% of the avionics for the prototypes.
+
+"To make a prototype in 30 months, I feel, is rather ambitious," said Air Commodore CD Balaji, former director, ADA, who developed the LCA's naval variant.
+
+This is because the partners will have to convert ADA's AMCA design into what is called design for manufacture and assembly – build the jigs and fixtures to produce prototypes of the fifth-generation jet.
+
+This aircraft construction equipment will be installed at ADA's proposed Rs 15,803 crore integration, development and flight- testing hub for the AMCA.
+
+Located over 100 km west of Bengaluru, the facility is planned across roughly 650 acres near the Sri Sathya Sai airport, with plans including a 10,000-foot runway extension and a surrounding aerospace manufacturing facility.
+
+The AMCA's frames, spars and ribs will be machined from aluminium and titanium and composite skins will be laid up on moulds and cured in autoclaves. Thousands of components will be brought in and assembled here to build the prototypes. The trouble is, the facility is still under construction. Defence Minister Rajnath Singh laid the foundation stone for this facility on May 15, 2026.
+
+Both the AMCA prototypes and its assembly line will be built simultaneously. This is because the government approves aircraft prototype building and manufacturing facilities together. These were part of the Rs 15,000 crore program package approved by the Cabinet Committee on Security in March 2024.
+
+The AMCA program has been in the pipeline for 16 years, spending more time as paper proposals and air show models than as flying prototypes. The IAF floated its Air Staff Qualitative Requirements (ASQRs) in 2010, a few months before China's fifth-generation fighter, the Chengdu JF-20, flew for the first time.
+
+In 2018, an import option was removed when India exited the Russian PAK-FA fifth-generation fighter aircraft program. Then, unhappy over delays in the LCA project, the IAF wanted HAL out of the AMCA.
+
+India's AMCA program has been in the pipeline for 16 years
+
+### THE CHALLENGE WITHOUT HAL
+
+A five- year battle to keep HAL out of the program ended in 2025 when the Defence Ministry announced ADA would partner with the private sector. The trouble is, neither of the chosen consortium partners in December has ever built aircraft. Data Patterns, which co-developed the LCA's mission computers and avionics, is the only firm with experience in defence aerospace. Keeping HAL out of the fray presents its own challenges, say former ADA officials.
+
+"HAL and ADA are so tightly coupled that if there is something ADA doesn't know, HAL will know. But here, what ADA doesn't know, even the consortium will not know," says a former ADA head.
+
+The LCA was designed and built with seamlessly integrated teams, with HAL and the National Aerospace Laboratories (NAL) having full access to ADA's computer servers.
+
+Where the consortium scores, former DRDO officials said, is the tremendous flexibility they have in hiring specialists, which PSUs like HAL do not have. They can also buy outright companies with the requisite expertise.
+
+In a December 16 interview with BharatShakti Editor-in-Chief Nitin Gokhale, Bharat Forge CMD Baba Kalyani said he was hiring a team of around 40 specialists from HAL, ADA and DRDO who have worked on critical areas such as airframe design, avionics, aircraft systems and testing.
+
+Worryingly, there is still no sign of the larger program architecture that will drive the program. The Advanced Technology Vessel (ATV) program, working under the Prime Minister's Office and the National Security Adviser (NSA), built and delivered four nuclear-powered ballistic missile submarines (SSBNs) over 27 years. It achieved this through a unique project management team headed by the Navy, integrating the DRDO, Atomic Energy Commission and nearly 500 public and private sector companies.
+
+The AMCA prototype is only part of the fifth-generation aircraft story. India needs to develop the remaining technologies— 120 Kn engines, advanced radars and AI-driven sensor fusion capabilities — over the next decade to develop what will be the true Gen 5 aircraft, the AMCA Mark 2.
+
+The most critical of these technologies is the engine. The AMCA Mark 1 prototypes will be powered by twin GE 414 engines (which also equip the LCA Tejas Mark 2). The AMCA's 120 kN high-bypass engine will be developed as part of a joint venture between India's GTRE and France's Safran. The contract has yet to be signed. Even the most optimistic deadlines don't see AMCA Mark 2 aircraft prototypes flying before the late 2030s.
+
+India faces a long and painful road to developing its own fifth-generation fighter aircraft. There are no shortcuts to entering the rarefied club of nations self-sufficient in building fighter jets.
+
+\- Ends
+
+---
+
+### Monkeys huddle together to keep warm at Ayodhya railway station. Watch
+*India Today Trending Desk · general*
+
+## The video featured several snippets of monkeys sitting close together in groups, seemingly keeping each other warm at Ayodhya Dham railway station.
+
+Monkeys huddle together to keep warm at Ayodhya railway station (Photos: Deepak Kumar/Instagram)
+
+New Delhi,Dec 24, 2026 11:38 IST
+
+As temperatures dipped, a heartwarming sight unfolded at Ayodhya Dham railway station, where several monkeys were seen huddling together to keep warm. A video shared by Instagram user Deepak Kumar showed the animals seeking comfort in each other's company amid the cold weather.
+
+The video featured several snippets of monkeys sitting close together in groups, seemingly keeping each other warm. In one part, three to four monkeys, along with their babies, were seen hugging each other and settling down for a nap.
+
+At another spot inside the railway station, several more monkeys had gathered in a tight huddle, wrapping their arms around one another as they slept.
+
+The sight of the monkeys huddling together offered a glimpse of how the animals sought warmth and comfort during the chilly weather.
+
+With adults and babies snuggled up close, the groups appeared to make the most of each other's company as they rested.
+
+\- Ends
+
+---
+
+### Fog Alert: Goods Truck Loses Control, Traffic Jam Spills Over 2 Km Near Dadri | Delhi Fog News
+*News · general*
+
+| Dense fog disrupts traffic near the Luharli toll plaza in Greater Noida's Dadri. A goods truck loses control, triggering a traffic jam of over 2 kmThe incident falls under Dadri police station jurisdiction. @SmritiMishra22 @kritsween with more details. n18oc_indian18oc_breaking-news CNN-News18 is ...
+
+[Read full article](https://www.news18.com/videos/india/fog-alert-goods-truck-loses-control-traffic-jam-spills-over-2-km-near-dadri-delhi-fog-news-10481326.html)
+
+---
+
+### Gold Rate Today In Bhubaneswar, December 24: Check 24K, 22K And 18K Gold Prices In Odisha Cities
+*NDTV Profit News · general, business*
+
+Check today's 24K, 22K and 18K gold prices in Bhubaneswar and other major cities of Odisha, with daily changes and key factors affecting local rates.
+
+[Read full article](https://www.ndtvprofit.com/markets/gold-rate-today-bhubaneswar-december-24-12507010)
+
+---
+
+### India weighs easing pilot, fleet rules for new airlines: Report | Mint
+*Reuters Published · industry, economy*
+
+India is considering easing rules on pilot recruitment, international flying and regional route obligations to encourage new airlines, according to two people familiar with discussions between government officials, as billionaire Gautam Adani weighs entering the airline business.
+
+The measures, along with others being considered, could lower entry barriers to India's fast-growing aviation market, where IndiGo and Air India control about 90% of domestic traffic, amid government concerns about the de facto duopoly and collapse of several airlines in recent years.
+
+The government is considering cutting the notice period for captains and first officers to 60 days after three years of service, the people said on condition of anonymity, making it easier for them to switch employers.
+
+India's aviation regulator prescribes notice periods of 12 months for captains and six months for first officers, although airlines can agree to shorter periods. Pilot associations have challenged the rules in court, with the litigation still unresolved.
+
+Another proposal would exempt new airlines from rules requiring them to serve less commercially attractive destinations until they induct 20 aircraft or complete three years of operations, the people said.
+
+The government is also considering easing a rule that requires airlines to deploy at least 20 aircraft on domestic routes before flying overseas, the people added, without specifying a new threshold.
+
+The changes could benefit the Adani Group, which is exploring a partnership with IndiGo co-founder Rakesh Gangwal to launch an airline, Reuters reported last week.
+
+In response to the report, flagship Adani Enterprises said on Monday that it was not currently "envisaging any material engagement" on the matter. It did not say whether talks had taken place.
+
+The details of the proposals, which have not been reported previously, are part of a regular sector-wide review that identified four major barriers to new airlines, the people said. The recommendations, put forward last month, will not be made public, the people added. It was unclear when the government would decide which ones to adopt.
+
+The civil aviation ministry and Adani Group did not respond to requests for comment about the recommendations.
+
+## EASING RESTRICTIONS
+
+Shorter notice periods could help new airlines recruit experienced pilots from established carriers, intensifying competition for crew already sought after by Gulf rivals.
+
+IndiGo and Air India group employ nearly 90% of the 11,394 pilots at six Indian airlines, according to government data from March. India said last year it would need 30,000 pilots over the next 15 to 20 years, with airlines having more than 1,700 aircraft on order.
+
+Prime Minister Narendra Modi's government said last year that it also wanted at least five airlines operating fleets of 100 or more planes.
+
+The government review warned that limited competition leaves India's aviation sector vulnerable and disruption at one major airline could affect air travel nationwide, the people said, such as IndiGo's cancellation of flights in December 2025 due to poor pilot roster planning.
+
+The government also proposed reserving up to 5% of take-off and landing slots at congested airports for new airlines, potentially requiring established carriers to surrender valuable peak-hour slots, Reuters reported last week.
+
+## HIGH COSTS, WEAK PROFITS
+
+The government is separately considering measures to reduce airlines' operating and financing costs, the two people said.
+
+Indian airlines lost an estimated $3.02 billion to $3.23 billion in the financial year ended March 2026, according to ratings agency ICRA, which expects losses to widen to $4.31 billion to $4.53 billion this year.
+
+Aviation fuel accounts for more than 40% of airlines' operating costs, with central excise duty of 11% and state taxes of up to 24% adding to the burden, the people said.
+
+The government is considering bringing aviation fuel under India's Goods and Services Tax regime and rationalising state and central fuel taxes.
+
+India's airline industry has struggled with high costs despite rapid passenger growth. Kingfisher Airlines, Jet Airways and Go First have collapsed over the past 15 years, while SpiceJet's recent suspension of flights has underscored the financial risks facing new entrants.
+
+---
+
+### 8th Pay Commission fitment factor analysis: Axis Bank estimates ₹3.8 lakh crore payout; Motilal Oswal sees ₹2.4L Cr cost | Mint
+*Sheetal Goel · economy*
+
+## Axis Bank estimates a cumulative payout of ₹3.8 lakh crore over FY28-FY29, while MOFSL sees an annual additional cost of ₹2.4-6.5 lakh crore, depending on assumptions. Axis expects implementation from October 2027, while MOFSL assumes an effective date of 1 January 2026, leading to arrears.
+
+8th Pay Commission fitment factor analysis: Axis Bank estimates ₹3.8 lakh crore payout; Motilal Oswal sees ₹2.4 lakh crore cost. (AI-generated image for representational purposes only)
+
+The 8th Pay Commission could increase the Centre’s salary and pension expenditure significantly, but the eventual fiscal burden will depend on the fitment factor and how the government adjusts dearness allowance (DA) and dearness relief (DR).
+
+Two recent reports by Axis Bank and Motilal Oswal Financial Services (MOFSL) present different estimates of the potential cost. Axis Bank estimates that the cumulative additional payout could reach ₹3.8 lakh crore over FY28 and FY29, assuming a fitment factor of 1.83.
+
+MOFSL, meanwhile, considers an annual additional fiscal cost of ₹2.4 lakh crore a reasonable central estimate, based on a fitment factor of 1.5 with DA/DR retained at 63%.
+
+## 8th Pay Commission implementation date
+
+The 8th Central Pay Commission, constituted in November 2025, will review salaries, allowances and pensions of central government employees and pensioners. It is expected to submit its recommendations by May 2027.
+
+Axis Bank expects implementation from October 2027 at the earliest. MOFSL, meanwhile, assumes that the revised pay structure will be effective from 1 January 2026, leading to arrears. It expects an announcement around the Union Budget in February 2027 or by the first half of 2027.
+
+The fitment factor, which determines revised basic pay, was 2.57 under the 7th Pay Commission. A higher fitment factor means a larger increase in salaries and pensions.
+
+## Axis Bank estimates ₹3.8 lakh crore payout under its base case
+
+Axis Bank has assumed a fitment factor of 1.83 for its base-case estimate, compared with 2.57 under the 7th CPC. The bank estimates that the 8th CPC could add around ₹3.8 lakh crore to the Centre's salary and pension expenditure over FY28 and FY29, equivalent to approximately 0.8% of GDP.
+
+Of this amount, around ₹1.7 lakh crore would be arrears, while the remaining ₹2.1 lakh crore would come from additional salary and pension payments. Axis Bank assumes that arrears would be paid in a 40:60 ratio across FY28 and FY29, with no arrears on allowances.
+
+However, the fiscal burden could rise sharply if the government approves a higher fitment factor. At a fitment factor of 2, cumulative payouts could reach ₹6.5 lakh crore, while a factor of 2.2 could push the amount to ₹9.7 lakh crore. In these higher-cost scenarios, the fiscal deficit could rise to 4.7% and 5% of GDP, respectively, in FY29.
+
+**Brokerage**
+
+**Fitment factor**
+
+**DA/DR assumption**
+
+**Estimated additional cost**
+
+**GDP impact**
+
+Axis Bank
+
+1.83
+
+Base case
+
+₹3.8 lakh crore (FY28-FY29 cumulative)
+
+0.8% cumulative
+
+Axis Bank
+
+2.0
+
+Higher fitment scenario
+
+₹6.5 lakh crore (cumulative)
+
+FY29 fiscal deficit: 4.7%
+
+Axis Bank
+
+2.2
+
+Higher fitment scenario
+
+₹9.7 lakh crore (cumulative)
+
+FY29 fiscal deficit: 5%
+
+Motilal Oswal
+
+1.5
+
+63%
+
+₹2.4 lakh crore (annual)
+
+0.6%
+
+Motilal Oswal
+
+2.0
+
+63%
+
+₹4.8 lakh crore (annual)
+
+1.1%
+
+Motilal Oswal
+
+2.28
+
+63%
+
+₹6.2 lakh crore (annual)
+
+1.4%
+
+Motilal Oswal
+
+2.28
+
+0%
+
+₹1.9 lakh crore (annual)
+
+0.4%
+
+Motilal Oswal
+
+2.57
+
+0%
+
+₹2.8 lakh crore (annual)
+
+0.6%
+
+Motilal Oswal
+
+2.86
+
+0%
+
+₹3.6 lakh crore (annual)
+
+0.8%
+
+Motilal Oswal
+
+3.5
+
+0%
+
+₹5.5 lakh crore (annual)
+
+1.3%
+
+Motilal Oswal
+
+3.83
+
+0%
+
+₹6.5 lakh crore (annual)
+
+1.5%
+
+\*Sources: Motilal Oswal Financial Services report titled _Could the Next Consumption Trigger Be Around the Corner?_; Axis Bank, _Living in Interesting Times: Annual Macroeconomic Outlook – India & the Global Economy_; Axis Bank's estimates are cumulative for FY28-FY29, while Motilal Oswal's figures are annualised additional fiscal costs for FY28.
+
+## Motilal Oswal estimates minimum annual cost at ₹2.4 lakh crore
+
+MOFSL's estimates focus on the annual additional fiscal cost of implementing the 8th Pay Commission. Its calculations cover 48.62 lakh central government employees and 68.71 lakh pensioners across different pay levels.
+
+The brokerage has considered multiple scenarios based on different fitment factors and whether the existing DA/DR of 63% is retained or reset to zero.
+
+If DA/DR continues at 63%, the estimated annual additional fiscal cost ranges from ₹2.4 lakh crore at a 1.5 fitment factor to ₹6.2 lakh crore at a 2.28 fitment factor.
+
+If DA/DR is reset to zero, the annual cost could range from ₹1.9 lakh crore to ₹6.5 lakh crore, with fitment factors ranging from 2.28 to 3.83.
+
+_Disclaimer: The fitment factors and payout estimates are based on brokerage assumptions and have not been approved by the government._
+
+### About the Author
+
+Sheetal Goel
+
+Sheetal Goel is a Content Producer at Livemint, where she covers corporate developments, personal finance, business trends, markets, and SEBI-
+
+---
+
+### BJP Top Brass Backs Bhajan Lal Sharma Amid Rajasthan Leadership Buzz, Keeps Watch On ‘Dissent’
+*Apoorva Misra · general*
+
+The speculation gained attention following the panchayat poll setback and reports of internal differences
+
+[Read full article](https://www.news18.com/india/bjp-top-brass-backs-bhajan-lal-sharma-amid-rajasthan-leadership-buzz-keeps-watch-on-dissent-ws-l-10481279.html)
+
+---
+
+### 'Great Pride For Country': Ashwini Vaishnaw Says India Is Now World's Second Largest Cargo Carrying Railway
+*Vaishnavi Mishra · general, business*
+
+The national transporter expects to move more than 1,700 million tonnes this year. It currently operates about 9,200 cargo trains daily, Vaishnaw said.
+
+[Read full article](https://www.ndtvprofit.com/india/great-pride-for-country-ashwani-vaishnaw-says-india-is-now-worlds-second-largest-cargo-carrying-railway-12507142)
+
+---
+
+### 'Will Call Out What Is Wrong': Priyanka Gandhi Counters Akhilesh Yadav's Objection To 'Gaddar' Remark
+*Vani Mehrotra · general*
+
+Priyanka Gandhi says Congress will call out wrongdoing as she responds to Akhilesh Yadav's objection to the 'gaddar' remark against INDIA bloc allies.
+
+[Read full article](https://www.news18.com/india/priyanka-gandhi-will-call-out-what-is-wrong-akhilesh-yadav-gaddar-remark-india-bloc-row-ws-l-10481280.html)
+
+---
+
+### Scripbox Wealth Managers files IPO papers with Sebi via confidential route
+*PTI · business*
+
+##### GOLD   125,651.00
+
++ 1,379.00
+
+##### SILVER   149,765.00
+
++ 2,094.00
+
+##### GOLD   125,651.00
+
++ 1,379.00
+
+1.  Home 
+2.  Markets 
+
+## The digital wealth management platform has opted for the confidential pre-filing route, keeping details of the proposed issue size and structure undisclosed. Scripbox manages over ₹22,000 crore in assets.
+
+Updated - December 24, 2026 at 11:26 AM.
+
+Scripbox Wealth Managers, a digital wealth management platform, has filed draft papers with markets regulator Sebi for an initial public offering (IPO) using the confidential route.
+
+The company has opted for the confidential pre-filing route, which allows issuers to submit draft offer documents to Sebi for review without immediately making them available in the public domain.
+
+Under this mechanism, companies can receive regulatory feedback on their proposed IPO documents before filing an updated draft red herring prospectus for public disclosure.
+
+In a public notice on Thursday, the company said it filed "the pre-filed draft red herring prospectus with Sebi and the stock exchanges... in relation to the proposed initial public offering of its equity shares on the main-board of the stock exchanges".
+
+The proposed issue size, structure and other IPO details were not disclosed in the public notice.
+
+Scripbox manages assets worth over Rs 22,000 crore for around 60,000 active client families as of September 30, 2026.
+
+Founded more than a decade ago by Atul Shinghal and Sanjiv Singhal, the company offers wealth management services across mutual fund distribution, registered investment advisory (RIA) and portfolio management services (PMS).
+
+Its platform combines an in-house research team, data-driven asset allocation and personalised wealth management services.
+
+The filing comes amid heightened activity in the country's primary market, with a growing number of firms opting for the IPO route to tap investor interest.
+
+Published on December 24, 2026
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+---
+
+### Kanpur delivery agent shot dead after late-night altercation, 2 accused arrested
+*India Today News Desk · general*
+
+## The victim, Himanshu Verma, was a third-year B.Sc. student who had joined a Zepto store in Kanpur as a part-time delivery agent barely a week earlier.
+
+Kanpur Zepto delivery executive shot dead after midnight altercation. (FIle Photo)
+
+Kanpur,Dec 24, 2026 11:22 IST
+
+A 25-year-old quick-commerce delivery executive was shot dead after an altercation outside a store in Kanpur, news agency Press Trust of India reported on Thursday, citing police.
+
+Two men, including the suspected shooter, were arrested within hours after an exchange of fire with police. Both suffered bullet injuries to their legs, Commissioner of Police Raghubir Lal told PTI.
+
+The victim, Himanshu Verma, was a third-year B.Sc. student who had joined a Zepto store as a part-time delivery executive barely a week earlier.
+
+Police said Himanshu was sitting with his friend Aditya Verma outside the Zepto store on Kalpi Road in the Fazalganj area around midnight on Wednesday when five people, including a woman, arrived on two motorcycles.
+
+An argument then broke out between the two groups.
+
+According to a complaint filed by Himanshu's father, Hari Om Verma, the group assaulted the two friends before one of the accused, identified as Sujal, allegedly shot Himanshu in the back of the head. His colleagues took him to a private hospital, where doctors declared him dead.
+
+Lal told PTI that 18 police teams were formed under Deputy Commissioner of Police (Central) Atul Kumar Srivastava to trace the suspects. During a search, the accused allegedly fired at a police team, which returned fire and injured two of them.
+
+Police identified the arrested men as Sujal Gautam, 24, and Dhruv Gautam, 21, both residents of Fazalganj. Two illegal locally made pistols, cartridges and a scooter allegedly used in the crime were recovered from them.
+
+Srivastava said an initial interrogation suggested that the killing followed a minor altercation while the group was eating and drinking. Police suspect Sujal fired the fatal shot.
+
+Police are investigating the exact motive behind the killing, while the two suspects remain under arrest after suffering leg injuries during the exchange of fire.
+
+\- Ends
+
+---
+
+### MCX Zinc: On a corrective rally
+*BL Research Bureau · business*
+
+Zinc prices have moved up in the past week. The Zinc Futures contract traded on the Multi Commodity Exchange (MCX) touched a low of ₹339.25 on Wednesday last week and has risen back well from there. The contract is currently trading at ₹362 per kg.
+
+## Outlook
+
+The broader trend is down. The rise in the past week looks like a corrective bounce. The contract has risen well above a key resistance level of ₹358. This gives some relief. The region between ₹358 and ₹356 will now act as a good support zone.
+
+The short-term picture looks positive. The MCX Zinc Futures contract has potential to see a rise towards ₹375-₹380 in the coming weeks.
+
+The contract has to fall below ₹356 in order to come under pressure again. If that happens, a fall to ₹345 can be seen.
+
+## Trade Strategy
+
+Traders can go long now at ₹362. Accumulate on dips at ₹359. Keep the stop-loss at ₹352. Trail the stop-loss up to ₹365 as soon as the contract goes up to ₹369. Revise the stop-loss up to ₹370 and ₹375 when the price touches ₹374 and ₹377 respectively. Exit the long positions at ₹380.
+
+Published on December 24, 2026
+
+
+---
+
 ## 23 December 2026
 
 ### Important days and dates 2027: Month-wise list of national and international days
