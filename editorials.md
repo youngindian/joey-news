@@ -1,8 +1,171 @@
 # Editorials
 
-_Last updated: 2026-12-23 07:42 UTC_
+_Last updated: 2026-12-24 07:46 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
+
+## 24 December 2026
+
+### Address supplies: On November data from the core sectors
+*The Hindu · Editorial*
+
+November data from India’s nine core sectors, which largely represent its industrial base, reveal a sharp slowdown. Growth more than halved from October’s 11.6% to 4.5%. However, an April-November assessment shows that cumulative growth more than doubled to 5.9%, compared with 2.4% in the corresponding period last year. The slowdown was broad-based, with growth contracting in four sectors, while it moderated in four sectors; refinery products were the exception. Coal output growth fell to 5.1% from 23.1% in October, while electricity growth almost halved to 12.1% from 23.4%. Fertilizer output fell by 20.5%, marking its ninth consecutive month of contraction. Cement output shrank 3.2%, its first contraction since August 2024. While cement has a weight of about 4% in the index and fertilizers about 3%, their weakness has wider implications. The decline in fertilizer production reflects supply-side constraints linked to disruptions due to the U.S.-led war against Iran, including those affecting natural gas and other key inputs. Cement’s contraction, meanwhile, may partly be a reflection of the festive calendar. Both are vital to labour-intensive construction, infrastructure and agriculture. Despite having the smallest weight among the nine core sectors, the protracted contraction in fertilizer output is worrying. It risks adding to pressure on agricultural costs and, in turn, food prices, particularly after El Niño-related rainfall deficits. The disruption has also added to the government’s fertilizer subsidy burden. Measures to augment domestic production will help, but natural gas remains a critical input, and India’s substantial dependence on imported LNG leaves producers exposed to external supply disruptions. The contraction in natural gas output, at 11%, and in crude oil, at 4.3%, underlines the weakness in domestic energy production.
+
+As India seeks to diversify its oil and gas imports, it must also explore farming methods that sustain output while reducing dependence on chemical fertilizers. While November’s core-sector performance may lack lustre, the broader industrial fundamentals remain reasonably strong. Gross fixed capital formation grew 10.4% in the second quarter of FY27. Manufacturing capacity utilisation, at 76.3% in the first quarter, was also higher than in the previous quarter. The Reserve Bank of India’s two successive rate increases have taken the repo rate to 6%, an attempt to tame rising inflation. Yet, the problem appears less demand-led than rooted in supply-side bottlenecks. The government must focus on securing key inputs — crude oil and natural gas, semiconductor chips for industries such as electric vehicles, and solar cells for the expanding renewables sector.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/address-supplies-on-november-data-from-the-core-sectors/article71849121.ece)
+
+---
+
+### The Union Budget — keeping fiscal arithmetic on track
+*The Hindu · Opinion*
+
+The 2027-28 Union Budget is due to be presented in about six weeks from now. GDP and fiscal data have become available for the first six and seven months of 2026-27, respectively. In the first half of 2026-27, real and nominal GDP growth rates are estimated at 7.9% and 11.4%, respectively. The Reserve Bank of India (RBI) estimates real GDP growth for the full year at 7.5%. Consumer Price Index (CPI) and Wholesale Price Index (WPI) inflation rates have averaged 4.9% and 10.4%, respectively, in the first eight months. For the full year 2026-27, the RBI has estimated CPI inflation at 5.3%, while the median estimate for WPI inflation in the RBI’s Professional Forecasters’ Survey (December 2026) is 10%. Given these trends, implicit price deflator (IPD)-based inflation could be close to 4.5% in 2026-27. Accordingly, nominal GDP growth could be in the range of 12.3%-12.5%. It is nominal GDP growth that is important for the fiscal aggregates.
+
+The nominal GDP for 2025-26 in the 2022-23 base series at ₹345.4 lakh crore is lower than that in the 2011-12 base series at ₹357.1 lakh crore. Even if a nominal growth of 12.5% is applied to this floor level, the estimated 2026-27 nominal GDP at ₹388.5 lakh crore turns out to be lower than the level of ₹393 lakh crore assumed in the Budget for 2026-27.
+
+Utilising the Controller General of Accounts (CGA) data, Centre’s gross tax revenues (GTR) buoyancy in the first half of 2026-27 is estimated at only 0.5, which is low. During the first seven months of 2026-27, the corporate income tax (CIT) and customs duties grew at 17.7% and 27.7% respectively, thereby ensuring an overall GTR growth of 7.8%. Taxes that have recorded unduly low growth or a contraction in the first seven months of 2026-27, compared with the corresponding period of 2025-26, include Union Excise Duties, which contracted by 21.1%, and Goods and Services Tax (GST), which grew by only 2.7%. Personal income tax (PIT) also recorded low growth of 5.2%. Tax performance has thus been uneven.
+
+The expectation is that after the discontinuation of the GST compensation cess in September 2025, buoyancy of GST may increase as the base magnitude October 2025 onwards would become lower. These writers estimate the GTR buoyancy for 2026-27 at 0.8 and the corresponding GTR growth at 10%. Accordingly, the Centre’s gross and net tax revenues are estimated at ₹44.3 lakh crore and ₹28.9 lakh crore, respectively. Adding non-tax revenues and non-debt capital receipts at an estimated ₹8.3 lakh crore, these writers have non-debt receipts estimated at ₹37.2 lakh crore for 2026-27.
+
+At the lower nominal GDP magnitude of ₹388.5 lakh crore in 2026-27 in the 2022-23 base series, the budgeted fiscal deficit target of 4.3% of GDP would amount to about ₹16.8 lakh crore which is a shade lower than the budgeted amount of ₹17 lakh crore. If this lower target is to be realised, total expenditure will have to be contained to ₹54lakh crore. The Government of India’s capital expenditure in the first seven months has amounted to ₹7 lakh crore. The budgeted amount for the full year is ₹12.2 lakh crore. If this target is to be met, given the estimated non-debt receipts, revenue expenditure to the extent of ₹41.8 lakh crore can be financed, marginally higher than the budgeted magnitude of ₹41.3 lakh crore. This would provide for a growth of 14.3% of capital expenditure and 9% of revenue expenditure in 2026-27 as against a budgeted increase of 11.5% and 6.6%, respectively, over the 2025-26 revised estimates. Due to the pressure of global crude prices and the adverse impact of El Niño, some additional subsidies may have to be accommodated under revenue expenditure. The final outcome of fiscal deficit would depend on the additionality that may have to be provided on this account with respect to revenue expenditure. The assessment of these writers is that the fiscal deficit target may be met, although there could be a small slippage.
+
+[Read full article](https://www.thehindu.com/opinion/lead/the-union-budget-keeping-fiscal-arithmetic-on-track/article71849828.ece)
+
+---
+
+### A check on unlawful policing
+*Deccan Herald · Editorial*
+
+The Karnataka High Court’s observation that citizens may record police personnel who misbehave with the public is an important check on the arbitrary use of power. Quashing a criminal case against Pradeep V Roopreja, Justice V Srishananda held that there is no legal restriction on photographing or videographing misconduct by police officers.
+
+The case arose in May 2019, when Roopreja visited the Kalasipalya police station in Bengaluru to enquire about his seized scooter. Following a confrontation with Inspector M Shivakumar, he was booked under Section 353 of the Indian Penal Code for using criminal force to deter a public servant from discharging official duty. Roopreja had attempted to record the altercation.
+
+The court noted that the scooter had not been parked illegally, and the inspector could not identify any legal provision authorising its seizure.
+
+The order builds on earlier judicial pronouncements. In 2022, the Nagpur Bench of the Bombay High Court, in Ravindra Shitalrao Upadyay v. State of Maharashtra, quashed an FIR under the Official Secrets Act, holding that a police station is not a prohibited place and that even a secret video-recording of proceedings there does not constitute an offence under the Act.
+
+The Himachal Pradesh High Court has similarly held that merely recording an incident involving police is not a criminal offence. The Kerala Police Act expressly prohibits officers from preventing citizens from lawfully recording police actions. However, assaulting officers, damaging property, or physically obstructing official duty can attract criminal liability.
+
+The Sunday Story | Preventive law and the policing of dissentThis protection assumes greater significance in light of the Supreme Court’s 2020 order in Paramvir Singh Saini v. Baljit Singh, mandating CCTV cameras in police stations, with audio-video recording and adequate storage.
+
+The rulings matter for personal liberty because they help shift the balance of power inside police stations, where citizens often struggle to challenge official accounts. Such recordings can help prevent retaliatory prosecution, expose unlawful conduct, and preserve evidence of arbitrary action. They also reinforce that police stations are public institutions, not spaces beyond scrutiny. Knowing that an interaction can be recorded can encourage restraint and adherence to lawful procedure.
+
+However, implementation remains patchy, with non-functional cameras and unavailable footage undermining accountability. Citizen recordings, therefore, provide an additional safeguard when institutional mechanisms fail.
+
+Citizens should not have to depend entirely on evidence controlled by the very authorities whose conduct they question. Meaningful public scrutiny of police stations is essential to protecting individual liberty and strengthening public trust in law enforcement.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/a-check-on-unlawful-policing-4265651)
+
+---
+
+### Old allegation, renewed offensive
+*Deccan Herald · Editorial*
+
+A Delhi court’s direction to the police to register a First Information Report (FIR) against Sonia Gandhi over the inclusion of her name in New Delhi’s electoral rolls in 1980, before she obtained Indian citizenship, may be seen as the law taking its due course.
+
+Sonia Gandhi acquired Indian citizenship on April 30, 1983. The complaint says the Congress leader’s name was entered in the electoral rolls based on false documents in 1980, deleted in 1982, and re-entered later.
+
+Charges relating to cheating, forgery of records, providing false information, and criminal conspiracy have been invoked, and an investigation is underway.
+
+If there is conclusive evidence of fraudulent means used to secure her voting rights in the country, Sonia Gandhi may be held accountable. But until such evidence emerges, the ongoing campaign against her will remain a targeted political attack.
+
+It has not been proven that Sonia Gandhi submitted Form 6, the prescribed form for voter enrolment. Notably, her name was later deleted from the voter list and re-entered only after she obtained citizenship. Petitions demanding an investigation into the issue have been dismissed by courts in the past.
+
+The matter has been revived after 46 years without fresh evidence. Doubts have also been raised about the veracity of a voters’ list featuring Sonia Gandhi’s name in it, which is in circulation.
+
+Bid to defame 'demolished': Congress shares 1982 news report on Sonia Gandhi's name deletion from voter rollA 1982 media report said her name was “inadvertently” included in the electoral rolls and later deleted following a request from the Prime Minister’s residence. The Prime Minister was Indira Gandhi.
+
+The Congress has accused the ruling Bharatiya Janata Party (BJP) of making a brazen attempt to defame its leader. The BJP has said the Congress leader committed vote chori by making a false claim to enrol herself as a voter, while her party has continued to raise serious charges of voter list manipulation against the Election Commission of India (ECI) and the BJP.
+
+The two are not comparable, given that the questions raised against the ECI are backed by the evidence of millions of wrong deletions from and additions to the voters’ lists. The central government has a record of using investigative agencies against Opposition leaders to harass them. It has also pushed legal cases against these leaders.
+
+The cases and investigations often persist without a resolution. They are primarily used to besmirch adversaries with the expectation that some mud will stick. The campaign against Sonia Gandhi has the markings of such harassment.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/old-allegation-renewed-offensive-4265652)
+
+---
+
+### Can AI help save the climate, or will it keep the oil flowing?
+*Deccan Herald · Opinion*
+
+For a brief time, the climate world was awash in optimism about artificial intelligence. What if AI could help humanity do what it hadn't managed on its own: slash planet-warming emissions and solve climate change once and for all?
+
+Tech giants like Google projected that AI could help avoid as much as one-tenth of global greenhouse gas emissions, the main driver of climate change, by 2030. Researchers gushed at the prospect of helping to get more clean energy onto the power grid. Sam Altman, OpenAI's CEO, described a future of AI-driven triumphs like "fixing the climate."
+
+But it has become clear, amid AI's explosive growth, that the technology in the short term is having an opposite effect. Data centers' gargantuan appetite for electricity is triggering a rapid expansion of fossil-fuel-burning power plants, generating more planet-warming greenhouse gases.
+
+And experts point to what is potentially an even bigger climate threat: AI is making it faster and cheaper to produce the oil and gas that drive global warming. Companies like Exxon Mobil, Saudi Aramco and Occidental Petroleum have said AI is rapidly transforming their operations, improving their profitability and making it easier to spot new oil and gas prospects and also run thousands of wells with minimal human intervention.
+
+"It's shocking the speed that this is flowing through each department," said Kenneth Dillon, a senior vice president at Occidental Petroleum, in a call with investors last month.
+
+India has the solar, but can it power the AI boom?All of this leads to the question: Will a technology promoted as helping the planet ultimately put it at deeper risk?
+
+The Risk: Accelerating Oil
+
+AI is quickly becoming "a tool to produce more oil faster, quicker and cheaper," said Holly Alpine, a former Microsoft employee who now studies how the fossil fuel industry is using AI to ramp up oil and gas production. "We need to look at what the impacts are, and ask: Do they align with climate science and a safe future?"
+
+Alpine had spent nearly a decade at Microsoft working on batteries and renewable energy before moving to the company's data center community development team, where she grew frustrated, she said, watching the company market AI tools to oil companies like Exxon to help them produce more oil at lower costs.
+
+Those deals ran counter to Microsoft's pledges to fight climate change, she said.
+
+She and her husband, who also worked for Microsoft, left the company in 2024 and pivoted to research. Their paper, published in the Nature journal npj Climate Action, estimated that AI-driven changes could increase net carbon dioxide emissions by as much as 1.8 billion tons, or 4.8% of the world's energy-related emissions.
+
+Their work, in conjunction with independent researchers and a Purdue professor, projected that AI would drive up annual carbon dioxide emissions, largely because of increased fossil fuel drilling. They also calculated that the expansion of renewable energy sources such as solar and wind would need to be four to five times as large as fossil fuel gains simply to break even.
+
+The figure dwarfs current emissions from data centers. It also easily outweighs the projected emissions benefits from AI's potential use in improving the efficiency of electrical grids or renewable energy.
+
+The fossil fuel industry is already full of examples of major producers using AI to drive down the cost of exploration and increase production.
+
+Energy giants and major tech firms are teaming up to use AI to tap oil reservoirs once deemed too expensive or difficult to drill. Exxon Mobil is deploying automated rigs and more than 40 new technologies to increase its production in the American Southwest, one of the world's biggest oil-producing regions. Saudi Aramco, which has invested tens of billions of dollars in computing, says AI technology can double its productivity.
+
+Meanwhile, tech providers are pitching their services to oil producers. Nvidia says its AI computer models run as much as 100 times faster than traditional oil- and gas-field simulations, and Microsoft is marketing its AI services to fossil fuel projects across Africa. And Amazon Web Services advertised in a 2018 brochure that its tools could double the amount of oil a company could potentially drill from an oil field, and cut per-barrel costs.
+
+An Amazon spokesperson said the document no longer reflected how the company describes its energy work. The company, along with Microsoft and Nvidia, emphasized that AI is helping cut emissions and support clean energy.
+
+Nvidia said, for example, that its AI technology was being used to integrate used batteries from electric vehicles into power systems. Microsoft's AI tools, meanwhile, are helping existing power lines carry more clean electricity, while Amazon's AI helps utilities keep wind turbines running, the companies said.
+
+Of course, the AI boom is still young, and how the technology reshapes global energy markets remains uncertain. Jon Marsh Duesund, a partner at Rystad Energy, an energy advisory and research firm, cautioned that some of the oil industry's projections were overblown.
+
+How much oil and gas the world burns will depend primarily on the pace at which power grids shift to clean energy, and how quickly automobile owners switch to electric vehicles, he said, not on drilling efficiency alone. "You can achieve, let's say, 20% cost savings by doing things smarter and faster using the latest AI tools," he said. But if a major disruption, like war, hits, "all your savings are just out the window anyhow."
+
+Alpine noted that, with roughly 80% of the world's energy coming from fossil fuels, the early AI momentum has tilted heavily toward oil and gas. Still, she said, the technology is not preordained to favor fossil fuels.
+
+"Pull that lever on an oil field, and it helps the oil field produce," she said. "Pull it on a wind farm, it does help that wind farm produce more."
+
+The Rewards: Spotting Problems Faster
+
+Despite the energy risks, AI is driving some positive environmental uses.
+
+The technology is being used to spot wildfires by using remote cameras, and to track at-risk species deep in forests. Its algorithms can scan weather patterns to help issue early warning of dangerous storms, and climate scientists are using bots to carry out experiments they could never do on their own.
+
+AI's ability to sift through reams of satellite data is helping to speed up the identification of leaks of methane, a planet-warming superpollutant. The United Nations says that since 2024 this capability has delivered an emissions benefit equivalent to removing 24 million cars from the road.
+
+By tailoring predictions about consumer demand for electricity, AI can also help power grids use less energy. It can analyze weather forecasts and cloud cover, for example, to maximize use of solar energy and limit when fossil-fuel-burning power plants must be cranked up.
+
+That might ultimately emerge as AI's biggest climate benefit, some experts say, by shrinking the demand for fossil fuels. Nicholas Stern, a British economist, said he remains "very optimistic" about the potential of AI to drive significant emissions cuts. But "the challenge of making that happen is deep and difficult," said Stern, who is the chair of the Grantham Research Institute on Climate Change and the Environment at the London School of Economics and Political Science.
+
+In a best-case scenario, AI could eventually lead to breakthroughs on fusion energy or in developing cost-effective ways to pull carbon dioxide out of the atmosphere. But at the moment, most of AI's climate uses are relatively small scale.
+
+Future in the Balance
+
+Whether AI ultimately slows or speeds up climate change may depend on how governments regulate it.
+
+A study led by researchers at Imperial College London and published this week in Nature Climate Change found that AI could push cumulative global carbon dioxide emissions 11% higher by 2040 than a baseline without AI, if rapid growth in the technology maintains its current trajectory.
+
+However, the researchers said, if regulatory or industrial policies were to steer AI toward climate goals, those emissions could trend 1.4% lower. For example, they said, that could include setting strict efficiency standards and renewable-energy mandates for data centers, or steering AI toward energy-saving uses such as optimizing heating, cooling and electricity use in buildings.
+
+For now, "the downsides are significantly larger," said Hamish Beath, a climate scientist at the Centre for Environmental Policy, Imperial College London, who led the study. "I definitely see AI as a risk to emissions."
+
+The short term is critical. To hold warming below 2 degrees Celsius, or 3.6 degrees Fahrenheit, compared with preindustrial times, as nations have pledged, emissions would need to fall 24% by 2035, according to the United Nations.
+
+Yet the world remains far from hitting that goal. Emissions of planet-warming greenhouse gases remain close to record levels. "There's a huge premium on emissions reductions as soon as possible," said John Sterman, a professor at the Massachusetts Institute of Technology who has written about the climate impact of the technology. "And AI right now is moving us in the wrong direction."
+
+This article originally appeared in The New York Times.
+
+[Read full article](https://www.deccanherald.com/opinion/can-ai-help-save-the-climate-or-will-it-keep-the-oil-flowing-4263974)
+
+---
 
 ## 23 December 2026
 
@@ -14,6 +177,17 @@ B.R. Ambedkar, the Constitution’s principal architect, was clear that its guar
 In recent years, talented directors, including Pa. Ranjith, Mari Selvaraj and Vetrimaaran, have unflinchingly depicted caste hierarchy and lived reality in rural Tamil Nadu and elsewhere, questioning social injustice and caste privilege in several films. Whether cinema can change entrenched social attitudes is an open question as caste-based discrimination and violence remain endemic in much of the State. But honest portrayal is a step in the right direction towards change. Ambedkar warned that constitutional morality “is not a natural sentiment. It has to be cultivated”. Constitutional morality cannot be achieved by decree or legal instruments alone. It needs a civil society willing to confront reality and build fraternity among people who continue to identify themselves by irrational birth markers. And art and cinema are part of that work. It is imperative that the CBFC confines itself to certifying films within the bounds set by the Constitution and the Cinematograph Act, rather than wielding its scissors on notions of propriety that override guaranteed freedoms.
 
 [Read full article](https://www.thehindu.com/opinion/editorial/all-in-a-name-on-the-cbfc-and-the-film-makkal-kavalan/article71845230.ece)
+
+---
+
+### Competent care: on the High Court and the Maharashtra homoeopathic (Amendment) Act
+*The Hindu · Editorial*
+
+In striking down Sections 2-5 of the Maharashtra Homoeopathic Practitioners’ and Maharashtra Medical Council (Amendment) Act 2014, the Bombay High Court has sought to bar Bachelor of Homoeopathic Medicine and Surgery (BHMS) graduates from registering to practise allopathy on the back of the one-year certificate course in modern pharmacology. Even if the High Court has allowed respondents time to appeal, the intervention is effectively a referendum on the need for reasonable limits on State innovation vis-à-vis health-care delivery. Citing an acute shortage of MBBS doctors in rural primary health centres, Maharashtra had enacted the Act to allow BHMS holders to acquire permission to practise allopathic medicine without an MBBS degree. But since the Indian Medical Association challenged the Act’s constitutionality later that year, the matter has snowballed, even as around 900 BHMS graduates have since completed the requirements to prescribe allopathic drugs. In reply to Maharashtra’s subsequent argument that the course was a public health measure, the High Court was right to apply the doctrine of pith and substance to hold that the State was really determining the qualifications that sufficed to practise modern medicine, and intruding on Parliament’s power under the Seventh Schedule. This said, disposing the matter on competence means the challenges under Articles 14 and 21 remain open.
+
+Maharashtra has around 0.9 lakh homoeopathy practitioners and, in March 2022, 1.7 lakh registered allopathy doctors, who are more available in urban areas. A year on, the National Health Mission reported that 32% of contractual medical officer posts and 17% of community health officer posts were vacant. Maharashtra had reasoned that BHMS students’ instruction in modern pharmacology and research methods, supplemented by clinical experience, could equip homoeopathic practitioners to provide limited services — a contestable hypothesis as homoeopathy has consistently failed independent scientific and clinical tests. Prescribing medicines also requires more than just pharmacological knowledge. While the certificate course includes some clinical training, independent assessments of the graduates’ diagnostic competence have proved hard to locate. Maharashtra is not wrong to mull the idea of distributing the responsibility of delivering evidence-based health care between all qualified practitioners, but it should, within the framework of central legislation, design schemes to include specific competency assessments and a programme to track patient outcomes, and interrogate its failings. A new cadre will not address the unattractive employment conditions, deficient infrastructure, and feeble career prospects that continue to deter health-care professionals from serving in rural India.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/competent-care-on-the-striking-down-of-the-maharashtra-homoeopathic-amendment-act/article71849141.ece)
 
 ---
 
@@ -42,6 +216,50 @@ On the ground, however, much remains the same. Studies (such as the Common Cause
 Improvements in recruitment would help, as would better training. At present, neither appears to be a front-and-centre priority. In 2023-24, just 1.34% of total police expenditure went towards training. Too many training institutions struggle with inadequate resources, relying on ad hoc instructors, fossilised curricula and an absence of constitutional conditioning that could help strip away historical inherited prejudices and stereotypes.
 
 [Read full article](https://www.thehindu.com/opinion/lead/a-democratic-state-needs-a-democratic-police/article71846083.ece)
+
+---
+
+### DC Edit | Can Singur’s 2nd Act Reverse Bengal’s Economic Decline?
+*Deccan Chronicle · Editorial*
+
+Eighteen years after Tata Motors was forced to abandon its Nano car manufacturing project at Singur, West Bengal is making another attempt to put itself on India’s automobile manufacturing map. The BJP government has approved a Rs 45,000-crore investment proposal from the JSW Group, which includes setting up an electric-vehicle manufacturing facility, an industrial park, and allied infrastructure in Singur.This development is as much a political statement as an economic one. While it represents the BJP’s attempt to undo the legacy of an agitation that catapulted its bete noire Mamata Banerjee to power, it also reaffirms the new government’s commitment to the development narrative.Chief minister Suvendu Adhikari, who himself rose to prominence through the anti-land acquisition agitation at Nandigram, is spearheading the industrial revival of Singur. His government’s decision to purchase land at mutually acceptable prices instead of resorting to compulsory acquisition — a route used by the erstwhile Left Front government — suggests that the lessons of the past have not been entirely lost on West Bengal politicians. The significance of Singur, however, must be viewed against the larger canvas of West Bengal’s economic decline. Kolkata, once the commercial and industrial capital of India, has steadily ceded ground to Mumbai, Delhi, Bengaluru, Hyderabad and Chennai. A study by the Economic Advisory Council to the Prime Minister shows that West Bengal’s contribution to India’s GDP fell from 10.5 per cent in 1960-61 to 5.6 per cent in 2023-24. Its per capita income, which was 27 per cent above the national average in 1960-61, fell to 83.7 per cent of the national average in 2023-24.The state accounted for a mere 0.4 per cent of India’s foreign direct investment inflows in 2023-24. According to Niti Aayog’s Fiscal Health Index 2026, its debt stood at around 38 per cent of its GSDP, with interest payments consuming a fifth of its revenue receipts. These figures underscore the limitations of a development model excessively dependent on government expenditure rather than private capital formation.Nearly a third of its children below five years in the state suffer from stunting. However, Bengal’s relatively strong social indicators provide a foundation for economic resurgence, but sustainable improvements in living standards require greater wealth creation and remunerative employment.The biggest challenge before the BJP government is to replace the alleged rent-seeking model of governance, characterised by complaints of syndicate raj, cut money and political interference in commercial activity, with genuine ease of doing business. The BJP government, therefore, must introduce transparent land transactions, time-bound statutory clearances, contractual sanctity, predictable taxation and freedom from political extortion.If the BJP government is serious about restoring Kolkata’s numero uno position in India’s economic landscape, it must make Singur the beginning of a systemic transformation rather than merely a monument to its political victory. The ultimate vindication of Singur will come not when the first electric car rolls out of the factory, but when investors — both from the country and abroad — no longer require extraordinary assurances to invest in Bengal.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-can-singurs-2nd-act-reverse-bengals-economic-decline-2016791)
+
+---
+
+### DC Edit | Goodbye, America’s Last Cowboy
+*Deccan Chronicle · Editorial*
+
+How would cinema history describe Clint Eastwood because he was such a unique figure as a self-made movie star, a wilful filmmaker and a rebel in both those roles, winning Oscars for his work behind the camera but not one for acting. How does a laconic actor, who made his stare and his few words on screen so iconic as to lend the genre of westerns and cops-and-criminals an exceptional flavour, go on to handle the most sensitive themes like romantic dramas as a director?For someone so unconventional, his body of work was phenomenal, stretching to more than 100 films and shining in roles as the tough guy and anti-hero, from the wild West to the battlefield and crime-ridden streets of America. Starting out in life as the son of an itinerant workman looking for a job during the Great Depression, Eastwood triggered continuous conversations about the role of violence, endearing himself to the authoritarian while spooking the liberals and the left.He was, however, no auteur. He explained himself and his movies best in saying that he viewed filmmaking not as an “intellectual sport’ but an “emotional craft.”
+
+Before becoming a renowned director, he had excelled not only as a tough-talking cowboy but also a self-willed cop, even a bad or dirty one, in which he uttered the all-time iconic lines of cinema dialogue — “Do I feel lucky?” and “Go ahead, make my day:” as he taunted a petty criminal on the road with a Russian roulette kind of situation of one last bullet in Harry Calahan’s gun.If ‘Dirty Harry’ made waves and spawned sequels much as his early ‘Spaghetti’ westerns under Sergi Leone had done, he made movies like Unforgiven that became a talking point or the Bridges of Madison County that stirred the romance in the soul. As contemporaries would say of him, he was one for getting on with the job rather than talking about it. His cinematic drive was such that he acted till late into life and even killed himself to a hail of bullets in a role he played in a movie he himself directed for one last time.A Hollywood titan yes, a movie mogul no. He was a craftsman who threatened old shibboleths with new storylines and fables. His contributions to cinematic history also include Invictus in which he eulogised Nelson Mandela in a rugby story and Sully in which he recreated the aircraft landing in the Hudson without a single loss of life. His body of work will ensure he lives on forever in the minds of moviegoers and cineastes alike.
+
+Maybe there would never be a tough-soft guy like him ever in cinema, or in real life.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-goodbye-americas-last-cowboy-2016800)
+
+---
+
+### Anita Anand | Whether AI Brings Scarcity or Abundance Is All Up to Us
+*Deccan Chronicle · Opinion*
+
+A few weeks ago, a statement by the historian Yuval Noah Harari set me thinking.“This is the first time in history nobody has any idea what the world will look like in 10 years — what the job market will look like, what social relations will look like, et cetera,” wrote Harari on the social platform X (formerly Twitter). He was referring to the rise of artificial intelligence (AI), and its possible dominance and fallout in the future.Harari’s first bestselling book, Sapiens: A Brief History of Humankind (2011) is based on his lectures to an undergraduate world history class. His subsequent works examine themes of free will, consciousness, intelligence, happiness, suffering and the role of storytelling in human evolution.Harari’s books have received considerable commercial success since the publication of Sapiens, but his work has been criticised for sensationalism and speculation in academic circles. Barring academic circles, it may be useful to ask if the pronouncement that “it’s the first time in history that nobody has an idea of what the world will look like in 10 years”, could be correct. While AI represents a powerful technological shift, humanity has always faced uncertainty about the future. The real question is not whether AI will determine our fate, but whether we can govern it in a way that creates abundance rather than new forms of scarcity.When did humanity ever know what the next ten years would look like, starting with hunter gatherers?
+
+Fearing the future or being pessimistic about it, is also unhelpful. AI is a part of our...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/anita-anand-whether-ai-brings-scarcity-or-abundance-is-all-up-to-us-2016813)
+
+---
+
+### Ruchira Gupta | Pillay Centred Survivors in International Justice
+*Deccan Chronicle · Opinion*
+
+On October 21, 2009, I sat at a table at the United Nations in New York. Beside me were Navi Pillay, the UN High Commissioner for Human Rights, and Joy Ngozi Ezeilo, the UN Special Rapporteur on trafficking. We were briefing the press about an event the next day. I said something that made the room go quiet.There was a gap between what survivors wanted and the policies being written in their name. Survivors wanted accountability. They wanted us to confront demand. That meant asking who buys sex from trafficked women and girls, and who buys the labour of people forced to work. It meant following the money. Who arranges the sale? Who takes a cut? We had to hold buyers to account, along with the people and businesses that profit from exploitation.The next day, Navi hosted Giving Voice to Victims and Survivors of Human Trafficking. Secretary-General Ban Ki-moon opened the event. I moderated the panel. Four survivors spoke: Charlotte Awino, Buddhi Gurung, Kikka Cerpa and Rachel Lloyd. Navi called trafficking a violation of human rights. She asked the UN to hear what survivors had lived through and to take their recommendations seriously. That is why I am writing about her now, after she received the Nobel Peace Prize. I think of what she did as a judge. I also think of what she did for women and girls whose lives were discussed in rooms they were rarely invited into. Navi gave us the room. My position was never popular. I came to the UN through Apne Aap and through years of listening to women and girls in Indian communities where prostitution spans generations. Many had been sold as children. They wanted the men who bought them held accountable. They wanted protection under the law, an education and a way to earn a living.In the corridors of power, people spoke of trafficking as migration gone wrong or as a public health issue. Some called prostitution “work”. The women I knew had a different account of what was happening to them. They knew who paid, who collected the money and who walked away. They wanted an exit from prostitution and a say in the policies that shaped their lives.Navi listened. She used her office to bring survivors before the UN. The Trafficking Protocol, adopted in 2000, already called on governments to discourage the demand that fosters exploitation. We wanted that commitment put into practice. In July 2010, the General Assembly adopted the Global Plan of Action to Combat Trafficking in Persons. It established a UN voluntary trust fund to provide humanitarian, legal and financial aid to survivors. Jessica Neuwirth, who directed Navi’s New York office, wrote to me that people often referred to our discussion and that it had made a powerful impression.In May 2010, Navi’s office held a trafficking seminar at the Palais des Nations in Geneva. I spoke on protection and assistance for victims. Navi opened the seminar and told us survivors would address the Human Rights Council the following week. On June 2, they did. Joy Ngozi Ezeilo also spoke. In New York and Geneva, survivors asked officials to act on what they had heard.On December 10, 2026, Navi walked onto the stage in Oslo in a red sari with gold motifs. She spoke about growing up under apartheid and about the cane fields of Natal. The British had brought her grandparents to South Africa as indentured labourers. In her lecture she recalled Gandhi’s description of indenture as semi-slavery. Her grandfather, Alagiri Sami Narayanasamy Naidu, came from Vathalagundu, in Tamil Nadu’s Dindigul district. He lost both arms in a sugar mill accident and continued to work on the plantations. He took Navi’s father out of school at about eight to drive a horse and cart. Her father later became a bus driver. Navi grew up in Clairwood, a working-class suburb of Durban. Her mother, Santhama, raised eight children. When Navi wanted to study law, her family could scarcely afford university. Her teachers went door to door. Neighbours gave what they could, from money they could have spent on their own children. In Oslo, she told the world that those neighbours had made it possible for her to stand there. She studied at the University of Natal. In 1967, she became the first woman to open a law practice in Natal. She defended anti-apartheid activists and helped secure rights for prisoners on Robben Island, including Nelson Mandela. In 1995, she became the first Black woman appointed to South Africa’s High Court. She joined the International Criminal Tribunal for Rwanda that year and later became its president.
+
+On September 2, 1998, Navi and her colleagues found Jean-Paul Akayesu guilty of genocide. It was the first genocide conviction by an international court. The tribunal established that rape and sexual violence can constitute acts of genocide. For centuries, rape in war had been treated as a soldier’s reward or dismissed as incidental to combat. The testimony of Rwandan women helped change what an international court could recognise and punish.Navi served on ...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/ruchira-gupta-pillay-centred-survivors-in-international-justice-2016820)
 
 ---
 
@@ -22249,136 +22467,6 @@ Bharat Bhushan is a New Delhi-based journalist.
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/indore-laughter-and-eci-leaks-are-signs-of-breaches-in-narendra-modis-fortress-4159110)
-
----
-
-## 24 September 2026
-
-### Deep rot: On the Election Commission of India’s functioning during its SIR
-*The Hindu · Editorial*
-
-The investigation by The Indian Express into the Election Commission of India’s (ECI) functioning during its Special Intensive Revision (SIR) shows that the disquiet over what transpired under Chief Election Commissioner Gyanesh Kumar’s watch is not limited to civil society, the media and the Opposition. It ran through the ECI itself, as Election Commissioners (EC) Sukhbir Singh Sandhu and Vivek Joshi objected on record at least 14 times between October 2025 and August 2026 to decisions, many of which, they said, were taken without their knowledge. Their dissent mirrors what many have long said about the SIR. In May, Mr. Joshi had warned that Form 6, the application for new electors, could not be altered without the government amending the rules. Yet, in July, the form contained questions on whether the applicants or their parents or grandparents figured in the “electoral roll of the last SIR”, which Mr. Sandhu called “unauthorised and illegal”. The ECs also flagged the centralisation of the electoral roll database, sought an audit, and recorded that field officials lacked complete access to the ERONet portal. This mirrors what local election officials had complained of: that many of the changes in the rolls were done at the central database level overriding Electoral Registration Officers, the statutory authority on voters’ eligibility.
-
-The consequences of the anomalies in the ECI’s decision-making and its functioning were the deepest in West Bengal. About 60 lakh electors were flagged for software-generated “logical discrepancies” — many were dubious — and 27 lakh names were deleted. Of the 38 lakh appeals pending before tribunals, 16.1 lakh were by those seeking to remove voters whom judicial officers had included; Mr. Sandhu’s question of who authorised filing them on the ECI’s behalf remains unanswered. Meanwhile, over nine in 10 appeals against deletion decided so far have restored the electors, which suggests that the exercise struck off lakhs of genuine voters before the West Bengal elections. The Hindu’s analysis also revealed that 24 of the 70 seats in Delhi now have fewer electors in draft rolls than those who actually voted just a year and a half ago. On Wednesday, Justice Dipankar Datta, as part of a two-judge Bench, held in his opinion that the 2023 Act’s replacement of the CJI, whom the Anoop Baranwal judgment had placed on the selection panel, with a Union Minister, fails the “perception test”. It was this panel that chose Mr. Kumar as CEC. Regrettably, the Supreme Court had earlier upheld the SIR without adequately confronting its design, which deletes electors before verification and places the burden of proving eligibility on the citizen rather than the state, thereby defeating the constitutional guarantee of universal adult franchise. Mr. Kumar must resign and the Court must halt further deletions until the roll database is audited. Anything less will be a defeat for India’s democracy.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/deep-rot-on-the-election-commission-of-indias-functioning-during-its-sir/article71500793.ece)
-
----
-
-### Trading smart: On the India-New Zealand FTA
-*The Hindu · Editorial*
-
-The India-New Zealand Free Trade Agreement (FTA), set to come into force on October 20, is a good example of why India is right in simultaneously pushing for trade deals with smaller trade partners along with the major global economies. On the face of it, it would be easy to dismiss the $1.1 billion of bilateral goods trade between the two countries as being less than 1% of India’s total goods trade. A doubling by 2030, as envisaged under the deal, is still a minuscule amount. Yet, trade is not simply a macroeconomic indicator. It is also a source of livelihood for lakhs of businesses, nearly half of which are micro, small, and medium enterprises. These exporters need all the help that they can get in the current trade environment. Adverse developments related to tariffs or the closure of trade routes can be mitigated to an extent by a nimble rerouting of trade to other countries where Indian exporters receive an advantage. With 100% U.S. tariffs looming and a trade deal with Washington remaining elusive, India needs to open up as many alternative channels for its exporters as possible. The New Zealand FTA delivers — India has managed to receive duty-free access on 100% of its exports, a historic concession. India has a good mix of capital- and labour-intensive exports to New Zealand that stand to benefit. Textiles make up about 14% of India’s exports, while pearls and semi-precious stones constitute another 5% or so. On the capital-intensive side, one-third of India’s exports are pharmaceuticals, parts of nuclear reactors, vehicular parts, mineral fuels, electrical machinery, and iron and steel.
-
-India has also done well in its handling of sensitive sectors. While the opening up of India’s dairy sector was a major demand by the New Zealand negotiators, India held firm and excluded it from the deal. In total, nearly 30% of India’s import lines have been kept outside the tariff concessions. On labour mobility, India has won some valuable concessions on visas for workers and students. At a time when several western countries are clamping down on foreign worker inflows, such alternative routes provide relief. India has also extracted a commitment from New Zealand to facilitate investments of $20 billion in India over 15 years, smaller but along the same lines as in the agreement with the EFTA bloc. India needs foreign investment not just for its economic growth but also to manage its balance of payments. This FTA is a good blueprint on how India can use its growing international heft to negotiate overwhelmingly in its favour.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/trading-smart-on-the-india-new-zealand-fta/article71499956.ece)
-
----
-
-### India and the plausible multilateralism of BRICS
-*The Hindu · Opinion*
-
-BRICS gatherings always trigger heated debates in India. The primary reason is the importance that the strategic and policymaking community, comprising both optimists and sceptics, attaches to this platform, of which India is an integral pillar. While optimists argue that BRICS could function as an institution capable of multipolarising the global order, or expediting that transition, sceptics highlight the grouping’s internal divisions and worry about its possible domination by Russia and China. A third group writes off BRICS altogether, dismissing it as little more than an annual gathering that generates strategic noise. They argue that India should be wary of close association with the grouping and instead focus on preserving and expanding its partnership with the United States, which, in their view, is the only viable path to India’s rise.
-
-The 18th BRICS summit, held in New Delhi on September 12-13, 2026, attracted greater national and global attention because of its timing and location. It was the first BRICS annual summit since the U.S. and Israel launched their unprovoked war against Iran, in India’s extended neighbourhood, on February 28, 2026. The summit, which brought together the Presidents of Iran, Russia and China, among other leaders, was hosted by India, a close strategic partner of the U.S. and Israel.
-
-Consensus in DelhiDespite its internal contradictions and the broader chaos enveloping international politics, the summit can be seen as a success on multiple levels. That New Delhi could forge a consensus among the 11 member-countries, including the United Arab Emirates (UAE) and Iran, which are involved in an undeclared conflict, was itself an achievement. The Delhi Declaration shows that, despite their differences and even disputes, member-countries continue to find value in supporting a BRICS worldview rooted in the pursuit of a more representative global order.
-
-Related Stories‘From rule-takers to rule-shapers’: PM Modi’s big pitch to BRICS leaders in welcome address
-
-UN chief to stress multipolarity, UNSC reforms at BRICS Summit in India
-
-India’s opportunity to put BRICS back together
-
-The consensus was reached through compromises by all parties. Consider India’s position. Prime Minister Narendra Modi was in Israel just two days before Israel and the U.S. started bombing Iran. India initially refrained from condemning the attacks or the assassination of Iran’s Supreme Leader, Ayatollah Ali Khamenei. This created an impression that New Delhi was siding with the U.S. and Israel. India also watched from the sidelines as Pakistan seized on the diplomatic opening created by the war and stepped in as a mediator between the U.S. and Iran. But India quickly repositioned itself as a traditional balancer in West Asia.
-
-Multilateral platforms such as the Shanghai Cooperation Organisation (SCO) and BRICS provided New Delhi with space to restore that balancing posture without causing strategic damage to its bilateral relationships. India strongly endorsed the Bishkek resolution of the SCO in September, condemning the strikes on Iran and expressing condolences to the country over the killing of Khamenei. It also hosted Iran’s President Masoud Pezeshkian for the Delhi BRICS summit, even as the war in West Asia grinds on. The image of Mr. Modi walking hand in hand with Mr. Pezeshkian is unlikely to fade any time soon in Washington or Tel Aviv.
-
-Editorial | Building consensus: On the 18th BRICS Summit, the New Delhi Declaration
-
-Second, while there is no immediate resolution to the border problems with China, which continue to simmer, there is momentum in efforts to reset ties. Multilateral forums such as BRICS provide a platform for India and China to remain engaged even when high-level bilateral visits are not taking place. Their differences are not going to disappear; they have to learn to manage their troubled relationship. History suggests that a lack of engagement between competing major powers can only deepen mistrust, while deepening mistrust, combined with the security dilemma stemming from their competition, could have dangerous consequences. So, it is important for India and China to stay engaged, bilaterally and multilaterally, creating guardrails for competitive coexistence.
-
-Third, on all the major global issues of the present — artificial intelligence regulation, the rules governing global trade and finance, climate change, border conflicts, and the role and status of multilateral bodies — BRICS members may have different approaches and priorities, but they converge on the point that unilateralism by any bloc or power is detrimental to their interests and to the planet.
-
-The Washington predictabilityThe context in which the Delhi summit was held is also crucial. The total predictability of the U.S. approach — rather than the unpredictability that some commentators labour to establish — towards the rest of the world is that it does not care much about anything other than its own dominance. Several BRICS members have had their own difficult experiences with the U.S., and they are trying to chart their own paths forward. India, a few months ago, was slapped with varying tariffs by Washington. India was also one of the countries most affected economically by the U.S.-Israel war on Iran. On September 16, the U.S. House passed the Russia sanctions Bill, seeking to impose tariffs of up to 100% on countries including India.
-
-India’s foreign policy under Mr. Modi has been interpreted by a section of the strategic commentariat as an evident tilt towards the U.S. camp. Statements by Mr. Modi himself in the early years of his premiership that India had overcome its “hesitation of history” in ties with Washington gave further impetus to this view, though there has also been the parallel official formulation of ‘sabke sath’ foreign policy, or multi-alignment. India has always had a more complex view of history. And even if it has overcome its “hesitation of history”, it has not abandoned the hesitations of its strategic realism.
-
-When India looks back at history and looks around the world today, it sees that countries that become frontiers in great-power rivalries often pay a huge price. If Pakistan’s story is not instructive enough, there are two live battlefronts that illustrate this every day — the UAE and Ukraine.
-
-ALSO WATCH Watch: BRICS Summit: Deals, divisions and diplomacy | Worldview
-
-The UAE and Iran would have been better off dealing with each other than facing the situation in which they currently find themselves. The UAE-Iran bilateral meeting on the sidelines of BRICS in Delhi marks an acknowledgment of this lesson and a quest to use multilateral platforms to address bilateral challenges. Ukraine, which, backed by the North Atlantic Treaty Organization (NATO), has been fighting Russia for more than four years, does not have any such platform to maintain direct contact with Moscow — which leaves Kyiv’s diplomatic options totally dependent on the whims and wishes of Brussels and Washington.
-
-India’s learningThis is not to argue that India should downgrade its relations with the U.S. The strategic partnership with Washington is extremely important for India’s progress and development, but what India must not allow itself to become, at any cost, is a frontline in the U.S.-China competition. BRICS enables India to pursue that path without having to champion an anti-U.S. agenda or undermine its cooperation with Washington. The U.S., which had come to terms with India’s firm adherence to strategic autonomy, has recently been pushing the envelope to draw New Delhi into a more subordinate relationship. For Washington, this is an ongoing theme. But India should pursue multiple pathways to its rise rather than succumb to the temptations of unequal great-power alliances.
-
-Does the BRICS summit signify a shift for Indian foreign policy?While it is true that there are serious internal divisions among BRICS members, there is also a larger reality of external convergence of interests among them. BRICS is not an organisation like the G-7, where American primacy and the western order are accepted by all member-countries. Nor is it the case that every multilateral or plurilateral grouping is converging on all points.
-
-ALSO WATCH BRICS gives India’s balancing power a boost
-
-The divisions within BRICS, to a certain extent, prevent any one country from dominating the grouping, while the external convergence of interests — their shared belief that the post-war international system is unfair and that a more representative order should be built — could hold the group together as it lays the foundations and builds the blocks of a new order. The dialectical relationship between internal contradictions and external convergence could ultimately produce a synthesis, which is increasingly evident in the case of BRICS. The contradictions within are therefore not a reason to question the grouping’s existence; they are, in fact, part of the reason why it should exist and flourish.
-
-[Read full article](https://www.thehindu.com/opinion/lead/india-and-the-plausible-multilateralism-of-brics/article71500715.ece)
-
----
-
-### A timely call for fiscal prudence
-*Deccan Herald · Editorial*
-
-The Finance Department’s warning that Karnataka must be “realistic” about new spending is more than an internal caution. The state has presented a revenue-deficit budget for three consecutive years, while the fiscal deficit is projected at 2.95% of the GSDP, leaving little headroom under the 3% limit prescribed by the Karnataka Fiscal Responsibility Act. Cash-flow stress is already affecting salary payments in some sectors, besides delaying subsidies and other monthly disbursements. Drought relief will add to the burden. The five guarantee schemes cost about Rs 51,000 crore annually. Along with salaries, pensions, and interest payments, these recurring commitments leave limited flexibility for fresh spending. Chief Minister D K Shivakumar, who holds the finance portfolio, has little choice but to heed his department’s warning.
-
-A political blame game is inevitable. Opposition leader R Ashoka accuses Shivakumar of making announcements with empty coffers, while the Congress points to reduced central devolution and delayed grants. Karnataka’s share of central tax devolution fell from 5.33% under the 10th Finance Commission to 3.65% under the 15th, before rising to 4.13% under the 16th. The state government has also alleged that the previous Bommai government sanctioned projects worth Rs 2.09 lakh crore without budgetary provision and left bills of about Rs 29,000 crore unpaid. The end of GST compensation and the Centre’s retention of cesses and surcharges have further constrained the state’s finances. The Rs 5,300-crore allocation announced in the Union Budget for the Upper Bhadra project has not been released. These arguments may explain the predicament, but they do not ease the pressure.
-
-Congress, Opposition spar over devolution of funds from CentreKarnataka finances: CM Shivakumar admits concerns, says 'we know how to run govt' as Opposition targets himWhat Karnataka needs is not another round of ad hoc adjustments, but a five-year fiscal blueprint. Revenue mobilisation must improve through better tax compliance, revision of mineral royalties, and monetisation of idle state assets. Borrowing should primarily finance productive capital creation, while departments must curb wasteful expenditure, tighten procurement, and act on recurring irregularities flagged by the CAG and Public Accounts Committee. Administrative approvals for public works without explicit budgetary provision must stop. The most daunting challenge will be the subsidies. At some point, the government will have to examine whether universal benefits can be better targeted at vulnerable households through income-based eligibility. The Finance Department has drawn a line around Karnataka’s fiscal capacity. Shivakumar must look beyond the next election and take decisions in the state’s long-term interests. Fiscal prudence may not yield immediate political dividends, but the cost of postponing it will eventually be borne by Karnataka’s taxpayers.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/a-timely-call-for-fiscal-prudence-4157329)
-
----
-
-### Taxing love: The case for exemption
-*Deccan Herald · Editorial*
-
-The Central government’s opposition to the plea by a same-sex couple before the Karnataka High Court for availing an Income Tax exemption on gifts received from a ‘relative’ is retrograde and coloured by biases. An objection was voiced during the hearing of a petition filed by a same-sex couple in Bengaluru, seeking to declare the term ‘spouse’ as defined in the Income Tax Act unconstitutional. The petitioners told the court that they have lived together for more than seven years and jointly own a house, and are therefore entitled to the benefits due to spouses. At the centre of the dispute is a gold bracelet, which one of them gifted to the other. The Income Tax Act treats the gift as “income from other sources” and thus taxes it, since the Act does not recognise the couple as spouses.
-
-Noting that the benefit under Section 56(2)(x) of the Act can be availed only by those in a legally recognised marriage, the government argued against the exemption. Parliament has not recognised same-sex marriage, and therefore, the two men cannot claim themselves “spouses”. However, the government’s position fails the spirit of the law. The exemption with respect to gifts has been provided as such gifts are a mark of affection within the family and should not be considered taxable. Two individuals who have shared a home for many years and claim to be partners should be considered family members. When the term “relative” covers in-laws, it should apply to those who are in a steady partnership. Using sexual orientation as a measure in such cases is discriminatory.
-
-Bengaluru: Beyond property tax, software fee now covers key khata servicesThe petitioners’ argument that they have been denied the benefit solely based on sex has merit. They have cited the violation of Articles 14 and 15 of the Constitution, with consequent violations of Articles 19(1)(a) and 21, in taxing “an expression of love and affection”. A similar case was filed in the Bombay High Court last year in which a same-sex couple sought an Income Tax exemption for a gift one of them presented to the other. Ideas such as freedom and equality, and the principle against discrimination, should expand in scope when society changes. The law should keep pace with those changes. With the government making it clear that it will not amend the law, it is for the courts to end the discriminatory provision, which acts as a tool of exclusion.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/taxing-love-the-case-for-exemption-4157332)
-
----
-
-### SIR | CEC’s unilateral actions demand judicial remedy
-*Deccan Herald · Opinion*
-
-In a stunning exposé, The Indian Express has revealed that the contentious Special Intensive Revision (SIR) process has been marred by flagrant illegalities and procedural breaches. These were set in motion by Chief Election Commissioner (CEC) Gyanesh Kumar, who, it has become apparent, was appointed as a hatchet-man to help the Bharatiya Janata Party (BJP) illegitimately win elections nationwide.
-
-First, we should indicate the scale of the disenfranchisement that resulted from the flawed and dubious SIR — 130 million voters have been removed from the electoral rolls in 30 State and Union Territories. That’s more than the entire population of West Bengal, the State in which the SIR was the most contentious of all. On any register, this is a fundamental attack on democracy.
-
-The exposé has revealed that both the Election Commissioners, Sukhbir Singh Sandhu and Vivek Joshi, objected, in writing, to decisions taken and orders issued at least 14 times in 10 months. Four objections were recorded on a single day. The objections relate to a gamut of issues, all of them fundamental to the conduct of free and fair elections, crucial to maintaining the health of the democratic process.
-
-Among the issues flagged by Sandhu and Joshi were that letters and orders were being issued in the name of the Election Commission of India (ECI) without the full commission’s approval; that they got no agenda papers for or minutes of meetings for over a year; and that officials were redistributing work responsibilities without their knowledge. Sandhu sought action against an official, and he and Joshi struck down reallocations.
-
-There were also warnings that the electoral roll was being centralised and an audit was required. A letter noted that field officers’ access to the ECINet system was being restricted, which the Director-General (IT) had no authority to do. Of great importance was the fact that Sandhu objected to changes in Form 6, which were unauthorised and illegal.
-
-In a hardly believable move, Joshi and Sandhu wrote separately to the Cabinet Secretary about changes in work allocation that compromised oversight of the IT backbone for the electoral rolls. They iterated that these changes had been done without their knowledge and they struck them down.
-
-Let us look at the issue of the changes to Form 6, which every adult citizen must fill out to become a registered voter. Clearly, it is of fundamental importance. With the SIR, a new question was introduced in the form asking putative new voters whether their parents' or grandparents' names were there in the electoral rolls when the last SIR had been conducted, which in most cases was more than two decades back. It was an onerous duty designed to disenfranchise.
-
-Joshi had warned that this could not be done without amending the rules. Sandhu agreed. The change was made, however. On August 13, Sandhu called the change "unauthorised and illegal" and called for its immediate removal. It stands to date.
-
-In West Bengal, appeals were filed against the inclusion of voters on behalf of the ECI. In August, Sandhu asked who had filed these appeals and on whose authorisation. Sandhu recorded that he, Joshi, and the Chief Electoral Officer of West Bengal had not been informed about the basis for filing these appeals.
-
-According to constitutional provisions, the ECI comprises a CEC and two Election Commissioners who are equal in rank. The commission functions on the basis of unanimity or majority decision-making. It appears that over the past year or so, it was Kumar who illegally took unilateral decisions, often without the knowledge of his colleagues.
-
-The Supreme Court must act to remedy this vitiated process.
-
-Suhit K Sen is author of ‘The Paradox of Populism: The Indira Gandhi Years, 1966-1977’.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/sir-cecs-unilateral-actions-demand-judicial-remedy-4157704)
 
 ---
 

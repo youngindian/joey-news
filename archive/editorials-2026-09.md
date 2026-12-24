@@ -1,5 +1,135 @@
 # Editorials archive — 2026-09
 
+## 24 September 2026
+
+### Deep rot: On the Election Commission of India’s functioning during its SIR
+*The Hindu · Editorial*
+
+The investigation by The Indian Express into the Election Commission of India’s (ECI) functioning during its Special Intensive Revision (SIR) shows that the disquiet over what transpired under Chief Election Commissioner Gyanesh Kumar’s watch is not limited to civil society, the media and the Opposition. It ran through the ECI itself, as Election Commissioners (EC) Sukhbir Singh Sandhu and Vivek Joshi objected on record at least 14 times between October 2025 and August 2026 to decisions, many of which, they said, were taken without their knowledge. Their dissent mirrors what many have long said about the SIR. In May, Mr. Joshi had warned that Form 6, the application for new electors, could not be altered without the government amending the rules. Yet, in July, the form contained questions on whether the applicants or their parents or grandparents figured in the “electoral roll of the last SIR”, which Mr. Sandhu called “unauthorised and illegal”. The ECs also flagged the centralisation of the electoral roll database, sought an audit, and recorded that field officials lacked complete access to the ERONet portal. This mirrors what local election officials had complained of: that many of the changes in the rolls were done at the central database level overriding Electoral Registration Officers, the statutory authority on voters’ eligibility.
+
+The consequences of the anomalies in the ECI’s decision-making and its functioning were the deepest in West Bengal. About 60 lakh electors were flagged for software-generated “logical discrepancies” — many were dubious — and 27 lakh names were deleted. Of the 38 lakh appeals pending before tribunals, 16.1 lakh were by those seeking to remove voters whom judicial officers had included; Mr. Sandhu’s question of who authorised filing them on the ECI’s behalf remains unanswered. Meanwhile, over nine in 10 appeals against deletion decided so far have restored the electors, which suggests that the exercise struck off lakhs of genuine voters before the West Bengal elections. The Hindu’s analysis also revealed that 24 of the 70 seats in Delhi now have fewer electors in draft rolls than those who actually voted just a year and a half ago. On Wednesday, Justice Dipankar Datta, as part of a two-judge Bench, held in his opinion that the 2023 Act’s replacement of the CJI, whom the Anoop Baranwal judgment had placed on the selection panel, with a Union Minister, fails the “perception test”. It was this panel that chose Mr. Kumar as CEC. Regrettably, the Supreme Court had earlier upheld the SIR without adequately confronting its design, which deletes electors before verification and places the burden of proving eligibility on the citizen rather than the state, thereby defeating the constitutional guarantee of universal adult franchise. Mr. Kumar must resign and the Court must halt further deletions until the roll database is audited. Anything less will be a defeat for India’s democracy.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/deep-rot-on-the-election-commission-of-indias-functioning-during-its-sir/article71500793.ece)
+
+---
+
+### Trading smart: On the India-New Zealand FTA
+*The Hindu · Editorial*
+
+The India-New Zealand Free Trade Agreement (FTA), set to come into force on October 20, is a good example of why India is right in simultaneously pushing for trade deals with smaller trade partners along with the major global economies. On the face of it, it would be easy to dismiss the $1.1 billion of bilateral goods trade between the two countries as being less than 1% of India’s total goods trade. A doubling by 2030, as envisaged under the deal, is still a minuscule amount. Yet, trade is not simply a macroeconomic indicator. It is also a source of livelihood for lakhs of businesses, nearly half of which are micro, small, and medium enterprises. These exporters need all the help that they can get in the current trade environment. Adverse developments related to tariffs or the closure of trade routes can be mitigated to an extent by a nimble rerouting of trade to other countries where Indian exporters receive an advantage. With 100% U.S. tariffs looming and a trade deal with Washington remaining elusive, India needs to open up as many alternative channels for its exporters as possible. The New Zealand FTA delivers — India has managed to receive duty-free access on 100% of its exports, a historic concession. India has a good mix of capital- and labour-intensive exports to New Zealand that stand to benefit. Textiles make up about 14% of India’s exports, while pearls and semi-precious stones constitute another 5% or so. On the capital-intensive side, one-third of India’s exports are pharmaceuticals, parts of nuclear reactors, vehicular parts, mineral fuels, electrical machinery, and iron and steel.
+
+India has also done well in its handling of sensitive sectors. While the opening up of India’s dairy sector was a major demand by the New Zealand negotiators, India held firm and excluded it from the deal. In total, nearly 30% of India’s import lines have been kept outside the tariff concessions. On labour mobility, India has won some valuable concessions on visas for workers and students. At a time when several western countries are clamping down on foreign worker inflows, such alternative routes provide relief. India has also extracted a commitment from New Zealand to facilitate investments of $20 billion in India over 15 years, smaller but along the same lines as in the agreement with the EFTA bloc. India needs foreign investment not just for its economic growth but also to manage its balance of payments. This FTA is a good blueprint on how India can use its growing international heft to negotiate overwhelmingly in its favour.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/trading-smart-on-the-india-new-zealand-fta/article71499956.ece)
+
+---
+
+### India and the plausible multilateralism of BRICS
+*The Hindu · Opinion*
+
+BRICS gatherings always trigger heated debates in India. The primary reason is the importance that the strategic and policymaking community, comprising both optimists and sceptics, attaches to this platform, of which India is an integral pillar. While optimists argue that BRICS could function as an institution capable of multipolarising the global order, or expediting that transition, sceptics highlight the grouping’s internal divisions and worry about its possible domination by Russia and China. A third group writes off BRICS altogether, dismissing it as little more than an annual gathering that generates strategic noise. They argue that India should be wary of close association with the grouping and instead focus on preserving and expanding its partnership with the United States, which, in their view, is the only viable path to India’s rise.
+
+The 18th BRICS summit, held in New Delhi on September 12-13, 2026, attracted greater national and global attention because of its timing and location. It was the first BRICS annual summit since the U.S. and Israel launched their unprovoked war against Iran, in India’s extended neighbourhood, on February 28, 2026. The summit, which brought together the Presidents of Iran, Russia and China, among other leaders, was hosted by India, a close strategic partner of the U.S. and Israel.
+
+Consensus in DelhiDespite its internal contradictions and the broader chaos enveloping international politics, the summit can be seen as a success on multiple levels. That New Delhi could forge a consensus among the 11 member-countries, including the United Arab Emirates (UAE) and Iran, which are involved in an undeclared conflict, was itself an achievement. The Delhi Declaration shows that, despite their differences and even disputes, member-countries continue to find value in supporting a BRICS worldview rooted in the pursuit of a more representative global order.
+
+Related Stories‘From rule-takers to rule-shapers’: PM Modi’s big pitch to BRICS leaders in welcome address
+
+UN chief to stress multipolarity, UNSC reforms at BRICS Summit in India
+
+India’s opportunity to put BRICS back together
+
+The consensus was reached through compromises by all parties. Consider India’s position. Prime Minister Narendra Modi was in Israel just two days before Israel and the U.S. started bombing Iran. India initially refrained from condemning the attacks or the assassination of Iran’s Supreme Leader, Ayatollah Ali Khamenei. This created an impression that New Delhi was siding with the U.S. and Israel. India also watched from the sidelines as Pakistan seized on the diplomatic opening created by the war and stepped in as a mediator between the U.S. and Iran. But India quickly repositioned itself as a traditional balancer in West Asia.
+
+Multilateral platforms such as the Shanghai Cooperation Organisation (SCO) and BRICS provided New Delhi with space to restore that balancing posture without causing strategic damage to its bilateral relationships. India strongly endorsed the Bishkek resolution of the SCO in September, condemning the strikes on Iran and expressing condolences to the country over the killing of Khamenei. It also hosted Iran’s President Masoud Pezeshkian for the Delhi BRICS summit, even as the war in West Asia grinds on. The image of Mr. Modi walking hand in hand with Mr. Pezeshkian is unlikely to fade any time soon in Washington or Tel Aviv.
+
+Editorial | Building consensus: On the 18th BRICS Summit, the New Delhi Declaration
+
+Second, while there is no immediate resolution to the border problems with China, which continue to simmer, there is momentum in efforts to reset ties. Multilateral forums such as BRICS provide a platform for India and China to remain engaged even when high-level bilateral visits are not taking place. Their differences are not going to disappear; they have to learn to manage their troubled relationship. History suggests that a lack of engagement between competing major powers can only deepen mistrust, while deepening mistrust, combined with the security dilemma stemming from their competition, could have dangerous consequences. So, it is important for India and China to stay engaged, bilaterally and multilaterally, creating guardrails for competitive coexistence.
+
+Third, on all the major global issues of the present — artificial intelligence regulation, the rules governing global trade and finance, climate change, border conflicts, and the role and status of multilateral bodies — BRICS members may have different approaches and priorities, but they converge on the point that unilateralism by any bloc or power is detrimental to their interests and to the planet.
+
+The Washington predictabilityThe context in which the Delhi summit was held is also crucial. The total predictability of the U.S. approach — rather than the unpredictability that some commentators labour to establish — towards the rest of the world is that it does not care much about anything other than its own dominance. Several BRICS members have had their own difficult experiences with the U.S., and they are trying to chart their own paths forward. India, a few months ago, was slapped with varying tariffs by Washington. India was also one of the countries most affected economically by the U.S.-Israel war on Iran. On September 16, the U.S. House passed the Russia sanctions Bill, seeking to impose tariffs of up to 100% on countries including India.
+
+India’s foreign policy under Mr. Modi has been interpreted by a section of the strategic commentariat as an evident tilt towards the U.S. camp. Statements by Mr. Modi himself in the early years of his premiership that India had overcome its “hesitation of history” in ties with Washington gave further impetus to this view, though there has also been the parallel official formulation of ‘sabke sath’ foreign policy, or multi-alignment. India has always had a more complex view of history. And even if it has overcome its “hesitation of history”, it has not abandoned the hesitations of its strategic realism.
+
+When India looks back at history and looks around the world today, it sees that countries that become frontiers in great-power rivalries often pay a huge price. If Pakistan’s story is not instructive enough, there are two live battlefronts that illustrate this every day — the UAE and Ukraine.
+
+ALSO WATCH Watch: BRICS Summit: Deals, divisions and diplomacy | Worldview
+
+The UAE and Iran would have been better off dealing with each other than facing the situation in which they currently find themselves. The UAE-Iran bilateral meeting on the sidelines of BRICS in Delhi marks an acknowledgment of this lesson and a quest to use multilateral platforms to address bilateral challenges. Ukraine, which, backed by the North Atlantic Treaty Organization (NATO), has been fighting Russia for more than four years, does not have any such platform to maintain direct contact with Moscow — which leaves Kyiv’s diplomatic options totally dependent on the whims and wishes of Brussels and Washington.
+
+India’s learningThis is not to argue that India should downgrade its relations with the U.S. The strategic partnership with Washington is extremely important for India’s progress and development, but what India must not allow itself to become, at any cost, is a frontline in the U.S.-China competition. BRICS enables India to pursue that path without having to champion an anti-U.S. agenda or undermine its cooperation with Washington. The U.S., which had come to terms with India’s firm adherence to strategic autonomy, has recently been pushing the envelope to draw New Delhi into a more subordinate relationship. For Washington, this is an ongoing theme. But India should pursue multiple pathways to its rise rather than succumb to the temptations of unequal great-power alliances.
+
+Does the BRICS summit signify a shift for Indian foreign policy?While it is true that there are serious internal divisions among BRICS members, there is also a larger reality of external convergence of interests among them. BRICS is not an organisation like the G-7, where American primacy and the western order are accepted by all member-countries. Nor is it the case that every multilateral or plurilateral grouping is converging on all points.
+
+ALSO WATCH BRICS gives India’s balancing power a boost
+
+The divisions within BRICS, to a certain extent, prevent any one country from dominating the grouping, while the external convergence of interests — their shared belief that the post-war international system is unfair and that a more representative order should be built — could hold the group together as it lays the foundations and builds the blocks of a new order. The dialectical relationship between internal contradictions and external convergence could ultimately produce a synthesis, which is increasingly evident in the case of BRICS. The contradictions within are therefore not a reason to question the grouping’s existence; they are, in fact, part of the reason why it should exist and flourish.
+
+[Read full article](https://www.thehindu.com/opinion/lead/india-and-the-plausible-multilateralism-of-brics/article71500715.ece)
+
+---
+
+### A timely call for fiscal prudence
+*Deccan Herald · Editorial*
+
+The Finance Department’s warning that Karnataka must be “realistic” about new spending is more than an internal caution. The state has presented a revenue-deficit budget for three consecutive years, while the fiscal deficit is projected at 2.95% of the GSDP, leaving little headroom under the 3% limit prescribed by the Karnataka Fiscal Responsibility Act. Cash-flow stress is already affecting salary payments in some sectors, besides delaying subsidies and other monthly disbursements. Drought relief will add to the burden. The five guarantee schemes cost about Rs 51,000 crore annually. Along with salaries, pensions, and interest payments, these recurring commitments leave limited flexibility for fresh spending. Chief Minister D K Shivakumar, who holds the finance portfolio, has little choice but to heed his department’s warning.
+
+A political blame game is inevitable. Opposition leader R Ashoka accuses Shivakumar of making announcements with empty coffers, while the Congress points to reduced central devolution and delayed grants. Karnataka’s share of central tax devolution fell from 5.33% under the 10th Finance Commission to 3.65% under the 15th, before rising to 4.13% under the 16th. The state government has also alleged that the previous Bommai government sanctioned projects worth Rs 2.09 lakh crore without budgetary provision and left bills of about Rs 29,000 crore unpaid. The end of GST compensation and the Centre’s retention of cesses and surcharges have further constrained the state’s finances. The Rs 5,300-crore allocation announced in the Union Budget for the Upper Bhadra project has not been released. These arguments may explain the predicament, but they do not ease the pressure.
+
+Congress, Opposition spar over devolution of funds from CentreKarnataka finances: CM Shivakumar admits concerns, says 'we know how to run govt' as Opposition targets himWhat Karnataka needs is not another round of ad hoc adjustments, but a five-year fiscal blueprint. Revenue mobilisation must improve through better tax compliance, revision of mineral royalties, and monetisation of idle state assets. Borrowing should primarily finance productive capital creation, while departments must curb wasteful expenditure, tighten procurement, and act on recurring irregularities flagged by the CAG and Public Accounts Committee. Administrative approvals for public works without explicit budgetary provision must stop. The most daunting challenge will be the subsidies. At some point, the government will have to examine whether universal benefits can be better targeted at vulnerable households through income-based eligibility. The Finance Department has drawn a line around Karnataka’s fiscal capacity. Shivakumar must look beyond the next election and take decisions in the state’s long-term interests. Fiscal prudence may not yield immediate political dividends, but the cost of postponing it will eventually be borne by Karnataka’s taxpayers.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/a-timely-call-for-fiscal-prudence-4157329)
+
+---
+
+### Taxing love: The case for exemption
+*Deccan Herald · Editorial*
+
+The Central government’s opposition to the plea by a same-sex couple before the Karnataka High Court for availing an Income Tax exemption on gifts received from a ‘relative’ is retrograde and coloured by biases. An objection was voiced during the hearing of a petition filed by a same-sex couple in Bengaluru, seeking to declare the term ‘spouse’ as defined in the Income Tax Act unconstitutional. The petitioners told the court that they have lived together for more than seven years and jointly own a house, and are therefore entitled to the benefits due to spouses. At the centre of the dispute is a gold bracelet, which one of them gifted to the other. The Income Tax Act treats the gift as “income from other sources” and thus taxes it, since the Act does not recognise the couple as spouses.
+
+Noting that the benefit under Section 56(2)(x) of the Act can be availed only by those in a legally recognised marriage, the government argued against the exemption. Parliament has not recognised same-sex marriage, and therefore, the two men cannot claim themselves “spouses”. However, the government’s position fails the spirit of the law. The exemption with respect to gifts has been provided as such gifts are a mark of affection within the family and should not be considered taxable. Two individuals who have shared a home for many years and claim to be partners should be considered family members. When the term “relative” covers in-laws, it should apply to those who are in a steady partnership. Using sexual orientation as a measure in such cases is discriminatory.
+
+Bengaluru: Beyond property tax, software fee now covers key khata servicesThe petitioners’ argument that they have been denied the benefit solely based on sex has merit. They have cited the violation of Articles 14 and 15 of the Constitution, with consequent violations of Articles 19(1)(a) and 21, in taxing “an expression of love and affection”. A similar case was filed in the Bombay High Court last year in which a same-sex couple sought an Income Tax exemption for a gift one of them presented to the other. Ideas such as freedom and equality, and the principle against discrimination, should expand in scope when society changes. The law should keep pace with those changes. With the government making it clear that it will not amend the law, it is for the courts to end the discriminatory provision, which acts as a tool of exclusion.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/taxing-love-the-case-for-exemption-4157332)
+
+---
+
+### SIR | CEC’s unilateral actions demand judicial remedy
+*Deccan Herald · Opinion*
+
+In a stunning exposé, The Indian Express has revealed that the contentious Special Intensive Revision (SIR) process has been marred by flagrant illegalities and procedural breaches. These were set in motion by Chief Election Commissioner (CEC) Gyanesh Kumar, who, it has become apparent, was appointed as a hatchet-man to help the Bharatiya Janata Party (BJP) illegitimately win elections nationwide.
+
+First, we should indicate the scale of the disenfranchisement that resulted from the flawed and dubious SIR — 130 million voters have been removed from the electoral rolls in 30 State and Union Territories. That’s more than the entire population of West Bengal, the State in which the SIR was the most contentious of all. On any register, this is a fundamental attack on democracy.
+
+The exposé has revealed that both the Election Commissioners, Sukhbir Singh Sandhu and Vivek Joshi, objected, in writing, to decisions taken and orders issued at least 14 times in 10 months. Four objections were recorded on a single day. The objections relate to a gamut of issues, all of them fundamental to the conduct of free and fair elections, crucial to maintaining the health of the democratic process.
+
+Among the issues flagged by Sandhu and Joshi were that letters and orders were being issued in the name of the Election Commission of India (ECI) without the full commission’s approval; that they got no agenda papers for or minutes of meetings for over a year; and that officials were redistributing work responsibilities without their knowledge. Sandhu sought action against an official, and he and Joshi struck down reallocations.
+
+There were also warnings that the electoral roll was being centralised and an audit was required. A letter noted that field officers’ access to the ECINet system was being restricted, which the Director-General (IT) had no authority to do. Of great importance was the fact that Sandhu objected to changes in Form 6, which were unauthorised and illegal.
+
+In a hardly believable move, Joshi and Sandhu wrote separately to the Cabinet Secretary about changes in work allocation that compromised oversight of the IT backbone for the electoral rolls. They iterated that these changes had been done without their knowledge and they struck them down.
+
+Let us look at the issue of the changes to Form 6, which every adult citizen must fill out to become a registered voter. Clearly, it is of fundamental importance. With the SIR, a new question was introduced in the form asking putative new voters whether their parents' or grandparents' names were there in the electoral rolls when the last SIR had been conducted, which in most cases was more than two decades back. It was an onerous duty designed to disenfranchise.
+
+Joshi had warned that this could not be done without amending the rules. Sandhu agreed. The change was made, however. On August 13, Sandhu called the change "unauthorised and illegal" and called for its immediate removal. It stands to date.
+
+In West Bengal, appeals were filed against the inclusion of voters on behalf of the ECI. In August, Sandhu asked who had filed these appeals and on whose authorisation. Sandhu recorded that he, Joshi, and the Chief Electoral Officer of West Bengal had not been informed about the basis for filing these appeals.
+
+According to constitutional provisions, the ECI comprises a CEC and two Election Commissioners who are equal in rank. The commission functions on the basis of unanimity or majority decision-making. It appears that over the past year or so, it was Kumar who illegally took unilateral decisions, often without the knowledge of his colleagues.
+
+The Supreme Court must act to remedy this vitiated process.
+
+Suhit K Sen is author of ‘The Paradox of Populism: The Indira Gandhi Years, 1966-1977’.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/sir-cecs-unilateral-actions-demand-judicial-remedy-4157704)
+
+---
+
 ## 23 September 2026
 
 ### Freezing democracy: On the Election Commission of India and West Bengal
