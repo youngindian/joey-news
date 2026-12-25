@@ -1,3 +1,665 @@
+## 25 December 2026
+
+### CM Kamal Yojana online status: Over 3 crore registrations done; is your name on the list? Here's how to check | Mint
+*Livemint · economy*
+
+More than three women in Uttar Pradesh have registered for the CM-Kamal Yojana scheme, according to the Information and Public Relations Department. The department said on Wednesday that the CM KAMAL Yojana "has surpassed its first-phase target of three crore registrations, with over 3.09 crore women registered so far, achieving 103.28% of the target."
+
+Under the scheme, the UP government pledged to assist three crore women with ₹20,000 in two instalments. It also provides interest-free, collateral-free loans ranging from ₹5 lakh to ₹10 lakh to help women start self-employment ventures and small businesses.
+
+According to the scheme, a sum of ₹10,000 will be credited to each woman who successfully registers for the loan. Another sum of ₹10,000 would be credited in case their loan is approved. The money would be over and above the loan sum.
+
+To apply for the scheme and the first instalment of ₹10,000, eligible women can register through the official online portal, www.cmkamal.up.gov.in, or offline -- at gram secretariats, Common Service Centres and urban local body offices.
+
+But for those women who have already applied for the scheme and haven't received ₹10,000 yet, how can they check if their name is in the beneficiary list?
+
+## How to check CM Kamal Yojana Application Status
+
+UP government has not released any official beneficiary list for the CM Kamal Yojana.
+
+The UP CM Kamal Yojana scheme website says it will send the application status by SMS. "The status of the application in CM-KAMAL Yojana will be sent to your mobile through SMS," the message on the portal reads.
+
+Women who applied for the scheme must check their application status received on the registered mobile number through SMS.
+
+## How to check CM Kamal Yojana Payment Status from PFMS?
+
+If you have filled the form and want to know whether the payment of the first installment of ₹10,000 has been processed or not, then the option to view the information is available on the DBT Status Tracker of PFMS.
+
+If you have filled the form and want to know whether the payment of the first installment of ₹10,000 has been processed or not, then the option to view the information is available on the DBT Status Tracker of PFMS.
+
+Steps to check PFMS payment status:
+
+**1\.** Open the official website of PFMS.
+
+**2.** Find the option 
+
+**3.** Select the option 
+
+**4.** Enter the Application ID or Beneficiary Code in the requested information.
+
+**5.** Enter the verification code that appears on the screen.
+
+**6.** After submitting, view the available records and payment-
+
+The information displayed on PFMS may be 
+
+### About the Author
+
+Livemint
+
+For about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on all the listed companies on BSE and NSE, startups, mutual funds, Union ministries, geopolitics, and untapped human interest stories from around the world, helping our readers to stay informed on the latest developments around the globe. Our Coverage Areas 1. Companies: Comprehensive news and analysis on listed and unlisted companies, corporate announcements, corporate chatter, C-suite, business trends, hiring alerts, layoffs, work-life balance, world's top billionaires and richest and more. 2. Personal finance: Insights into mutual funds, small savings schemes like - PPF, SSY, post office savings scheme, stock to watch, personal loans, credit cards, top bank FDs, real estate, income tax and more. 3. Politics: Comprehensive coverage of general elections, state elections and bypolls, Lok Sabha, Vidhan Sabha, Parliament, PMO, PIB, finance ministry, home ministry, among other union ministries and government departments. 4. National News: From metro cities like Delhi, Mumbai, and e to untapped stories from rural India, we cover human interest, health, education, crime and courts, and law and order, among other areas of public interest. 5. Economy: In-depth analysis of India's macro and micro-economic indicators like- GDP, inflation, forex, fiscal deficit, current account deficit, interest rate cycle, economic recovery, RBI circulars, indirect taxes, GST, Insolvency and Bankruptcy imports, exports and everything that impacts Indian economy. 6. Geopolitics: Well-rounded and deeply researched coverage on US News, Oval Office European Union, Ukraine Russia War, middle-east crisis, royal families and global leaders like - Donald Trump, Vladimir Putin, Kim Jong Un, Xi Jinping and premiers of other leading economies in the world. Meet the Team 1. Gulam Jeelani, Political Affairs Editor 2. Sugam Singhal, Senior Assistant Editor 3. Chanchal, Assistant Editor 4. Sanchari Ghosh, Chief Content Producer 5. Pratik Prashant Mukane, Chief Content Producer 6. Sayantani Biswas, Chief Content Producer 7. Ravi Hari, Deputy Chief Content Producer 8. Garvit Bhirani, Deputy Chief Content Producer 9. Akriti Anand, Senior Content Producer 10. Jocelyn Felix Fernandes, Senior Content Producer 11. Swastika Das Sharma, Content Producer 12. Mausam Jha, Content Producer 13. Riya R Alex, Trainee Content Producer
+
+---
+
+### Indian banks' rough December: 4-day outages, Rs 92 cr drained, portals shut — what went wrong?
+*Armaan Agarwal · general*
+
+Usually, December is seen as a relatively calm month. The year is about to end and there’s Christmas to celebrate. But this December has turned out to be quite different for banks in India. From Kotak Mahindra Bank to the Bank of India, everyone has been put on high alert. Why? There has been a rise in cyberattacks as hackers try to break into banks and steal data or funds.
+
+The list of such cases this month has been quite long, the biggest was the cyberattack on Bank of Maharashtra where hackers breached the OTP system. And this list may be growing too, with some, like Indian Bank facing a 4-day outage. But given the number of such cases, keeping track may become a bit difficult, as we have also seen outages in Microsoft and Apple services. So here is a December breakdown for you over every outage or disruption in the Indian banking sector.
+
+### Kotak Mahindra Bank goes down, HDFC sends duplicate SMS
+
+While the first few days of December were relatively calm, things turned around quite quickly on December 14. Kotak Mahindra Bank suffered a 19-hour disruption where customers could not use net banking, UPI, ATMs, or even other services.
+
+The outage followed a scheduled four-hour maintenance window. At the time, the bank said, “Our engineers are working tirelessly to restore services as quickly as possible,” and apologised to customers. All services were subsequently restored, although the bank did not publicly explain the suspicious cloud activity linked to the incident.
+
+Just a couple of days earlier, customers of HDFC Bank, the largest private bank in India, received SMS alerts of transactions around 2 am. The bank later blamed a technical error for the issue as the system sent duplicate alerts for older transactions.
+
+### Hackers steal Rs 92.5 crore from Bank of Maharashtra
+
+The biggest jolt to the banking sector came with the cyberattack on Bank of Maharashtra. Between December 14 and 17, hackers stole over Rs 92.5 crore from the accounts of the BCCI and the Maharashtra Government. Some private accounts were also targeted, though police said the amounts were relatively small.
+
+The hackers targeted MahaPay, the bank’s payment platform for corporate and institutional clients. Pune Police suspect that the attackers manipulated the maker-checker mechanism, under which one authorised person initiates a payment and another approves it, as well as the one-time password (OTP) facility. Once the hackers gained this access, they moved through 1,113 transactions routed to beneficiary accounts across 57 banks.
+
+Ultimately, authorities were able to recover and restore the entire amount debited from the BCCI and Maharashtra government accounts. This hack was detected after a corporate customer noticed an unauthorised debit of about Rs 4.5 lakh. The bank found an unfamiliar file on its server, approached the Indian Cyber Crime Coordination Centre and then Pune Police. Six people were initially detained and 12 had been questioned by December 23.
+
+### Bank of India faces multiple incidents
+
+On the other hand, Bank of India seems to have faced attacks even on its international platforms. The bank reported three incidents, the first two were attempted attacks on its Kenya and Uganda applications. The third, reported on December 24, was 
+
+"The bank, upon detection of the incident, promptly initiated necessary precautions, i.e. temporary suspension of fund transfer and beneficiary addition services across Retail Internet Banking, Retail Mobile Banking and Corporate Internet Banking," the bank said. Bank of India has not given a timeline for the restoration of these services.
+
+### Other banks are also reporting cyberincidents
+
+The problems don’t end there. On December 22, the Punjab & Sind Bank reported that it had detected a cybersecurity incident. The bank began an investigation, though it said that no financial losses were identified.
+
+The next day, Indian Bank disclosed that malicious bot traffic had forced it to suspend internet banking for nearly four days. The bank did not report any financial loss.
+
+On December 24, CSB Bank revealed that it had also detected unauthorised transactions. As a precautionary measure, the bank temporarily suspended some digital services, which were later restored. That same day, SBI Life Insurance blocked identified IP addresses and engaged its incident-response partner after unusually high traffic to an internet-facing application.
+
+The cases were not limited to India-based banks either. Earlier this month, Standard Chartered suffered an outage which took down its net banking facilities across regions, including India, for over 24 hours.
+
+The December incidents are not in isolation. In October, SBI confirmed that 3,897 customer records were exposed following a cyberattack. Meanwhile, AU Small Finance Bank confirmed that its Salesforce-hosted platform had also been breached.
+
+This rise in incidents can be attributed to the growing capability of AI tools. Globally, there has been a rise in cyberattacks as hackers use AI tools to target businesses and organisations around the world. Cloudflare reported a 3,000 per cent increase in emergency calls to its cyberattack response team this month alone. Google has also warned about a new AI framework that can identify flaws and plan attacks without needing a human in the loop.
+
+The wave of incidents may not be over. A hacker has claimed to have stolen up to 5TB of Bank of Baroda data, including account-opening forms, identity photographs, banking records and loan documents. Bank of Baroda is yet to comment on the breach and it remains unverified for now. However, Bank of Baroda had confirmed a hack which exposed 1TB of data in July this year.
+
+\- Ends
+
+---
+
+### High-level visits and crisis relief anchor strengthened India-Sri Lanka ties in 2026 - The Economic Times
+*PTI Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print · business*
+
+Colombo: Sri Lanka-India relations achieved significant progress in 2026, highlighted by landmark high-level visits, swift crisis response, and renewed economic negotiations.
+
+For New Delhi, ties with Colombo remained among the most stable in the region, ending the year with a potential invitation to Sri Lankan President Anura Kumara Dissanayake to be the chief guest at India's Republic Day celebrations in January 2027.
+
+Diplomatic engagement reached new milestones with two landmark Indian visits during the year.
+
+In April, C P Radhakrishnan visited Sri Lanka, becoming the first-ever Indian vice president to travel to the island nation. Five months later, in September, Rajnath Singh became the first Indian defence minister to visit the island nation since 1988, underscoring deepening defence and maritime cooperation.
+
+Throughout the year, India reinforced its standing as a key first responder for Sri Lanka. The island entered 2026 reeling from Cyclone Ditwah, which struck in November 2025, claiming hundreds of lives and impacting more than 2 million people.
+
+Building on Operation Sagar Bandhu and a USD 450 million reconstruction package announced in December 2025, both countries finalised the framework for USD 350 million in lines of credit alongside USD 100 million in grant aid during Foreign Secretary Vikram Misri's visit in August.
+
+In March, New Delhi also stepped in to bolster Sri Lanka's energy security by supplying 38,000 metric tonnes of emergency fuel following a call between Prime Minister Narendra Modi and President Dissanayake. The shipment cushioned the island nation against global oil disruptions triggered by the US-Iran war.
+
+Defence and security cooperation expanded significantly during Singh's September visit, the first by an Indian defence minister in 38 years.
+
+During his visit, both nations signed three agreements covering upgrades to six L70 air-defence guns for the Sri Lanka Air Force, academic collaboration between their National Defence Colleges, and bilateral cooperation between the Cadet Corps.
+
+Three Bailey bridges built in Kurunegala and Batticaloa by the Indian Army Engineers team under India's post-Cyclone rehabilitation package were also inaugurated.
+
+Addressing a gathering during his visit to the Ministry of Defence in Colombo, Singh described the island as a "friendly neighbour, longstanding friend and reliable partner."
+
+"Both nations are central to any strategic discourse on maritime security in the region. Strong India-Sri Lanka maritime cooperation will be mutually beneficial and vital for collective growth and security," he added.
+
+During the year, joint military engagements continued steadily, with Colombo hosting the fourth edition of the bilateral diving exercise IN-SLN DIVEX 2026 in April and India concluding the 13th edition of the maritime exercise SLINEX-26 in Visakhapatnam in September.
+
+During Vice President Radhakrishnan's April 19-20 visit, both sides reviewed ongoing bilateral initiatives and announced the resumption of Sri Lanka's Northern Railway Line. The railway line suffered extensive damage due to the cyclone and was repaired with a USD 5 million Indian grant.
+
+New Delhi also extended Overseas Citizen of India (OCI) card eligibility to include 5th- and 6th-generation Indian-origin Tamils in Lanka, doubled scholarships under the Ceylon Estate Workers' Education Trust from 350 to 700 with higher stipends, and virtually handed over the final 145 homes to complete Phase III of the Indian Housing Project.
+
+Under Phase III of the Indian Housing Project, 4,000 houses have been constructed for plantation estate workers. This project is one of India's largest overseas grant-assisted initiatives, with a total commitment of approximately LKR 62.75 billion (INR 1,835 crores).
+
+So far, 50,000 houses have been completed, and work is currently underway on an additional 10,000 houses.
+
+On the economic front, India and Sri Lanka resumed negotiations in December on the Economic and Technology Cooperation Agreement (ETCA), aiming to expand upon their goods-only free trade agreement from 2000.
+
+The push for a new agreement comes as trade continues to grow. India, traditionally one of Sri Lanka's largest trade partners, exported goods worth USD 4.45 billion between April and October, while imports stood at USD 1.07 billion in the same period.
+
+Cultural and people-to-people exchanges also thrived in the year 2026.
+
+In February, India sent the sacred Devnimori Buddha relics from Gujarat for an exposition at Colombo's Gangaramaya Temple, drawing over one million devotees. Both countries also launched the South Asian Manuscript Histories and Textual Archive (SAMHiTA) at Gangaramaya Temple to digitise 100 ancient manuscripts, covering Buddhist traditions, philosophy, and languages.
+
+India also remained a top source of inbound tourism, with more than 5.67 lakh Indians visiting Lanka in the first eleven months of 2026.
+
+Despite the positive trajectory, persistent irritants remained. The arrest of Indian fishermen in the Palk Strait and Palk Bay, the narrow stretch of water separating Tamil Nadu from Sri Lanka, remained a point of contention.
+
+Sri Lankan authorities detained 146 Indian fishermen and seized 21 boats by July 23, followed by 15 more arrests in December for allegedly crossing the International Maritime Boundary Line.
+
+Separately, as cybercriminal networks shifted operations from Southeast Asia to Sri Lanka, local police arrested over 1,000 foreigners in 2026, including nearly 200 Indian nationals.
+
+As the year concludes, seasoned diplomat Arindam Bagchi, who previously served in Colombo, has been named India's next High Commissioner to Sri Lanka and is scheduled to assume office in January.
+
+Dissanayake's likely visit to New Delhi in January underscores the gains in the relationship in 2026.
+
+---
+
+### Coimbatore techie beheaded with cleaver, priest found body, alerted her father
+*Anagha · general*
+
+The police complaint accessed by India Today has revealed chilling details of the murder of a 24-year-old Coimbatore techie, who was brutally assaulted and beheaded a day before her birthday. According to the complaint, the accused used a cleaver to sever her head and carried it away, leaving her headless body near a crematorium in Tamil Nadu’s Singanallur.
+
+The victim, identified as Swathi, worked at an IT firm in Coimbatore. A temple priest spotted her body near the crematorium around 6.45 am on Thursday and alerted her father.
+
+The complaint states that Swathi was physically assaulted before the accused used a meat-cutting knife to behead her. Police have not found evidence of sexual assault so far and the post-mortem report is awaited to establish further details.
+
+Police recovered two knives, a helmet, a mobile phone, an identity card, remnants of a cut birthday cake and scattered gift items from the spot in the early hours of Thursday.
+
+The officials are investigating the role of Swathi's 26-year-old boyfriend, Sanjay, who is a son of a couple serving as Special Sub-Inspectors.
+
+Investigators have formed seven special teams to crack the case and are searching for the missing head. Boats and drones have been deployed to search a water body in Coimbatore as part of the operation.
+
+CCTV footage recovered from the area has emerged as a crucial part of the investigation.
+
+One CCTV visual, recorded around 6.25 pm on Wednesday, shows Sanjay parking his Bullet motorcycle at the spot and walking away carrying a cake box. Another visual, recorded around 8.25 pm, shows him returning empty-handed, picking up his motorcycle and leaving the area.
+
+According to news agency PTI, a bloodstained bag was also recovered from Vincent Road in Ukkadam on Thursday, prompting investigators to examine CCTV footage from the locality.
+
+Deputy Commissioner of Police (North) Thangadurai said seven teams had been formed and investigators had identified a suspect.
+
+"We are tracking him. We have got a lead and are progressing. We will update you," he said.
+
+Tamil Nadu Director General of Police Mahesh Kumar Aggarwal also said investigators had found vital clues in the case and expressed confidence that the motive would be established and the accused traced soon.
+
+"The case has been reported and the investigation is currently underway. There are some vital clues in it. Most likely soon, we will find out what the motive is and trace the accused, and inform you," Aggarwal said.
+
+Swathi's birthday falls on December 25. Police are examining the circumstances in which she reached the crematorium on Wednesday evening, including whether she was called there on the pretext of a birthday celebration.
+
+\- Ends
+
+---
+
+### Mecca pact with Pakistan, Saudi Arabia could hurt ties with India, warns Turkish MP
+*India Today World Desk · world*
+
+A Turkish lawmaker has warned that the Mecca defence alliance involving Turkey, Pakistan and Saudi Arabia could jeopardise Ankara's relations with New Delhi, particularly at a time when India has signed a free trade agreement with the European Union, potentially intensifying economic competition between the two countries.
+
+Namk Tan, a member of Turkey’s opposition Republican People's Party (CHP), said India's growing role in the global manufacturing industry and its new trade partnership with the EU could pose serious economic challenges for Turkey. He questioned whether Ankara was risking political hostility with India by aligning itself more closely with Pakistan and Saudi Arabia.
+
+"Have you considered how the Mecca Alliance could affect our political and economic relations with India?" Tan asked, describing India as a strategic counterbalance to China in the global manufacturing industry, while addressing the Grand National Assembly of Turkey.
+
+"At such a critical juncture, when we risk entering into competition with India in neighbouring Europe, are we also going to add political hostility to the equation?" he said.
+
+Tan's remarks came amid concerns over the implications of the defence alliance, which is based on the principle that an attack on one member would be treated as an attack on all. The arrangement raises questions about Turkey's position in the event of a future military confrontation between India and Pakistan.
+
+Taking a swipe at Ankara's foreign policy, the opposition lawmaker alleged that Turkey's frequent shifts in diplomatic positions had eroded international trust.
+
+"Turkey has changed its positions and allegiances so many times that countries no longer trust it," he said.
+
+He also questioned the sustainability of an alliance with Saudi Arabia and Pakistan, which he said was expected to last at least a decade, arguing that neither country would fully trust Ankara if it continued to change its positions.
+
+Pointing to Turkey's past disagreements with Riyadh, Tan added that he had lost count of the number of times Ankara had clashed with the Saudi government over the past decade.
+
+Earlier, another opposition MP, Gulistan Kilic Kocyigit, had also questioned Turkey’s position in the event of a conflict between India and Pakistan, warning that the Mecca pact with Islamabad and Riyadh could draw Ankara into a conflict of its own choosing.
+
+The Mecca pact is aimed at strengthening strategic and security cooperation between Turkey, Pakistan and Saudi Arabia, with the principle of collective defence at its core. However, the arrangement could have wider geopolitical implications, particularly for Turkey's relations with countries outside the alliance. The lawmakers'' warnings underscore the challenge for Ankara of deepening its security partnership with Islamabad and Riyadh without damaging its political and economic engagement with New Delhi.
+
+\- Ends
+
+---
+
+### Delhi To Haridwar In Just 2.5 Hours: Route, Distance And Key Details Of New Highway
+*Priyanka Das · lifestyle*
+
+Ahead of Ardh Kumbh 2027, a new six-lane highway link is set to improve connectivity between Delhi and Haridwar.
+
+[Read full article](https://www.news18.com/photogallery/india/delhi-to-haridwar-in-just-2-5-hours-route-distance-and-key-details-of-new-highway-ws-l-10482732.html)
+
+---
+
+### Op Sindoor still underway: Bilawal Bhutto's warning deflates Pak's victory claim
+*India Today News Desk · world*
+
+Pakistan may have beaten its chest to boast of a win during last year's hostilities, despite widespread evidence of how India bombed its terror camps and key airbases. But one can't help it if Pakistan chooses to live in its own fantasy world. Now, its own leaders are puncturing that narrative. Former Pakistani foreign minister Bilawal Bhutto has warned the Shehbaz Sharif government that India's Operation Sindoor was still underway.
+
+Speaking at an event in Larkana, Bilawal said Pakistan was going through unprecedented circumstances and challenges. He, however, stopped short of elaborating on his claims. "None of us is under any illusion that India no longer poses a threat to us. India's Operation Sindoor is still underway," Bilawal said in a rather telling warning.
+
+### WHAT BILAWAL BHUTTO SAID ON INDIA
+
+The remarks essentially deflate Pakistan's victory narrative, while laying bare the anxieties and insecurity in Islamabad's political corridors.
+
+The remarks are being seen as a veiled message to Pakistan's civil-military 'hybrid' regime. It must be noted that Bilawal's PPP is an ally of Sharif's Pakistan Muslim League-Nawaz (PML-N).
+
+Bilawal further alleged that India was trying to exploit Pakistan's weaknesses, manipulate its citizens, and push them towards terrorism.
+
+"It (India) is seeking to exploit our vulnerabilities and front lines within Pakistan, manipulate our people and push them towards terrorism, sometimes in the name of religious extremism and at other times in the name of separatism," Bilawal said.
+
+The irony is hard to miss. Bhutto seems to have conveniently forgotten that it is Pakistan, a known state sponsor of terrorism, that harbours terror groups such as Lashkar-e-Taiba and Jaish-e-Mohammed. These outfits have radicalised Pakistani youth and drawn them into terrorism for decades.
+
+That is Pakistan's uncomfortable reality.
+
+### 'OPERATION SINDOOR MERELY ON HOLD'
+
+India launched Operation Sindoor on May 7, 2025, in response to the terror attack in Pahalgam, which left 25 tourists dead. The mini-conflict saw India flatten terror camps deep inside Pakistan and target 11 key military bases. The devastating strikes eventually forced Pakistan to seek a ceasefire on May 10.
+
+However, several ministers, including Prime Minister Narendra Modi, have repeatedly underlined that Operation Sindoor was not over.
+
+Defence Minister Rajnath Singh has also said in Parliament that Operation Sindoor was merely on hold, and could enter Phase 2 or Phase 3 depending on Pakistan's conduct. "If Pakistan engages in any misadventure, it will face the full force of the armed forces once again," Singh said.
+
+Last year, the then Army chief General Upendra Dwivedi asserted that the next wave of attack, if provoked, wouldn't be as restrained as it was during 'Operation Sindoor 1.0'. He warned of actions that "will alter Pakistan's geography".
+
+This is exactly what Bilawal sought to highlight in his speech on Thursday.
+
+### DIFFERENCES BETWEEN PPP AND SHARIF GOVT
+
+The timing is significant. Over the past few months, Bilawal has openly criticised the Sharif government, even warning in a viral post that the "countdown" had begun for the regime.
+
+The tensions between the PPP and the Sharif government have escalated over proposals to create new provinces in Pakistan. It has raised concerns about the PPP's hold over Sindh and Balochistan.
+
+Last month, Bhutto called for an end to Pakistan's civil-military confrontation, and urged the government to focus on economic recovery. "Stop fighting PTI, India and Afghanistan," Bhutto said bluntly.
+
+He said the hostilities against several adversaries were distracting the government and the military leadership from tackling financial distress and more pressing security issues at home.
+
+Days later, Bhutto slammed his own government for the prolonged jail term of former prime minister Imran Khan. Calling Khan a "political prisoner", Bhutto demanded an end to "political victimisation" in the Islamic Republic.
+
+"Whether I like him or not, this country cannot function without him. You will have to gain the PTI's trust and have to accept the reality," the PPP leader said at an event in the Karachi Press Club.
+
+Khan served as the country's prime minister from 2018 to 2022. He was imprisoned in August 2023 after being convicted in a web of corruption cases and has remained in prison since.
+
+Fervent appeals by his family to shift the former cricketer to hospital due to his declining health have fallen on deaf ears.
+
+"How much revenge will you take after all?" he asked the Sharif regime.
+
+Now, with his pointed remarks on Operation Sindoor, Bhutto has held up the mirror to Pakistan. The conflict may have ended. But Islamabad's insecurity clearly hasn't.
+
+\- Ends
+
+Tune In
+
+---
+
+### Anil Agrawal brought back from Dubai: CBI brings back Mahadev betting app key accused Anil Agrawal from Dubai - The Economic Times
+*PTI Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print · business*
+
+New Delhi: The CBI on Friday brought back Anil Agrawal, wanted in the Rs 6000 crore Mahadev app illegal betting syndicate case, from Dubai, where was based since leaving India in August 2022, officials said.
+
+Taking note of a Red Notice issued by the Central Bureau of Investigation (CBI), Agrawal was handed over by the United Arab Emirates authorities to a team of the agency officers on Friday, a CBI spokesperson said in a statement.
+
+He will be produced before the CBI Special Court in Raipur, it said.
+
+Anil alias Atul Agrawal was wanted in the Mahadev betting app case in which a chargesheet has already been filed, the spokesperson said.
+
+According to the agency, he was allegedly handling the technical operations of the betting syndicate from Dubai.
+
+"The Mahadev app offered illegal betting on cricket, football, card games and other events through a network of franchised 'panels' and 'branches' spread across India, which enrolled users and collected stakes from them," the spokesperson said.
+
+The syndicate allegedly routed proceeds from illegal betting through numerous mule bank accounts, layered the money through multiple transactions and transferred it abroad through hawala channels.
+
+Part of the proceeds was allegedly used to pay protection money to public servants to ensure the syndicate could operate without hindrance, the agency said.
+
+Agrawal has been named in the chargesheet for alleged offences under the Prevention of Corruption Act, provisions of the Indian Penal Code relating to criminal conspiracy, cheating and forgery, and the Chhattisgarh Gambling (Prohibition) Act, the spokesperson said.
+
+The Enforcement Directorate (ED) had attached several properties in India and abroad linked to the syndicate and also approached the court seeking to declare Agrawal a fugitive economic offender, the CBI said.
+
+The court had issued an open non-bailable warrant against Agrawal after he allegedly evaded the legal process. A Red Notice was subsequently issued through Interpol at India's request, paving the way for his handover by the UAE authorities.
+
+The CBI Spokesperson said the operation was pursued in coordination with central agencies, the Interpol National Central Bureau and the competent authorities in the UAE.
+
+The accused will undergo a medical examination and be taken to Raipur after obtaining transit remand, where he will be produced before the CBI special judge.
+
+The CBI had earlier brought back Sourabh Chandrakar, promoter of the Mahadev betting syndicate, from the Sultanate of Oman in November 2026.
+
+The CBI also acknowledged the cooperation extended by the UAE government and its law enforcement authorities in the operation.
+
+---
+
+### Harsh Goenka's video on books vs phones gets Assam CM to rethink screen time
+*India Today Trending Desk · general*
+
+Industrialist Harsh Goenka shared an animated video highlighting how people's relationship with books and phones has changed over the years, prompting Assam Chief Minister Himanta Biswa Sarma to admit that he needs to cut down on his screen time.
+
+The 15-second video depicted two contrasting scenes, with one showing people walking into an open book and another showing a queue of people entering a smartphone. While those emerging from the book were doctors and other professionals, the ones walking out of the phone appeared tired and exhausted.
+
+“A good depiction of what used to happen and now,” Goenka wrote in the caption of his post.
+
+> A good depiction of what used to happen and now. https://t.co/EPErDMwXhp— Harsh Goenka (@hvgoenka) December 24, 2026
+
+Reacting to the video, Sarma agreed with Goenka's observation and acknowledged his own screen-time habits.
+
+“Totally agree. I have got to cut down my screen time,” he commented. He also shared a screenshot showing that his screen time had reached 12 hours and 10 minutes on December 23.
+
+Several social media users echoed the sentiment, with many reflecting on how excessive phone usage has affected their reading habits and attention spans.
+
+“Agreed. Books are calming and relaxing. Empowers good sleep if you read before bed,” one user commented.
+
+“We are losing our cognitive abilities due to the bombardment of cheap information,” another wrote.
+
+One of the users 
+
+\- Ends
+
+---
+
+### 615 kg of drug precursors disguised as tile adhesive seized in Maharashtra, Gujarat
+*Dipesh D Tripathi · general*
+
+The Directorate of Revenue Intelligence (DRI) has arrested one person in a major anti-drug operation. During the raid, officials seized large quantities of illegal and controlled drugs, which included 615.43 kg of pseudoephedrine/ephedrine, 2.08 kg of amphetamine, and 41.50 kg of products containing Butalbital.
+
+The DRI carried out coordinated searches at the premises of the consignor and consignee in Maharashtra and Gujarat, after receiving intelligence about a large quantity of pseudoephedrine/ephedrine being transported under the guise of tile adhesive for onward export to Australia. The substance was concealed in a consignment of glazed ceramic tiles.
+
+The seizure was made under an operation codenamed “OPERATION NARCO GLAZE”, following an intelligence-led investigation conducted between December 19 and 23, 2026.
+
+A search of a ceramic tile manufacturing unit in Gujarat's Morbi led to the recovery of 54 drums bearing the markings of a tile adhesive. Each drum contained a white substance packed in transparent plastic bags.
+
+The substance, weighing 539.43 kg, tested positive for pseudoephedrine/ephedrine when examined using a field drug detection kit.
+
+Meanwhile, the declared premises of the consignor in Maharashtra's Palghar were found to be non-existent. Further investigation led the DRI to identify the actual premises in Mumbai from where the consignment had been transported.
+
+A search of the Mumbai premises resulted in the recovery of an additional 76 kg of a substance that tested positive for pseudoephedrine/ephedrine, taking the total seizure of the drug precursor to 615.43 kg.
+
+### AMPHETAMINE, BUTALBITAL FORMULATIONS ALSO SEIZED
+
+The searches also led to the recovery of 2.08 kg of amphetamine and 41.50 kg of formulations containing Butalbital, packed in 1,000 bottles.
+
+Amphetamine and Butalbital are psychotropic substances under the Narcotic Drugs and Psychotropic Substances (NDPS) Act, 1985.
+
+Pseudoephedrine is a pharmaceutical substance and a key precursor chemical used in the illicit manufacture of methamphetamine. This makes it vulnerable to diversion from legitimate trade for illegal drug production.
+
+The recovered substances have been seized under the relevant provisions of the NDPS Act, 1985, read with the NDPS (Regulation of Controlled Substances) Order, 2013, as applicable.
+
+One person has been arrested in the case.
+
+\- Ends
+
+---
+
+### Failed UPI transactions to earn customers ₹100 per day: RBI makes automatic compensation mandatory | Mint
+*Pragya Singha Roy · economy*
+
+## The RBI has mandated ₹100 per day compensation for customers if failed UPI, ATM, IMPS or card transactions are not reversed within the prescribed timelines. The compensation will be credited automatically, without customers having to file a complaint or claim.
+
+RBI announces ₹100 per day payout for delayed UPI refunds.**(PTI)**
+
+The Reserve Bank of India (RBI) has introduced new customer protection rules requiring banks and payment service providers to compensate customers for delays in reversing failed digital payment transactions. In the new framework, the customer will be entitled to ₹100 per failed transaction that is not reversed within the turnaround time (TAT). The compensation will be credited automatically to their bank accounts, without requiring them to file a complaint or submit a claim.
+
+The Reserve Bank of India issued the Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026, on December 24, 2026. The instructions were immediately effective, covering banks, non-bank payment system operators and other participating institutions. The new framework brings together previous guidelines, such as RBI's guidelines on failed digital transactions issued in 2019. It covers domestic digital payments where both the sender and beneficiary are located in India.
+
+## Failed UPI transactions: When will customers receive ₹100 per day?
+
+According to the RBI notification, the reversal deadline depends on the type of UPI transaction.
+
+For person-to-person (P2P) transfersin which money is deducted from the sender's account but does not reach the beneficiary, the amount must be reversed within T+1 days. If the transaction is sent to a merchant, the payment must be credited within T+5 days if the payment is not confirmed.
+
+Banks and payment operators will be required to pay ₹100 for each day they miss these deadlines.
+
+The RBI has said that the compensation must be credited automatically. No complaint or request for payment is required.
+
+## ATM, debit card and IMPS transactions are also covered
+
+The new directions include a list of additional digital payment systems, such as ATM withdrawals, IMPS, card payments, the Aadhaar payment system, and digital wallets, for which compensation is to be provided.
+
+If the transaction fails, funds are withdrawn from the account, but no cash is issued; the bank has T+5 days to reverse the amount. A delay beyond this period will attract compensation of ₹100 per day.
+
+The deadline for reversing IMPS transfers is T+1 day. In parallel, if the merchant does not confirm the card transaction, failed card transactions at the point of sale (PoS) and e-commerce must be reversed within T+5 days after the customer's account is debited.
+
+The RBI has also laid down separate timelines for Aadhaar-enabled payment transactions, the Aadhaar Payment Bridge System (APBS), the National Automated Clearing House (NACH), and prepaid payment instruments (PPIs).
+
+## Google Pay and PhonePe must provide in-app complaint facilities
+
+To support third-party applications like Google Pay and PhonePe, the RBI has asked these payment apps to offer an option to report failed transactions within their apps.
+
+A unique reference number must also be issued to the customer so they can track their complaints. The complaints procedure should be straightforward and should not ask for information that is not required.
+
+The RBI guidelines require payment service providers to offer the facility to lodge complaints across various channels, such as bank branches, interactive voice response (IVR), call centres, SMS, mobile applications, and websites.
+
+Customers who do not receive a resolution within the prescribed timelines can approach the RBI's Integrated Ombudsman Scheme, 2026.
+
+## RBI asks banks to strengthen digital payment fraud awareness
+
+The central bank has requested banks and payment service providers to conduct specific awareness drives on digital payment fraud, in addition to compensation and grievance redressal.
+
+These campaigns need to be in several languages via SMS, print and visual media. RBI has also made the disclosure requirement stricter for authorised payment providers, mandating that they display the name of the RBI-authorised entity prominently in advertisements, on websites, and on application forms.
+
+The directions aim to improve accountability among payment service providers and ensure customers are not left waiting for refunds when digital transactions fail.
+
+### About the Author
+
+Pragya Singha Roy
+
+Pragya is a Technology reporter with over four years of experience in digital media and content writing. She holds a Master’s degree in Journalism and has covered a wide range of stories spanning space, smartphones, gadgets, artificial intelligence, emerging technologies and the ways technology is transforming everyday life. She focuses on breaking down complex technology and science developments into clear, engaging, and reader-friendly stories, with a keen interest in emerging trends and their real-world impact. Before joining her current newsroom, Pragya worked with News9Live, where she covered the technology beat extensively, reporting on smartphones, consumer technology, AI, space and science, while also contributing to video and visual content. Her experience includes breaking news, explainers, SEO-driven stories, product coverage, interviews, unboxing videos and live event reporting. She has also covered major technology and AI events, giving her experience in both newsroom and on-ground reporting. Beyond journalism, Pragya is an avid gamer and a passionate reader of fiction. She enjoys exploring immersive worlds through games and books, with a particular interest in stories that offer new perspectives, ideas, and experiences.
+
+---
+
+### SpiceJet faces fresh trouble as AAI asks airline to vacate airport offices
+*Business Standard · business, entrepreneur, finance*
+
+AAI has asked SpiceJet to vacate its offices at airports under its management, adding to the airline's mounting troubles over outstanding dues, flight suspensions and unpaid employee salaries
+
+[Read full article](https://www.business-standard.com/industry/aviation/spicejet-faces-fresh-trouble-as-aai-asks-airline-to-vacate-airport-offices-126122500177_1.html)
+
+---
+
+### GSTAT allows ITC to Bharti Airtel for goods and services used at cell sites
+*Shishir Sinha · business*
+
+GST Appellate Tribunal (GSTAT) has permitted input tax credit (ITC) amounting to over ₹114 crore for Bharti Airtel, holding that telecom towers’ exclusion from the ‘plant and machinery’ definition does not make them immovable.
+
+“The exclusion of telecommunication towers from “plant and machinery” in the Explanation to Section 17 (of CGST Act) does not deem them to be immovable property. Section 17(5)(c) and (d) apply only where the Revenue first establishes that the goods or services were received for construction of an immovable property,” the Patna bench of GSTAT said in a recent ruling.
+
+Section 17 of the CGST Act deals with apportionment of credit and blocked credits. Sub-section 5 prescribes conditions where ITC will not be available. One such condition lists works contract services when supplied for construction of an immovable property (other than plant and machinery) except where it is an input service for further supply of works contract service. Other condition prescribes goods or services or both received by a taxable person for construction of an immovable property (other than plant and machinery) on his own account including when such goods or services or both are used in the course or furtherance of business. Here construction includes re-construction, renovation, additions or alterations or repairs, to the extent of capitalisation, to an immovable property.
+
+Quoting rulings by the Supreme Court and other courts, the bench said telecommunication towers are movable property. “Telecommunication equipment and allied goods installed or used at a cell site are distinct from the tower, are movable, and are not received for construction of an immovable property,” it said, adding that the ITC disallowed by the Orders-in-Appeal for FY 2017-18, 2018-19 and 2019-20 was rightly availed and its denial is unsustainable.
+
+Taking note of arguments by the State Tax Department of Bihar, the bench said the department relied on GST Council minutes recording a decision not to allow ITC on telecommunication towers. Such material can be looked at only when the words of the law are unclear. Section 17(5)(d) is clear. A taxing provision must be applied as written, and tax cannot be imposed by guessing what the legislature intended, it said quoting various rulings.
+
+In any case, “the Council’s decision was put into the law only by removing towers from “plant and machinery”. Our reading gives that change full effect: a tower that is in fact immovable cannot claim the plant-and-machinery benefit. But the law nowhere says that towers are immovable, and we cannot add those words to it,” it said. Further, it emphasised that the recommendation of the 57th GST Council (held on October 8, 2026) to allow ITC on towers is only a recommendation. “It does not affect our decision,” it clarified.
+
+In the October meeting, the Council recommended amendment in section 17(5) of the CGST Act, 2017 to remove the restrictions on availment of ITC on the supplies of outdoor catering, health and life insurance, telecommunication towers, pipelines laid outside factory premises, free samples, goods destroyed or written off on expiry of shelf life as required by law. This will reduce the cascading of taxes and ensure a smoother flow of ITC across the supply chain, a press release issued post-Council meeting said.
+
+Published on December 25, 2026
+
+---
+
+### India needs ₹2.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target
+*PTI · business*
+
+India's renewable energy sector is set for a strategic shift in 2027, from simply adding generation capacity to ensuring reliable, affordable and round-the-clock clean electricity, requiring investments of around Rs 2.5 lakh crore annually and at least 50 GW of renewable energy capacity addition every year 2027 onwards to support the country's 2030 targets.
+
+The next phase of the energy transition will increasingly depend on integrating solar and wind generation with battery storage, pumped hydro, transmission infrastructure and hybrid projects, alongside firm and dispatchable renewable energy (FDRE) solutions, industry executives and policymakers said.
+
+The shift comes as India seeks to achieve 500 GW of installed non-fossil fuel capacity by 2030, while rapidly growing electricity demand from manufacturing, data centres and artificial intelligence infrastructure increases the need for dependable power.
+
+Union New and Renewable Energy Minister Pralhad Joshi said the government would focus on accelerating renewable energy deployment while strengthening the supporting infrastructure.
+
+"Looking ahead to 2027, MNRE will continue to accelerate renewable energy deployment, expand transmission and storage infrastructure, strengthen domestic manufacturing and advance green hydrogen projects," Joshi told PTI.
+
+These efforts will support India's target of achieving 500 GW of installed non-fossil fuel capacity by 2030, while contributing to energy security and economic growth, he added.
+
+India added nearly 52 GW of renewable energy capacity between January and November 2026, taking the total installed renewable capacity to approximately 310 GW, while overall non-fossil fuel capacity reached 318 GW, the minister said.
+
+Solar energy led the expansion, with nearly 50 GW of additional capacity expected to be installed during 2026 alone. The country had added 49.26 GW of renewable capacity in 2025, including around 38 GW of solar and 6.3 GW of wind power.
+
+Investment momentum has also remained strong. BloombergNEF reported investments of USD 15.4 billion in the first half of 2026, with further growth expected in the second half, reflecting continued investor interest in the sector, Joshi said.
+
+## STORAGE & GRID INFRASTRUCTURE EMERGE CRITICAL PRIORITIES
+
+The growing share of intermittent renewable generation is making energy storage and transmission infrastructure increasingly important to maintaining grid stability and matching electricity supply with demand.
+
+India's operational battery storage capacity increased from approximately 0.8 GWh in December 2025 to 18.3 GWh by November 2026, Joshi said.
+
+The approval of Green Energy Corridor Phase III, including 50 GWh of battery storage, is expected to further support renewable energy integration and improve grid flexibility and reliability.
+
+Sumant Sinha, Chairman of the CII Energy Transition Council, said the challenge was increasingly about ensuring electricity availability when solar and wind generation were unavailable or insufficient.
+
+India's electricity demand is growing at 7-8 per cent annually, with manufacturing, artificial intelligence and data centres creating additional demand and opportunities for clean energy expansion.
+
+The policy priority, he said, should be to accelerate electrification while building a power system that remains reliable, flexible and affordable.
+
+"Grids build-out is essential, but we also need flexibility to move power across geography and time," Sinha said.
+
+Batteries, pumped hydro, wind-solar hybrids and firm and dispatchable renewable projects would all have important roles, alongside responsive demand and flexible thermal generation. Nuclear energy could contribute firm, low-carbon power over the longer term, he added.
+
+He also called for market-linked pricing mechanisms that adequately reward flexibility and reliability, creating investment incentives for long-duration storage and other flexible generation sources.
+
+"India does not need to choose between these technologies. It needs an integrated approach that combines rapid renewable expansion with investments in grids, storage and flexibility," Sinha said.
+
+"The goal must shift from simply adding renewable capacity to delivering clean, reliable and affordable electricity at scale," he added.
+
+## SOLAR-WIND HYBRIDS GAIN TRACTION
+
+The need to match renewable generation with actual electricity demand is becoming increasingly evident as solar capacity expands faster than the grid's ability to absorb surplus generation during certain periods.
+
+Ateesh Samant, Chief Operating Officer of Oyster Renewable, said 2026 marked a shift in the sector's focus from how much renewable capacity India could build to when that electricity could be delivered.
+
+The country added a record 44.6 GW of solar capacity in FY26, but more than 8 TWh of solar generation was curtailed between April and June alone because the grid could not absorb the midday surplus, he said.
+
+For commercial and industrial (C&I) consumers, combining solar and wind can provide a more balanced generation profile that better matches industrial electricity demand.
+
+Nearly half of India's open-access solar project pipeline is now hybrid or linked to storage, Samant said.
+
+The trend is also changing the nature of renewable energy projects, with developers increasingly looking beyond standalone solar installations towards integrated solutions that combine multiple generation sources and storage.
+
+Sandesh Naik, Chief Financial Officer of AB Energia, said 2026 marked a transition for engineering, procurement and construction (EPC) companies, with solar no longer being treated as a standalone asset category.
+
+Floating solar received a dedicated 5-GW national scheme with storage built in, while energy storage increasingly became a specified component of commercial, industrial and utility-scale projects, he said.
+
+The growing emphasis on hybrid projects and storage reflects the industry's recognition that installed capacity alone does not guarantee usable electricity when consumers need it.
+
+## DOMESTIC MANUFACTURING & SUPPLY-CHAIN INTEGRATION
+
+Alongside generation and grid infrastructure, strengthening India's domestic renewable energy manufacturing ecosystem will be important to the sector's next phase of expansion.
+
+Abhishek Pareek, Chief Financial Officer of Waaree Energies, said global supply-chain diversification presented India with an opportunity to emerge as a reliable international manufacturing and supply partner rather than remain primarily a large domestic market.
+
+However, realising this opportunity would require deeper integration across the solar manufacturing value chain, particularly in upstream components.
+
+With the Approved List of Models and Manufacturers (ALMM) requirements for ingots and wafers scheduled to come into effect in June 2028, investment and policy support would need to increasingly focus on wafers, ingots and polysilicon, where domestic supply-chain gaps remain, he said.
+
+The next phase of growth is, therefore, not just about increasing manufacturing volumes but building a more complete, resilient and globally competitive clean energy ecosystem.
+
+## GREEN HYDROGEN & ROOFTOP SOLAR EXPAND
+
+India is also seeking to build a domestic market for green hydrogen and its derivatives as part of its broader clean energy strategy.
+
+Joshi said India emerged as the global leader in green hydrogen offtake contracts signed in 2026, securing the highest contracted volume worldwide.
+
+A key milestone was the signing of Green Ammonia Purchase and Sale Agreements for 6.70 lakh tonnes per annum under the National Green Hydrogen Mission, which he said had strengthened demand certainty and India's position in the emerging global green hydrogen market.
+
+Distributed renewable energy is also gaining ground, particularly through rooftop solar installations.
+
+"2026 proved that Indian households are ready for solar. PM Surya Ghar crossed 65 lakh rooftop installations, against roughly 8 lakh in the entire decade before the scheme. The next phase will be shaped by how homes use their power, not just how much they generate," said Sagar Saxena, Chief Executive Officer of Arkannect.
+
+The increasing adoption of rooftop solar is expected to make consumption patterns, energy management and integration with the wider electricity grid important considerations in the coming years.
+
+## TRANSMISSION INVESTMENT & GRID TECHNOLOGY KEY TO 2027
+
+Industry executives said coordination between renewable generation and transmission planning would be critical as more projects come online and electricity demand rises.
+
+"India's renewable energy sector has made significant progress, adding 28.78 GW of renewable energy capacity between April and October 2026. While this is encouraging, adding capacity is only one part of the equation. The real challenge is ensuring that renewable energy can be integrated into the grid and delivered reliably to industries and consumers," Senthil Kumar Rajagopalan, Vertical Solutions Partner, Energy & Utilities, Quest Global, said.
+
+The next phase of the energy transition would depend on converting installed capacity into dependable electricity supply that supports industrial growth, economic development and long-term energy security, he added.
+
+N Venu, Managing Director and CEO, India, and President, APAC, at Hitachi Energy, called for closer coordination in planning and executing renewable generation and transmission projects, including high-voltage direct current (HVDC) infrastructure.
+
+"Going into 2027, we would like to see greater coordination in planning and executing renewable generation and transmission projects (including HVDC)," he said.
+
+He also called for greater adoption of battery storage, grid-forming technologies and digital grid solutions, alongside additional incentives for domestic manufacturing under the Make in India initiative.
+
+Seamless transmission of renewable electricity, he said, was as important as expanding generation capacity.
+
+For India, the central challenge in 2027 will be to ensure that the rapid addition of renewable capacity translates into reliable power available across locations and at different times of the day. Achieving this will require simultaneous investments in generation, storage, transmission, domestic manufacturing and grid flexibility, rather than treating renewable capacity expansion as an isolated target.
+
+Published on December 25, 2026
+
+---
+
+### 2026 twist: Two numbers nobody saw coming rewrote the India story - The Economic Times
+*ET Online Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print · general*
+
+India entered 2026-27 with an uncomfortable question hanging over its economic outlook. Could an economy heavily dependent on imported energy and exposed to global trade withstand another bout of geopolitical disruption? The West Asia conflict had unsettled oil and shipping markets while higher US tariffs threatened export prospects. A slowdown below 7% was a genuine concern among economists. Instead, India delivered two consecutive quarters of growth close to 8%.
+
+The back-to-back 7.8% print in Q1 and 7.9% in Q2 did more than beat forecasts. They exposed a changing composition of growth that could prove more consequential than the headline numbers themselves.
+
+## The first surprise
+
+The August 31 GDP release caught economists off guard. India's economy expanded 7.8% in April-June, against the RBI's 7% estimate and a 7.1% median forecast in the Reuters poll. But the more interesting story lay in what was driving that expansion.
+
+Gross fixed capital formation (GFCF), which captures investment in assets such as machinery, buildings and infrastructure, grew 11.9%. This was more than double the 5.8% expansion recorded in the year-ago quarter. Manufacturing GVA rose 9.2% while real exports increased 12%.
+
+### You Might Also Like:
+
+The 11.9% investment growth was a particularly important signal of an investment cycle gaining traction. Real GVA growth was even higher at 8.2%, indicating strong underlying production-side activity. A consumption-led expansion can deliver impressive quarterly numbers when households are spending freely. But sustained investment creates productive capacity. It can improve supply chains, raise industrial output and support future exports.
+
+The uptick in private capex showed that years of government spending on infrastructure was beginning to attract private capital. Corporate balance sheets had improved, factory utilisation was rising and industrial credit was expanding. The first GDP surprise, therefore, was also evidence that the long-awaited private investment revival might finally be taking shape.
+
+### You Might Also Like:
+
+  
+
+## Q2 number validated the new India story
+
+The second big number made the story harder to dismiss. On November 30, India reported 7.9% GDP growth for July-September. This exceeded the Reuters poll estimate of 7.6%, the Economic Times poll's 7.7% and the RBI's 7.2% projection. The composition was revealing as manufacturing grew 9.3%, construction expanded 9.8% and financial, real estate, IT and professional services registered 11.8% growth.
+
+GFCF continued to expand at 10.4%, despite moderating from Q1. Exports grew 15.3% in real terms, compared with 9.7% in the year-ago quarter. Private consumption rose 7.1%, maintaining the previous quarter's pace.
+
+The investment share of GDP had climbed to 36.1% in Q2, the highest in the new GDP series. This was important because the investment momentum continued even as central government capital expenditure growth slowed sharply. Central government capex grew just 3% year-on-year in Q2 against 24% in the preceding quarter. This is perhaps the most important detail in the entire GDP story. Investment growth was no longer simply a reflection of the government's infrastructure spending programme. There were signs that private businesses were stepping in.
+
+This transition was visible in September itself, with rising investments in automobiles, renewable energy, defence and advanced technology. Private-sector project announcements had surged 58.5% to Rs 26.6 lakh crore in H1 FY27. Private projects accounted for 86.2% of new announcements. Project completions also reached their highest level since FY17. However, announcements alone do not guarantee actual investment. But the combination of higher GFCF, project completions and rising industrial credit makes the revival more credible.
+
+## The external-shock narrative changed
+
+The export performance deserves separate attention because it challenged another assumption about India's vulnerability. Higher oil prices and shipping disruptions ordinarily create a difficult combination for an import-dependent economy. They raise production and transportation costs while potentially weakening external demand. But exports expanded 12% in Q1 and 15.3% in Q2 in real terms.
+
+Chief Economic Adviser V Anantha Nageswaran, speaking after the Q2 GDP numbers, described export growth as particularly encouraging. He said India was on course to achieve its $1 trillion export target in FY27. He also noted that the latest performance had come before some of India's major free trade agreements had become operational.
+
+Click here to check more on what 2026 meant for India
+
+However, strong export growth does not mean India's external vulnerabilities have disappeared. The country remains heavily dependent on imported crude oil and other commodities, making it vulnerable to price fluctuations in global markets. For instance, Q1 nominal imports rose sharply even as real import volumes contracted, which means India was paying more for imports despite importing a lower volume of goods, reflecting the impact of elevated commodity prices. So, export volumes may be rising, but an expensive import bill can still put pressure on India's trade balance and fuel domestic inflation.
+
+Still, the export performance suggested that global trade disruptions had not translated into the broad-based collapse in external demand that some forecasters feared.
+
+## The India story is changing, but consumption remains uneven
+
+The two GDP numbers have given manufacturing and investment a larger place in India's growth narrative but they have not made domestic consumption irrelevant. Private consumption grew 7.1% in both quarters. This provided a relatively stable demand base, helped by earlier income-tax relief and GST reductions.
+
+But the rural picture was less reassuring. Agricultural growth slowed from 3.6% in Q1 to 2.1% in Q2. This is important because a large share of India's workforce remains dependent on agriculture and allied activities. Weakening rural indicators and pressure on corporate margins could be potential constraints on the second-half performance.
+
+Then there is the unresolved question of jobs. Investments in data centres, semiconductors and advanced technology may be capital-intensive without necessarily generating employment on the scale required. Strong manufacturing output will need to translate into broader job creation for the benefits of the investment cycle to reach households.
+
+## Forecast upgrades come with a warning
+
+The back-to-back GDP beats forced a substantial reassessment of India's full-year outlook. The RBI raised its FY27 growth projection from 6.7% in August to 7.1% in October and 7.5% in December. The latter revision was accompanied by a less comfortable inflation assessment.
+
+Consumer price inflation had reached 6.1% in October, crossing the RBI's upper tolerance limit. Food prices were a major contributor. The central bank responded by raising the repo rate by 50 basis points to 6% in its December policy review. Retail inflation stood at 6.17% in November, ticking up slightly from October.
+
+The RBI expects growth to moderate to 7.5% in Q3 and 7.1% in Q4. Its December assessment also flagged low reservoir levels, El Niño-
+
+## 2027: Can the investment cycle sustain itself?
+
+The starting point for 2027 is considerably stronger than economists had anticipated at the beginning of FY27. The RBI's December Survey of Professional Forecasters placed median GDP growth at 7.1% for FY28. It also projected GFCF growth of 8.2%, suggesting that investment should remain an important contributor.
+
+The next phase, however, will be judged by execution rather than announcements. Private companies must convert project pipelines into factories, machinery and productive capacity. Manufacturing must become more globally competitive while export growth needs to survive a potentially volatile trade environment. Equally important is that rural consumption and employment need to catch up with the strength visible in industrial investment.
+
+The 7.8% and 7.9% numbers did not establish that India had become immune to external shocks. They showed the economy had developed enough domestic investment and production momentum to absorb considerable uncertainty without losing its growth trajectory. That was the positive twist to India's story in 2026. The bigger question for 2027 is whether this resilience can evolve into a more employment-intensive and broad-based expansion.
+
+
+---
+
 ## 24 December 2026
 
 ### Centre Receives 13 Applications For Consent Managers To Help Citizens Control Use Of Their Personal Data
