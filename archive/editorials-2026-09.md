@@ -1,5 +1,443 @@
 # Editorials archive — 2026-09
 
+## 25 September 2026
+
+### A chance to retreat: On Donald Trump, the Greenland agreement
+*The Hindu · Editorial*
+
+President Donald Trump first raised the possibility of acquiring Greenland, a Danish territory, during his first term in office. After his return to the White House in January 2025, he doubled down on his threat, saying that he would make the island American territory one way or the other. This incensed Denmark, a founding member of NATO, as well as America’s other allies in Europe. Denmark reasserted its sovereignty over the island but, as a compromise, promised to let the U.S. expand its military presence. On September 22, the leaders of the U.S., Denmark and Greenland signed a new security deal, which, according to Mr. Trump, would allow the U.S. to do “what is necessary in Greenland”. For Mr. Trump, who had even raised the possibility of using force to take over the territory, the deal is a retreat from his acquisition demand. But at the same time, it re-endorses the U.S. role as the primary security provider — it already stations some 150 troops in Greenland at its Pituffik Space Base. Under the agreement, Washington would build military facilities in Narsarsuaq in the south, where the U.S. had an airfield during the Second World War, and in Mestersvig in the east, along the Norwegian Sea.
+
+The 1951 U.S.-Denmark security agreement provides Washington the broad rights to build military bases in the ice-covered island. During the Second World War and the Cold War, the U.S. had more than 30 bases and installations on the island. Most were shut down over the years, particularly after the Cold War. In recent years, Trump administration officials raised concerns about the growing activities of China and Russia in the Arctic, including alleged espionage. As the Arctic region’s strategic profile is rising — partly because melting ice opens up previously impassable regions — the U.S. wants to consolidate its position and believes that Greenland would play a key role in that strategy. The agreement says that even if Greenland, which has a population of around 50,000, becomes independent, it would respect the deal with the U.S. and stay in NATO. In other words, this provides the U.S. indefinite access to the island’s military facilities. The deal also stipulates that no hostile power (non-NATO countries) can establish military facilities in Greenland or invest in its sensitive areas (mainly rare earths). Denmark has already blocked Chinese investments in the territory and the deal effectively formalises that restriction. So, on paper, Greenland could remain a self-governing, autonomous territory within the Kingdom of Denmark, while the U.S. would be its strategic patron with greater control — a diplomatic arrangement acceptable to Washington, NATO and Denmark.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/a-chance-to-retreat-on-donald-trump-the-greenland-agreement/article71504247.ece)
+
+---
+
+### A nation’s song: On Vande Mataram’s rendition
+*The Hindu · Editorial*
+
+Patriotism is not just reverence for a territory or a flag but is the embodiment of solidarity with fellow citizens in a nation-state. The idea of a nation as a bond transcends family, community or faith, uniting citizens through common values and a pursuit of prosperity. National symbols and anthems exist to hone that bond. When they are changed or modified to compel citizens to accept a majoritarian version, their purpose is defeated. India’s freedom fighting generation understood this. Which is why, in 1937, the Congress Working Committee resolved that only the first two stanzas of Bankim Chatterjee’s Vande Mataram should be sung at national gatherings, since the later stanzas invoke the motherland as Hindu deities. When Jana Gana Mana was adopted as the National Anthem on January 24, 1950, India’s first President Rajendra Prasad said that Vande Mataram, even though there is no mention of a “national song” in the Constitution, would be “honoured equally”. Since then, the two-stanza version has allowed citizens of all faiths to partake in a song that stirred the freedom struggle and popularised by artistes such as Lata Mangeshkar and A.R. Rahman.
+
+In the last year or so, the BJP-led Union government has sought to unsettle this inclusive compact. Since the song’s 150th anniversary in 2025, it has pushed for all six stanzas to be recited. The Ministry of Home Affairs (MHA) issued directions and circulars in 2026 and Parliament passed the Prevention of Insults to National Honour (Amendment) Act, 2026 with little debate — actions that are in line with the BJP’s habit of imposing uniformity and majoritarian preference on all citizens. The amendment extends Section 3 of the 1971 Act, which punishes anyone who intentionally prevents the singing of the National Anthem or disturbs an assembly engaged in such singing, to the National Song. Per se it does not compel anyone to sing or define the National Song or its stanzas. But read alongside the MHA orders, which prescribe an official version of all six stanzas, mandate mass singing at public functions, and place the song before the anthem, it amounts to compulsion, as a petition by T.M. Krishna in the Supreme Court has argued. The Court has rightly observed that the state may decide what the National Song is, but cannot penalise conscientious objectors in line with Bijoe Emmanuel (1986). This judgment held that no law obliges anyone to sing the Anthem, standing in respectful silence is no offence and executive instructions without statutory backing cannot curtail fundamental rights. The Court must apply Bijoe Emmanuel in full, set aside the MHA’s orders and make it clear that silence cannot be read as “disturbance”. By reverting to the vision of the freedom generation, the Court will do justice to the idea of unity in diversity.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/a-nations-song-on-vande-matarams-rendition/article71504906.ece)
+
+---
+
+### The murky world of political party finance
+*The Hindu · Opinion*
+
+One of the enduring ironies of the Indian political system is that political parties, which are considered the principal stakeholders of electoral democracy, do not find a mention in the Constitution, except in the Tenth Schedule. They exist as “associations” in furtherance of the fundamental rights under Article 19. No effort has been made to define and straitjacket their legal character to conform to being a company, trust, society, firm or a not-for-profit company. Even so, they continue to enjoy the benefit of income-tax exemption in an unprecedented and unparalleled manner, sometimes becoming mysterious receptacles of inexplicable monies. Just as there are shell companies that fulfil unstated purposes, there are shell political parties that serve an insidious intent. And thereby hangs a tale.
+
+The mystery of political fundingThat tale was partially unravelled by a recent BBC investigation that revealed extraordinary donations received by six Registered Unrecognised Political Parties (RUPPs). A well-known yet intriguing aspect of Indian politics — ugly and ubiquitous — stands exposed. Political parties and their benefactors thrive in this system, even if it appears reprehensible, unlawful and disturbing.
+
+Earlier, the Association for Democratic Reforms (ADR) released a report on July 18, 2025, which found a 223% rise in the declared income of RUPPs in FY2022-23. It noted that, of the 2,764 RUPPs, only 739 had submitted their financial records for the year to the Election Commission of India (ECI), the sole custodian, under the law, of the fate and fortunes of political parties.
+
+Related StoriesRegional parties saw an 85% surge in number of donations above ₹20,000 in 2024-25: ADR
+
+BJP spent more than half of its April-May election funds on Bengal polls
+
+BJP got highest donations in 2024-25, over 10 times all other national parties combined: ADR report
+
+In a press note, “Cleaning up the Electoral System” (August 9, 2025), the ECI said it had ‘delisted’ 334 RUPPs out of 2,854 “as part of a comprehensive and continuous strategy…to clean up the electoral system.” It would be interesting to see whether the six parties in question are part of the ECI’s “continuous strategy”.
+
+On October 16, 1994, T.N. Seshan, then Chief Election Commissioner of India, issued an order under the Election Symbols (Reservation and Allotment) Order, 1968, in which he highlighted the “adhocism” and the “sorry state of affairs prevailing in almost all political parties in the country, whether recognised National or State parties or registered-unrecognised parties”. He observed, “I have yet to come across any party whose affairs are being run in accordance with the provisions of its constitution or rules and regulations.” Through the order, T.N. Seshan put all political parties on “notice” to set their house in order, declaring that the ECI would not remain a “mute spectator”. In subsequent guidelines prescribing the format for registration under Section 29A of the Representation of the People Act (RPA), 1951, the ECI stated in paragraph 3(xxiii) that a party seeking registration must declare in its constitution that it will contest elections within five years of registration and that, if it does not “contest elections continuously for six years”, it shall “be automatically taken off the list of recognised parties”.
+
+Related StoriesBJP received ₹6,088 crore in donations in 2024-25, nearly 12 times more than the Congress
+
+In 2023-24, BJP got ₹2,604 crore in donations, 9 times more than Congress
+
+Electoral bonds data | 55 firms’ purchase exceeded 7.5% cap in 2022-24, lion’s share went to BJP
+
+33 loss-making firms donated electoral bonds worth ₹582 crore, 75% went to BJP | Data
+
+‘Taking off’ or ‘delisting’ does not mean deregistration, as the ECI is not generally empowered to deregister political parties. Similarly, even if RUPPs are ‘unrecognised’, they remain eligible to receive contributions under Section 29B of the RPA, while their tax treatment is governed by Section 13A of the Income-tax Act. “Recognition” is governed by Order 6 of the Election Symbols Order, which distinguishes between ‘recognized’ and ‘unrecognized’ political parties for the purpose of allotting symbols and lays down the criteria for their classification. T.N. Seshan amended the Symbols Order and introduced Order 16A, which empowers the ECI to “suspend or withdraw recognition of a recognised political party for its failure to observe MCC [Model Code of Conduct] or follow lawful directions and instructions of the Commission”. That provision sits, rather harmlessly, in the statute book, empowering an ECI that has generally been reluctant to strike.
+
+Hence, whether ‘delisted’ or ‘unrecognized’, the parties remain eligible to receive contributions. It is a matter for investigation whether such donations continued to qualify for tax exemptions, given that the intent behind the delisting was to disqualify them.
+
+The scale of ‘political wealth’A paper published by Venkatesh Nayak, a senior researcher at the Commonwealth Human Rights Initiative (which was also reported by a leading media site), revealed that 22 political parties collectively had ₹18,742.31 crore at their disposal for the 2024 general election. This included funds in their kitty when the election was announced and ₹7,416.31 crore in donations raised between the announcement and the completion of the election. After the election, these parties had ₹14,848.46 crore remaining in their custody, including cash in hand, money held in bank accounts and fixed deposits, after incurring ₹3,861.57 crore in election-related expenditure during the campaign period, according to the accounts submitted to the ECI.
+
+Related StoriesWhy did the Supreme Court strike down the electoral bonds scheme? | Explained
+
+BJP received nearly 90% of all corporate donations to national parties in 2022-23
+
+BRS got over 70% of all donations to regional parties in 2022-23: ADR report
+
+Almost 60% of the funds received by national political parties are from ‘unknown’ sources
+
+54% of BJP’s total income came from electoral bonds
+
+The legality of the electoral bonds scheme | Explained
+
+Electoral Bonds chief source of donations for political parties: Report
+
+The study found that, over the last decade, the exchequer ‘lost’ ₹11,813 crore in taxes due to exemptions for political donations, with individual donors and Hindu Undivided Families overtaking corporates in donating to political parties. In FY2022-23, individual donors claimed exemptions worth ₹2,275.85 crore, dwarfing corporate claims of ₹514.4 crore and those of firms and associations, at ₹115.71 crore. Declared donations to political parties increased from ₹714 crore (43 parties) in 2015-16 to ₹7,203 crore (27 parties) in 2023-24. Yet, only 41.76% of total donations, amounting to ₹28,287 crore over nine years, were claimed as tax-exempt, raising questions about the remaining 58%. Mr. Nayak asks: “What incentives are driving them to donate without tax relief? The lack of transparency obscures answers.”
+
+What added the thickest layer of secrecy was the so-called reform of electoral bonds introduced by the ruling party in 2018, which made the entire business of political finance murky. Although the scheme was declared unconstitutional by the Supreme Court of India in 2024, the details of the donations subsequently disclosed raised questions that remain unanswered. Most RUPPs were not eligible to receive electoral bonds, as they were restricted to parties that had “secured at least 1% of the votes in the latest Lok Sabha or State Legislative Assembly elections”. Who, then, made these contributions, and why?
+
+The top court and ECI must actPolitical parties have shown scant interest in transparency. They united in resisting the 2013 order of the Central Information Commission (CIC) bringing them under the Right to Information Act. Interestingly, besides the CIC, neither the ECI nor the Supreme Court has shown any inclination to enforce it. The Income-Tax Department and the Enforcement Directorate might not consider it a priority to scrutinise the accounts of political parties as they do those of ordinary taxpayers. The ECI lacks the mandate, intent or wherewithal to question the accounts mechanically submitted by political parties. Submission of the accounts is enough to comply with the letter of the law, even if its spirit gasps. How will that spirit be revived, and who will revive it?
+
+It is incumbent upon the Court to order a court-monitored probe into the saga of electoral bonds and the alleged quid pro quo in the petitions pending before it. The probe should also examine the phenomenon of ‘insignificant’ RUPPs receiving and spending huge contributions without participating in the electoral process in any substantial manner. Surely, such “shell” parties cannot justify spending crores as “administrative expenses”.
+
+Exercising its powers under Article 324 — described by the Court in the landmark judgment of Kanhiya Lal Omar vs R.K. Trivedi and Others as a “reservoir of authority” for the ECI — the ECI should order political parties to have their accounts audited by the Comptroller and Auditor General of India or its nominee. It should also consider imposing a limit on expenditure by political parties during elections, a measure it has recommended repeatedly. Tax exemptions on donations should be limited to the prescribed expenditure limit. All other donations that enrich the parties should be fully taxed.
+
+The ECI should establish an automatic procedure to ‘deregister’ any RUPP that does not contest elections in accordance with its guidelines and develop a centralised digital portal where all registered parties can upload their financial data in standardised formats.
+
+Let the ECI spend its energy and authority on ‘purifying’ the electoral environment rather than on chasing genuine electors off the electoral rolls. Until then, ‘We the People’ must continue to scream “Hami yaha chhau (we are here”).
+
+Ashok Lavasa is a former Election Commissioner of India and a former Union Finance Secretary
+
+[Read full article](https://www.thehindu.com/opinion/lead/the-murky-world-of-political-party-finance/article71504827.ece)
+
+---
+
+### DC Edit | India Stands Firm; US Must Reconsider
+*Deccan Chronicle · Editorial*
+
+The meeting between external affairs minister S. Jaishankar and US secretary of state Marco Rubio in New York on the sidelines of the United Nations General Assembly meeting on Wednesday was a significant one that could guide Indo-US relations in the near term.
+
+Mr Jaishankar reportedly raised India’s concerns about the new US law, which levies tariffs of up to 100 per cent on countries having economic dealings with Russia and Iran, and explained India’s economic compulsions. Mr Rubio emphasised the strategic partnership and coordination on regional priorities.
+
+While Washington sees sanctions as a means of advancing its objectives in two conflicts, New Delhi’s relations with Russia are guided by its own energy security, longstanding defence ties and the costs borne by Indian households and industry.
+
+Though India wants the war between Russia and Ukraine to end and West Asia to return to normalcy, it cannot end its exceptionally stable and dependable relationship with Russia, which has lasted more than six decades. Yet, prodded by US interlocutors since the early 2000s, successive governments in New Delhi have taken steps to reduce their dependence on Russia in the belief that the United States would be India’s natural and strategic partner.
+
+However, the Trump administration’s decision to impose a penal tariff on India for its Russian oil purchases, while turning a blind eye to China, Moscow’s largest trading partner, has shattered New Delhi’s trust in Washington. Trump’s dalliance with Pakistan’s Army chief and equating Islamabad with India are insults that New Delhi cannot accept.
+
+The Trump administration, which is dominated by billionaires from the old economy, may find China attractive. But its members should not forget that India is not a pushover. It accounts for one-sixth of the world’s population. It is one of the top three markets for US consumer technology companies and a key source of technology talent. Fraying India-US ties may hurt New Delhi more, but it will not be without consequences for Washington either.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-india-stands-firm-us-must-reconsider-1990384)
+
+---
+
+### DC Edit | Safety Checks Vital For All AC Buses
+*Deccan Chronicle · Editorial*
+
+India has seen two air-conditioned sleeper buses catch fire within 12 hours of each other in two states — Uttar Pradesh and Maharashtra. Nine people died when a bus travelling from Delhi to Mahoba caught fire near Greater Noida in Uttar Pradesh late on September 23, while everyone on board a bus in Pune escaped unhurt when it caught fire early on September 24.
+
+While the fires reportedly originated in the air-conditioning units, the response of the bus crews made a difference. Survivors of the Delhi bus fire alleged that they had drawn the crew’s attention to a burning smell before the fire spread, but the crew paid no heed. On the Pune bus, however, an attentive conductor noticed smoke and alerted the driver, who promptly pulled over to the left side of the road, allowing all passengers to escape.
+
+The three crew members of the Delhi bus were arrested. Prime Minister Narendra Modi and Uttar Pradesh chief minister Yogi Adityanath expressed condolences and announced ex-gratia payments to the victims’ families. But does the responsibility of the state and Central governments end with perfunctory condolences and paltry compensation? Who should take responsibility for hiring crew members who could say to passengers, “If you want to die, die then. We won’t stop the bus”?
+
+While bus owners may be blamed for hiring the wrong people, officials in all states are also at fault for lax regulation. Many sleeper buses are not originally manufactured for that purpose. Because of high demand for sleeper buses on long journeys and a shortage of trains, many operators purchase seater buses and retrofit them as sleeper coaches. To save costs, operators may omit factory-grade multiplex wiring and proper circuit breakers, leaving the buses more susceptible to fires. The Centre should, therefore, order an annual electric safety audit of all AC buses in India and defaulting buses should be confiscated.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-safety-checks-vital-for-all-ac-buses-1990590)
+
+---
+
+### DC Edit | Trump-Xi Summit Delivers Very Little Beyond Optics
+*Deccan Chronicle · Editorial*
+
+The extension of a fragile truce keeping at bay an intense trade war is all that was achieved during the high-profile visit of Chinese President Xi Jinping to the United States. The spectacle the pomp and pageantry in Washington provided may have given the Chinese supremo the impression that the US President Donald Trump has granted China an equal place as a superpower, including in his personally welcoming Mr and Mrs Xi on the tarmac at Joint Base Andrews.
+
+In concrete terms, all that has been delivered is a two-month extension given to the trade truce that was to expire on Nov. 10. Even then, the threat hangs of an imposition of 100 per cent tariff over purchase of Russian crude that would be equally applicable to China as India. It remains to be seen if Mr Trump, who is a master at delivering personal friendship optics in lieu of granting any ground to a super-competitive rival for world power, has done it again.
+
+China’s Xi may believe he has found a way to manage the world’s most capricious leader, but it is too well-known that Mr Trump has perennially reserved a soft corner for the authoritarians of the world, a privilege he does not grant leaders of fellow democracies. To what extent that will translate into giving some ground in an already vastly unequal trade to a global competitor remains to be seen as China’s global trade surplus ticked up a healthy $1.2 trillion last year.
+
+There has been little for the world racked by two to three major wars in the sensitive West Asia region and Ukraine-Russia to draw any hope from the much-hyped meeting of the leaders of the two most powerful countries militarily and economically.
+
+But then expectations were always low considering nothing much happened during Mr Trump’s visit to Beijing earlier this year either.
+
+The Iran war was said to have come up in discussions again, but not even Mr Xi Jinping may have been in any position to suggest a way for Mr Trump to extricate himself from what he has gotten the US and its Middle Eastern allies into in waging war against Iran or said he could do anything about Russia’s continuing aggression against Kyiv.
+
+This might be a mere assumption, but it does appear as if Mr Trump may be increasingly inclined to leave the regional affairs of Asia to be led and managed by the Asian countries themselves while the USA takes more interest in what is happening nearer home in Central and South America and the Caribbean. Mr Xi would certainly feel China’s sphere of influence would be more complete if the US declines to get involved in Asian affairs.
+
+The building anxieties over the existential threats artificial intelligence could pose may have represented the biggest common ground even as the US’s arms supply to Taiwan may have been the point of highest disparity. Here too, China may have been quietly covering the gap in AI development in ripping off US models while agreeing to talk about the possible dangers posed by the technology.
+
+It is open to question what actions nations can take as AI is developing in leaps and bounds in a free America and in a more controlled environment in China. The seeking of a “coexistence in peace” is, however, the one promising call that came from China even as Mr Trump has his own battles to fight on home turf as the midterm polls are nearing.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-trump-xi-summit-delivers-very-little-beyond-optics-1990576)
+
+---
+
+### DC Edit | Trust Eroded, EC Needs A Complete Overhaul
+*Deccan Chronicle · Editorial*
+
+Reports of a constitutional body tasked to conduct free and fair elections in the world’s largest democracy indulging in undemocratic practices both within and outside it, impacting the democratic rights of the very people it is built to serve, are perhaps the worst blow India can suffer in these times. This is a historic moment demanding resolute action from all those people and institutions with a responsibility to keep the flame of constitutional democracy burning in this country.
+
+Chief election commissioner (CEC) Gyanesh Kumar is in the dock for one too many reasons, and each of them needs a thorough investigation. Reports have said the two other commissioners in the panel questioned the decision of the CEC 14 times in 10 months; and the topics were of lasting import to a fair electoral process.
+
+The arbitrary and undemocratic way the special intensive revision (SIR) of the voters’ lists was conducted across India resulting in the deletion of crores of voters exposed the fragile nature of our system: there was no one to help out the thousands of legitimate voters in several states whose names were struck off the list for no fault of theirs. There are many who believe elections were in fact stolen in the process. The EC and its backers may call it a coincidence but the fact remains that the difference in the number of votes polled by the victorious BJP in West Bengal Assembly elections and the Trinamul Congress is about 33 lakhs and the number of voters who have contested the deletion of their names after SIR is 22 lakhs in an election in which 6.3 crore votes were cast. The BJP swept the elections by a tiny margin in the popular vote. It appears that both the election commissioners had objected to such massive deletions, but were overruled.
+
+The concentration of the data on state electoral rolls in Delhi instead of decentralising it in the constituencies casts a shadow on the motive of the Election Commission. Inventing a questionable premise dubbed logical discrepancies and then using it to strike off names in their lakhs with software very few people have access to is not the way to go. But the commission under CEC Gyanesh Kumar went ahead with it; and the courts remained mute spectators, and thereby, became collaborators in the whole enterprise. There were questions on how and why orders were issued without the concurrence of the commission, how changes were made in Form 6 which is used to enrol new voters and how the agenda and minutes of the meeting were not made available to the other commissioners.
+
+Disagreements are healthy signs in a robust democracy and the BJP is right in interpreting the whole controversy in that direction. But the real question is not how interpretation goes but instead how even this adds to the mockery of the electoral process that was made by the EC in the country. It is not that as if these issues were not flagged earlier. But they were not given the focus they ought to have been.
+
+An immediate and urgent relook at the way the EC functions is imperative if democracy is to survive in India. As Justice Dipankar Datta of the Supreme Court said while questioning the law that gave the government of the day a decisive say in the formation of the EC, “If free and fair elections are to be ensured, it is axiomatic that the ECI must not only be an independent body but also be seen to act independently.” The first step in this direction will be to make the CEC leave his office. Parliament and the Supreme Court must then rise to the occasion and do whatever it takes to restore the credibility of the institution.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-trust-eroded-ec-needs-a-complete-overhaul-1990388)
+
+---
+
+### Dev 360 | How Tiruppur Is Coping Under Shadow Of Tariffs
+*Deccan Chronicle · Opinion*
+
+Tiruppur, India’s knitwear capital, is famous as the “Dollar City” for its thousands of export-oriented garment and hosiery units, the migrant workers who power them, and the dollars they bring in.
+
+Last year, the threat of a 50 per cent US tariff on Indian goods set off alarms in Tiruppur, which accounts for nearly 60 per cent of India’s knitwear exports. Orders were cancelled. Exporters feared losing their biggest market.
+
+During the peak tariff shocks, migrant contract labourers were among the first to feel the pain. Many were laid off, forced to pack their bedding and board north-bound trains because factories could no longer afford to pay wages to idle workers. Many units in this textile hub on the banks of the Noyyal River in western Tamil Nadu shut or scaled back.
+
+The crisis stretched from August to December 2025 following the sudden US tariff hikes. While the situation saw a temporary recovery in early 2026, export units are still restructuring their workforces.
+
+A year later, the shadow of sanctions and tariffs is back.
+
+On September 18, when President Donald Trump signed the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 into law, he opened the way to tariffs of up to 100 per cent on countries importing Russian oil and gas. The penalties will not kick in immediately. But China and India, as major buyers of Russia’s oil, have been put on notice: This does not automatically impose a 100 per cent tariff on all Indian exports to the US. And the rate, targets and implementation are yet to be decided. But the threat is now backed by law rather than relying solely on executive action.
+
+If a 100 per cent tariff is imposed, the impact will hit Tiruppur and export hubs across India whose businesses depend heavily on the US market. Arguably, with Mr Trump, anything can happen. For Tiruppur, where around 35 per cent of exports went to the US last year, uncertainty looms again.
+
+But, as I spoke to several people in Tiruppur this week, the mood seemed calmer.
+
+“The last one year has been a roller-coaster ride — tariff threats, geopolitical turmoil, orders being put on hold and cancelled. But I am optimistic,” says Dinesh Babu Ravikrishnan, executive secretary of the Tiruppur Exporters’ Association (TEA).
+
+“Because we have now accepted geopolitical turmoil and uncertainties and tariffs as part of the new normal, new business reality,” he told me.
+
+Tiruppur exporters have learnt to look beyond a single export destination. Their new markets include the UK and Europe.
+
+They are concerned about the new US law targeting major buyers of Russian oil, but they have learnt how to absorb shocks. Last year’s shocks offered a masterclass in adapting to a geopolitically turbulent world where tariffs can strike any time. Exporters are diversifying markets and products, bringing orders forward and preparing for a world in which disruption is no longer an exception. Some export units are automating to improve productivity and reduce costs.
+
+News reports flag a “pull-forward” scramble among India’s apparel exporters, with manufacturers racing to accelerate production and ship out Spring 2027 orders early. Businesses are trying to get ahead of geopolitical decisions they cannot control.
+
+The changes are visible in what they make as well as where they sell. Tiruppur’s knitwear industry has traditionally depended heavily on cotton. Ravikrishnan says exporters are now trying to diversify towards a mix of cotton and man-made fibre (MMF) products to tap emerging global export opportunities.
+
+D. Elango, a hosiery and knitwear manufacturer and exporter, told me business has been slower over the past six months. His company caters heavily to the US. “We were happy when the Supreme Court (of the US) struck down the tariff. Now the threat is back, and it is in the form of a law, not an executive order. No one knows what will happen,” he says.
+
+The essence of his survival strategy, like that of so many others in the age of sanctions, is anchored in diversification. Most exporters I spoke to are hopeful that the Modi and Trump governments would eventually work out something to avoid the worst-case scenario.
+
+Meanwhile, Tiruppur’s experience shows how a geopolitical decision travels through an economy.
+
+Its garment industry employs about one million workers, around half of them migrants. Many experienced workers — both local Tamils and north Indian migrants — leave, tired of the repetitive work. Some export units face labour shortages.
+
+But migrant workers from northern India are still arriving, despite the new tariff threat, says A. Aloysius, a Tiruppur-based labour rights activist. A large number are from Bihar. Increasingly, they are bringing their families, including children, he points out.
+
+Aloysius says his organisation is now trying to arrange schooling for these migrant children, even if in informal classes. Young single women from the Northeast and Odisha also continue to arrive for work and live in factory...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/dev-360-how-tiruppur-is-coping-under-shadow-of-tariffs-1990394)
+
+---
+
+### Has The Tank A Future In 21st Century Land Wars?
+*Deccan Chronicle · Opinion*
+
+Let it be known that each and every bit of information on military hardware is gleaned from open-source publications of international repute and credibility for more than five decades, like annual armament and tech journals Jane’s Armour & Artillery, Jane’s Land Warfare Platforms 2026-2027, Jane’s Infantry Weapons and Jane’s World Armies 2025; besides Stockholm International Peace Research Institute (SIPRI) and Military Balance of International Institute for Strategic Studies 2026 (IISS), London.
+
+In 2010, one wrote, “Has the tank a future?” It’s time to revisit the issue owing to the latest scenario unfolding across battlefields with ripples felt by all main battle tank (MBT) stake holders, from producer and seller to user. Today the issue needs fresh analysis and reassessment in light of several land wars and experience gained from loss, failures and success in the 21st century.
+
+In 2010, one wrote that “the MBT continues to adorn the stage and inventory of virtually all major armies of the world and produced by 31 countries”. And “out of 166 nations’ armed forces, except 41, rest 125 user-states had various types of MBTs in their military inventories”. Nevertheless, the main producer-cum-distributers to the 2010 arms bazaar numbered five only, viz., France, Germany, Russia, the UK and the US, notwithstanding the machine being produced by a total of 31 countries.
+
+Today, the number of actual indigenous MBT producers has dwindled to just 14: the US, Russia, China, Germany, North Korea, South Korea, France, UK, Japan, India, Iran, Israel, Turkey and Pakistan. And some traditional manufacturers like Italy and Spain have switched over to joint ventures with German and American tank makers, respectively. Poland and Romania, too, have gone for US-made Abrams and South Korea’s K2 MBT and Egypt co-assembling American M1 Abrams. Why? Is it owing to threat perception calculation and economics? Not exactly, the major reason is shrinking industrial base resulting from high-cost production preceded by equally high, if not higher research and development economics.
+
+Be that as it may, Military Balance 2026 IISS, London, shows that out of the armed forces of 173 countries, 110 have MBTs and 63 countries do not have a single tank. Hence, the increasing numbers of MBTs in some countries’ land forces do reconfirm the faith in MBT to play a decisive role in battlefields. The conventional belief and thinking that the MBT can be of use in high-intensity military operations like the epic tank battles in western Europe and protracted wars of attrition resulting in colossal loss of men and machines inside Russia where the weather god turned to be one of the principal players in destroying the marauding tank armada of Hitler, the Fuehrer of the Third Reich, in 1941-1944 is still alive.
+
+The question, therefore, comes back to the possible reason behind this undying infatuation for MBT in militaries across the globe. Can the MBT still be “invincible” and “impenetrable” owing to its “mobility, fire power and protection” in comparison to other fighting units of an army? Not exactly, as 20th century warfare clearly shows. While technically and theoretically, the MBT has been an extremely attractive, imposing and formidable proposition, it has nevertheless posted a performance of mixed fortunes in World War 2. All MBTs do have the main gun (105 mm to 125 mm rifled or smoothbore) with a fiery long barrel protruding out of the turret, capable of firing between 35 to 50 lethal shells along with a co-axial machine gun and a turret-mounted 7.62 or 12.7 mm gun, but anyone hoping to make an outright victory out of a standalone tank-versus-tank battle would do well to closely relook at three conflicts of the 21st century, Afghanistan, Iraq and Ukraine, when engaging in long-term perspective planning for the countries concerned.
+
+Thus, US invasions of Afghanistan, lasting 20 years from 2001 to 2021, and the eight-year (2003-2011) occupation of Iraq beginning 2003 with typical aggression of the Western country’s need and greed for resources, camouflaged under politico-diplomatic sloganeering, saw American MBTs in action.
+
+The two-decade Afghan story needs no reminder. The US fought a protracted battle against vastly inferior quality ammo used first by Kabul and then by Baghdad. “Human bombers” constituted the most formidable threat to America, and they considered its troops as adversaries hailing from an opulent but distant land.
+
+In Iraq, the US MBT had better luck owing to a smoother urban terrain. It faced ambush, suicide bombers and improvised explosive devices but still came out relatively unscathed. Americans faced a situation akin to a 65-ton heavy-weight Israeli Merkava MBT dealing with urban non-Israeli adversaries in Gaza, West Bank and densely populated Levant land.
+
+The myth of the MBT as the ultimate strategic weapon in land war was, however, burst in the ongoing 55-month Russia-Ukraine conflict on vast open terrain....
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/has-the-tank-a-future-in-21st-century-land-wars-1990599)
+
+---
+
+### Shifting Tides: AfD’s Rise Versus British Political Counter-currents
+*Deccan Chronicle · Opinion*
+
+“For aeons there were night and day
+
+Then something entered mud and clay
+
+And chemicals turned into trees.
+
+Then the oceans bred amoebae
+
+And soon, by some odd miracle,
+
+Earth experienced the spectacle
+
+Of creatures that could swim or walk
+
+Or brandish teeth and tentacle
+
+And even now I find it strange
+
+Observing the infinite range
+
+Of creatures evolution bred —
+
+Or was it God who did arrange
+
+For Adam, Eve and dinosaurs
+
+Who were destroyed by meteors —
+
+My brain tells me that this is crap
+
+But, good believer, what says yours??”
+
+—From The Rubaiyat of Aesop’s Goal by BachchooThe success of the Alternative for Deutschland (AfD) in the small German state of Saxony-Anhalt is certainly one of the symptoms of the rise of the far right in Europe. Their election, short of the governing 50 per cent compels them to negotiate with smaller parties to form a coalition which they would control.
+
+They are clearly a resurgent nationalist and far-right party. The Jewish leadership in Saxon-Anhalt, and in mainstream Germany, reacted with dismay, at their success. Why? AfD campaigned to alter the school curriculum, abandon holocaust studies and concentrate not on the atrocities of Nazism but the triumphs of Germany:
+
+Less Hitler and more Bismark?
+
+Their central policy, one that is embraced by every far-right party and group in Europe, is their pledge to restrict the rights of ‘non-white Germans’ which means minorities in the state, long-resident and recent immigrants, asylum seekers, refugees…
+
+It isn’t yet quite clear how they would enforce this pledge which even extends to expulsion and ethnic cleansing, but 43% of Saxony-Anhalt’s voters endorsed it.
+
+To one or other degree, the parties of the far-right in Europe, for instance that of Marie Le Pen in France and Reform, led by Nigel Farage and Restore led by Rupert Lowe in Britain, echo these policies of ethnic cleansing through deportations, closing borders, getting rid of human-rights statutes that protect genuinely desperate refugees, withdrawing from institutions such as the European Court of Human Rights (ECHR) and affording substantive opposition to some regulations of the European Union.
+
+What is startlingly disturbing, if entirely predictable, is that the Orangebooby, Aka Trump, has congratulated AfD on their elections result. What a small state of Germany has to do with Orangyboob, remains a mystery. Not to most of us, of course, as we know he sees the appeal of AfD as being anti-immigrant and supportive of all the causes of his bigoted and demented egotistical policies.
+
+Again, not so surprising, is the congratulations and jubilation received by AfD’s leader from the Hitler-saluting billionaire Elongated Tusk (a la Pinocchio?) as he has always said that he is “aspirationally Jewish” as he went to a Jewish preparatory school and professes to have many Jewish friends.
+
+I hope he gets some abusive texts on X from Saxony-Anhalt’s Jewish community. And then again what-the-flabbergasticuck has master Hitler-salute to do with elections in a minor state of Germany?
+
+Yes, no prizes for guessing — anti-immigrant affinity — especially anti-Muslims!
+
+Question: How seriously should we, gentle reader, take this popular rise of the far right in Europe? I confess I have no avenue of evidence, or even instinct, to provide an answer to the question in any part of Europe apart from the UK.
+
+My previous riposte to any concern about the rise of the right-wing in Britain is now, perhaps, sanguine and outdated. I used to point to the abject failure of Oswald Mosely who started the British fascist movement in the 1930s and was humiliatingly defeated, by a resistance group of Jewish and left-wing Brits, at what has come to be known as the Battle of Cable Street in London’s East End. The bulk of Brits, despite support from one of the famous Mitford sisters, I’d argue, were not inclined to support Mosely. He disappeared from the political spectrum.
+
+And so with Enoch Powell, a Tory who made a bid for the leadership of the Party with a speech in 1968 which came to be known as the “Rivers of Blood” speech in which he attacked immigrants to Britain as invaders who would cause an internal civil war through which, presumably, they would overwhelm the country.
+
+He expected huge public support. None came. A few meat-porters from a market in London and a fragment of the Docker’s Union marched in his favour, but he had to abandon his parliamentary seat in Wolverhampton and seek political refuge and virtual exile in a Northern Ireland protestant constituency.
+
+Those were my arguments, but perhaps times have changed.
+
+Even the very narrow victory for those advocating leaving the European Union so as to stop Johny foreigner coming and working here, began the slide down the slippery slope. Now the Reform Party, headed by prime EU-leaver Nigel Farage, is promising military action against refugees from war, terror, prejudice — and yes some simply seeking a better life — who arrive on...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/shifting-tides-afds-rise-versus-british-political-counter-currents-1990566)
+
+---
+
+### Why India Needs ‘Slow Medicine’ And Not Aggressive Medical Care
+*Deccan Chronicle · Opinion*
+
+Nearly two years ago, when my clinic used to be open on Sunday mornings as well, a father brought his 10-year-old son with complaints of fever and cough. He was anxious and wanted urgent treatment. I took a careful history, examined the child and found no signs of bacterial infection or serious respiratory illness. I explained that antibiotics were not required, discussed the danger signs that, if they developed, might need immediate attention, and said that cough syrups were unlikely to help. Fluids, rest and observation were enough, and these were advised. I suggested that he call me and return the next day, or earlier if anything worsened.
+
+The same evening, only hours later, the father felt that the child was “not recovering”. Partly unsatisfied that I had not agreed with his perception that the child was very sick and had not prescribed medicines, he took him to another facility. There, the child underwent a CT scan of the chest, which was used by the doctor to justify admission, although the family was not provided with a written report. He was given intravenous antibiotics and fluids. Understandably, the child recovered over the next few days.
+
+A few days later, the father called me. He was polite but firm: “Doctor sahib, you had missed the diagnosis. The baby was very serious. He needed admission.”
+
+I have remembered that conversation.
+
+There is no doubt that doctors can miss diagnoses, and second opinions are useful when families remain worried or unconvinced. But this episode captures something increasingly common in healthcare: our discomfort with waiting, watching and allowing the body time to recover. We are living in the era of fast medicine.
+
+Patients want rapid recovery, forgetting how healing from illness or metabolic conditions actually happens. They want quick investigations and “serious medicines”. They arrive with the urgency of “do whatever it takes”. Doctors, under pressure and fearful of missing disease, respond with tests, prescriptions, scans and referrals. A mild illness becomes a battery of investigations. A risk factor becomes a disease. A borderline value becomes a reason for a lifelong pill. A symptom lasting two days feels intolerable because we expect it to disappear by evening.
+
+Yet biology rarely works at that speed. Many metabolic diseases develop slowly over years. Weight gain, insulin resistance, fatty liver, hypertension and declining fitness do not appear overnight. They emerge over time. It is unrealistic to expect reversal in days or weeks. Many self-limiting infections are similar: the body needs time, while good medicine supports, monitors and intervenes when warning signs appear.
+
+This distinction matters when interpreting laboratory reports. Not every abnormal value represents a disease requiring immediate treatment. There is also a difference between deficiency and insufficiency. Vitamin D is a familiar example. A clearly deficient level may justify supplementation. A mildly insufficient level should not automatically trigger prolonged supplementation. It should prompt questions about sunlight exposure, diet, physical activity and overall health. Numbers need context.
+
+The same principle applies to risk factors. High blood pressure, raised blood sugar, abnormal lipids and excess weight deserve attention because they predict future disease. But a risk factor is not always the same as established disease. Some people genuinely need medicines, sometimes urgently and for life. Others may benefit from weight loss, better food, exercise, improved sleep, reduced alcohol consumption, smoking cessation and stress management. Treating risk should not mean medicalising every risk factor before attempting to reverse the causes that produced it.
+
+Fast medicine has recognisable features: investigations before conversation, prescriptions before explanation, specialist visits before primary-care assessment, intravenous lines when oral treatment would suffice, admission when observation may be enough, and testing without asking whether the result will change management.
+
+Slow medicine looks different. It begins with a good general physician or family doctor. It values clinical history, family history and physical examination. It asks what has changed before ordering tests. It uses medicines when needed but combines them with advice on food, movement, sleep, stress and daily habits. It accepts that some decisions can wait, some illnesses can be observed, and some treatments can be reduced rather than added.
+
+Slow medicine does not mean delayed medicine. It does not mean ignoring red flags, refusing scans, avoiding specialists or romanticising lifestyle when a patient needs urgent treatment. A heart attack needs speed. Sepsis needs speed. Stroke needs speed. Severe asthma, meningitis and trauma demand immediate action. The point is not that all medicine should be slow. The point is that not every medical problem is an emergency. Nor does every risk require medication.
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/why-india-needs-slow-medicine-and-not-aggressive-medical-care-1990397)
+
+---
+
+### The CEC must go and it’s time to abandon SIR
+*Deccan Herald · Editorial*
+
+Investigative reports in the media exposing serious discrepancies in the functioning of the Election Commission of India (ECI) make the tenure of the Chief Election Commissioner (CEC) Gyanesh Kumar untenable, and the Special Intensive Revision (SIR) of electoral rolls, the ECI’s main preoccupation over the past 15 months, an illegal exercise. The Commission has been criticised in the past for its actions, but this week’s revelations are of a different order. The Indian Express has reported that many contentious decisions of the ECI did not follow due process and were implemented by the CEC without involving the other election commissioners. Over 10 months, election commissioners Sukhbir Singh Sandhu and Vivek Joshi recorded at least 14 formal notes of dissent against the CEC’s decisions; four of them came on a single day.
+
+The issues raised by the two commissioners are serious. They relate to important functions of the ECI involving registration and deletion of voters, restoration of names on the voter lists, the prescribed format of Form 6 to be submitted by new voters, appeals in cases about deletion or addition of voters, and control over the digital architecture of the rolls. Form 6 was altered, requiring applicants to declare whether they or their parents were recorded on the previous SIR roll. This should have been done only after amending the existing rules. Both Sandhu and Joshi noted that this alteration was illegal and wanted it revoked. ECI rules demand that its decisions be taken by consensus or by the majority of the members. The CEC is only the first among equals. Objections raised by two commissioners make the decision illegal, rendering all applications done on the amended Form 6 invalid.
+
+Joshi’s concerns about ECINet becoming a centralised system controlled by the ECI’s office are significant. The state-level Electoral Registration Officer (ERO) is the statutory authority for additions, deletions, and corrections in the voter list. The two commissioners repeatedly sought safeguards against the centralised model of functioning, including an independent technical audit of the system. In Goa, 97 people were reportedly found eligible by their EROs, but the software did not permit their restoration. In West Bengal, 38.31 lakh appeals were filed before tribunals; 22.21 lakh of these were filed by those whose names were deleted, while 16.1 lakh were reportedly filed by the ECI seeking the deletion of voters. Notably, even the two commissioners were unable to find who authorised the appeals on the ECI’s behalf.
+
+The reports reveal that the CEC took arbitrary decisions without consulting the other commissioners and ignored their reservations and objections. They point to a larger plan and deliberate execution. The SIR has been under scrutiny over its exclusion of millions from the electoral rolls. A significant section of the disenfranchised belongs to weaker and marginalised communities, including the minorities and Dalits. Elections were held in many states based on the revised lists, and serious complaints have been raised about the revision affecting the electoral process and possibly the poll outcomes. It now turns out that the SIR is not just procedurally faulty, but is an illegal process. In light of the revelations, the SIR should be scrapped in states where it has been conducted, and all procedures associated with the exercise should be discontinued. The SIR, as currently implemented, is fundamentally wrong because it is built on an exclusionary idea, while the Commission should have aimed for greater voter inclusion. The elections held with the revised voter lists have now come under a cloud.
+
+It may be argued that the two commissioners could have gone public with their reservations. They did write about the situation to the Cabinet Secretary, who has no authority to intervene in the functioning of the ECI, which is an independent constitutional body. However, it is to their credit that they recorded their views and objections to what they saw as clear violations of the Commission’s procedural integrity. It is their dissent that has eventually validated long-held apprehensions about the undemocratic exercise.
+
+The ECI has issued a response that is misleading and unconvincing. It has claimed that differences of opinion and dissent are normal in the Commission, and all final decisions were unanimous. It also said the written notes from the two commissioners were part of the system's checks and balances. This is not borne out by the contents of the notes, the way the two commissioners articulated their differences, and the larger circumstances in which they should be seen. That the explanation came from an unnamed official in the Commission, rather than the CEC, is important.
+
+A demand for the CEC’s impeachment has been raised again. It will not happen. He should resign. The Supreme Court of India must ensure that his actions are thoroughly examined and the illegal deletions and additions are audited. The Court has failed in the past in keeping the ECI on the right path. It made observations and asked many questions, but ultimately failed in halting the Commission on its illegal course. The revelations are enough for quashing many of the Commission’s actions and a severe reprimand of its chief. Last year, Gyanesh Kumar told the Leader of the Opposition, Rahul Gandhi, to apologise to the nation over the latter’s charges against the Commission. Now, it is for him and those who appointed and kept him in his position to apologise to the nation for the damage they have caused to the institution, its credibility, and to democracy.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/the-cec-must-go-and-its-time-to-abandon-sir-4159081)
+
+---
+
+### The CEC must go and it’s time to abandon SIR
+*Deccan Herald · Editorial*
+
+Investigative reports in the media exposing serious discrepancies in the functioning of the Election Commission of India (ECI) make the tenure of the Chief Election Commissioner (CEC) Gyanesh Kumar untenable, and the Special Intensive Revision (SIR) of electoral rolls, the ECI’s main preoccupation over the past 15 months, an illegal exercise. The Commission has been criticised in the past for its actions, but this week’s revelations are of a different order. The Indian Express has reported that many contentious decisions of the ECI did not follow due process and were implemented by the CEC without involving the other election commissioners. Over 10 months, election commissioners Sukhbir Singh Sandhu and Vivek Joshi recorded at least 14 formal notes of dissent against the CEC’s decisions; four of them came on a single day.
+
+The issues raised by the two commissioners are serious. They relate to important functions of the ECI involving registration and deletion of voters, restoration of names on the voter lists, the prescribed format of Form 6 to be submitted by new voters, appeals in cases about deletion or addition of voters, and control over the digital architecture of the rolls. Form 6 was altered, requiring applicants to declare whether they or their parents were recorded on the previous SIR roll. This should have been done only after amending the existing rules. Both Sandhu and Joshi noted that this alteration was illegal and wanted it revoked. ECI rules demand that its decisions be taken by consensus or by the majority of the members. The CEC is only the first among equals. Objections raised by two commissioners make the decision illegal, rendering all applications done on the amended Form 6 invalid.
+
+Joshi’s concerns about ECINet becoming a centralised system controlled by the ECI’s office are significant. The state-level Electoral Registration Officer (ERO) is the statutory authority for additions, deletions, and corrections in the voter list. The two commissioners repeatedly sought safeguards against the centralised model of functioning, including an independent technical audit of the system. In Goa, 97 people were reportedly found eligible by their EROs, but the software did not permit their restoration. In West Bengal, 38.31 lakh appeals were filed before tribunals; 22.21 lakh of these were filed by those whose names were deleted, while 16.1 lakh were reportedly filed by the ECI seeking the deletion of voters. Notably, even the two commissioners were unable to find who authorised the appeals on the ECI’s behalf.
+
+'Vote chori, kanoon chori & sanstha chori': Rahul says CEC Gyanesh Kumar should turn 'approver' amid EC rowThe reports reveal that the CEC took arbitrary decisions without consulting the other commissioners and ignored their reservations and objections. They point to a larger plan and deliberate execution. The SIR has been under scrutiny over its exclusion of millions from the electoral rolls. A significant section of the disenfranchised belongs to weaker and marginalised communities, including the minorities and Dalits. Elections were held in many states based on the revised lists, and serious complaints have been raised about the revision affecting the electoral process and possibly the poll outcomes. It now turns out that the SIR is not just procedurally faulty, but is an illegal process. In light of the revelations, the SIR should be scrapped in states where it has been conducted, and all procedures associated with the exercise should be discontinued. The SIR, as currently implemented, is fundamentally wrong because it is built on an exclusionary idea, while the Commission should have aimed for greater voter inclusion. The elections held with the revised voter lists have now come under a cloud.
+
+It may be argued that the two commissioners could have gone public with their reservations. They did write about the situation to the Cabinet Secretary, who has no authority to intervene in the functioning of the ECI, which is an independent constitutional body. However, it is to their credit that they recorded their views and objections to what they saw as clear violations of the Commission’s procedural integrity. It is their dissent that has eventually validated long-held apprehensions about the undemocratic exercise.
+
+Petition against CEC Gyanesh Kumar filed in Kolhapur court, seeks SIR stay in MaharashtraThe ECI has issued a response that is misleading and unconvincing. It has claimed that differences of opinion and dissent are normal in the Commission, and all final decisions were unanimous. It also said the written notes from the two commissioners were part of the system's checks and balances. This is not borne out by the contents of the notes, the way the two commissioners articulated their differences, and the larger circumstances in which they should be seen. That the explanation came from an unnamed official in the Commission, rather than the CEC, is important.
+
+A demand for the CEC’s impeachment has been raised again. It will not happen. He should resign. The Supreme Court of India must ensure that his actions are thoroughly examined and the illegal deletions and additions are audited. The Court has failed in the past in keeping the ECI on the right path. It made observations and asked many questions, but ultimately failed in halting the Commission on its illegal course. The revelations are enough for quashing many of the Commission’s actions and a severe reprimand of its chief. Last year, Gyanesh Kumar told the Leader of the Opposition, Rahul Gandhi, to apologise to the nation over the latter’s charges against the Commission. Now, it is for him and those who appointed and kept him in his position to apologise to the nation for the damage they have caused to the institution, its credibility, and to democracy.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/the-cec-must-go-and-its-time-to-abandonsir-4158603)
+
+---
+
+### Indore laughter and ECI leaks are signs of breaches in Narendra Modi’s fortress
+*Deccan Herald · Opinion*
+
+The Narendra Modi regime, carefully constructed as an unassailable fortress of absolute power, has suddenly begun to look permeable.
+
+Two new developments challenge the desired image of seamless centralisation. One is the weakening of social prohibitions against mocking Modi in public, and the other is information leaks from within the system.
+
+The inability of the regime to handle public lampooning of the prime minister or respond credibly to the leaks in the Election Commission of India (ECI) reveals cracks in a system that was supposed to be in complete control of the political narrative. Even journalists seem to no longer be afraid of writing critically of the regime’s reactions to these events.
+
+Public mocking signals people questioning the psychological control the leader may have exercised over their behaviour. By having fun at his expense, they make him laughable, and render his foibles all too familiar.
+
+The material dimension of Modi’s authority has begun to erode with officials leaking information about internal contestation and questioning of policy decisions, as they believe it to be in the public interest. As institutional disagreements make their way into the public domain, the aura of unanimity is punctured.
+
+Rahul Gandhi merely trying to create hype over media report on differences within EC: BJPThe Bharatiya Janata Party (BJP) reacted in a hypersensitive way to comedian-satirist Pulkit Mani impersonating Narendra Modi at Rahul Gandhi’s Chhatron Ki Goonj event in Indore. BJP leaders were less disturbed by someone daring to mimic Modi yet again — and more by the fact that the spoof of Modi was enacted before a large and appreciative youth audience, on a public stage, and with the Leader of the Opposition also laughing alongside.
+
+The comic’s miming and impersonation of Modi’s gestures, vocal mannerisms, use of catchphrases, and clumsiness with English made it different from ordinary political criticism. The effectiveness of his act lay in making Modi, a powerful figure, into someone laughable and familiar — and a fair target to boot. No wonder the BJP slammed the Congress as a party of “comedians and jokers”, and beat their breasts about deterioration in public discourse.
+
+Had Mani performed in a comedy club, the BJP cadre might have attacked only him (he has been threatened and his shows cancelled). However, Rahul Gandhi’s presence and the laughter of the audience made his act politically consequential. It underlines Modi’s uneasy relationship with youth culture, especially galling as the incident stripped him of the deference he expects as prime minister.
+
+Modi’s public persona rests on the contradictory claim of at once being an ‘ordinary Joe’ (chai seller, humble origins, mother working as a domestic help, and familiar with an informal and youthful vocabulary) and also simultaneously being an extraordinary leader (a decisive commander, a world statesman or Vishwaguru, having a mystical origin, and indispensable as prime minister). For a long time, he has convincingly bridged the gap between the two.
+
+'Asanskari naaraz fufa': Piyush Goyal on Rahul over PM Modi mimicry; Fadnavis says quit Congress, turn comedianPublic ridicule, however, collapses this contradiction, suggesting that he is ordinary enough to imitate. Against media adulation, those ridiculing him say he is mockable. Their disrespect arises from a shared experience of ‘fixed’ examinations, exorbitant fees, a deteriorating education system, and joblessness.
+
+The BJP’s attempt to occupy the high moral ground in political discourse is deceitful, as Modi’s own record of jeering at opponents from public platforms has forcefully introduced a new abrasive element into national political discourse. He has routinely used sarcasm as a political weapon and caricatured rivals for their body language, their speech patterns, and coined insulting names for them. Can he afford to be thin-skinned now?
+
+What makes mockery a political danger to Modi is that it has provided a common language for the electorate — the youth in particular, to represent their grievances, and what they perceive as the indifference of the State. Ridiculing Modi is no longer just entertainment; it is an articulation of political dissent.
+
+The surfacing of disagreements within the government shows a weakening of his command over State institutions. While public ridicule undermines the psychological basis of his rule, the dissent within erodes the material aspect (control over government machinery, police, the power to reward and punish, etc.) of his rule.
+
+Ashish Joshi, a retired civil servant, was picked up during a morning walk and questioned for nine hours over his claim of rifts between the home minister and home secretary on the use of police force against student protestors. The government’s unwarranted over-reaction to a social media post shows how the possibility of any erosion in the cultivated image of internal discipline and control can reduce it to panic.
+
+The ECI episode is far more consequential. The Indian Express reported 14 instances over 10 months in which two of the three election commissioners recorded objections to decisions of the chief election commissioner. These disagreements concerned voter registration and deletion, electoral roll management, unilateral changes in Form 6 that created hurdles for new eligible voters, and alleged blocking and manipulation of software for unauthorised ends.
+
+The differences within the constitutional body have been recorded in official proceedings. Despite having been handpicked by the government, the two election commissioners opposed what they considered procedural wrongs. Such differences could not have reached the public domain unless leaked by an insider.
+
+The ECI insists there is no institutional rupture, claiming decisions were ultimately unanimous. Yet the Special Intensive Revision (SIR) controversy added another layer of failure. One election commissioner himself found his name flagged for discrepancy, though later validated. The credibility of the system — meant to demonstrate administrative precision — has also been questioned by the Supreme Court, which noted that notices of “logical discrepancies” in the SIR process in the national capital, Delhi, were issued “mechanically”.
+
+Thus, the ECI’s procedures are being questioned both internally and externally. The ECI leak incident shows that centralised control over the bureaucracy may be weakening, with officials being less willing to maintain silence in the face of decisions they consider wrong.
+
+Taken together with the irreverent laughter at Indore, where youth in the audience refused to be taken in by the choreographed pantomime of Modi the great leader, it may well be that the regime’s tough seams are fraying.
+
+The Modi system was designed to be impermeable. But public ridicule and internal leaks show that even the most tightly controlled regimes cannot weather the forces when social energy and institutional conscience begin to seep through.
+
+Bharat Bhushan is a New Delhi-based journalist.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/indore-laughter-and-eci-leaks-are-signs-of-breaches-in-narendra-modis-fortress-4159110)
+
+---
+
 ## 24 September 2026
 
 ### Deep rot: On the Election Commission of India’s functioning during its SIR
