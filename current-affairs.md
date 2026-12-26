@@ -1,3 +1,412 @@
+## 26 December 2026
+
+### Kavach, signalling upgrades help cut consequential train accidents by 95% in a decade
+*BL Chennai Bureau · business*
+
+The rollout of the indigenous Kavach automatic train protection system, coupled with investments in modern signalling infrastructure, track renewal and preventive maintenance, has been part of Indian Railways’ decade-long effort to improve operational safety, with consequential train accidents declining nearly 95 per cent from 135 in 2014-15 to just seven in 2026-27 (up to November).
+
+Consequential accidents include collisions, derailments, level-crossing crashes, or fires—that cause loss of life, grievous injury, heavy property damage, or major traffic disruption.
+
+The number of consequential accidents fell to 16 in 2025-26, an 88 per cent reduction compared with 2014-15. The consequential accident index, measured against the total train kilometres operated, also declined 91 per cent from 0.11 to 0.01 during the period, according to Union Railway Minister Ashwini Vaishnaw’s reply to questions in the Lok Sabha.
+
+A key component of the safety modernisation programme is Kavach, the indigenous Automatic Train Protection (ATP) system. Kavach Version 4.0 has been commissioned across 3,085 route kilometres as of December 14, 2026, covering sections of the high-density Delhi-Mumbai and Delhi-Howrah corridors and South Central Railway. Including earlier deployments, cumulative Kavach coverage has reached 4,309 route km, he said.
+
+The Railways has also taken up trackside Kavach implementation across 22,267 route kilometres, covering the Golden Quadrilateral, Golden Diagonal, High Density Network and other identified sections.
+
+Kavach assists loco pilots in maintaining prescribed speed limits by automatically applying brakes if they fail to do so. It also supports safe train operations during adverse weather conditions.
+
+The Railways has spent ₹5,457 crore on Kavach works up to November 2026, with ₹2,066 crore allocated for 2026-27. So far, 12,421 km of optical fibre cable has been laid, 1,924 telecom towers installed and trackside equipment provided across 8,595 route km. Kavach equipment has been fitted in 8,320 locomotives, while installation work has been taken up in another 10,727 locomotives, including EMUs and MEMUs. More than 1.45 lakh railway personnel have received training, he said.
+
+## Signalling and track modernisation
+
+Electrical and electronic interlocking systems, which enable centralised operation of points and signals, have been installed at 6,700 stations. Complete track circuiting has also been provided at these stations, while 10,421 level-crossing gates have been equipped with interlocking systems.
+
+Track maintenance has been strengthened through the use of modern 60-kg, 90 UTS rails, prestressed concrete sleepers and longer rail panels. Ultrasonic flaw detection is used to identify rail defects, while track geometry is monitored through specialised recording systems.
+
+These measures have coincided with a decline in weld failures from 3,699 in 2013-14 to 272 in 2025-26, and rail fractures from 2,548 to 208.
+
+Safety-
+
+The minister said between 2014-15 and 2025-26, the Railways renewed 57,583 track km, against 32,260 km in the preceding decade. It added 36,429 track km, compared with 14,985 km earlier, while road overbridges and underpasses increased to 14,362 from 4,148.
+
+All unmanned level crossings on broad-gauge routes were eliminated by January 2019. The Railways also manufactured 49,366 LHB coaches during 2014-15 to 2025-26, against 2,337 in the preceding decade.
+
+Other initiatives include preventive maintenance of coaches and wagons, regular bridge inspections, fire detection systems in coaches and advance planning of maintenance works through a rolling-block system, he said.
+
+Published on December 26, 2026
+
+---
+
+### BPA, PVC barred in new BIS standard for children's plastic tableware
+*PTI · business*
+
+##### SILVER   150,232.00
+
++ 2,561.00
+
+1.  Home 
+2.  News 
+
+## The standard, IS 20326:2026, covers bowls, plates, cups, mugs, tumblers, sipping bottles, straws, spouts, storage containers, feeding accessories and cutlery such as spoons and food pushers, the consumer affairs ministry said
+
+Updated - December 26, 2026 at 11:17 AM.
+
+| New Delhi
+
+The Bureau of Indian Standards (BIS) has introduced a new standard for plastic feeding and drinking products meant for children, prohibiting the use of Bisphenol A (BPA) and Polyvinyl Chloride (PVC) in their manufacturing.
+
+The standard, IS 20326:2026, covers bowls, plates, cups, mugs, tumblers, sipping bottles, straws, spouts, storage containers, feeding accessories and cutlery such as spoons and food pushers, the consumer affairs ministry said in a statement.
+
+Feeding bottles and teats are not included, as they are covered separately under IS 14625 and IS 3565.
+
+Manufacturers conforming to the standard will have to use virgin materials suited to the intended application. It also sets strict limits on the migration of potentially harmful substances, including lead, cadmium, mercury, chromium and arsenic, from products into food and beverages.
+
+Natural rubber and silicone rubber accessories and cutlery supplied with these products are covered too, with additional safeguards on the release of specified harmful substances.
+
+On physical safety, products must have smooth surfaces and finished edges, and be free of sharp points, harmful projections and hazardous small parts. They will be tested for chemical migration, leakage, drop resistance, durability and longevity.
+
+The standard also lays down requirements for printing quality, packaging, marking, and instructions on use, cleaning and hygiene. Mandatory warnings will stress adult supervision, checking food temperature before feeding, and keeping unused components out of children's reach.
+
+Formulated with reference to international developments, the standard adopts recognised test methods for chemical migration and food-contact materials, adapted to Indian conditions.
+
+Products that conform to it may be certified under the BIS Conformity Assessment Scheme and carry the BIS Standard Mark, helping parents and caregivers identify safer options.
+
+Published on December 26, 2026
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+---
+
+### Crypto Crash Hits Trump Family's Digital Asset Ventures Hard
+*Vaishnavi Mishra · general, business*
+
+About $8.5 billion has been reportedly erased this year from the market value of projects in which Donald Trump or his family hold stakes, just as Democrats prepare to step up their scrutiny of those businesses.
+
+[Read full article](https://www.ndtvprofit.com/business/crypto-crash-hits-trump-familys-digital-asset-ventures-hard-12514018)
+
+---
+
+### Several Rajasthan Govt Websites Remain Inaccessible Amid Suspected Ransomware Threat
+*Unknown · general, business*
+
+Those inaccessible included the state government's main portal, the Chief Minister's Office, Finance Department, Department of Personnel, Information and Public Relations Department, State Assembly and State Election Commission.
+
+[Read full article](https://www.ndtvprofit.com/india/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat-12514017)
+
+---
+
+### Interpol issues Silver Notice against fugitive drug kingpin Sundip Dhunay operating from Pakistan
+*India Today News Desk · general*
+
+The Narcotics Control Bureau (NCB) has secured an Interpol Silver Notice against fugitive drug kingpin Sundip Dhunay, a British national of Indian origin currently operating from Pakistan, in a major move to trace his criminal assets across international borders.
+
+Dhunay is accused of masterminding the seizure of 1,837 kg of mephedrone in Pune in April 2024. The Silver Notice is aimed at helping authorities identify and trace properties and assets acquired through criminal proceeds across Interpol member countries.
+
+### SILVER NOTICE TO TRACE FUGITIVE'S ASSETS
+
+According to NCB sources, the Interpol Silver Notice will help authorities identify, locate and trace properties and other assets acquired by Dhunay through criminal proceeds.
+
+It will also facilitate the sharing of information between law enforcement agencies, financial intelligence units and asset recovery offices worldwide, enabling them to provide relevant information to the NCB.
+
+Interpol notices are confidential police-to-police alerts circulated among all 196 member countries to share information and facilitate cooperation in locating wanted persons or criminal assets.
+
+Sources said Dhunay had arranged the manufacture of mephedrone at Earth Chem Lab in Kurkumbh, Pune, and coordinated its distribution and export through his associates.
+
+A chargesheet has been filed in the case, and an open-dated non-bailable warrant has also been issued against him, sources said.
+
+### INDIA SOUGHT 36 INTERPOL NOTICES IN 2025
+
+Separately, the Ministry of Home Affairs (MHA), in information shared with the Lok Sabha, said that 36 Interpol notices were issued at India's request in 2025 against fugitives involved in various illegal activities.
+
+Of these, 22 were Blue Notices and 14 were Red Notices. The notices reflect India's use of international police cooperation mechanisms to trace fugitives and persons of interest involved in serious crimes.
+
+Officials said Indian law enforcement agencies, in coordination with the Central Bureau of Investigation (CBI) and Interpol, have been working to track economic offenders, terror-linked suspects and other criminals who attempt to evade the law by operating across national borders.
+
+The efforts are aimed at strengthening international cooperation against transnational crime, improving intelligence sharing and ensuring that fugitives are brought back to face legal proceedings in India.
+
+\- Ends
+
+(With ANI inputs)
+
+---
+
+### BSNL, DoT pensioners: No DA arrears or shorter commutation period; check Centre's reply to 5 Lok Sabha questions | Mint
+*Sheetal Goel · economy*
+
+## The Centre has told the Lok Sabha that it has no proposal to release withheld Dearness Allowance (DA) arrears or reduce the 15-year pension commutation period. It also clarified existing OPS and CGHS eligibility rules for BSNL and DoT pensioners.
+
+BSNL, DoT pensioners: No DA arrears or shorter commutation period; check Centre's reply to 5 Lok Sabha questions. (AI-generated image for representational purposes only)
+
+Central government and Bharat Sanchar Nigam Limited (BSNL) pensioners seeking the release of withheld Dearness Allowance (DA) arrears, a shorter pension commutation period and expanded healthcare benefits may have to wait for relief.
+
+The Centre has clarified that it has no proposal to release the frozen DA/DR instalments or reduce the 15-year pension commutation recovery period.
+
+The clarification came in response to Lok Sabha Unstarred Question No. 544, answered by the Ministry of Communications on 23 December. MPs Prof. Sougata Ray and Adv. Dean Kuriakose had raised questions about the welfare and pensionary benefits of BSNL and DoT pensioners.
+
+The reply was provided by Dr. Pemmasani Chandra Sekhar, Minister of State for Communications and Rural Development.
+
+## Will BSNL and DoT pensioners get OPS benefits?
+
+OPS is a defined-benefit pension system under which eligible retirees receive a pension based on their service and pay, unlike the market-linked National Pension System (NPS).
+
+The MPs asked whether the government proposed to restore OPS benefits to eligible BSNL and DoT (Department of Telecommunications) pensioners.
+
+The government said: “The Old Pension Scheme (OPS) is already applicable to Central Government Employees who were appointed/joined service on or before 31.12.2003.”
+
+It further clarified that BSNL employees absorbed under Rule 37-A of the Central Civil Services (Pension) Rules, 1972, are already covered under OPS, depending on the option they exercised at the time of absorption. However, employees appointed by BSNL on or after 1 October 2000 are not eligible for government pensionary benefits.
+
+## Will pensioners get expanded CGHS facilities?
+
+The government clarified that Central Government pensioners and BSNL employees absorbed under Rule 37-A are covered by the Central Government Health Scheme (CGHS).
+
+Pensioners living in non-CGHS areas can also opt for CGHS facilities instead of a fixed medical allowance. BSNL-absorbed pensioners can choose between CGHS and the BSNL Medical Reimbursement Scheme.
+
+## Will frozen DA/DR instalments be released with arrears?
+
+The MPs asked whether the government would release the withheld DA/DR instalments along with the corresponding arrears.
+
+The government replied: “There is no such proposal with the Government.”
+
+The three instalments were frozen from 1 January 2020, 1 July 2020 and 1 January 2021, in view of the economic disruption caused by the Covid-19 pandemic. The government said the fiscal impact extended beyond FY21, making payment of arrears unfeasible.
+
+## Will 15-year pension commutation recovery period be reduced?
+
+The government ruled out any such proposal.
+
+Under pension commutation, a retiree receives a lump sum in exchange for surrendering a portion of their monthly pension. The reduced pension is restored after 15 years under Rule 10-A of the Central Civil Services (Commutation of Pension) Rules, 1981.
+
+## Will the government introduce National Litigation Policy for pensioners?
+
+The MPs asked whether the government would introduce a National Litigation Policy to prevent unnecessary cases against pensioners and ensure faster settlement of pension claims.
+
+The government did not confirm any separate policy for pensioners. Instead, it cited the Department of Legal Affairs' _Directive on Efficient and Effective Management of Litigation_, issued on 4 April 2025.
+
+The directive provides a framework to prevent unnecessary litigation, resolve disputes in a timely manner, review pending cases systematically, and promote alternative dispute resolution mechanisms, including in service matters.
+
+### About the Author
+
+Sheetal Goel
+
+Sheetal Goel is a Content Producer at Livemint, where she covers corporate developments, personal finance, business trends, markets, and SEBI-
+
+---
+
+### Mumbai Metro 1 To Operate Till 3 AM On New Year’s Eve, Adds 28 Additional Trips
+*Maanya Manchanda · general, business*
+
+Commuters are advised to plan their journeys keeping the revised departure timings in mind, particularly those travelling to and from crowded celebration spots.
+
+[Read full article](https://www.ndtvprofit.com/india/mumbai-metro-1-to-operate-till-3-am-on-new-year-s-eve-adds-28-additional-trips-12513906)
+
+---
+
+### Chandigarh Municipal Election Results Live: BJP wins 7 wards, Congress 4, AAP yet to open account
+*India Today News Desk · general*
+
+Chandigarh Municipal Results
+
+Chandigarh Municipal Election Results 2026 Live Updates: Counting of votes for the 2026 Chandigarh Municipal Corporation elections began at 9 am on Saturday across nine designated centres amid tight security arrangements. The Aam Aadmi Party (AAP) and the Congress have fielded candidates in all 35 wards, while the Bharatiya Janata Party (BJP) is contesting 33 seats in alliance with the Shiromani Akali Dal (SAD), which has fielded candidates in the remaining two wards. Polling for all 35 wards of the civic body was held on December 23, recording a voter turnout of 75.30 per cent. The turnout was significantly higher than the 60.8 per cent recorded in the 2021 municipal elections. A total of 175 candidates are in the fray, including 115 men, 59 women and one transgender candidate. The BJP currently holds a majority in the outgoing Chandigarh Municipal Corporation House. The results are also being closely watched for indications of the political mood in the Union Territory ahead of the 2027 Punjab Assembly elections. Follow indiatoday.in for latest updates.
+
+...
+
+Chandigarh Municipal Election Results Live Updates
+
+Dec 26, 2026 11:46 IST
+
+### Chandigarh civic polls Live: BJP wins 10 wards, Congress bags 7, AAP secures one
+
+As of 11.45 am, the BJP has won 10 of the 35 wards in the Chandigarh Municipal Corporation elections, while the Congress has secured seven seats. The Aam Aadmi Party (AAP) and an Independent candidate have won one seat each. The BJP is leading in two wards, while the Congress is also ahead in two as counting continues.
+
+_Inputs by Aseem Bassi_
+
+Dec 26, 2026 11:24 IST
+
+### Chandigarh civic polls Live: BJP wins 8 wards, Congress bags 4, AAP opens account with 1
+
+As of 11.15 am, the BJP has won eight of the 35 wards in the Chandigarh Municipal Corporation elections, while the Congress has secured four seats and the Aam Aadmi Party (AAP) has won one. An Independent candidate has also emerged victorious. The BJP is leading in one ward, the Congress in two and the AAP in one, as counting continues.
+
+_Inputs by Aseem Bassi_
+
+Dec 26, 2026 11:06 IST
+
+### Chandigarh results Live: Postal ballots counted first, EVM counting follows
+
+The counting process began with postal ballots, followed by votes recorded in electronic voting machines (EVMs), as per the prescribed procedure.
+
+Each of the nine counting centres has been equipped with eight to 10 counting tables. Every table has a counting supervisor, a counting assistant and a multi-tasking staff member.
+
+Dec 26, 2026 11:05 IST
+
+### Chandigarh civic polls Live: BJP wins 7 wards, Congress bags 4
+
+In the latest trends from the Chandigarh Municipal Corporation elections, the BJP has won seven wards, while the Congress has secured four seats and an Independent candidate has won one ward. The BJP is leading in two wards, the Congress in one, while the Aam Aadmi Party (AAP) is ahead in two wards.
+
+_Inputs by Aseem Bassi_
+
+Dec 26, 2026 11:02 IST
+
+### Chandigarh civic polls Live: BJP, AAP and Congress in contest across 35 wards
+
+The AAP and Congress have fielded candidates in all 35 wards, while the BJP is contesting 33 seats in alliance with the Shiromani Akali Dal (SAD), which has fielded candidates in two wards. A total of 175 candidates are in the fray.
+
+A party or alliance needs to win at least 18 of the 35 wards to secure a simple majority in the Chandigarh Municipal Corporation House. The BJP currently holds a majority in the outgoing House. A voter turnout of 75.30 per cent was recorded in the December 23 polling, significantly higher than the 60.8 per cent recorded in the 2021 municipal elections.
+
+Dec 26, 2026 11:00 IST
+
+### Chandigarh civic polls Live: Counting underway across 9 centres amid tight security
+
+Counting of votes for the 2026 Chandigarh Municipal Corporation elections began at 9 am on Saturday across nine designated centres. Security has been tightened, with CAPF personnel and Chandigarh Police deployed at the counting centres.
+
+> #WATCH | Chandigarh: Inside visuals from a counting centre in Chandigarh as counting for the Municipal Corporation elections gets underway. https://t.co/1O4zoszT7F
+> 
+> — ANI (@ANI) December 26, 2026
+
+Dec 26, 2026 10:59 IST
+
+### Chandigarh civic polls Live: BJP wins 7 wards, Congress 3, AAP leads in 3
+
+In the latest trends from the Chandigarh Municipal Corporation elections, the BJP has won seven wards, while the Congress has secured three seats and an Independent candidate has won one ward. The BJP is leading in one ward, the Congress in one, while the Aam Aadmi Party (AAP) is ahead in three wards. Counting is underway for all 35 wards.
+
+_Inputs from Aseem Bassi_
+
+Dec 26, 2026 10:56 IST
+
+### Chandigarh election results Live: BJP takes early lead
+
+Early trends in the Chandigarh Municipal Corporation elections showed the BJP taking the lead, having won six wards and leading in three others. The Congress has won two wards, while an Independent candidate is leading in one ward. Counting is underway for all 35 wards.
+
+_Inputs by Aseem Bassi_
+
+---
+
+### Indian-origin woman kills 18-year-old brother, injures sister, father in Kansas shooting
+*India Today World Desk · general*
+
+## Neha Thakur was charged with murder after a Kansas shooting killed her brother and injured two relatives. The case carries a USD 1 million bond, while investigators have not disclosed a motive.
+
+Indian-origin woman, 21, charged over brother's death in Kansas shooting (Photo: X/kentuckygirl1 )
+
+New Delhi,Dec 26, 2026 10:52 IST
+
+A 21-year-old Indian-origin woman has been charged with murder after allegedly shooting dead her 18-year-old brother and injuring her other sibling and father during a domestic dispute at their apartment in the US state of Kansas, local police said.
+
+Identified as Neha Thakur, the woman faces charges of first-degree murder, attempted first-degree murder and aggravated battery in connection with the December 22 shooting. Her bond has been set at USD 1 million, according to a report by local news outlet KCTV5.
+
+Overland Park police said officers responded to reports of an armed domestic dispute at around 6.02 am (local time) on December 22. They took Neha into custody and rushed the injured family members to hospital.
+
+> News release: https://t.co/dS7QL4utfE— Overland Park Police (@OverlandPark\_PD) December 22, 2026
+
+When officers reached the apartment, they found the two siblings on a bed. Both were taken to Children's Mercy Hospital in critical condition. However, 18-year-old Ishaan Thakur later succumbed to his injuries, while the other sibling remained hospitalised with critical injuries.
+
+Their father also sustained injuries, though they were not life-threatening, the report said. The children's mother was present at the apartment during the incident but escaped unharmed.
+
+The Johnson County District Attorney's Office charged Neha with first-degree murder over her brother's death, attempted first-degree murder for allegedly shooting her other sibling, and aggravated battery for the attack on her father.
+
+Authorities have not disclosed what triggered the shooting.
+
+A neighbour, speaking to a local news outlet, said Neha was the eldest of the three children. The neighbour reportedly described her as cooperative and worried during her arrest, adding that she did not scream as officers took her out of the apartment.
+
+### ANOTHER INDIAN-ORIGIN MAN ARRESTED FOR WIFE'S MURDER
+
+In a separate case in the US, an Indian-origin man has been arrested for allegedly killing his wife at their home in Massachusetts after she decided to leave him and return to India with their teenage daughter.
+
+The accused, identified as Suchitkumar Patel, allegedly fatally assaulted his 37-year-old wife, Avnikaben Patel, after learning of her plans to leave the marriage amid his worsening mental health struggles, according to a report by The Boston Globe.
+
+The couple's 13-year-old daughter discovered her mother's blood-covered body while preparing to leave for school, a police report said.
+
+Police arrested Suchitkumar after recovering a sledgehammer and bottles of over-the-counter pain medication, the report added.
+
+\- Ends
+
+---
+
+### Trio pulls up in car, steals flower pots from Greater Noida home in late-night heist
+*India Today Trending Desk · general*
+
+## Three people stole two large flower pots from outside a house in Greater Noida. CCTV footage of the bizarre theft has gone viral.
+
+CCTV footage showing three people stealing flower pots in Greater Noida has gone viral.
+
+New Delhi,Dec 26, 2026 11:20 IST
+
+A white Maruti Brezza pulled up outside a house in Greater Noida in the dead of night, but the three people inside weren't there for a visit. They allegedly walked away with two large flower pots, with the theft caught on CCTV.
+
+The incident took place at AWHO Society in Sector P-3, under the Beta-2 police station area, at around 2:20 am on December 24. The accused, two men and a woman, arrived in the car and made their way to the house of Dr Pradeep Chaudhary.
+
+CCTV footage shows the trio approaching the two large pots placed outside the doctor's home. They then pick them up, carry them to their vehicle and load them into the car before driving away. The entire operation took only a few moments, with the three leaving the premises with the plants in tow.
+
+**Watch the video here:**
+
+The theft came to light after Dr Chaudhary found the pots missing and approached the police. He submitted a written complaint at the Beta-2 police station, seeking action against those responsible.
+
+The footage has now become a key part of the investigation, with police examining the video and other available evidence to identify the three people involved. Investigators are also looking into the vehicle used in the theft to establish who was behind the late-night visit.
+
+While flower pots are hardly the usual target of a theft, the incident has raised questions about security within residential complexes. For the moment, the identities of the trio remain unknown, and police are working to establish their whereabouts.
+
+_**(With inputs from Arun Tyagi)**_
+
+\- Ends
+
+---
+
+### Mumbai Water Crisis: Reservoir Levels Fall To 64.64%, BMC Disconnects 25 Illegal Connections
+*Riya Alex · general, business*
+
+Civic officials have identified and disconnected 25 unauthorised water connections in a single day in a special citywide drive.
+
+[Read full article](https://www.ndtvprofit.com/india/mumbai-water-crisis-reservoir-levels-fall-to-64-64-bmc-disconnects-25-illegal-connections-12513953)
+
+---
+
+### Feels like superpower: Sridhar Vembu says AI makes solo workers faster, coding teams slower
+*Kazi Nasir · general*
+
+AI tools have changed the world for coders—they can now write and test code faster, but that does not always mean that teams are getting more work done at the same pace. Zoho founder and chief scientist Sridhar Vembu has interestingly pointed out this gap in AI-assisted programming where individual productivity is rising while team-level productivity is moving much more slowly. He believes one reason could be the freedom AI gives developers to experiment, sometimes more than they actually need to.
+
+In a recent X post Vembu wrote, “There is a paradox I see with AI assisted programming: extraordinary individual productivity combined with much slower team level productivity.” He explained that AI encourages developers to experiment extensively, which can sometimes lead to repetitive work and higher token consumption.
+
+“The reason is that AI permits and encourages extreme experimentation. It even feels like a super power!” he added.
+
+Vembu believes that many developers are going through several programming cycles, often repeating experiments and using more AI tokens in the process. He said this could explain at least part of the gap between individual and team productivity. “The world is still learning how to put this machine to best use,” he noted.
+
+### AI makes coding easier, but what should humans focus on?
+
+So, what does this mean for developers using AI tools? Having an AI assistant generate code quickly is one thing, but getting that code to work as part of a larger project is another. Teams still need to review outputs, test different approaches, coordinate their work and make sure the final software meets the requirements.
+
+Interestingly, Vembu's latest observation follows another post he shared on December 25, in which he revealed that he no longer writes code by hand.
+
+“As of today, I don't write any code by hand. I did not think I would say it,” he wrote, adding that he now uses multiple AI tools, including Google's Gemini and Anthropic's Claude. He also praised Gemini, saying it had become “extremely good at code”.
+
+However, Vembu believes that human judgement is becoming more valuable as AI takes over more of the actual coding. He said people still need to develop what he calls “taste” in aesthetics, architecture and engineering.
+
+In other words, AI may be able to write the code, but deciding whether it is the right way to build something remains an important human responsibility.
+
+\- Ends
+
+---
+
+### All flights suspended at Srinagar airport for 2nd consecutive day amid snowfall
+*PTI · business*
+
+Flight operations at the Srinagar International Airport were suspended for the second consecutive day on Saturday due to adverse weather conditions following snowfall, officials said.
+
+"Due to persistent snowfall and prevailing adverse weather conditions at Srinagar Airport, all airlines have confirmed the suspension of their flight operations to and from Srinagar for today," an airport official said.
+
+Snow clearance operations are underway across the airside to restore flight operations, they said.
+
+Passengers have been advised to coordinate directly with their respective airlines for rescheduling, refunds and other necessary travel-
+
+No flights operated at the Srinagar airport on Friday as snowfall continued throughout the day.
+
+Most parts of Kashmir received fresh snowfall on Friday, with moderate to heavy snow in upper areas and higher reaches.
+
+Published on December 26, 2026
+
+
+---
+
 ## 25 December 2026
 
 ### CM Kamal Yojana online status: Over 3 crore registrations done; is your name on the list? Here's how to check | Mint
