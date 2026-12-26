@@ -1,5 +1,255 @@
 # Editorials archive — 2026-09
 
+## 26 September 2026
+
+### Narrowed posture: On Karnataka and the Kasturirangan Report
+*The Hindu · Editorial*
+
+The Kasturirangan Report bears a pro-development attitude that allows human occupation and a range of economic activity across the Western Ghats, yet the Karnataka Assembly unanimously repudiated its recommendations. A grievance concerned the accuracy of the remote-sensing and satellite data from 2012 that the Report uses to distinguish natural from human-dominated landscapes. Another concern was its recommendation that an entire revenue village be placed within an ‘ecologically sensitive area’ (ESA) if at least 20% of its area is sensitive. This could bring farmland and human settlements within the ESA even when sensitive areas occupy only a fraction of the village. Following the Centre’s directive to States in 2013-14 to begin ground-truthing the Report’s recommendations, Karnataka faced bipartisan opposition centered on concerns about livelihoods, with vested interests, including stakeholders of activities both the Gadgil and the Kasturirangan Reports restrict/ban such as mining, allegedly fanning fears of displacement. The State thus elected to resist the ESA framework. Although the Assembly’s resolution proposes returning to the unfinished task of producing an alternative map, the government’s posture also faces a wider challenge.
+
+The Centre’s interim directions in 2013 preserve some protection for the ecosystems that the State stewards, but for the government and the businesses within potential ESAs, the delay may prolong uncertainty over what forms of planned development will ultimately be permitted. Broadly, particular States confront the economic and political consequences of local resistance and foregone development while the country as a whole will capture much of the national benefit of conserving the Ghats, so States have an incentive to negotiate the ESAs’ extent down. However, as of mid-2026, Gujarat was reportedly close to an agreement with the Centre, Tamil Nadu had no substantive disagreement, Kerala wanted to reduce its already ground-truthed 9,993 sq. km to 8,805 sq. km, and Maharashtra and Goa wanted 378 and 21 villages omitted, respectively. These instances of progress (such as they are), the Ghats’ continuity across six States, and the Centre’s 2024 decision to allow ESAs in the region to be notified State by State increase pressure on Karnataka without legally binding it to its neighbours’ choices. Specifically, Karnataka’s ability to continue rejecting the framework as a whole becomes harder to sustain if it does not also produce an equally considered alternative. Karnataka needs to reconcile the apprehensions of its farmers and workers with the responsibilities accruing to the State with the largest share (by area) of the proposed ESAs.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/narrowed-posture-on-karnataka-and-the-kasturirangan-report/article71508916.ece)
+
+---
+
+### Overweight and weak: On the UN, the 81st session of the UN General Assembly
+*The Hindu · Editorial*
+
+The 81st session of the United Nations General Assembly (UNGA) could have been written off as just another year, with another set of speeches delivered on the global multilateral stage. However, this year, the UN’s annual Summit has a unique sense of urgency. This is UN Secretary-General (UNSG) António Guterres’s final session, after a tenure marked by a record number of global crises, conflicts, pandemics, climate disasters and the advent of a dangerous age of Artificial Intelligence. Not since the Second World War have there been so many conflicts; one study recorded more than 65 conflicts across 35 countries in 2025, the highest since 1946. Growing polarisation on every major issue, wars by global superpowers in violation of the UN charter, nuclear threats and the imposition of unilateral and illegitimate sanctions have weakened the UN, which at 81 seems overweight, weak and unrepresentative of the world. This makes it an important year for the world to unite in favour of a strengthened and reformed UN while choosing the next UNSG to guide that process over the next decade. This is an important year for South Asia too, with the election of Bangladesh’s Foreign Minister Khalilur Rahman as the President of the UNGA’s 81st session; he will oversee the UNSG’s selection. It was disappointing that the world’s most powerful leaders and those at the heart of the conflicts in Ukraine, Gaza and the Persian Gulf failed to suggest solutions for the future. U.S. President Donald Trump spoke about the possible “annihilation” of Iran, and defended U.S. actions in Venezuela. Much to India’s chagrin, he again claimed to have negotiated peace in conflicts including the 2025 India-Pakistan four-day war. Iranian President Masoud Pezeshkian referred to the U.S. and Israel as “murderers, terrorists and assassins”. The Russian President skipped the session, while the U.S. denied visas to the Palestinian delegation. An initiative led by the European Union and a few other countries, co-sponsored by India, to build a Partnership for Multilateralism (P4M) beyond superpower hegemony is well-meaning, but was drowned out by the rancour at this year’s UNGA.
+
+For India, this year was significant as the Narendra Modi government launched a campaign for a second two-year non-permanent term in the UN Security Council in 2028-29. It was therefore surprising that Mr. Modi decided to skip the UNGA speech this year, and the multilateral summits on the side-lines, fresh from his hosting of the Delhi BRICS Summit. India’s voice, of a balancing power that speaks for a rules-based international order based on the UN Charter, diplomacy and dialogue, is needed more than ever amidst the global warmongering.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/overweight-and-weak-on-the-un-the-81st-session-of-the-un-general-assembly/article71508880.ece)
+
+---
+
+### The case for accountable lottery regulation in India
+*The Hindu · Opinion*
+
+Urged to ban tobacco, Napoleon III, Emperor of France (1852-70), replied, “This vice brings in one hundred million francs in taxes every year. I will certainly forbid it at once — as soon as you can name a virtue that brings in as much revenue.” His uncle, Napoleon Bonaparte, is also credited with calling vices “very good patriots” (though the attribution is uncertain), while Ralph Waldo Emerson observed that “tobacco could cheerfully carry the load of armies”. Different voices, one hard-headed insight: vices are fiscally invaluable.
+
+Yet, every age has moral crusaders whose puritanical zeal to ban tobacco, alcohol, or lotteries rests on the misconception — and conceit — that the state can extinguish persistent demand simply by declaring an activity unlawful. Pragmatists know better: a prohibition may be morally appealing yet administratively futile — or, worse, positively counterproductive.
+
+The United States learnt this lesson the hard way. Following a sustained temperance campaign, it imposed prohibition through the Eighteenth Amendment and the Volstead Act, from 1920 to 1933. While suppressing legal supply, prohibition left demand intact, fuelling a lucrative black market controlled by violent syndicates such as Al Capone’s. Bootlegging corrupted public institutions, deprived governments of excise revenue and imposed heavy enforcement costs. The Twenty-First Amendment repealed prohibition, recognising that a regulated and taxed market could cause fewer harms than an unenforceable ban. States in India that have experimented with prohibition have faced similar challenges.
+
+The argument for regulationLotteries are undoubtedly a vice, though arguably less pernicious than tobacco or alcohol. They disproportionately burden poorer households, encouraging them to stake scarce income on remote chances of reward. Rapid draws and instant games can encourage compulsive play and loss-chasing, while giant jackpots distort risk perception. Credit sales, opaque odds and manipulative advertising compound these harms. These are powerful arguments for stringent regulation, not necessarily prohibition.
+
+Related StoriesRecord sales for Thiruvonam bumper lottery, says Lotteries Directorate; draw on September 26
+
+Lottery bans can push players towards smuggled tickets, matka, satta, single-digit rackets and offshore portals. Operating through cash agents and mule accounts, these enterprises lack audits and age restrictions, secure prize funds and effective remedies against fraud. Governments lose lottery surpluses and GST revenue, while legitimate vendors, many of them poor or disabled, lose livelihoods and enforcement costs rise. In seeking to protect the vulnerable, the state may instead leave them at the mercy of unaccountable operators.
+
+The state’s paternalism is not class-neutral. Affluent citizens can day-trade, use leveraged derivatives or speculate in crypto-assets despite the risk of ruinous losses. Securities trading involves skill and derivatives facilitate hedging and price discovery. Yet, the state does not test competence before admitting retail traders to these markets. The Securities and Exchange Board of India found that the vast majority of day traders and futures-and-options traders incurred losses. Financial markets are legal not because everyone acts wisely, but because risks are disclosed, intermediaries regulated and fraud punished, while adult choice is preserved. Lotteries can follow the same principle, with more stringent safeguards appropriate to games of chance.
+
+The international normLotteries are legal in nearly four-fifths of countries. Blanket prohibition survives mainly in countries enforcing strict Sharia-based gambling prohibitions, such as Saudi Arabia, Iran and Brunei, and in closed ideological regimes such as Cuba.
+
+Lure of lucre: when lottery ticket trade flourished in Tamil NaduAcross diverse political and economic systems, the norm is controlled legality, with lottery surpluses allocated transparently to education, health care, sports, welfare or infrastructure. Nearly 70% of lottery jurisdictions follow the public-operator model, in which a government body, statutory authority or State-owned company runs the lottery while private firms provide retail and technology services. Under the concession model, the State regulates the lottery but grants operating rights to a private concessionaire.
+
+Federal countries generally entrust lotteries to their constituent units while permitting voluntary cooperation across borders. Lotteries operate in 45 of the 50 U.S. States and Washington DC; all 10 Canadian provinces and three territories; all six Australian States and both mainland territories; and all 16 German Länder. Authorisation in one jurisdiction does not confer the right to sell in another. Cross-border sales require the destination jurisdiction’s consent or participation in a cooperative arrangement. The U.S.’s Powerball, Canada’s Lotto 6/49, Australian lottery blocs and Germany’s DLTB allow participating jurisdictions to pool players and prizes while retaining regulatory autonomy.
+
+A Lok Sabha reply of March 14, 2023, identified only nine States operating lotteries: Arunachal Pradesh, Goa, Keralam, Maharashtra, Mizoram, Nagaland, Punjab, Sikkim and West Bengal. Amid persistent State fiscal stress, the widespread preference for prohibition deserves reconsideration. Government-organised lotteries fall under Entry 40 of the Union List. The Lotteries (Regulation) Act, 1998, permits States to organise lotteries subject to Section 4 conditions, while Sections 5 and 6 empower States and the Union Government, respectively, to prohibit lotteries that violate Sections 4 and 5.
+
+Two necessary amendmentsSettled Supreme Court jurisprudence treats gambling, including State-organised lotteries, as res extra commercium, outside the protections of Articles 19(1)(g) — fundamental right to trade — and 301 — freedom of trade across India. Section 5 of the Lotteries (Regulation) Act, 1998, reflects this principle by allowing States to prohibit outside lotteries. A parallel doctrine applies to potable alcohol, allowing States to restrict or prohibit out-of-State consignments.
+
+Yet, in B.R. Enterprises vs State of U.P. (1999), the Court read Section 5 down: a State may exclude other States’ lotteries only by abandoning its own and becoming wholly lottery-free.
+
+This all-or-nothing rule is difficult to justify. While a State directly oversees its own lottery administration, its oversight of another State’s operations within its territory is necessarily indirect, even as it bears the local enforcement burden. This disparity in regulatory control underpins the case for excluding other States’ lotteries. Faced with this revenue-regulation trade-off, Tamil Nadu (2003) and Karnataka (2007) chose total prohibition, thereby forfeiting the option of running accountable public lotteries of their own.
+
+Parliament should amend Section 5 to clarify that the provision applies “whether or not the prohibiting State organises a lottery of its own”. Destination-State consent should be decisive, subject to uniform treatment: a State must either admit all outside lotteries or exclude them all.
+
+Smaller States, especially in the northeast, may fear exclusion from larger markets, but compulsory access is no remedy. A new Section 4A should authorise two or more States to establish a common lottery by agreement, pooling players, prizes, technology and costs, as in successful multi-State lotteries elsewhere.
+
+Transparent regulation offers a more accountable alternative to prohibition. Section 4 permits States to sell tickets directly or through distributors or agents. While marketing agents may provide guaranteed revenue, departmental operation can be more transparent and enable retail distribution through small vendors, persons with disabilities, women’s self-help groups and cooperatives, broadening livelihood opportunities and limiting intermediary capture.
+
+Kerala follows this model. In FY 2023-24, it earned ₹2,883.80 crore — ₹1,129.71 crore in net lottery revenue (or surplus) and ₹1,754.09 crore in State GST. It channels lottery surpluses into health care and welfare. Kerala’s public-operator model offers a useful, though not exclusive, template for reform.
+
+K. Ashok Vardhan Shetty is a retired IAS officer, a former Vice-Chancellor of the Indian Maritime University, Chennai, and Member, The Justice Kurian Joseph Committee on Union-State Relations
+
+[Read full article](https://www.thehindu.com/opinion/lead/the-case-for-accountable-lottery-regulation-in-india/article71509817.ece)
+
+---
+
+### Gyanesh Ouster Divides Opposition; Kanhaiya, Rahul Have A Falling Out
+*Deccan Chronicle · Opinion*
+
+The latest media revelations about the functioning of the Election Commission of India and the manner in which the Special Intensive Revision of electoral rolls is being conducted has set off a race among Opposition parties to organise protests and claim credit for the campaign. It was expected that the Congress, the Samajwadi Party and the Trinamul Congress would use the ammunition provided by the media expose to collectively demand the resignation of chief election commissioner Gyanesh Kumar. But the Opposition parties have shown no signs of battling it together. Instead of holding a meeting of the INDIA bloc parties to chart out a joint action plan, the Congress and the five Left parties have made separate announcements about their respective nationwide protest marches. The Samajwadi Party and the Trinamul Congress have yet to announce their plans. And now the Opposition has fresh competition with a new player throwing its hat in the ring. The fledgling Cockroach Janta Party, which has so far focused on student issues and the education sector, has shifted gears and is taking on the Election Commission. Its leaders have issued a 48-hour ultimatum for the CEC’s resignation failing which they will launch a nationwide agitation. The question is who will claim ownership of the outcome if Gyanesh Kumar does resign.
+
+He was known to be Congress leader Rahul Gandhi’s favourite but after the party’s defeat in the recent Delhi University Students’ Union election, Kanhaiya Kumar is no longer the blue-eyed boy that he once was. As AICC-in charge of the National Students Union of India, Mr Kumar is facing flak as he was responsible for the selection of candidates for the DUSU polls. He has also been working closely with Rahul Gandhi’s team in organising the Chhatron Ki Goonj events.
+
+According to Congress insiders, an angry Rahul Gandhi has decided to distance himself from Kanhaiya Kumar and the buzz is that he will no longer be involved in the forthcoming Chhatron Ki Goonj programmes. Besides being furious over the handling of the DUSU elections, Rahul Gandhi is also learnt to be uncomfortable sharing the stage with influencers and has made it known that he would rather that students are given preference.
+
+The Bharatiya Janata Party has always prided itself on its robust organisational structure and tradition of encouraging internal consultations. But, of late, the frequency of these intra-party deliberations has declined. For instance, a full meeting of the party’s national executive has not been convened since 2023 although its constitution stipulates that the body should ordinarily meet once every three months. The national executive is considered the party’s highest authority. Its meetings are attended by leaders from across the country, providing them a platform for collective deliberation on political and organisational matters. For instance, the last meeting, attended by over 300 senior leaders from the party’s state units, was held ahead of elections in nine state Assemblies and the 2024 Lok Sabha polls. It proved to be a useful exercise as the discussions and the various resolutions adopted provided a political direction to the participants. Several Assembly polls have been held since then and another set of state elections are due next year but there is no word on the long overdue meeting of the national executive. In fact, the BJP president is yet to constitute the national executive and the party’s parliamentary board.
+
+Senior Congress leader Digvijaya Singh has not been seen or heard in Delhi for some months as he is no longer a Rajya Sabha member and holds no position in the party. He has, however, been active in his home state Madhya Pradesh. Mr Singh now plans to undertake a padayatra from the Mahakal Temple in Ujjain to the Ram Temple in Ayodhya, starting October 20. Mr Singh maintains this is a “non-political” activity, meant to highlight the theft of donations at the Ram Temple. But there are few takers for this explanation as Mr Singh and politics are synonymous. Currently out in the cold, Mr Singh hopes to use the yatra to remain relevant with an eye on securing his son Jaivardhan Singh’s political future. Mr Singh appears to be following in the footsteps of his mentor Congress stalwart Arjun Singh who maintained that irrespective of what it takes, a politician must always remain in the news and never out of the public eye. Like his Narmada Yatra, Digvijaya Singh is clearly depending on his forthcoming foot march to ensure his visibility.
+
+Azad Samaj Party leader Chandra Shekhar Azad has made his base in Uttar Pradesh and is currently busy preparing for next year’s state Assembly elections. It was, therefore, intriguing to learn that he has been trying to get in touch with Tamil Nadu chief minister C. Joseph Vijay. His aides recently made discreet enquiries with Tamil journalists about the chief minister’s contact numbers and his office staff handling political appointments. It is not clear...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/gyanesh-ouster-divides-opposition-kanhaiya-rahul-have-a-falling-out-1990814)
+
+---
+
+### No Work, No Vote: The Power Voters Must Use
+*Deccan Chronicle · Opinion*
+
+Recently, during a visit to his constituency in Guna, Madhya Pradesh, a citizen stopped the convoy of Union minister Jyotiraditya Scindia and complained about a long-pending road. His demand did not invoke caste, religion, nationalism or any of the other vocabulary with which Indian politics is so adept at distracting attention from everyday governance. His simple message was: Build the road, or we will not vote for you.
+
+The viral video shows Mr Scindia objecting to the manner in which the demand was made and asking the citizen to make a request rather than threaten. Yet what happened almost immediately afterwards is revealing: an allocation of about Rs 3 crore for the road was announced, with instructions for the necessary process to be expedited.
+
+Mr Scindia is a long-standing friend of mine, a responsive public servant, and a competent minister. This incident is, therefore, not about him, but about the larger lesson to be derived from this incident. Moreover, one should not draw the simplistic conclusion that the road was sanctioned because of the threat. In fact, reports say that its DPR had been prepared. Mr Scindia’s intentions may, therefore, not be in question.
+
+But the episode nevertheless illustrates something fundamental about democracy which is applicable to all politicians and political parties: the voter is not a supplicant. The politician is not doing the citizen a personal favour by providing a road. The road is not charity. It is public expenditure, financed ultimately by the citizen. The elected representative is an intermediary between the public purse and the public good. The relationship should therefore be one of accountability, not gratitude.
+
+Yet, over time, we have created a political culture in which the citizen frequently approaches the politician with folded hands, as though asking for a favour, while the politician approaches the citizen at election time with folded hands asking for another five years of power. The Guna incident, therefore, raises a larger question: What would happen if Indians systematically adopted a simple principle — no work, no vote?
+
+Not as a slogan of anger. Not as a threat of violence. Not as partisan politics. But as a constitutional democratic instrument of accountability.
+
+Imagine a constituency in which citizens prepare a list of 10 basic commitments made by their representatives: the road, the drainage system, the government school, the hospital, the water supply, the streetlights, the public transport, the pollution-control measures, the repair of bridges and the removal of encroachments. Imagine further that each commitment has a deadline, a responsible agency and a publicly verifiable status.
+
+And then imagine the electorate saying: we shall judge you on this record. That would be democracy working in an effective manner because a mature and vigilant electorate would be rightly demanding performance as a precondition for votes.
+
+There is, however, an uncomfortable problem. Research suggests that Indian voters have not consistently behaved in this manner. A major study examining roughly 1,80,000 rural roads constructed under the Pradhan Mantri Gram Sadak Yojana found that the provision of roads did not translate into greater electoral support for the ruling party. Roads are highly visible public goods and are important to voters, yet their delivery did not produce the electoral support that democratic theory might predict.
+
+Why? The answer cannot simply be that Indians are foolish or gullible. That would be both condescending and wrong. Indian voters are perfectly capable of making sophisticated political calculations. They frequently punish governments and overturn governments. The problem is that performance is only one of the currencies of Indian politics.
+
+Identity is another. Caste matters. Religion matters. Community loyalties matter. National leadership matters. Welfare benefits matter. Political narratives matter. Emotional issues matter. And once elections become a contest between identities and narratives, the broken road outside one’s house can strangely disappear from the ballot box.
+
+This is the great paradox of the Indian voter. We complain furiously as citizens and vote differently as electors. We may curse the pothole every morning and then vote in an election on an entirely different consideration. We may spend hours discussing pollution, corruption or failing civic infrastructure and then allow the electoral conversation to be hijacked by issues that have little connection with the quality of our daily lives. Perhaps politicians have understood this better than citizens have.
+
+There is another difficulty. The task of the citizen is doubly challenging because responsibility is often deliberately fragmented. Who is responsible for the road — the municipality, the MLA, the MP, the state government, the PWD, the development authority? When the drain overflows, who is accountable? When the streetlight does not work, who should be...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/no-work-no-vote-the-power-voters-must-use-1990818)
+
+---
+
+### Spice, Spite And Sharing, The New Retirement Dream
+*Deccan Chronicle · Opinion*
+
+It’s such a cliché now. A group of friends in their 50s, or if they’re very forward-thinking then in their 40s, get into a discussion about what to do when they retire. And from there, you invariably discuss a dream about all living together in a shared space.
+
+Fear not, if you haven’t had this chat yet, you probably will at some stage.
+
+The first take is that this is, in India at least, a change in the family dynamic and a step away from traditional ideas of familial responsibility. Joint families are increasingly vanishing. Parents no longer want to be dependent on their children. And children who live away from home, or in other countries, get tied down by logistics, their children and their own lives.
+
+In the old system, there was a lot of judgment at this stage and there is a bit of judgment still. How much is it the responsibility of the child to give up its life to care for a parent? If there are several children, how can the primary caretaker be fairly chosen? If one child provides the money — if that is required — and the other the time and space, is that an equitable division? And what about the parents themselves? Did they bring up their children with this expectation? Or did they send them out to find fulfilling lives, maybe in distant locations, only to pull on the heartstrings when they want?
+
+There is of course no right answer. My generation did and still does fulfil that expectation of looking after our parents, for the most part. There are always issues between siblings of shared responsibilities and of course, with the parents themselves. Who moves home? How are the finances shared? In a house full of adults, where dependencies have changed and evolved, who calls the shots?
+
+The big change is that people of my generation do not necessarily want to be looked after by our children or our families when we need that help.
+
+We no longer feel that expectation. Thus, the need to gather friends together and discover old age together, as we once discovered youth.
+
+I want to make it clear that there is no value judgment in my thoughts, nor is there any geographical and societal value judgment. Across the world, children and parents grapple with this “problem” or “dilemma” or reality if you will. It is just that in some societies, the need for independent living as a senior citizen was realised faster than others. In many cases, this came from financial stability and both government and social understanding.
+
+Here in the East, especially in India, we are quick to judge others as we “virtue signal” our tendency to look after each other in times of trouble and otherwise, as if only we feel love. And yet, we also know that many monsters lurk within the home, of patriarchy and exploitation. We are not special and nor is anyone else. A society which cherishes individual hopes over societal obligations has also been through a process to reach there.
+
+I am making an exception here for debilitating diseases which need constant medical attention and for palliative care. These require special efforts, and one which society will increasingly struggle to deal with as we live longer as a species. Money is important, very important, but it is not enough.
+
+But if you are blessed with reasonable health, then you have an expectation that the last days of your life will end with relaxation, comfort and very important, fun. This cannot come from your children and grandchildren alone. You need to envisage and prepare for a life of your own, with your own moments of joy and satisfaction. Which are not dependent on family alone.
+
+And this is where that dream of living with friends comes in. Because you know each other’s foibles and think you can deal with them. Where you can come together when required and yet make allowances for distance and the need for solitude.
+
+How much of this is a pipe dream and how much is feasible?
+
+I would hazard that it is not that tough. Just anecdotally, I see people gathering into groups. Sometimes, they are “like-minded”. Sometimes they have the right amount of money, even if they have nothing in common. Sometimes, they move into a congregation hoping they will find a few friends and shared common interests.
+
+Often, the last option can work better than the other two. Some people like community living and planned activities and entertainment. A space tailored to senior interests is perfect for them. But others — actually I mean too many — get easily drawn into the politics of building societies and thrive on internal intrigue and endless squabbles. This aspect of human behaviour has nothing to do with being senior and can be seen in communities across the world. So much potential for excellent murder mystery books, movies and serials!
+
+Have I provided any answers? Of course not! But for my money, the grouping with old friends is my best resort for what lies ahead. There is affection, there is common ground and there is understanding. And all that adds up to a support system, which is at the...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/spice-spite-and-sharing-the-new-retirement-dream-1990824)
+
+---
+
+### Rights must anchor the rules of arrest
+*Deccan Herald · Editorial*
+
+The Supreme Court has done well to reiterate the fundamental principles of arrest and affirm the need to protect individual freedom from State overreach. Invoking Article 22(1) of the Constitution, the Court asserted the right of an arrested person to be told the grounds of arrest and that a failure to do so would entitle the arrested person to immediate release. It is mandatory to communicate the reasons for arrest in writing in a language the arrested person understands. The Court said it was a “non-negotiable” right that applies “across the spectrum, including offences under the BNS or under special enactments”. Non-compliance violates the fundamental rights of the accused, so investigating agencies must be careful not to breach Article 22(1). The bench comprising Justices Ujjal Bhuyan and A S Chandurkar also laid down strict procedures for rearrest.
+
+Police often rearrest people released by courts, frequently as an assertion of power or to harass those individuals, forcing them to undergo the entire process again. In most cases, the rearrest beats the letter and spirit of the court’s order. As the Court pointed out, it also violates the fundamental right of the individual. The bench noted that the investigating agency is required to file an application for custody before the magistrate who had released the person, explaining what necessitated the rearrest. The Court has prescribed a procedure involving a superior authority in the agency and the magistrate, which should be concluded expeditiously. It has also directed disciplinary action against erring police officers involved in the initial arrest.
+
+SIR and electoral rights: The unequal burden of proving you belong on the voter rollMuch of the procedure elaborated by the Court would not need explicit articulation in a system where the police adhere to sound investigative principles and fully respect citizens’ constitutional rights. The apex court rejected the government’s argument that the police have more room for action when the charges against the arrested person are serious. It noted that the idea of liberty does not diminish when the charges framed against a person are made more severe. This is an important principle. It rightly said the release after an unconstitutional arrest should not be treated as bail because the detention was illegal to begin with, and directed high courts to award suitable compensation for violations of Article 22 in cases of arrest. With the top court’s guidelines in place, the police and the courts must now uphold the framework without room for breaches.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/rights-must-anchor-the-rules-of-arrest-4160042)
+
+---
+
+### Soujanya case: Justice is in the truth
+*Deccan Herald · Editorial*
+
+On October 9, 2012, 17-year-old Soujanya stepped off a bus near Dharmasthala and never reached home. She was raped and murdered, and her body was found the next day in a wooded patch. Fourteen years later, the Supreme Court has ordered what should have happened at the start: an honest investigation. Rejecting the Karnataka High Court’s view that the “golden hour” for forensic evidence had passed, the apex court held that while biological traces may degrade, material leads and witness testimonies do not simply disappear. Its order is a damning indictment of the shoddy manner in which the Belthangady police, the CID, and later the CBI handled the case, failing to pursue forensic and technical evidence with the rigour demanded by a crime of such gravity. Describing the earlier investigation as one that “shocks the very conscience of the court”, the bench has ordered a de novo probe by a Special Investigation Team (SIT), to be completed within three months. In effect, the case will be investigated afresh, unburdened by earlier conclusions, biases, or procedural lapses.
+
+Perhaps the most scathing rebuke is the Court’s direction that none of the officers previously associated with the investigation be involved in the fresh probe. This is not the first judicial censure of the investigation. The designated CBI court had earlier identified serious lapses and directed that action be initiated against the officers concerned, but successive governments ignored the directive. Such institutional indifference inevitably raises an uncomfortable question: have the governments been more interested in protecting the perpetrators than in securing justice for Soujanya? The Court, while observing that the possibility of the real culprits manipulating the case could not be ruled out, noted that the investigations, instead of bringing them to book, had caused “injustice to the victim”.
+
+Soujanya case: Government forms SIT after Supreme Court orderSoujanya’s family has alleged the involvement of influential persons in Dharmasthala, but the Court has clarified that its judgment should not be construed as a prima facie finding against individuals named in the appeal. Nonetheless, every credible lead must be examined without fear or favour. In addition, police and CBI officers who derailed the investigation, whether through negligence or design, must be identified and held accountable. The government must ensure that the SIT inquiry does not become another perfunctory exercise undertaken merely to comply with a judicial order. Soujanya can never be compensated for what she suffered. The door to the truth has reopened. It must not close again.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/soujanya-case-justice-is-in-the-truth-4160043)
+
+---
+
+### Food is more affordable in India. So why is nutrition still failing?
+*Deccan Herald · Opinion*
+
+The United Nations Food and Agriculture Organization's State of Food Security and Nutrition in the World 2026, released on July 21, contains a telling footnote: India is the reason global affordability numbers look as good as they do. Discussing the falling number of people unable to afford a healthy diet among the lower-middle-income countries, the report notes that this improvement is driven mainly by India. That means if we remove India from the group, the trend reverses. The report states that the share of India's population unable to afford a healthy diet fell from 59.8% in 2017 to 35.5% in 2025, from 813 million people to 520 million, even as the cost of a healthy diet rose 48% over the same period. It is among the sharpest sustained improvements recorded anywhere.
+
+Closer to home, however, barely nine days after the report's release, Karnataka's midday meal scheme, which promises six eggs a week to two-thirds of the state's 47 lakh school students, was buckling under an egg price that crossed Rs 8 against a government allocation of Rs 6. This forced schools into alternate-day rationing, and one headmaster to pay Rs 15,000 from his own pocket to keep it running. Telangana and Odisha reported a similar strain this July. If affordability were the entire story, a single egg, the most inexpensive source of animal protein and the staple that nutrition policy relies on most heavily for children, should be the easiest standard to maintain.
+
+National Family Health Survey (NFHS-6) 2023-24 data is not very encouraging. While stunting has fallen from 35.5% to 29.3%, wasting and underweight have barely moved, while women's overweight or obesity prevalence has risen from 24% to 30.7% and men's from 22.9% to 27.3%. FAO's regional data show that anaemia, unlike weight gain, is squarely a dietary-diversity problem rising among South Asian women. India is now living with all three forms of malnutrition at once: undernutrition, micronutrient deficiency, and rising obesity in the same population. Affordability measures whether people can pay for food, not what they eat.
+
+Karnataka to host National food safety conclave in October: U T KhaderThe FAO report explains why diet quality lags diet quantity: starchy staples, rice and wheat, distributed through PDS, make up only about a sixth of a healthy diet's cost. The expensive five-sixths are animal-source food, fruit, and vegetables. India's food security law is built almost entirely around the cheap sixth: the National Food Security Act, 2013 (NFSA) defines its core entitlement as five kilograms of grain per person per month – just a calorie standard, not a nutritional one.
+
+Schedule II of the NFSA prescribes nutritional norms for children under six, school-age children, and pregnant or lactating women. But the implementation of these norms remains a goal yet to be achieved. For working-age adults and the elderly, who carry most of the rising obesity and anaemia burden, the law offers no nutritional instrument at all. Even in the case of nutritional entitlements for children and women, the adequacy of food has remained in question. The Comptroller and Auditor General's audit of Odisha's nutrition programmes found spoiled meals, infested ration bags, and diverted funds. July's egg shortfall shows that even when an item is written in the menu for schoolchildren, delivering it depends on a reimbursement rate that keeps pace with the market, something no state is obliged to do.
+
+A legislative opportunity
+
+A live opportunity exists to address part of this gap. The government has circulated a draft National Food Security (Amendment) Bill, 2026, modifying the Antyodaya Anna Yojana (AAY) entitlement from a flat 35 kg per household to 7 kg per person, capped at 35 kg. But it touches only quantity, not composition, and there is still no provision for pulses or oils. AAY households, the poorest of the poor, are precisely the population least able to buy their way into a better diet, as rising incomes allow others to do. Writing a diversification requirement into this bill, for the AAY and priority households, while it is still open, is the most concrete opening available.
+
+Explained | Raids, shutdowns, warning labels: India's unprecedented food safety pushBeyond that bill, three changes matter most. First, nutrition budgets should be indexed to inflation, the way India already indexes minimum wages against the Consumer Price Index, a mechanism run since 1991, never applied to what a ration or an egg reimbursement is worth. Karnataka's egg crisis is the argument for this. Second, food production must also be diverse for the food on the table to be nutritious. Small and marginal farmers must be supported to grow varieties of crops, including pulses, oilseeds, fruits, and vegetables, and must be covered by the decentralised procurement system.
+
+India has earned the right to call its affordability numbers a genuine achievement, and the FAO's report recognises this. But the report stops just at affordability, that too without taking cognisance of the need for nutritious and healthy diets. Making staples affordable and making diverse, nutritious diets accessible were never the same task, and the latter cannot be reached simply by scaling up the instruments built for the former. While food security explains whether people can get enough to eat, nutrition security asks what is on the plate and for whom, across every age and group. India has answered the first question decisively. A state government struggling to keep a single egg on a child's plate is the clearest sign of how much of the second answer is still owed.
+
+(The writer leads the Programme on Right to Food at the Centre for Child and the Law, National Law School of India University)
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/food-is-more-affordable-in-india-so-why-is-nutrition-still-failing-4160037)
+
+---
+
+### Growth up, taxes up, but market down
+*The New Indian Express · Opinion*
+
+Updated on: 26 Sep 2026, 6:35 pm4 min readCopiedTwo years ago this week, the Nifty50 closed at 26,004, a record. On Friday, it closed at 23,140. The household that bought into an index-linked fund in September is down 8.8 percent on its investment even after accounting for dividends. Citizen Janardhan, who put the same money into an SBI fixed deposit—the dullest instrument in Indian markets—saw it compounded at more than 9 percent, given an appropriate tenor.
+
+Those who bet on equity are beyond disappointed. The Sensex is below its 200-week moving average and the Nifty has slid for seven consecutive weeks, its longest downhill streak since 2020. Infosys has fallen for eight straight sessions. Reliance Industries has hit a fresh 52-week low. For the equity investor, the only good news is that there is no tax—since there is no gain.
+
+The spectre turns surreal if we look at the numbers the economy has been printing. The latest reading says real GDP is up 7.8 percent. Household spending: up 9.9 percent. Net direct tax collections: up 13 percent. Gross GST: up 14.8 percent. So here’s the India paradox: output rising, spending rising, direct and indirect tax collections rising—and stocks falling.
+
+The distance between output and consumption is vivid. Equipment makers Amber Enterprises and Dixon Technologies are up 8.8 percent and 10.2 percent, whereas the brands they build are down—Voltas -22.3 percent, Havells -21.4 percent, Blue Star -15.7 percent, Crompton -9.9 percent.
+
+The contradiction is manifest in sales and profits data. Consumer goods volumes are up barely 4-5 percent in an economy growing at 7-8 percent. Maruti, down 25 percent since last year, sold more but disappointed in terms of profits. Consumption is skewed in a K-shape of haves and have-nots. Premium products are doing better than mass-market goods.
+
+In packaged food, Nestlé is up 7.2 percent, whereas Patanjali is at -34.1 percent. Nykaa is up 25.4 percent and Titan up 18.4 percent, whereas the shares of Trent and Aditya Birla Fashion are in negative territory. IndiaMART, which connects producers with buyers, fell 24.4 percent, while Eternal, which delivers to upwardly-mobile households, rose 15 percent.
+
+The bottomline is that while the GDP counts volume, the market prices profit. And this year, the two parted company. Nifty, which slid 9 percent between September and Christmas of 2024, spent all of 2025 rising 10.5 percent. This year, it has slid 14.5 percent since March. The war in West Asia pushed up oil, leading to the rupee’s fall and foreign investors’ exodus. Foreign institutions have pulled Rs 2.4 lakh crore out of Indian markets this calendar year, as against Rs 1.66 lakh crore in the whole of 2025. BSE’s Dollex 30, the dollar-denominated version of the Sensex, is down 25 percent over a two-year period and the BSE500 around 20 percent in dollar terms. The sliding rupee is the tax nobody legislated.
+
+The returns table of indices presents an intriguing bifurcation. Between January 2 and September 25, the Nifty50 fell 12.3 percent, the Nifty100 10.1 percent and the Nifty500 6.6 percent. The picture reverses down the market cap ladder: Nifty Midcap 100 is flat, while Small Cap 100 is up 10.4 percent, and Microcap 250 is up about 17 percent. The explanation: foreign investors sold large caps, so the Nifty50 is down. Captive Indian investors primed small caps loading up on systematic investment plans.
+
+Last September, the government unveiled GST 2.0, collapsing the frame into two slabs and cutting the tax rates of what Indians buy. Gross collections surged as per the headline figure. But the devil is in the details. Refunds are up, apparently because the frame taxes inputs at a higher rate and output at a lower one. Import GST is running at 27+ percent, while domestic GST revenue growth is in single-digits. The signal is not the index—the weaker rupee is both the cause and the consequence. But it ain’t the rupee’s fault alone.
+
+The Indian household took three different approaches to spending. John Jani Janardhan postponed consumption. The consumer is down at heel, and which is showing up literally in the stock performances of Bata, Campus and Metro—all walking backwards, year-to-date. Paint-makers are also in the red—Asian Paints at -11.6 percent YTD, Berger -12.5 percent, Nerolac -23.7 percent. Home and personal care, too, took a hit, with some shine off Colgate, Lever and Godrej Consumer. Not everything can be deferred—for instance, healthcare. Dr Lal Path Labs is up 28.7 percent, Apollo Hospitals 25.5 percent and Medanta 23 percent. Jewellery went up as India married its youth and chose gold to save money.
+
+There is also substitution. More than 30 million Indians travel abroad annually. As the currency dipped and costs rose, Indian arrivals in Vietnam touched 6.12 lakh—up 45.6 percent. The reason: a premium hotel night in Hanoi or Kuala Lumpur costs less than in Goa or Udaipur. Unsurprisingly, hotel stocks are sliding—Indian Hotels (which owns the Taj brand) is down 2 percent, Oberoi 13 percent and mid-market player Lemon Tree is down 31 percent. Those who could did not stop travelling; they just chose somewhere cheaper and better.
+
+Beyond the external factors, there is a structural faultline in India’s consumption profile. The Union finance minister said this week that consumption depends on upward mobility. And mobility depends on a rise in income and in the number of income earners. Charles Dickens put the household ledger in perspective. Micawber’s arithmetic in David Copperfield says on an income of £20 a year, a sixpence surplus is happiness. Spend sixpence more and that is misery. India’s household is still on the right side of that sixpence. It got there by not buying things.
+
+The gap between ability and desire defines consumption. The K-shaped economy is poised at an intersection. Indians, like Micawber, tend to wait “until something turns up”.
+
+Author of The Gated Republic, Aadhaar: A Biometric History of India’s 12 Digit Revolution, and Accidental India
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Sep/26/growth-up-taxes-up-but-market-down)
+
+---
+
 ## 25 September 2026
 
 ### A chance to retreat: On Donald Trump, the Greenland agreement
