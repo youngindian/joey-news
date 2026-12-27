@@ -1,5 +1,195 @@
 # Editorials archive — 2026-09
 
+## 27 September 2026
+
+### The RTI’s shift to a ‘right to deny information’
+*The Hindu · Opinion*
+
+The Right to Information (RTI) Act is founded on the principle that in a democracy, which is defined as “rule of the people, by the people, for the people”, all information held by the government inherently belongs to the citizens. The government acts as a custodian of this information on behalf of the populace. Citizens legitimise their representatives by electing them, who in turn legitimise the bureaucracy. Therefore, the default mode under the RTI is that all information must be shared with citizens.
+
+However, the Act always included specific exemptions to protect certain interests, such as national sovereignty. One crucial exemption is the Act’s Section 8(1)(j), which is on “personal information”.
+
+[Read full article](https://www.thehindu.com/opinion/lead/the-rtis-shift-to-a-right-to-deny-information/article70042967.ece)
+
+---
+
+### DC Edit | Righting Wrongs Welcome But SIR Was Abominable
+*Deccan Chronicle · Editorial*
+
+The communiqué issued by the Election Commission of India (EC) after a meeting attended by all the three members is a welcome note in that it lists all that has gone wrong since it rolled out the special intensive revision of the electoral rolls across the country and also has words on how it plans to correct it. However, the correction process unanimously agreed to by the three cannot undo the grave threat the EC is posing to representative democracy in India through its calculated actions that disenfranchises a large number of people. In fact, it makes it all the more evident as to how untenable the continuation of the men who oversaw it is, especially that of chief election commissioner Gyanesh Kumar who orchestrated it all.
+
+The only relief is the decision that booth level officers will now visit the homes of persons “to whom notice has been issued during the ongoing SIR, for being unmapped or for logical discrepancies” for collection of documents. Only in exceptional circumstances, as decided by the ERO, will the hearing be held, preferably online. The elector can also authorise an adult member of the family to attend the hearing on their behalf. This is the right thing to do. An entry of an elector on the electoral roll is made by the EC after it is satisfied that the elector meets the conditions stipulated by the law. If the commission feels the person is no longer eligible to be there, then it is for the commission to convince the elector, and not vice-versa. This should have been the approach taken by the EC from the beginning. One can only hope that the EC has the manpower and logistical prowess to undertake the mission as it has put crores of people in this predicament.
+
+While the EC returns to its legitimate ways of functioning by correcting itself, the question of the victims of its wrongs cannot be left unaddressed. There were lakhs of people in states such as Bihar and West Bengal who were denied an opportunity to participate in the elections. West Bengal is the worst case in point where 90 lakh people were removed from the list and 22 lakh of them have moved the tribunals. What justification does the EC have to offer them for the denial of their right? As per EC’s own admission, the tribunals will take more than 12 years to decide all the cases. Its political import cannot be lost sight of: the tribunals have allowed 93 per cent of the petitions and the BJP swept the state polls scoring 33 lakh more votes over its main rival Trinamul Congress.
+
+The EC has now said the requirement of a statement linking a new voter-applicant to her parents/grandparents/spouse has no sanction of the law; its claim is that the Supreme Court has cleared it. That is not the way constitutional democracy functions. The Supreme Court is called to lay down the law when there is a perceptible urgency for it; the court ratifying an illegality cannot be an excuse for gross misuse of power. Forming an “independent panel” to ensure that the ECINet, the mobile application that serves as a centralised digital platform of the EC, is run professionally and is accessible is an admission of guilt over how it was being run earlier.
+
+The answer to a possible question as to how undemocratic the way the EC was functioning was is contained in a statement that “for all Commission’s meetings, agenda will be circulated in advance and minutes will be issued”. This is an open admission by the CEC that he was running the institution that conducts the world’s largest exercise to pick a country’s rulers in the most undemocratic manner. The earlier it changes, the better.
+
+And, too, since the questions involved in the SIR process are about foundational elements of Indian democracy, those who sought to tinker with it cannot be allowed to go scot-free.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-righting-wrongs-welcome-but-sir-was-abominable-1991071)
+
+---
+
+### DC Edit | UNGA: All Talk And Zero Action
+*Deccan Chronicle · Editorial*
+
+They came, they spoke and they left as the United Nations General Assembly once again offered the floor to leaders to vent their feelings over where the world is headed. It might make no difference to what lies ahead for an increasingly multipolar world that had long ago failed in giving real authority to the international forum which has progressively been reduced to a talking shop.
+
+The one tangible outcome of one of the weakest general assembly sessions held — which also marks the last in the tenure of Secretary-General Guterres — was the meeting between the foreign ministers of Russia and Germany. Their meeting when there is so much turmoil around the Ukraine war that threats are being perceived even against Nato countries in possible Russian action was significant.
+
+The Chinese President Xi Jinping skipped the session because he would not have wanted the focus on his Washington visit to be diluted. USA’s Donald Trump made a speech peppered with boasts, including an old saw about how he stopped the India and Pakistan conflict in 2025, a year which saw a record number of conflicts around the world. And he also repeated the threat of annihilating Iran.
+
+The beauty of talking shops where conflicting views can be aired freely is that Emmanuel Macron could tell the world that it must stand up to the US, Russia and Israel who were acting as if might is right. While India spent more time, perhaps in a futile way, in publicising Pakistan’s preference for sponsoring cross-border terror, it also tried to help the building of a partnership for multilateralism along with the EU, which seems quite determined to stress that the influence of the US as the world’s lone superpower was rapidly diminishing.
+
+It is moot whether Prime Minister Narendra Modi’s presence would have lent India’s arguments greater weight. But as a country that helps technology rule the world because of a large Indian presence in governance of global companies, India may have needed to say something about the dangers of a runaway artificial intelligence that is bothering the world now. Even then, it would have been all talk anyway as AI charts its own path with little government control.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-unga-all-talk-and-zero-action-1991064)
+
+---
+
+### Let Manipur, Our Sporting Capital, Finally Find Peace
+*Deccan Chronicle · Opinion*
+
+Manipur today presents one of India’s most difficult governance and reconciliation challenges. The violence that began between Meitei and Kuki-Zo communities in May 2023 has not fully subsided; in 2026, an older Naga-Kuki-Zo fault line also re-emerged, although, to begin with, it was only a drunken brawl. The latest cycle began in Ukhrul district in February, when clashes led to arson and displacement. By September 18, at least 42 civilians were killed in Naga-Kuki-Zo violence since March, while officials subsequently said more than 40 people had died since clashes began in February. The figures may be revised, but the scale is unmistakable: Manipur has moved from one communal confrontation into overlapping cycles of violence.
+
+This explains why governing Manipur is so difficult. The state is home to many communities, but contemporary politics is shaped principally by three broad constituencies, Meitei, Naga and Kuki-Zo; each with its own historical memories, territorial concerns and political aspirations. A gesture towards one community is often interpreted by another as a concession made at its expense. Even security deployment, road access, land policy or rehabilitation can acquire an ethnic meaning. Governance, therefore, repeatedly assumes the character of a zero-sum game.
+
+Yet conflict is only one part of Manipur’s story. The state has given India a remarkable cultural inheritance: Sagol Kangjei, the indigenous form from which modern polo evolved. Ras Leela, Lai Haraoba, Thabal Chongba, Pung Cholom, Thang-Ta, Sarit-Sarak, Luivat Pheizak, Lam-Kut-Lam are all cultural extravaganzas which rest of India should know. The distinctive GI-tagged Chak-Hao black rice is unique in its aroma and taste. Together they represent a cultural richness far greater than the state’s physical size.
+
+Sport is perhaps the strongest expression of a shared Manipuri identity. Mary Kom, Mirabai Chanu, Dingko Singh, Kunjarani Devi, Laishram Sarita Devi, Oinam Bembem Devi and Bala Devi are the most familiar names from a deeper sporting ecosystem. Sports is a way of everyday life across communities. More than a thousand small, largely community-supported sports clubs exist across the state, with no state support. The results in 2026 again underline this extraordinary phenomenon. At the Glasgow Commonwealth Games, Manipuri athletes won four medals: Mirabai Chanu took gold in weightlifting, Rishikanta Singh won silver in weightlifting, Jadumani Singh won silver in boxing; and Bindyarani Devi won bronze in weightlifting. At the ongoing Aichi-Nagoya Asian Games, 36 sportspersons and three coaches from Manipur are part of India’s 499-member contingent — more than seven per cent of the national team from a state with only 0.22% of India’s population. Mirabai Chanu has already won silver in the women’s 49-kg event, ending India’s 28-year Asian Games medal drought in weightlifting, while Naorem Roshibina Devi won silver in wushu, becoming the first Indian wushu athlete to win a medal at three successive Asian Games.
+
+These numbers strengthen Manipur’s claim to be called India’s sporting capital. Haryana remains one of India’s great sporting states and has a far larger population and resource base. There is no uniform national dataset that permits a precise comparison of medals per rupee of state expenditure. But measured by international representation, medals, range of disciplines and elite athletes produced relative to population, Manipur’s output is exceptional. The Khuman Lampak Sports Complex and National Sports University provide institutional depth, but the real advantage lies in the community club, the village field and the social prestige attached to sport. In sporting return from a small demographic and resource base, few Indian states compare.
+
+That sporting culture can also become an instrument of reconciliation. Football, boxing, weightlifting, wushu, hockey and athletics cut across ethnic identities. Joint tournaments, youth exchanges and even civic activities such as “plogging” — jogging while collecting litter—can bring young people together around fitness, public service and shared spaces. People who train, compete and work together find it harder to see one another only through conflict.
+
+Manipur’s tourism potential offers another route towards normalcy. Loktak Lake and its floating phumdis, Keibul Lamjao National Park, Kangla, Moirang and its INA heritage, Ukhrul and the Shirui Hills, forests, waterfalls and tribal cultures should make the state a major destination. Yet, repeated highway blockades and counter-blockades by organisations representing different communities at different moments in recent history have imposed an economic and psychological chokehold. They have disrupted essentials, discouraged tourism and limited the rest of India’s familiarity with Manipur itself.
+
+Breaking this cycle requires more than government action. Civil society bodies such as COCOMI, ITLF, CoTU, the Kuki-Zo Council, the United Naga...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/let-manipur-our-sporting-capital-finally-find-peace-1991055)
+
+---
+
+### Managing US, China In An Rising Bi-multipolar World
+*Deccan Chronicle · Opinion*
+
+The world’s two biggest powers are seeking a new balance of power based on what has been termed as a “Constructive Strategic and Stable Relationship”. After meeting in Beijing in May this year and in Washington last week, the two plan to meet again in November, in China, and in December, in the US. This is historically unprecedented.
+
+It should be clear to all strategic affairs analysts that a serious attempt is being made to arrive at some sort of condominium between the two big powers. This is not to suggest that their relationship would in fact be “strategic” or “stable” but their engagement could potentially be constructive if they are able to end the on-going wars in Europe and West Asia, revive multilateralism and manage the global power transition under way. But then, que sera sera! The future’s not ours to see.
+
+President Trump was forthright when he spoke of an idea that had first been proposed by an American scholar, Fred Bergsten in 2000, when he suggested that the US and China form a “Group of Two” (G2) to be able to jointly manage world affairs. China has officially dismissed the idea of a G2 stating that it believes the global system is headed towards “multipolarity”, with dispersed centres of power. Russia, the third big power, has long advocated the idea of multipolarity suggesting that apart from the “big three”, the European Union, Brazil, India, Iran, Japan, South Africa and so on are also important players in the global system.
+
+The debate about the structure of power among nation states and the global influence and capability of various states will continue. It is true that through centuries the power of states has been dispersed with no one power capable of asserting its interests over all others. The British Empire enjoyed that kind of power through the 19th century and lost it by the middle of the 20th. The United States has enjoyed a sort of monopoly over global power for less than a century now but it no longer does. There was a brief moment after the Soviet Union imploded when analysts suggested that the global system was ‘unipolar’ with no country in a position to challenge the US.
+
+The Harvard historian Samuel Huntington, famous for his theory of the “clash of civilisations”, questioned the notion of “unipolarity” in a paper he published in 1999. The post-Cold War global system was in fact “Uni-multipolar”, suggested Huntington, because a group of “regional” powers would come together to prevent any single nation from becoming the hegemon of a unipolar power system. “The superpower’s efforts to create a unipolar system stimulate greater effort by the major powers to move toward a multipolar one.” Huntington suggested, adding: “Virtually all major regional powers are increasingly asserting themselves to promote their own distinct interests, which often conflict with those of the United States. Global politics has thus moved from the bipolar system of the Cold War through a unipolar moment — highlighted by the Gulf War — and is now passing through one or two uni-multipolar decades before it enters a truly multipolar 21st century.”
+
+The question today is whether between uni-multipolarity and multipolarity there is going to be a phase of “bi-multipolarity”? Of course, one can reject all such theoretical constructs saying the reality is more complex than any attempt to fit it into intellectual straitjackets and paradigms. Yet, I persist. If indeed one were to accept Huntington’s formulation that what came after the brief “unipolar moment” of the 1990s was a long phase of “uni-multipolarity” then it stands to reason to define the current phase as one of “bi-multipolarity”.
+
+Neither the US nor China have any peers in their respective hemispheres. Russia has weakened itself after its misadventure in Ukraine. China has so far played its cards well, especially in Asia. Both the US and China are facing resistance within their respective hemispheric spaces, yet they have been able to take unilateral actions that have not yet met with much resistance.
+
+The US has toppled a regime in Venezuela. However, it is still not sure if it can topple the Cuban regime so easily. China has consolidated its position in West and South-east Asia, and in much of South Asia, but it will be a long time before it can claim victory across the Taiwan Straits. There are checks and balances at work and India has been at the forefront of strengthening these checks and balances.
+
+Indian diplomacy has, in recent months, woken up to the challenge at hand after wasting years investing more than required in a relationship with the United States. It required some plain speaking by President Trump for those who have been sleepwalking through the corridors of power and think tanks in New Delhi to wake up and smell the coffee.
+
+The challenge for India is in front of us in plain sight. Either we understand and deal with the world as it is or continue to remain in a world of our own making. It is India’s legitimate...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/managing-us-china-in-an-rising-bi-multipolar-world-1991042)
+
+---
+
+### Can dominant firms still offer discounts? Supreme Court’s Schott ruling explained
+*Deccan Herald · Opinion*
+
+In the 1980s, philosopher Michael Walzer published a book titled Spheres of Justice. One of its many provocative ideas was that a person’s dominance in one sphere (say, acquisition of wealth) was by itself not very significant; it’s the use of domination in one sphere (wealth) to dominate other spheres (say, politics) that was problematic. I am reminded of this whenever I see cases in competition law.
+
+The public perception of competition law in India is still based on the old Monopolies and Restrictive Trade Practices (MRTP) Act that regulated businesses in the country before liberalisation. The MRTP Act treated corporate domination of an industry as suspect in itself, whereas the new Competition Act, 2002, has a more nuanced approach towards dominance. One of its primary concerns is abuse of dominance. The question of when dominance becomes abusive was in contention in the Supreme Court case of Competition Commission of India v. Schott Glass India Pvt Ltd, decided last year.
+
+Schott supplied glass tubes to businesses called converters who, in turn, transformed these tubes into containers (ampoules, vials, cartridges, and syringes) for the pharmaceutical industry. Schott, a major player in the tubing sector, entered the downstream converter market through a 50% joint venture with another Indian entity. Schott started giving discounts on bulk orders to its customers, including its JV partner, under a separate agreement between the two firms.
+
+Performance first: A real measure of public monopolyThe other converter companies were alarmed by the development – their main grouse was that the JV company was receiving special treatment and they were being crowded out of the market. Through a long appeals process, the case reached the Supreme Court, which decided in favour of Schott, while laying down some clear markers of competition law.
+
+Indian competition law legislation recognises abuse of a dominant position as a key requirement for the law to apply. The statute gives certain examples of abusive dominance, such as discriminatory discounts (for example, discounts to favoured suppliers), or using power in one market to muscle into another. The Supreme Court considered these examples as illustrative of an important economic philosophy that it put forth in this manner: “On the one hand, markets must remain contestable: no undertaking may extinguish rivalry by stratagems foreign to fair, merit-based competition. On the other hand, genuine achievement, whether expressed in scale, efficiency, or technological advance, must be rewarded and not punished, for it is the impetus for investment, innovation, and consumer welfare. The Competition Act, 2002, is the charter that secures both pledges.”
+
+In the Schott case, the Supreme Court balanced the principles stated above by asking if the bulk discounts and additional discounts provided to the JV company were discriminatory in effect. It concluded that since the other converters had the option to avail the discounts, and virtually all the converters improved their profitability rather than being adversely harmed by the discounts, there was dominance but not abuse of dominance. Most importantly, the Court considered the JV company as an independent entity and not part of Schott. It concluded by stating that “Competition law is not designed to humble the successful or to clip the wings of enterprises that have, through industry and innovation, secured a commanding share of the market.”
+
+A roly-poly doll, Russian chocolate and a market test in New DelhiIn reaching its decision, the Supreme Court made two important observations. First, competition law is not interested in the conduct per se of dominant enterprises but the effects of such conduct. There is no point targeting supposedly dodgy business practices unless these practices have resulted in a stifling of competition. This sounds like an obvious point, but until this decision, there was some doubt about whether anti-competitive regulation focused on conduct or its effect. However, effects-based regulation is more difficult to prove, especially when we move beyond the more obvious practices of discriminatory rebates or predatory pricing. The jurisprudence on effects-based regulation is sure to develop further.
+
+Second, since competition law is applied by the Competition Commission of India, headed by bureaucrats, the Court made it clear that the normal rules of natural justice will apply. Schott was not allowed to cross-examine witnesses; this was especially galling since many of these witnesses were commercially opposed to the firm. The Supreme Court was of the opinion that this anomaly alone was enough to let Schott off the hook. Competition law draws the rights and responsibilities of firms in interesting ways. While every firm has the right to conduct its business with a view to dominating the market, it also has the responsibility to ensure that its practices do not unfairly stifle competitors. It’s this tightrope walk that makes this area of law interesting, both from a theoretical and a practical perspective.
+
+The writer is a law professor who thinks that the law is too important to be left to the lawyers.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/can-dominant-firms-still-offer-discounts-supreme-courts-schott-ruling-explained-4161126)
+
+---
+
+### Donald Trump-Xi Jinping meet: Little was achieved, but one big thing was avoided
+*Deccan Herald · Opinion*
+
+In the end, it felt like an anticlimax. The summit between the two most powerful men on the planet, US President Donald Trump and Chinese President Xi Jinping, flattered to deceive. Nothing much of substance was accomplished, but crucially, nothing got out of hand. That may have been the summit's most important achievement.
+
+First off, the power dynamics between the two men. It was hard not to think of Trump as the suitor and Xi Jinping as the person being wooed. Trump pulled out all the stops, including showing up at Joint Base Andrews to receive Xi Jinping personally. It is true that Trump had done the same thing with Russian President Putin, but the Chinese will perceive this as a non-reciprocal favour since Xi Jinping did not receive Trump at the airport when the latter met him in China in May.
+
+Second, the Chinese will interpret all of the above as the US now treating China as its sovereign equal. This is of enormous interest to Xi Jinping for his domestic audience back home.
+
+China, US should be partners, not rivals, President Xi Jinping says on arrival in WashingtonIn an extraordinary move, the Chinese Ambassador to the US, Xie Feng, in an op-ed published in the Chinese People's Daily ahead of the Trump-Xi Jinping meeting, stated bluntly that China's sovereignty, security and development interests cannot be compromised. He had specific advice for the American negotiators about four things that were "non-negotiable": the Taiwan question, democracy and human rights, the pathway to development and the fundamental right to development. This was unusual from a diplomatic perspective, especially since it came from a serving Chinese ambassador. This is an indication of how confident the Chinese were going into this meeting. And while details of the closed-door meeting are still trickling out, there is little doubt that the Chinese side will feel satisfied that their red lines, specified above, have been met in substantial measure.
+
+If trade was expected to occupy centre stage, the results were meagre. The existing tariff truce was merely extended by two months, thereby indicating that talks were either incomplete or infructuous. The Chinese may have committed to buying more soybeans (a promise made at the last summit meeting in May), but they are reportedly dragging their feet on the purchase of other agricultural products from the US. AI figured in the talks as expected, but fundamental differences remained in the way the two countries approached the issue. Xi Jinping stated that AI must eventually be controlled by humans, but this may also be a tactical move to slow down American advancement in this area. After all, China wants to catch up in this important tech battle. A dialogue appears to have been agreed upon, with early warning systems to be put in place to avoid catastrophic miscalculations.
+
+Trump says he does not want to 'integrate' with China on AIThe Chinese have made it clear that Taiwan is at the core of their interests. Xi urged prudence on the part of the US, even while warning of the "Thucydides trap". One litmus test will be whether or not Trump goes ahead with the $14 billion arms transfer to Taiwan, which will certainly draw a strong negative reaction from the Chinese. Indeed, Xi Jinping's attendance at the G20 summit meeting in Miami in December will partly hinge on this matter. Trump is under pressure from the Senate Democrats caucus, which called after the summit meeting for the arms package to be delivered to Taiwan as approved by Congress. Trump may also use this arms package as leverage to get China to put pressure on Iran for a deal.
+
+The Chinese readout attempted to define what it meant by "constructive strategic stability". There is mention of three tracks, as it were: the cooperation track, which includes trade; the healthy competition track, which includes things like AI; and the track comprising red lines, such as Taiwan — all of them finally leading to possible peace between the two countries. Easier said than done!
+
+Xi says US-China relationship will be one of strategic stabilityOne can be sure that the entire world was watching this summit meeting to draw appropriate conclusions about how to deal with the US and China. Europe, Japan and South Korea can be forgiven for thinking that the thing that matters most in dealing with the US is whether or not one has leverage. China has successfully demonstrated this by using its enormous advantage with regard to rare earths. It remains to be seen whether there was any deal in this regard. One thing seems clear: transatlantic allies must now cope with an aggressive China without the guarantee of the US necessarily rushing to their side. Europe will feel the heat much more than others.
+
+What then are the strategic implications for India? On the one hand, a long-term and permanent rapprochement between the US and China, something that looks improbable at this point, will diminish the strategic space available for India, at least vis-à-vis the US. On the other hand, it will equally enhance the strategic options that India may have with regard to Europe and other partners who may find the vital need to diversify their own risks.
+
+The Trump-Xi Jinping summit demonstrates a few home truths. There are two great powers with rough strategic parity in the global order, and then there are others. China is absolutely convinced that the US seeks to thwart what it considers its legitimate place in the comity of nations. China sees its own rise as unstoppable in this regard and is warning of a Thucydides trap if its core interests are threatened. That said, China knows it needs time to catch up and emerge as the pre-eminent power in the world, and wishes to avoid confrontation at this stage, a point reiterated by Xi Jinping to Trump. The trouble is that the US knows this as much as anyone else and is seeking to restrain China without provoking a conflict with it, not least because it is already stretched from a military perspective. The summit meeting portends the fact that this is a long game, and both sides will play it for the foreseeable future.
+
+The writer is a former Indian Ambassador to France and currently Dean/ Professor at OP Jindal Global University.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/world/us/donald-trump-xi-jinping-meet-little-was-achieved-but-one-big-thing-was-avoided-4161173)
+
+---
+
+### Why is BJP in defensive mode?
+*The New Indian Express · Opinion*
+
+The BJP’s long advantage was never simply the vote. It was command of the argument. Prime Minister Narendra Modi’s popularity, a complete compendium of welfare and development medals, and his mighty machine faster than any rival’s facilitated the BJP decide what the country discussed. Around it grew a climate of sympathetic television, retired officials offering public praise, fading celebrities discovering sudden conviction and corporate voices that changed colour with the occupant of power. Criticism existed, but rarely set the terms.
+
+That mechanism wasn’t built for post-2014 India. Unlike the voters who rode the first Modi wave, the first-time voters today are driven by memes and algorithms; they have scant patience for sermons about Nehru or the pedigree of an expressway. They do not reject the past as much as they refuse to be moved by it either. Praise for the new dispensation, that once travelled as energy, has frozen.
+
+The reversal can be validated. A top judicial functionary likening unemployed young activists to cockroaches became, almost overnight, a name, a costume and a crowd. The Cockroach Janta Party began as a satire and then walked onto the street. The trigger was a leaked medical entrance test and the demand that the Union education minister resign.
+
+But the ammunition like an examination system that felt purchasable and a job market unable to absorb the graduates it certified. Satire achieved what conventional opposition briefings had not, turning an insult into a uniform and marching it to Jantar Mantar.
+
+The party’s first response was predictable one. For the BJP, the movement was a meme, a proxy, a passing pest. It still believed that the dialect worked against a dynastic opponent with a familiar surname. In reality, it died against students in insect masks quoting the Constitution and filming a classroom without a roof. Only after a protest camp, a hunger strike, a march on Parliament dispersed with tear gas and a Congress demonstration outside the Prime Minister’s residence did the government change course.
+
+Talks, a resignation, a tougher law on paper leaks and a purge at the testing agency followed. These were concessions extracted by pressure, not a communications triumph. Perhaps, during the past 12 years the party just forgot to encourage constructive and corrective disagreement to deal with the mobile-driven motivated crowd. Now its own allies are questioning the abominable demeanour of Chief Election Commissioner Gyanesh Kumar, a major source of embarrassment for the ruling party.
+
+A handful of ministers can still fight on this terrain. They occasionally concede a fact before disputing a motive. The party’s public faces just cannot. Too many spokespersons are late arrivals from other parties or from TV studios, who know how to shout. But fail to offer a logical counterpoint. Personal ridicule does not answer a 19-year-old who couldn’t appear in a competitive exam.
+
+Nor does a charge of bad faith answer draft electoral rolls from which a vast numbers of names have vanished, while reports of dissent within the commission itself spill into the open. The commission calls the revision hygiene; much of the young public hears an umpire leaning towards the government. Rather than looking at the system passionately, the BJP is defending the referee when it once chose the sport.
+
+The leadership has been slow to grasp this perceptive shift. For over 10 years, the charge against Rahul Gandhi was that he was not enough. The generation behind the CJP, with Congress hurrying to stand where the cameras already point has changed the indictment. Perhaps the BJP hadn’t geared itself to effectively win the battles of perception.
+
+The argument now concerns the institutions meant to guard the vote, the exam, the school and the promise of work. When those fail, young voters hear not a debate about 1955 or 1975, but serious damage done to the institutions that were supposed to give them a fair chance. Young India needs to know who will stand for a clean examination, a safe school, work that is more than a slogan, and an Election Commission that looks independent even to those who voted against the government.
+
+The party already holds a stronger favourable narrative than the one it deploys. Twenty-five years of the Prime Minister’s Executive life can be offered as unfinished service by a leader who will be judged by the next decade rather than embalmed by the last. Weak defence of a disreputable commission, a failing delivery system, a sycophantic bureaucracy and turncoats would only amplify the opposition’s noise. Such defence thrills a studio, but never reassures a young voter who suspects those who are demolishing institutions to retain their plum posts.
+
+The BJP can still win the war after losing small battles. It can’t be won through the imported spokesperson, but through the ideological foot-soldier. The BJP’s historic gift was the worker who knew the lane, the booth, the grievance and the face behind it. The cadre must set the environment and stop the leadership from asking the booth-worker to defend at a tea stall what cannot be defended in public. While in opposition, the BJP never waited to be handed an agenda. It turned inflation, graft and captured institutions into short public debate and forced the government to yield. Now the power has made it forget the craft. But the craft can be reclaimed without nostalgia or surrender.
+
+Rahul and the CJP did not invent this anger. They have simply been quicker to occupy the ground created by dissatisfaction. The BJP’s trouble is not a shortage of talent to invoke, but that invocation has replaced listening. Its loudspeakers still work; they no longer decide the pitch. Bliss, in politics, is the luxury of not learning. The BJP needs to adopt the humility to hear contrarian voices from within. The party can still seize the initiative on delivery, on reform and on institutions that look like institutions. If it chooses accusatory rebuttal alone, the blisters will teach the rest.
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/pc/2026/Sep/26/why-is-bjp-in-defensive-mode)
+
+---
+
 ## 26 September 2026
 
 ### Narrowed posture: On Karnataka and the Kasturirangan Report

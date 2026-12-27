@@ -1,8 +1,172 @@
 # Editorials
 
-_Last updated: 2026-12-26 07:41 UTC_
+_Last updated: 2026-12-27 07:39 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
+
+## 27 December 2026
+
+### How is Bhagavan different from Ishwar?
+*Deccan Herald · Opinion*
+
+Every Indian child learns to say Bhagavan and Ishwar as if the words have always meant God. They have not. Both started out meaning something far more ordinary, and the story of how they climbed upward says a lot about how religion borrows its language.
+
+The root of Bhagavan is bhaga, a share or portion, like the way a family divides grain or land. In the Rig Veda, the oldest text in the tradition, Bhaga is also a small god who hands out each person’s lot in life. A bhagavan was simply someone with a good share. Lucky. Well off.
+
+In one Rig Vedic hymn (1.164.40), a cow is called bhagavati, a fortunate cow with plenty of grass. In another (7.41), the poet asks to be a bhagavan himself, and then, in a funny twist, prays that Bhaga, the god, also be lucky. So the first Bhagavan in Indian literature is a god being wished good fortune, right next to farmers and cattle.
+
+The oldest dated inscription that uses the word for a holy figure is Buddhist. Around 249 BCE, Emperor Ashoka set up a pillar at Lumbini, in present-day Nepal, that reads, in Prakrit, “here the Bhagavan was born”. He meant the Buddha.
+
+Another Ashokan edict, found at Bairat in Rajasthan, quotes words spoken by “the Bhagavan Buddha”. The Pali scriptures call the Buddha bhagava on almost every page. The word bhagva used today for the colour saffron or ochre may have this origin.
+
+You are that — or maybe not: A quick detour through Vedanta and polluted Cauvery waterThe Vaishnava use appears in stone more than a century later. At Besnagar, near Vidisha in Madhya Pradesh, stands a pillar from about 113 BCE. A Greek ambassador named Heliodorus put it up and called himself a bhagavata, a devotee of Vasudeva. Soon after, Shiva’s followers were also calling themselves bhagavatas. By the time of the Bhagavad Gita, Arjuna addresses Krishna as Bhagavan, and the word has fully changed from “lucky one” to “Lord”.
+
+Ishwar has a different story. It comes from ish, to rule or to have power. Dominion. Authority. Not Luck or Fortune. The Rig Veda uses related words such as ishana, master, but not ishvara itself. In the Brahmanas, the ritual manuals that followed the Vedas, ishvara is mostly a plain grammatical word meaning “capable of” or “likely to”. A man is “ishvara to fall sick”, meaning likely to. Nothing sacred at all.
+
+The upgrade happens in the Upanishads. The Brihadaranyaka (4.4.22) calls the inner self sarveshvara, master of everything. Later, the Shvetashvatara Upanishad (6.7) calls Shiva the great Ishvara over all other ishvaras. Notice the plural. There were many ishvaras – kings, landlords, and powerful men. The text picks one and raises him above the rest. Even in Buddhist Pali, issara still meant a ruler or a wealthy man, and the Buddha argued against people who believed a single great Issara had created the world. The Gita (18.61) then says Ishvara lives in the heart of every being, and Patanjali’s Yoga Sutra defines Ishvara as a special soul untouched by karma.
+
+So the two most common Indian words for God were taken from the vocabulary of luck and power. One was first carved in stone for a teacher who did not believe in a creator god. The other first meant “likely to” or “capable of”. Devotion did not invent new words. It took old ones from the language marketplace and the royal court, and carried them into the temple.
+
+Today, Bhagavan is used mostly for Vishnu. And Ishwar is used mostly for Shiva. The Jains used Bhagavan for the Tirthankaras. Ishwar refers to the liberated jiva. Buddha continues to be addressed as Bhagavan. It is now an honorific. It means God as well as Master and Lord. The Bodhisattvas sometimes have Ishwar, as in Avalokiteshwar.
+
+Both words are theistic in Hinduism. But not in Jainism and Buddhism. Indra is also called Bhagavan. But he is a lesser god, an insecure god. So more Deva than Bhagavan. Deva is god spelt in lower case. Bhagavan and Ishwar are terms for God, for Vishnu and Shiva – Hari and Hara. All spelt with capitalisation.
+
+These differences are ignored in common usage. Even by popular gurus. The idea of graded divinity is very Indian. The words ‘God’ (used by Christian and Muslim monotheists) and ‘gods’ (used to denote pagan polytheism) are insufficient to explain the complex Hindu pantheon, which is simultaneously male, female, singular, plural, infinite and finite, independent and interdependent.
+
+The idea of divinity as an inner human potential is also very Indian. God is within and without. These are not part of the global discourse. When modern atheists use the word ‘God’, they assume the Abrahamic term is a universal one. But it is not.
+
+The writer works with gods and demons who churn nectar from the ocean of Indian, Chinese, Islamic, Christian, even secular mythologies.
+
+(Disclaimer: The views expressed above are the author’s own. They do not necessarily reflect the views of DH.)
+
+Write to us at: theprism@deccanherald.co.in
+
+[Read full article](https://www.deccanherald.com/opinion/how-is-bhagavan-different-from-ishwar-4268676)
+
+---
+
+### You are that — or maybe not: A quick detour through Vedanta and polluted Cauvery water
+*Deccan Herald · Opinion*
+
+Let’s get right into metaphysical speculation today. Once the river flows into the sea, can the water of the river be meaningfully distinguished from that of the sea? Once salt dissolves in water, does the identity of the salt remain distinct or merge with that of water?
+
+These are some important metaphysical questions that Sanskrit philosophers grappled with for centuries. The best-known instance of this question in Vedanta involves Svetaketu and the teaching of tat tvam asi in the Chandogya Upanishad.
+
+Svetaketu, a young brahmin boy, had completed his education in the traditional gurukula and returned home. His teachers must have thought him clever, because he was very confident in his mastery of the four Vedas. His father, Uddalaka Aruni, though, quietly observed him and saw that he was teeming with arrogance.
+
+Not only was this a character flaw, but to Uddalaka, it showed that he had not really received the knowledge his education was supposed to impart. Surely, one who understood Brahman would not be so full of himself.
+
+“My son,” he asked Svetaketu, “Do you know that by knowing which the unknown becomes known?” Svetaketu was surprised and immediately threw his teachers under the bus (should we say chariot?). “I’m certain none of my teachers knew of this; father, could you teach me?” And that is how the father’s patient lessons to Svetaketu begin.
+
+Uddalaka teaches Svetaketu that just as one can claim to know different kinds of necklaces, earrings, and coins when one knows gold, and just as one can claim to know various pots and pans by knowing clay, similarly, the knowledge of Brahman, the ultimate reality, brings the knowledge of everything. And then, he gives Svetaketu several fascinating illustrations.
+
+In one instance, he asks Svetaketu to break open a fruit and see the seeds. Then, he gets him to break open the seed. Svetaketu can see nothing. And yet, Uddalaka points out, there must be something within the seed that grows into a huge tree.
+
+The other two popular illustrations we saw already – he asks Svetaketu to bring a pot of water and add salt to it. The next day, when it is dissolved, he asks if Svetaketu can discern the salt anywhere. He has Svetaketu taste from the top, middle, and bottom of the pot, showing how something can be present everywhere even when it is invisible. Similarly, Uddalaka uses the instance of the rivers entering the sea to show how even the rivers cannot tell their water apart from the sea’s water once they have flowed into the sea.
+
+There are nine different illustrations, and each of them ends with the famous teaching, tat tvam asi. Now, whatever the lesson was, Svetaketu confirms he understood it. As for the rest of us, I’m afraid there are centuries of further speculation before us.
+
+Shedding that excess baggage, one item a day for 365 daysThe proponents of Advaita, Visistadvaita, and Dvaita Vedanta, as they are popularly called, each disagree on what exactly Uddalaka was trying to teach Svetaketu. As one might expect, Shankaracharya’s takeaway from this is that the individual soul or self is ultimately not different from Brahman.
+
+The rivers-sea illustration is about the oneness of the soul and Brahman. Tat tvam asi, to him, means ‘You are that’. A few centuries later, Ramanujacharya disagrees. To him, the teaching is that Brahman – the essence of the universe – also controls each self from within.
+
+Madhvacharya goes further and advances the interesting suggestion that the teaching is not tat tvam asi at all, but its opposite: atat tvam asi, by splitting the Sanskrit words differently.
+
+In other words, to curb Svetaketu’s arrogance, Uddalaka is teaching him: “You are not Brahman.” Our inability to distinguish one thing from another, as in the river and the sea, certainly does not make them the same.
+
+Now, what do we care about rivers and oceans and salt water, you may say. Surely you do care about all the reports of sewage discharge in the Cauvery and the question of how to identify and remove that sewage.
+
+The Upa Lokayukta recently took up the issue of sewage water entering a canal carrying Cauvery water near Siddalingapura. Surely, the inability to distinguish sewage from the waters of the Cauvery does not entitle us to conclude that the two are the same. We don’t know what the people in charge think of Vedanta, but I, for one, fervently hope they are on Madhvacharya’s side.
+
+The writer is the author of How to Love in Sanskrit and likes writing new things about very old things.
+
+(Disclaimer: The views expressed above are the author’s own. They do not necessarily reflect the views of DH.)
+
+Write to us at: theprism@deccanherald.co.in
+
+[Read full article](https://www.deccanherald.com/opinion/you-are-that-or-maybe-not-a-quick-detour-through-vedanta-and-polluted-cauvery-water-4268675)
+
+---
+
+### Rahul’s rage, Congress’s ruin
+*The New Indian Express · Opinion*
+
+The immediate cause was the voting on the Delimitation Bill. The DMK supported it, as did seven of the NCP(SP)’s eight members and three of the RJD’s four. Soon after, Rahul told his own MPs that “our friends became traitors”. Supriya Sule had already replied on the floor of the House that betrayal was never in their blood and never would be.
+
+Akhilesh, whose party opposed the Bill and whose partnership the Congress can ill afford to lose in Uttar Pradesh, chose measured language, observing that there is no villain greater than circumstances. Even Narendra Modi is reported to have told NDA members that “my way or the highway” has no future in politics. The difference is that Rahul applied the label not to rivals, but to partners who had voted differently.
+
+A democracy works more like an orchestra than a choir. The drum has no business demanding that the flute should become a drum. Disagreement keeps a republic alive. When it stops, the quiet that follows is the quiet of a mortuary. A traitor betrays his country.
+
+An ally who votes the other way has only disappointed his partner. To treat the two as the same turns a difference into a crime and a colleague into a convict. Once that habit takes root, the party’s claim to offer a credible alternative begins to thin. Voters abhor it when an opposition spends more energy policing its own ranks than contesting the government.
+
+The habit is hereditary. On May 16, 1987, Rajiv Gandhi told a rally in Delhi that India lost her freedom whenever men such as Mir Jafar and ‘Raja’ Jaichand made common cause with outsiders. It was meant for V P Singh, who had served under him as finance and later as defence minister. He had left the Cabinet a month earlier. Consequently, Rajiv who had won more than 400 seats in 1984, was down to 197 in 1989, and Singh replaced him as Prime Minister. Bofors lit the fire, but open contempt for those who disagreed supplied the fuel.
+
+The same language has appeared elsewhere, too. Mamata Banerjee called her deserters “Mir Jafars”. One of them—Suvendu Adhikari—now governs Bengal. M K Stalin’s DMK charged the Congress with betrayal when it left their alliance in May to join Vijay’s government in Chennai.
+
+India abolished her princes, yet parties still crown new ones who ask the many for votes and listen mainly to the few. The pattern is not confined to one family. It appears whenever leaders treat loyalty as the highest virtue and dissent as the highest offence.
+
+Other countries have seen the same sequence. Margaret Thatcher won three elections but treated her colleagues roughly. When Geoffrey Howe resigned in November 1990, she was out within a month. Boris Johnson won a majority of 80 in 2019. In July 2022, his ministers left in large numbers and he had to follow.
+
+Arrogance is a debt charged against the future and the party eventually pays for it. A regional leader may survive a purge because his base is small and his options few. The Congress has no such margin. It won 114 Lok Sabha seats in 1999, 145 in 2004 and 206 in 2009 before falling to 44 in 2014 and 52 in 2019. The rise to 99 seats in 2024, on 21 percent of the votes, was real and Rahul’s marches helped—but he did not march alone.
+
+His party now has 98 members in the Lok Sabha, 30 in the Rajya Sabha, and chief ministers in only four states. Its MLAs, more than 1,200 in 2008, are now fewer than 700. A party of this size can still form the spine of an opposition. It cannot pretend to be the entire body. When its leader repeatedly signals that disagreement is disloyalty, the remaining allies start calculating the cost of staying.
+
+Rahul claims Congress alone has the will to confront the BJP and the RSS. The numbers from this year suggest otherwise. On April 17, the government’s first Delimitation Bill fell because 230 members opposed it. By December, that number had fallen to 166. The Bill changed, and some minds with it. Rahul says members were threatened, and the fear of agencies is real. Frightened allies still needed a mentor and not a master to get them out of the mess.
+
+What they received was a verdict. A leader who lost more than a quarter of his allies should look first at his own command. Rahul’s habit runs the other way. In 2021, he said of party men who feared the RSS that “they should go, let them enjoy”. The notice to leave is now being issued to allies. Partners complain that they see him mainly at formal meetings.
+
+Coalitions grow by adding people. Every ally branded a traitor today is a piece removed from the opposition’s structure and added to the ruling party’s strength tomorrow. Rahul should learn from the past. In 1999, Sharad Pawar opposed Sonia Gandhi’s claim to be Prime Minister because she had been born abroad.
+
+Five years later, she went to his door. She telephoned M Karunanidhi, still marked by the memory of her husband’s assassination, and didn’t ask herself whether joining hands would betray Rajiv. She records the question in her memoir.
+
+She turned the idea of betrayal inwards, as a test of her own conscience. Her son turns it outward, as a judgement on others. She set pride aside, and Congress formed the government.
+
+The party’s vote share in 2004 was lower than in 1999, yet it won more seats because allies converted votes into majorities. The BJP stayed out of office for a decade. Sonia held the pieces together. Her son has so far tended to pull them apart.
+
+India needs a strong opposition as much as it needs a strong government. That demands a leader who can carry many voices to one cause without demanding one voice from all.
+
+Every ally Rahul brands a traitor today is a brick taken from his own bridge and added to the BJP’s fortress tomorrow. A leader who pushes people out rather than persuading them to stay, will eventually stand alone, and the party that follows him will shrink with him.
+
+If Rahul wants to be the sword of the resistance, he must first learn to be its thread. For a sword can only tear apart what a thread can bind. The future rarely punishes leaders who were contradicted. It is merciless to those left with no one to contradict them.
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/pc/2026/Dec/26/rahuls-rage-congresss-ruin)
+
+---
+
+### Entering 2027 as a world ghosted
+*The New Indian Express · Opinion*
+
+Updated on: 26 Dec 2026, 7:59 pm4 min readCopiedEvery year gets the history it deserves—2026 got a chronicle, thoroughly recorded and thinly explained. It even had the look of a belle époque: growth forecasts raised in the middle of a war, share prices at records while a strait stood closed, an economy that bent and did not break. Norman Angell’s The Great Illusion, a bestseller of 1910, demonstrated that war between nations so interdependent had become irrational. It had. Europe went to war anyway.
+
+The year 1914 echoes in discussions. Norwegian historian Odd Arne Westad finds that 2026 resembles 1912 or 1913 “in too many ways for comfort”. In 1912, the weary hegemon was Britain: still the largest navy, empire and financial system, but overtaken as an industrial producer by America and Germany. In 2026, the US has painted itself into the same corner, a tired hegemon facing a rising China.
+
+Take the Israel-US war on Iran. Military historians will struggle to answer why it was launched. Donald Trump’s military advisers warned him of the consequences. Trump and Benjamin Netanyahu, The New York Times reported, expected the regime to fold once the top Ayatollah was dead.
+
+American intelligence thought that unrealistic. The President chose the more hopeful account. A social-media meme summed up the result: the US effected regime change, replacing an older, discredited Ayatollah with a younger one. The regime changed its leader without visibly changing its course.
+
+Nearly a year on, Trump says America has won the war and owns the Strait of Hormuz; tankers crossing it are still hitting mines. The world got dearer oil, inflation and interest rates. A ceasefire in April, a memorandum in June, and in December Qatar still trying to revive talks deadlocked over Hormuz. The most interdependent energy market in history did not deter a war that throttled its own artery. Angell would have winced. Ask what the war was for, or what winning looks like, and the answer is another round of talks.
+
+New Delhi produced its own unexplained act in constitutional ink. In April, the 131st Amendment Bill on delimitation fell 54 votes short in the Lok Sabha, the government’s first such defeat in 12 years. In December, a reworked package sailed through the Lok Sabha 363 to 166, and 177 to 65 in the Rajya Sabha, paving the way for an 850-seat Lok Sabha and one-third quota for women. How it got there is no mystery. What was the political raison to get there now is the biggest much-explained mystery.
+
+Markets, meanwhile, rewrote the textbook. Bond yields rose all year and ornithologists of finance signalled hawkish hikes ahead. Dearer money is supposed to puncture valuations; shares climbed anyway. The easy explanation is that AI is doing both jobs, inflating growth, earnings expectations and share valuations. Bonds and shares are placing the same bet from opposite ends of the table. If AI disappoints, they lose together and everybody else picks up the tab.
+
+India played the riddle in reverse. The 10-year gilt yield crossed 7.38 percent after the Reserve Bank’s December rate increase. Foreign institutional investors sold equities at a record pace even though the economy grew 7.9 percent in the July-September quarter. The excuse that India has too few listed AI stocks explains a rotation. The rupee’s slide didn’t help. It does not explain how the fastest-growing large economy became the market FIIs shunned. The question on Dalal Street: is the recent rally for real or are FIIs harvesting the equity-currency arbitrage?
+
+Then there was the curious case of oil. The war triggered the biggest supply disruption on record. The shortfall, at a comparable stage, exceeded the 1973 embargo and theoretically should have delivered a recession. It delivered an upgrade: in December, the OECD raised its 2026 global growth projection to 3.2 percent.
+
+The IMF, which had earlier warned that buffers were running low, now has a hypothesis: the global economy entered the war about 2 million barrels a day in surplus. Asia burned coal and built renewable, output outside the Gulf rose by nearly 2 million barrels and stockpiles did the rest. Context is critical for consequences. Today, each dollar of output needs roughly half the energy it did in 1980.
+
+AI investment is holding up growth. Equally, OECD and many others fear that growth is being financed by consanguineous trade and treaties between chip makers and hyperscalers. Resilience in this case is an overdraft on hope and good public relations. Was the world economy strong, or merely lucky in the order of its shocks?
+
+The new year inherits the backlog and adds an agenda of its own. Will the AI story survive the rate hikes, or will the bubble of 2026 burst in 2027? Will the Ukraine war, heading into its sixth year, end in a settlement, or will Europe take the Russian bait? If Hormuz reopens, who sets the toll? Will the AI and outage sagas trigger a systemic financial or security crisis? Who is liable when the machine says yes to the wrong person or to another machine, as OpenAI found out? If the buffers are spent, what absorbs the next oil shock? If delimitation proceeds on old data, will the next census reopen it? Will the new US Congress tame Trump? And when Trump says Taiwan’s chips are “made in China”, is Xi Jinping meant to hear a signal?
+
+History usually explains itself in hindsight. A war comes with a casus belli, a law with a rationale, a market with a narrative. Year 2026 supplied all three and explained none. A world ghosted for answers enters 2027 with its questions intact.
+
+Author of The Gated Republic, Aadhaar: A Biometric History of India’s 12 Digit Revolution, and Accidental India
+
+[Read full article](https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Dec/26/entering-2027-as-a-world-ghosted)
+
+---
 
 ## 26 December 2026
 
@@ -42,6 +206,129 @@ Therefore, it is proposed that India begin constructing roads from the border to
 Protection of the environment has always been a priority for India. But national security demands expeditious environment clearance when it comes to border infrastructure. Fortunately, to accelerate strategic border infrastructure, roads within 100 kilometres of the LAC, such as the Darbuk-Shyok-Daulat Beg Oldie (DS-DBO) road, are given quick general approval and the government has streamlined exemptions under the Forest (Conservation) Act.
 
 [Read full article](https://www.thehindu.com/opinion/lead/the-road-ahead-for-india-along-the-lac/article71857107.ece)
+
+---
+
+### Beyond Summitry: India and Africa Need Institutions, Not Occasions
+*Deccan Chronicle · Opinion*
+
+When India and the African Union postponed the Fourth India-Africa Forum Summit scheduled on May 21, 2026, days before delegations were due in New Delhi, the Ebola outbreak in parts of Africa led to it being called off. The decision was prudent. It also exposed how much of this partnership rests on a single, fragile event. Smaller and sectorial events did take place in the interlude but they don’t have the same gravity as a summit of heads of government. Especially, this happened soon after the G20 summit in New Delhi in 2023 where the African Union was invited to join the G20 as a full member, and India’s image in Africa had got a boost.
+
+As of late November, Indian officials said consultations on new dates were continuing and ought to be held in April 2027; the last summit was held in October 2015. Regular summitry provides a momentum in maintaining a close relationship, which suits both for a variety of geoeconomic and geopolitical reasons.
+
+The Forum met in 2008, 2011 and 2015, intended to be triennial; an 11-year gap is not a rhythm. China’s forum with Africa meets every three years, most recently on September 4-6, 2024, with an action plan for 2025-27. Various other countries have met more frequently, which shows a weakness in our diplomacy.
+
+A fixed calendar forces ministries to ask what was promised, what was delivered and what comes next. That question is harder to answer than it should be. In 2015 India announced $10 billion in concessional credit, $600 million in grants and 50,000 scholarships. In August 2025 a minister cited over $12 billion in credit and $700 million in grants; a press report quoting an official put completed projects at about $4.5 billion. Announced, extended and completed are different things, and public reporting rarely separates them. A monitoring mechanism was agreed in 2015 and a mid-term review was held in September 2019, but its public footprint has been dull, and it remains tied to the summit calendar it should outlast.
+
+The remedy is permanence. India, the African Union Commission and the regional economic communities should establish an India–Africa Standing Forum, with a small secretariat, a mandate to convene ministerial and sectorial working groups between summits, coupled with an annual implementation report done by an independent agency. The Africa–India Strategic Alliance for Innovation and Development (AISAID), proposed by CUTS International, is one possible design (see visual). The test of any design is that it outlasts the summit calendar and answers to both sides.
+
+Trade shows why. Official data put two-way trade at $93.69 billion in 2025-26, up 14.4 per cent, with Indian exports of $45.4 billion and imports of $48.3 billion. Ministers have cited figures above $100 billion for 2024-25, while the commerce ministry speaks about $82 billion; coverage evidently differs, and a joint committee should fix a common dataset. Indian investment since 1996 is put at over $75 billion, according to a ministerial estimate, but the reverse is not as promising.
+
+According to the commerce ministry, Africa imports about $20 billion of cars, of which India’s share is about $2 billion. Value addition on African soil, not raw-material exports, is the test of mutual benefit. Africa seeks affordable generics, digital public infrastructure such as UPI, agricultural technology and skills; India seeks critical minerals, energy and markets.
+
+India also needs support of Africa on reform of the United Nations including its Security Council and the WTO, debt restructuring and climate finance. Beyond declarations, working groups with measurable targets should cover agriculture, digital public infrastructure, processed critical minerals, health security with Africa CDC, the blue economy and climate. The International Solar Alliance offers a platform to pair renewables with adaptation finance and a joint case for climate justice.
+
+Knowledge should flow both ways. Community-based governance, Ubuntu’s ethic of mutual obligation and indigenous agricultural and ecological practices are not heritage curiosities; they are practical sources of resilience. Joint research chairs, reciprocal fellowships for Indian scholars in African universities and co-authored studies would turn the language of exchange into practice.
+
+Two frameworks sharpen the private-sector dimension. The Kampala Principles, endorsed in March 2019 by the Global Partnership for Effective Development Co-operation, set five tests for private-sector engagement in development co-operation: inclusive country ownership, results and targeted impact, inclusive partnership, transparency and accountability, and leaving no one behind. They are voluntary and not specific to Africa, but they offer a yardstick for any India-Africa private-sector partnership.
+
+B20 South Africa’s 2025 cycle, under the first African G20 presidency, produced 30 recommendations through eight task forces. Six of them (trade and investment, energy mix and just...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/beyond-summitry-india-and-africa-need-institutions-not-occasions-2017681)
+
+---
+
+### Can The UN Overcome Its Own Red Tape?
+*Deccan Chronicle · Opinion*
+
+In 2006, the Croatian-Austrian cartoonist Petar Pismestrovic created a piece for the Austrian daily Kleine Zeitung. Published amid 2006 Lebanon conflict, the caricature featured Kofi Annan inside a netted discus-throwing cage attempting to throw discuses labelled “UN Resolution”. Instead of clearing the net into the stadium, the resolutions repeatedly bounce back or get tangled inside the cage.
+
+Two decades later, as the world confronts several concurrent conflicts alongside several smaller flashpoints, UN has not merely failed to clear the net; it has begun to lose the capacity to decide who throws the discus.
+
+The UNSC failed to agree on a permanent successor to António Guterres, whose term expires on December 31, 2026, and has turned to Catherine Pollard as interim Secretary-General.
+
+UNSC’s inability to act on the world’s gravest armed conflicts has long since ceased to be remarkable; but its failure to agree even on leadership of UN marks a new threshold of dysfunction amongst P-5.
+
+The post-war order is dead and the success has not been forged, and UN — a creature of the former — is doing little to argue for its own relevance in the latter. It is becoming largely irrelevant and progressively illegitimate as its architecture fails to reflect 21st-century geopolitical reality. The failure is comprehensive rather than sectoral: armed conflict, public health, climate finance, global hunger, humanitarian access. A world embroiled in fix or six simultaneous wars, alongside a scattering of smaller flashpoints, speaks volumes about the actual respect commanded by the principles embedded in UN Charter.
+
+The balance of power is not what it was in 1945, and arithmetic of representation is indefensible. Europe holds three permanent seats, North America one, Asia one. The population ratio of Asia to Europe is roughly 6.5:1, yet UNSC representation runs 1:3. Set Asia against North America and population ratio is 12.1:1 against a representation ratio of 1:1. The consequence is steady withdrawal of legitimacy from UNSC that authorises force, sanctions, and peacekeeping, and its transfer to forums where the arithmetic is less insulting.
+
+Yet the roadblocks to reform run deeper than an obsolete structure modelled on the post-war landscape. UN is founded on the assumption that states will act together in the name of peace and justice. In practice, national interest prevails, particularly when powerful states are involved. The veto was a foundational compromise, a safety valve designed to keep the major powers inside the system rather than outside it, and its architects accepted that without it there was a plausible chance of a repeat of League of Nations. The result is that countries willing to defend terrorists and state sponsors of terrorism can block any path to a reformed Council; states with gross human rights records sit in human rights bodies; and Western dominance of the international financial institutions compounds the disillusionment. More and more people are disillusioned with the very idea of utopia the UN sells, and the idea that “jaw-jaw is better than war-war” seems mere sophistry.
+
+Given the state of the world, how does UN expect states to cooperate with zeal when it is writ large in its corridors that only a few voices matter? In the everyday politics of the institution, many member states are preoccupied with preserving their own privileges (UN staffing, access to funding, etc.) and this produces transactional politics and a clinging to status quo rather than multilateral solutions. The fewer people who retain an interest in the UN, the fewer there are to argue for its reform, and the narrower the constituency that can compel it.
+
+Financial dependence has made the institution structurally hostage to a handful of states, producing two distinct pathologies: policy dependence (donor states exert heavy influence over the agendas UN takes up), and operational fragility (programmes collapse whenever funding is withdrawn). According to Regular Budget Scale of Assessments (2025-2027): China is the largest paid contributor to the 2026 regular budget at $641.4 million (nearly 20%), followed by Japan at $221.9 million (6.9%). The US holds the highest assessed share at 22%, roughly $705 million, yet its 2026 regular budget assessment remained unpaid as of the late-2026 financial report, leaving $1.31 billion in total unpaid US regular budget arrears. How seriously national governments take the institution is manifest in statistics: of 193 member states, only 55 paid their 2026 regular budget assessments in full within the mandatory 30-day deadline by February 8, 2026, and 152 had paid in full later in the year. UN Financial Situation Presentation (October 2026) recorded 52 member states owing $1,462 million in unpaid regular budget assessments as of 30 September 2026, with the largest balances held by the US ($1,311.6 million), Venezuela ($40 million), Saudi Arabia ($35.3 million), Mexico ($32.8 million), and...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/can-the-un-overcome-its-own-red-tape-2017673)
+
+---
+
+### Wishing All Of You A Mediocre New Year!
+*Deccan Chronicle · Opinion*
+
+As I sat staring poetically into the distance, wondering what I could write about on the last Sunday of 2026, as always, social media came to my rescue. How could social media come to my rescue when I was staring into the distance, the more discerning among you may enquire. By distance, I meant phone. Writers sometimes use metaphors (or is it facsimiles?) like that for the benefit of mankind.
+
+Anyway, the point is, wherever I looked, everyone seemed to be Overwhelmed, Super-Excited, Electrified, Stoked, Pumped-Up, Hyped, Psyched, Stirred, Delighted, Exuberant, Invigorated, Enraptured, Intoxicated, Amped, Geeked, Lit, Juiced, Jazzed, Tickled pink, Over the Moon or Aroused (and all capitalised, mind you) about things, ranging from births and upanayanams to first-day-first-shows and funerals.
+
+If these are the highs people are feeling on the average day, by the laws of gravity, the other extremes are not too far away, don’t you think? Because, by contrast, all I see around me in real life is folk looking despondently into their phones like they’ve just got news from the finance ministry.
+
+So who are these folk? The ones making those delirious posts about being mega-chuffed or the ones looking at them?
+
+Either way, as 2027 looms over us like the invite to an NRI arangetram, and threatens to force us into making new year resolutions we have no hope of keeping, I thought I would take it upon myself to bring in corrective measures with regard to new year greetings so that we don’t feel like utter failures even before we begin to celebrate Pongal.
+
+So, here’s wishing everyone a Mediocre, So-So, Average-To-Below-Average New Year and a Humdrum 2027.
+
+Before you get angry with me, please read on. You’ll realise I’m a true well-wisher.
+
+See, I don’t want to wish any of you a “Happy New Year” (in all caps-bold with balloons, champagne, cake, flamenco dancer, kissy face, Indian flag, smiley with goggles and namaste emojis in a variety of permutations and combinations) because it’s not possible.
+
+I’m not a pessimist. It’s just the law of averages.
+
+Realistically speaking, how can one have a “Happy New Year” — even if it is just on the first day of January — when you know the 364 days which are about to follow cannot be uniformly happy? How can the burden of that knowledge not weigh us down like a performance poet’s impending visit to our house, as we fake cheerily respond to every exuberant new year greeting?
+
+And, heaven forbid, what if you somehow defied the laws of the universe and actually ended up having a 2027 that was pure happiness, end to end? How terrible would that be?
+
+What about 2028, then? And 2029, ’30, and the rest of your life?
+
+They would never match up to 2027, right? And you’d forever be living in it.
+
+So, here’s what I propose — something decent, realistic and achievable. Something people need in this era of over-expectation.
+
+A greeting that says while not so good things happen to you in 2027, as they are bound to, there could be a redeeming feature, a silver lining, an all-is-not-lost twist.
+
+I don’t know about the rest of you, but for 2027, this is my greeting to everyone:
+
+If your spouse were to elope with the milkman, may you find out you are lactose intolerant.
+
+If you find you’re gluten intolerant, may you find out the wheat crop has failed.
+
+If you’ve suddenly had to accept a pay cut, may your boss be diagnosed with gout.
+
+If the stock you’ve invested in has tanked, may your childhood best friend have put his nest egg in it.
+
+If you’re suddenly going bald, may you get a job in Tirupati.
+
+If you’re caught in a traffic jam, may you be on your way to a sangeet.
+
+If you develop an uncontrollable facial twitch, may you suddenly realise you have a talent for Carnatic vocals.
+
+If your blood report isn’t looking too encouraging, may your doctor’s look worse.
+
+If your love has been one-sided, may you find out the object of your affection is gay.
+
+Conversely, if your love has been one-sided, may you find out the object of your affection is straight.
+
+If your computer crashes, may it be on the day your wife was planning to snoop on your browsing history.
+
+If you’re having a bad hair day, may it be when Harsha Bhogle is commentating.
+
+If you’re being mugged, may your wallet be full of demonetised 1000s.
+
+If an enemy power has abducted a couple of our countrymen, may they ask for Akshay Kumar in exchange.
+
+So an Average, So-So, Ho-Hum New Year to you, Dear Reader.
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/wishing-all-of-you-a-mediocre-new-year-2017666)
 
 ---
 
@@ -22133,196 +22420,6 @@ World News Day exists because that difference is worth explaining plainly and ou
 Stig Ørskov is CEO, World Association of News Publishers (WAN-IFRA).
 
 [Read full article](https://www.deccanherald.com/opinion/footballs-enduring-controversies-show-why-journalism-matters-4162184)
-
----
-
-## 27 September 2026
-
-### The RTI’s shift to a ‘right to deny information’
-*The Hindu · Opinion*
-
-The Right to Information (RTI) Act is founded on the principle that in a democracy, which is defined as “rule of the people, by the people, for the people”, all information held by the government inherently belongs to the citizens. The government acts as a custodian of this information on behalf of the populace. Citizens legitimise their representatives by electing them, who in turn legitimise the bureaucracy. Therefore, the default mode under the RTI is that all information must be shared with citizens.
-
-However, the Act always included specific exemptions to protect certain interests, such as national sovereignty. One crucial exemption is the Act’s Section 8(1)(j), which is on “personal information”.
-
-[Read full article](https://www.thehindu.com/opinion/lead/the-rtis-shift-to-a-right-to-deny-information/article70042967.ece)
-
----
-
-### DC Edit | Righting Wrongs Welcome But SIR Was Abominable
-*Deccan Chronicle · Editorial*
-
-The communiqué issued by the Election Commission of India (EC) after a meeting attended by all the three members is a welcome note in that it lists all that has gone wrong since it rolled out the special intensive revision of the electoral rolls across the country and also has words on how it plans to correct it. However, the correction process unanimously agreed to by the three cannot undo the grave threat the EC is posing to representative democracy in India through its calculated actions that disenfranchises a large number of people. In fact, it makes it all the more evident as to how untenable the continuation of the men who oversaw it is, especially that of chief election commissioner Gyanesh Kumar who orchestrated it all.
-
-The only relief is the decision that booth level officers will now visit the homes of persons “to whom notice has been issued during the ongoing SIR, for being unmapped or for logical discrepancies” for collection of documents. Only in exceptional circumstances, as decided by the ERO, will the hearing be held, preferably online. The elector can also authorise an adult member of the family to attend the hearing on their behalf. This is the right thing to do. An entry of an elector on the electoral roll is made by the EC after it is satisfied that the elector meets the conditions stipulated by the law. If the commission feels the person is no longer eligible to be there, then it is for the commission to convince the elector, and not vice-versa. This should have been the approach taken by the EC from the beginning. One can only hope that the EC has the manpower and logistical prowess to undertake the mission as it has put crores of people in this predicament.
-
-While the EC returns to its legitimate ways of functioning by correcting itself, the question of the victims of its wrongs cannot be left unaddressed. There were lakhs of people in states such as Bihar and West Bengal who were denied an opportunity to participate in the elections. West Bengal is the worst case in point where 90 lakh people were removed from the list and 22 lakh of them have moved the tribunals. What justification does the EC have to offer them for the denial of their right? As per EC’s own admission, the tribunals will take more than 12 years to decide all the cases. Its political import cannot be lost sight of: the tribunals have allowed 93 per cent of the petitions and the BJP swept the state polls scoring 33 lakh more votes over its main rival Trinamul Congress.
-
-The EC has now said the requirement of a statement linking a new voter-applicant to her parents/grandparents/spouse has no sanction of the law; its claim is that the Supreme Court has cleared it. That is not the way constitutional democracy functions. The Supreme Court is called to lay down the law when there is a perceptible urgency for it; the court ratifying an illegality cannot be an excuse for gross misuse of power. Forming an “independent panel” to ensure that the ECINet, the mobile application that serves as a centralised digital platform of the EC, is run professionally and is accessible is an admission of guilt over how it was being run earlier.
-
-The answer to a possible question as to how undemocratic the way the EC was functioning was is contained in a statement that “for all Commission’s meetings, agenda will be circulated in advance and minutes will be issued”. This is an open admission by the CEC that he was running the institution that conducts the world’s largest exercise to pick a country’s rulers in the most undemocratic manner. The earlier it changes, the better.
-
-And, too, since the questions involved in the SIR process are about foundational elements of Indian democracy, those who sought to tinker with it cannot be allowed to go scot-free.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-righting-wrongs-welcome-but-sir-was-abominable-1991071)
-
----
-
-### DC Edit | UNGA: All Talk And Zero Action
-*Deccan Chronicle · Editorial*
-
-They came, they spoke and they left as the United Nations General Assembly once again offered the floor to leaders to vent their feelings over where the world is headed. It might make no difference to what lies ahead for an increasingly multipolar world that had long ago failed in giving real authority to the international forum which has progressively been reduced to a talking shop.
-
-The one tangible outcome of one of the weakest general assembly sessions held — which also marks the last in the tenure of Secretary-General Guterres — was the meeting between the foreign ministers of Russia and Germany. Their meeting when there is so much turmoil around the Ukraine war that threats are being perceived even against Nato countries in possible Russian action was significant.
-
-The Chinese President Xi Jinping skipped the session because he would not have wanted the focus on his Washington visit to be diluted. USA’s Donald Trump made a speech peppered with boasts, including an old saw about how he stopped the India and Pakistan conflict in 2025, a year which saw a record number of conflicts around the world. And he also repeated the threat of annihilating Iran.
-
-The beauty of talking shops where conflicting views can be aired freely is that Emmanuel Macron could tell the world that it must stand up to the US, Russia and Israel who were acting as if might is right. While India spent more time, perhaps in a futile way, in publicising Pakistan’s preference for sponsoring cross-border terror, it also tried to help the building of a partnership for multilateralism along with the EU, which seems quite determined to stress that the influence of the US as the world’s lone superpower was rapidly diminishing.
-
-It is moot whether Prime Minister Narendra Modi’s presence would have lent India’s arguments greater weight. But as a country that helps technology rule the world because of a large Indian presence in governance of global companies, India may have needed to say something about the dangers of a runaway artificial intelligence that is bothering the world now. Even then, it would have been all talk anyway as AI charts its own path with little government control.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-unga-all-talk-and-zero-action-1991064)
-
----
-
-### Let Manipur, Our Sporting Capital, Finally Find Peace
-*Deccan Chronicle · Opinion*
-
-Manipur today presents one of India’s most difficult governance and reconciliation challenges. The violence that began between Meitei and Kuki-Zo communities in May 2023 has not fully subsided; in 2026, an older Naga-Kuki-Zo fault line also re-emerged, although, to begin with, it was only a drunken brawl. The latest cycle began in Ukhrul district in February, when clashes led to arson and displacement. By September 18, at least 42 civilians were killed in Naga-Kuki-Zo violence since March, while officials subsequently said more than 40 people had died since clashes began in February. The figures may be revised, but the scale is unmistakable: Manipur has moved from one communal confrontation into overlapping cycles of violence.
-
-This explains why governing Manipur is so difficult. The state is home to many communities, but contemporary politics is shaped principally by three broad constituencies, Meitei, Naga and Kuki-Zo; each with its own historical memories, territorial concerns and political aspirations. A gesture towards one community is often interpreted by another as a concession made at its expense. Even security deployment, road access, land policy or rehabilitation can acquire an ethnic meaning. Governance, therefore, repeatedly assumes the character of a zero-sum game.
-
-Yet conflict is only one part of Manipur’s story. The state has given India a remarkable cultural inheritance: Sagol Kangjei, the indigenous form from which modern polo evolved. Ras Leela, Lai Haraoba, Thabal Chongba, Pung Cholom, Thang-Ta, Sarit-Sarak, Luivat Pheizak, Lam-Kut-Lam are all cultural extravaganzas which rest of India should know. The distinctive GI-tagged Chak-Hao black rice is unique in its aroma and taste. Together they represent a cultural richness far greater than the state’s physical size.
-
-Sport is perhaps the strongest expression of a shared Manipuri identity. Mary Kom, Mirabai Chanu, Dingko Singh, Kunjarani Devi, Laishram Sarita Devi, Oinam Bembem Devi and Bala Devi are the most familiar names from a deeper sporting ecosystem. Sports is a way of everyday life across communities. More than a thousand small, largely community-supported sports clubs exist across the state, with no state support. The results in 2026 again underline this extraordinary phenomenon. At the Glasgow Commonwealth Games, Manipuri athletes won four medals: Mirabai Chanu took gold in weightlifting, Rishikanta Singh won silver in weightlifting, Jadumani Singh won silver in boxing; and Bindyarani Devi won bronze in weightlifting. At the ongoing Aichi-Nagoya Asian Games, 36 sportspersons and three coaches from Manipur are part of India’s 499-member contingent — more than seven per cent of the national team from a state with only 0.22% of India’s population. Mirabai Chanu has already won silver in the women’s 49-kg event, ending India’s 28-year Asian Games medal drought in weightlifting, while Naorem Roshibina Devi won silver in wushu, becoming the first Indian wushu athlete to win a medal at three successive Asian Games.
-
-These numbers strengthen Manipur’s claim to be called India’s sporting capital. Haryana remains one of India’s great sporting states and has a far larger population and resource base. There is no uniform national dataset that permits a precise comparison of medals per rupee of state expenditure. But measured by international representation, medals, range of disciplines and elite athletes produced relative to population, Manipur’s output is exceptional. The Khuman Lampak Sports Complex and National Sports University provide institutional depth, but the real advantage lies in the community club, the village field and the social prestige attached to sport. In sporting return from a small demographic and resource base, few Indian states compare.
-
-That sporting culture can also become an instrument of reconciliation. Football, boxing, weightlifting, wushu, hockey and athletics cut across ethnic identities. Joint tournaments, youth exchanges and even civic activities such as “plogging” — jogging while collecting litter—can bring young people together around fitness, public service and shared spaces. People who train, compete and work together find it harder to see one another only through conflict.
-
-Manipur’s tourism potential offers another route towards normalcy. Loktak Lake and its floating phumdis, Keibul Lamjao National Park, Kangla, Moirang and its INA heritage, Ukhrul and the Shirui Hills, forests, waterfalls and tribal cultures should make the state a major destination. Yet, repeated highway blockades and counter-blockades by organisations representing different communities at different moments in recent history have imposed an economic and psychological chokehold. They have disrupted essentials, discouraged tourism and limited the rest of India’s familiarity with Manipur itself.
-
-Breaking this cycle requires more than government action. Civil society bodies such as COCOMI, ITLF, CoTU, the Kuki-Zo Council, the United Naga...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/let-manipur-our-sporting-capital-finally-find-peace-1991055)
-
----
-
-### Managing US, China In An Rising Bi-multipolar World
-*Deccan Chronicle · Opinion*
-
-The world’s two biggest powers are seeking a new balance of power based on what has been termed as a “Constructive Strategic and Stable Relationship”. After meeting in Beijing in May this year and in Washington last week, the two plan to meet again in November, in China, and in December, in the US. This is historically unprecedented.
-
-It should be clear to all strategic affairs analysts that a serious attempt is being made to arrive at some sort of condominium between the two big powers. This is not to suggest that their relationship would in fact be “strategic” or “stable” but their engagement could potentially be constructive if they are able to end the on-going wars in Europe and West Asia, revive multilateralism and manage the global power transition under way. But then, que sera sera! The future’s not ours to see.
-
-President Trump was forthright when he spoke of an idea that had first been proposed by an American scholar, Fred Bergsten in 2000, when he suggested that the US and China form a “Group of Two” (G2) to be able to jointly manage world affairs. China has officially dismissed the idea of a G2 stating that it believes the global system is headed towards “multipolarity”, with dispersed centres of power. Russia, the third big power, has long advocated the idea of multipolarity suggesting that apart from the “big three”, the European Union, Brazil, India, Iran, Japan, South Africa and so on are also important players in the global system.
-
-The debate about the structure of power among nation states and the global influence and capability of various states will continue. It is true that through centuries the power of states has been dispersed with no one power capable of asserting its interests over all others. The British Empire enjoyed that kind of power through the 19th century and lost it by the middle of the 20th. The United States has enjoyed a sort of monopoly over global power for less than a century now but it no longer does. There was a brief moment after the Soviet Union imploded when analysts suggested that the global system was ‘unipolar’ with no country in a position to challenge the US.
-
-The Harvard historian Samuel Huntington, famous for his theory of the “clash of civilisations”, questioned the notion of “unipolarity” in a paper he published in 1999. The post-Cold War global system was in fact “Uni-multipolar”, suggested Huntington, because a group of “regional” powers would come together to prevent any single nation from becoming the hegemon of a unipolar power system. “The superpower’s efforts to create a unipolar system stimulate greater effort by the major powers to move toward a multipolar one.” Huntington suggested, adding: “Virtually all major regional powers are increasingly asserting themselves to promote their own distinct interests, which often conflict with those of the United States. Global politics has thus moved from the bipolar system of the Cold War through a unipolar moment — highlighted by the Gulf War — and is now passing through one or two uni-multipolar decades before it enters a truly multipolar 21st century.”
-
-The question today is whether between uni-multipolarity and multipolarity there is going to be a phase of “bi-multipolarity”? Of course, one can reject all such theoretical constructs saying the reality is more complex than any attempt to fit it into intellectual straitjackets and paradigms. Yet, I persist. If indeed one were to accept Huntington’s formulation that what came after the brief “unipolar moment” of the 1990s was a long phase of “uni-multipolarity” then it stands to reason to define the current phase as one of “bi-multipolarity”.
-
-Neither the US nor China have any peers in their respective hemispheres. Russia has weakened itself after its misadventure in Ukraine. China has so far played its cards well, especially in Asia. Both the US and China are facing resistance within their respective hemispheric spaces, yet they have been able to take unilateral actions that have not yet met with much resistance.
-
-The US has toppled a regime in Venezuela. However, it is still not sure if it can topple the Cuban regime so easily. China has consolidated its position in West and South-east Asia, and in much of South Asia, but it will be a long time before it can claim victory across the Taiwan Straits. There are checks and balances at work and India has been at the forefront of strengthening these checks and balances.
-
-Indian diplomacy has, in recent months, woken up to the challenge at hand after wasting years investing more than required in a relationship with the United States. It required some plain speaking by President Trump for those who have been sleepwalking through the corridors of power and think tanks in New Delhi to wake up and smell the coffee.
-
-The challenge for India is in front of us in plain sight. Either we understand and deal with the world as it is or continue to remain in a world of our own making. It is India’s legitimate...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/managing-us-china-in-an-rising-bi-multipolar-world-1991042)
-
----
-
-### Can dominant firms still offer discounts? Supreme Court’s Schott ruling explained
-*Deccan Herald · Opinion*
-
-In the 1980s, philosopher Michael Walzer published a book titled Spheres of Justice. One of its many provocative ideas was that a person’s dominance in one sphere (say, acquisition of wealth) was by itself not very significant; it’s the use of domination in one sphere (wealth) to dominate other spheres (say, politics) that was problematic. I am reminded of this whenever I see cases in competition law.
-
-The public perception of competition law in India is still based on the old Monopolies and Restrictive Trade Practices (MRTP) Act that regulated businesses in the country before liberalisation. The MRTP Act treated corporate domination of an industry as suspect in itself, whereas the new Competition Act, 2002, has a more nuanced approach towards dominance. One of its primary concerns is abuse of dominance. The question of when dominance becomes abusive was in contention in the Supreme Court case of Competition Commission of India v. Schott Glass India Pvt Ltd, decided last year.
-
-Schott supplied glass tubes to businesses called converters who, in turn, transformed these tubes into containers (ampoules, vials, cartridges, and syringes) for the pharmaceutical industry. Schott, a major player in the tubing sector, entered the downstream converter market through a 50% joint venture with another Indian entity. Schott started giving discounts on bulk orders to its customers, including its JV partner, under a separate agreement between the two firms.
-
-Performance first: A real measure of public monopolyThe other converter companies were alarmed by the development – their main grouse was that the JV company was receiving special treatment and they were being crowded out of the market. Through a long appeals process, the case reached the Supreme Court, which decided in favour of Schott, while laying down some clear markers of competition law.
-
-Indian competition law legislation recognises abuse of a dominant position as a key requirement for the law to apply. The statute gives certain examples of abusive dominance, such as discriminatory discounts (for example, discounts to favoured suppliers), or using power in one market to muscle into another. The Supreme Court considered these examples as illustrative of an important economic philosophy that it put forth in this manner: “On the one hand, markets must remain contestable: no undertaking may extinguish rivalry by stratagems foreign to fair, merit-based competition. On the other hand, genuine achievement, whether expressed in scale, efficiency, or technological advance, must be rewarded and not punished, for it is the impetus for investment, innovation, and consumer welfare. The Competition Act, 2002, is the charter that secures both pledges.”
-
-In the Schott case, the Supreme Court balanced the principles stated above by asking if the bulk discounts and additional discounts provided to the JV company were discriminatory in effect. It concluded that since the other converters had the option to avail the discounts, and virtually all the converters improved their profitability rather than being adversely harmed by the discounts, there was dominance but not abuse of dominance. Most importantly, the Court considered the JV company as an independent entity and not part of Schott. It concluded by stating that “Competition law is not designed to humble the successful or to clip the wings of enterprises that have, through industry and innovation, secured a commanding share of the market.”
-
-A roly-poly doll, Russian chocolate and a market test in New DelhiIn reaching its decision, the Supreme Court made two important observations. First, competition law is not interested in the conduct per se of dominant enterprises but the effects of such conduct. There is no point targeting supposedly dodgy business practices unless these practices have resulted in a stifling of competition. This sounds like an obvious point, but until this decision, there was some doubt about whether anti-competitive regulation focused on conduct or its effect. However, effects-based regulation is more difficult to prove, especially when we move beyond the more obvious practices of discriminatory rebates or predatory pricing. The jurisprudence on effects-based regulation is sure to develop further.
-
-Second, since competition law is applied by the Competition Commission of India, headed by bureaucrats, the Court made it clear that the normal rules of natural justice will apply. Schott was not allowed to cross-examine witnesses; this was especially galling since many of these witnesses were commercially opposed to the firm. The Supreme Court was of the opinion that this anomaly alone was enough to let Schott off the hook. Competition law draws the rights and responsibilities of firms in interesting ways. While every firm has the right to conduct its business with a view to dominating the market, it also has the responsibility to ensure that its practices do not unfairly stifle competitors. It’s this tightrope walk that makes this area of law interesting, both from a theoretical and a practical perspective.
-
-The writer is a law professor who thinks that the law is too important to be left to the lawyers.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/can-dominant-firms-still-offer-discounts-supreme-courts-schott-ruling-explained-4161126)
-
----
-
-### Donald Trump-Xi Jinping meet: Little was achieved, but one big thing was avoided
-*Deccan Herald · Opinion*
-
-In the end, it felt like an anticlimax. The summit between the two most powerful men on the planet, US President Donald Trump and Chinese President Xi Jinping, flattered to deceive. Nothing much of substance was accomplished, but crucially, nothing got out of hand. That may have been the summit's most important achievement.
-
-First off, the power dynamics between the two men. It was hard not to think of Trump as the suitor and Xi Jinping as the person being wooed. Trump pulled out all the stops, including showing up at Joint Base Andrews to receive Xi Jinping personally. It is true that Trump had done the same thing with Russian President Putin, but the Chinese will perceive this as a non-reciprocal favour since Xi Jinping did not receive Trump at the airport when the latter met him in China in May.
-
-Second, the Chinese will interpret all of the above as the US now treating China as its sovereign equal. This is of enormous interest to Xi Jinping for his domestic audience back home.
-
-China, US should be partners, not rivals, President Xi Jinping says on arrival in WashingtonIn an extraordinary move, the Chinese Ambassador to the US, Xie Feng, in an op-ed published in the Chinese People's Daily ahead of the Trump-Xi Jinping meeting, stated bluntly that China's sovereignty, security and development interests cannot be compromised. He had specific advice for the American negotiators about four things that were "non-negotiable": the Taiwan question, democracy and human rights, the pathway to development and the fundamental right to development. This was unusual from a diplomatic perspective, especially since it came from a serving Chinese ambassador. This is an indication of how confident the Chinese were going into this meeting. And while details of the closed-door meeting are still trickling out, there is little doubt that the Chinese side will feel satisfied that their red lines, specified above, have been met in substantial measure.
-
-If trade was expected to occupy centre stage, the results were meagre. The existing tariff truce was merely extended by two months, thereby indicating that talks were either incomplete or infructuous. The Chinese may have committed to buying more soybeans (a promise made at the last summit meeting in May), but they are reportedly dragging their feet on the purchase of other agricultural products from the US. AI figured in the talks as expected, but fundamental differences remained in the way the two countries approached the issue. Xi Jinping stated that AI must eventually be controlled by humans, but this may also be a tactical move to slow down American advancement in this area. After all, China wants to catch up in this important tech battle. A dialogue appears to have been agreed upon, with early warning systems to be put in place to avoid catastrophic miscalculations.
-
-Trump says he does not want to 'integrate' with China on AIThe Chinese have made it clear that Taiwan is at the core of their interests. Xi urged prudence on the part of the US, even while warning of the "Thucydides trap". One litmus test will be whether or not Trump goes ahead with the $14 billion arms transfer to Taiwan, which will certainly draw a strong negative reaction from the Chinese. Indeed, Xi Jinping's attendance at the G20 summit meeting in Miami in December will partly hinge on this matter. Trump is under pressure from the Senate Democrats caucus, which called after the summit meeting for the arms package to be delivered to Taiwan as approved by Congress. Trump may also use this arms package as leverage to get China to put pressure on Iran for a deal.
-
-The Chinese readout attempted to define what it meant by "constructive strategic stability". There is mention of three tracks, as it were: the cooperation track, which includes trade; the healthy competition track, which includes things like AI; and the track comprising red lines, such as Taiwan — all of them finally leading to possible peace between the two countries. Easier said than done!
-
-Xi says US-China relationship will be one of strategic stabilityOne can be sure that the entire world was watching this summit meeting to draw appropriate conclusions about how to deal with the US and China. Europe, Japan and South Korea can be forgiven for thinking that the thing that matters most in dealing with the US is whether or not one has leverage. China has successfully demonstrated this by using its enormous advantage with regard to rare earths. It remains to be seen whether there was any deal in this regard. One thing seems clear: transatlantic allies must now cope with an aggressive China without the guarantee of the US necessarily rushing to their side. Europe will feel the heat much more than others.
-
-What then are the strategic implications for India? On the one hand, a long-term and permanent rapprochement between the US and China, something that looks improbable at this point, will diminish the strategic space available for India, at least vis-à-vis the US. On the other hand, it will equally enhance the strategic options that India may have with regard to Europe and other partners who may find the vital need to diversify their own risks.
-
-The Trump-Xi Jinping summit demonstrates a few home truths. There are two great powers with rough strategic parity in the global order, and then there are others. China is absolutely convinced that the US seeks to thwart what it considers its legitimate place in the comity of nations. China sees its own rise as unstoppable in this regard and is warning of a Thucydides trap if its core interests are threatened. That said, China knows it needs time to catch up and emerge as the pre-eminent power in the world, and wishes to avoid confrontation at this stage, a point reiterated by Xi Jinping to Trump. The trouble is that the US knows this as much as anyone else and is seeking to restrain China without provoking a conflict with it, not least because it is already stretched from a military perspective. The summit meeting portends the fact that this is a long game, and both sides will play it for the foreseeable future.
-
-The writer is a former Indian Ambassador to France and currently Dean/ Professor at OP Jindal Global University.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/world/us/donald-trump-xi-jinping-meet-little-was-achieved-but-one-big-thing-was-avoided-4161173)
-
----
-
-### Why is BJP in defensive mode?
-*The New Indian Express · Opinion*
-
-The BJP’s long advantage was never simply the vote. It was command of the argument. Prime Minister Narendra Modi’s popularity, a complete compendium of welfare and development medals, and his mighty machine faster than any rival’s facilitated the BJP decide what the country discussed. Around it grew a climate of sympathetic television, retired officials offering public praise, fading celebrities discovering sudden conviction and corporate voices that changed colour with the occupant of power. Criticism existed, but rarely set the terms.
-
-That mechanism wasn’t built for post-2014 India. Unlike the voters who rode the first Modi wave, the first-time voters today are driven by memes and algorithms; they have scant patience for sermons about Nehru or the pedigree of an expressway. They do not reject the past as much as they refuse to be moved by it either. Praise for the new dispensation, that once travelled as energy, has frozen.
-
-The reversal can be validated. A top judicial functionary likening unemployed young activists to cockroaches became, almost overnight, a name, a costume and a crowd. The Cockroach Janta Party began as a satire and then walked onto the street. The trigger was a leaked medical entrance test and the demand that the Union education minister resign.
-
-But the ammunition like an examination system that felt purchasable and a job market unable to absorb the graduates it certified. Satire achieved what conventional opposition briefings had not, turning an insult into a uniform and marching it to Jantar Mantar.
-
-The party’s first response was predictable one. For the BJP, the movement was a meme, a proxy, a passing pest. It still believed that the dialect worked against a dynastic opponent with a familiar surname. In reality, it died against students in insect masks quoting the Constitution and filming a classroom without a roof. Only after a protest camp, a hunger strike, a march on Parliament dispersed with tear gas and a Congress demonstration outside the Prime Minister’s residence did the government change course.
-
-Talks, a resignation, a tougher law on paper leaks and a purge at the testing agency followed. These were concessions extracted by pressure, not a communications triumph. Perhaps, during the past 12 years the party just forgot to encourage constructive and corrective disagreement to deal with the mobile-driven motivated crowd. Now its own allies are questioning the abominable demeanour of Chief Election Commissioner Gyanesh Kumar, a major source of embarrassment for the ruling party.
-
-A handful of ministers can still fight on this terrain. They occasionally concede a fact before disputing a motive. The party’s public faces just cannot. Too many spokespersons are late arrivals from other parties or from TV studios, who know how to shout. But fail to offer a logical counterpoint. Personal ridicule does not answer a 19-year-old who couldn’t appear in a competitive exam.
-
-Nor does a charge of bad faith answer draft electoral rolls from which a vast numbers of names have vanished, while reports of dissent within the commission itself spill into the open. The commission calls the revision hygiene; much of the young public hears an umpire leaning towards the government. Rather than looking at the system passionately, the BJP is defending the referee when it once chose the sport.
-
-The leadership has been slow to grasp this perceptive shift. For over 10 years, the charge against Rahul Gandhi was that he was not enough. The generation behind the CJP, with Congress hurrying to stand where the cameras already point has changed the indictment. Perhaps the BJP hadn’t geared itself to effectively win the battles of perception.
-
-The argument now concerns the institutions meant to guard the vote, the exam, the school and the promise of work. When those fail, young voters hear not a debate about 1955 or 1975, but serious damage done to the institutions that were supposed to give them a fair chance. Young India needs to know who will stand for a clean examination, a safe school, work that is more than a slogan, and an Election Commission that looks independent even to those who voted against the government.
-
-The party already holds a stronger favourable narrative than the one it deploys. Twenty-five years of the Prime Minister’s Executive life can be offered as unfinished service by a leader who will be judged by the next decade rather than embalmed by the last. Weak defence of a disreputable commission, a failing delivery system, a sycophantic bureaucracy and turncoats would only amplify the opposition’s noise. Such defence thrills a studio, but never reassures a young voter who suspects those who are demolishing institutions to retain their plum posts.
-
-The BJP can still win the war after losing small battles. It can’t be won through the imported spokesperson, but through the ideological foot-soldier. The BJP’s historic gift was the worker who knew the lane, the booth, the grievance and the face behind it. The cadre must set the environment and stop the leadership from asking the booth-worker to defend at a tea stall what cannot be defended in public. While in opposition, the BJP never waited to be handed an agenda. It turned inflation, graft and captured institutions into short public debate and forced the government to yield. Now the power has made it forget the craft. But the craft can be reclaimed without nostalgia or surrender.
-
-Rahul and the CJP did not invent this anger. They have simply been quicker to occupy the ground created by dissatisfaction. The BJP’s trouble is not a shortage of talent to invoke, but that invocation has replaced listening. Its loudspeakers still work; they no longer decide the pitch. Bliss, in politics, is the luxury of not learning. The BJP needs to adopt the humility to hear contrarian voices from within. The party can still seize the initiative on delivery, on reform and on institutions that look like institutions. If it chooses accusatory rebuttal alone, the blisters will teach the rest.
-
-[Read full article](https://www.newindianexpress.com/opinion/columns/pc/2026/Sep/26/why-is-bjp-in-defensive-mode)
 
 ---
 
