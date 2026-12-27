@@ -1,3 +1,428 @@
+## 27 December 2026
+
+### All about fixed income laddering
+*Rushabh Desai · business*
+
+Fixed income laddering is a structured portfolio strategy in which capital is divided across multiple fixed-income instruments with staggered maturity dates rather than concentrated in a single security or tenure. Each maturity acts as a “rung” on a ladder. As short-term rungs mature, investors can either spend the returned principal for planned cash needs or reinvest it in a new rung at the far end of the ladder, maintaining a continuous cycle of staggered maturities.
+
+While conceptually straightforward, laddering solves two classic tensions in debt investing: locking in returns over longer horizons without sacrificing periodic access to cash and exposing an entire lump sum to a single interest-rate environment.
+
+When an investor places a lump sum in a single deposit or bond, all of that principal comes due at once. If interest rates have fallen by maturity, the investor faces reinvestment risk having to roll the entire sum into lower-yielding instruments.
+
+A ladder spreads reinvestment decisions across time. Because only one rung matures at each interval, a drop in rates affects only a fraction of the portfolio while longer-dated rungs continue paying their original coupons or interest rates. Conversely, if rates rise, maturing rungs can be rolled into higher-yielding instruments without forcing premature sales of existing holdings.
+
+## Higher yield potential
+
+Longer-dated fixed income typically offers higher yield potential than short-term cash equivalents, but tying up money for too long can force awkward exits or price fluctuations if rates move higher.
+
+Laddering creates planned liquidity and a portion of the principal becomes available at predictable schedules.
+
+For retirees funding living expenses, households preparing for upcoming milestones, or investors building a bridge alongside SWP cash flows, staggered maturities reduce the likelihood of breaking fixed deposits early and incurring penalties or selling bonds into an unfavorable secondary market.
+
+Constructing an effective fixed income ladder starts with defining the investment horizon, cash-flow needs, and appropriate underlying instruments. Common building blocks include government bonds, high-grade corporate bonds, bank fixed deposits and certificates of deposit.
+
+Define rung spacing, horizon: Decide how frequently you want maturities to occur, such as annual rungs from one to five years and if rung sizes must be equal or weighted toward specific cash-flow dates.
+
+Prioritise credit quality: Because fixed income ladders are designed for reliability rather than aggressive credit bets, high-quality issuers generally fit the mandate better than lower-rated debt.
+
+Account for costs, lock-ins: Individual bonds may carry minimum lot sizes, bid-ask spreads, or thinner secondary liquidity, whereas funds or deposits have their own fee and premature-withdrawal rules.
+
+Execute clear rollover rule: At each maturity date, decide whether to harvest cash or reinvest into the longest rung. Blind auto-renewal can sometimes lock in unfavorable terms, so a quick annual check keeps the ladder aligned with your goals.
+
+## Conclusion
+
+Fixed income laddering is a risk-management framework, not a cure-all. It does not eliminate credit risk if an issuer defaults or faces a downgrade nor does it protect purchasing power on its own if inflation exceeds after-tax yields.
+
+Furthermore, if existing bond prices drop due to yield volatility or if you are forced to sell a bond before maturity, you can still experience mark-to-market losses.
+
+But if used thoughtfully, a fixed income ladder gives investors a disciplined, rule-based way to navigate shifting rate cycles without relying on interest-rate forecasting.
+
+(The writer is founder - Rupee With Rushabh Investment Services www.rupeewithrushabh.com)
+
+Published on December 27, 2026
+
+---
+
+### Car sale: Why must seller be at the buyer’s mercy?
+*K NITYA KALYANI · business*
+
+You signed the transfer papers and handed over the car, keys and documents. Yet, you can continue to bear legal liability arising from mishaps involving the car. It could be property damage, injury or even death. Until, that is, the buyer registers the vehicle in his name.
+
+Any normal buyer would rush to do that. But what about a buyer who deliberately chooses not to? He may even renew the insurance in your name. Or he may not renew and that is worse for you.
+
+Why should the seller’s release from liability depend on an act the buyer is required to perform but the seller cannot enforce? I have repeatedly called in these pages for a solution to enable the seller to get rid of both the ownership and attendant liability.
+
+## When readers respond
+
+One of the joys of writing for the public is that conversations begin with publication. Readers bring experiences, expertise and sometimes, solutions to the problems raised. A happy moment occurred last week when I shared the gist of my piece (Car sale: lingering liability, some relief, Cover Note, December 21) with people following insurance.
+
+One reader with long legal experience, Mr. A Saravana Kumar, Principal District Judge, Theni, messaged back to discuss it.
+
+## The legal position
+
+He referred to the Supreme Court judgment in Naveen Kumar v. Vijay Kumar & Ors. (2018) 3 SCC 1, which holds that even if a vehicle has been sold, the person in whose name it stays registered is liable for accident compensation. The rationale is: an accident victim seeking compensation should not have to trace successive unregistered transfers to establish ownership. Ponder for a dreadful moment that ‘unregistered transfers’ exist.
+
+## Small steps
+
+Under rules in force since April 2023, when a vehicle owner hands it over to an ‘authorised dealer’ for sale and submits Form 29C, the latter becomes a vehicle’s deemed owner. This dealer is a statutory licensee, not just a vehicle dealer.
+
+New rules, effective January 1, 2027, make this more explicit. If registration has not been transferred within six months of submission of Form 29C, ownership will automatically be transferred to the authorised dealer holding the vehicle. But where the buyer is an individual, the issue stays unresolved as I pointed out in that piece. Many of us sell to a neighbour or through an ad and cannot force the buyer to transfer, leaving ourselves wide open to liability.
+
+## A credible solution
+
+The judge came up with a simple solution for this. Why not require all private sales of motor vehicles to be concluded only through a formal, online mechanism, along the lines of registration of property transactions? he suggested.
+
+Taking this further, this transaction should incorporate an automatic and simultaneous change in registered ownership as an integral part of the sale.
+
+There are other transactions where transfer of ownership and its recording are closely linked, like the sale of immovable property and transfer of dematerialised shares. In the case of vehicles, it resolves the question of liability.
+
+This helps the buyer too. What if the vehicle you are buying is involved in an accident or a criminal case, has been used to transport contraband, the documents are fake or an outstanding loan or a court order restricts its sale? The new rules prescribe checks on vehicles entering the authorised dealer network. We need comparable safeguards for direct sales. Linking relevant official records of ownership, insurance, hypothecation, offences, violations etc. could help buyers verify vehicles and documents before concluding transactions. The success of the personal credit score system and e-KYC demonstrate the feasibility and utility of such information-sharing mechanisms.
+
+## Fixing liability
+
+From the insurance perspective there would be an identifiable point where deemed transfer of third-party insurance under the law takes effect.
+
+Last week’s piece dealt with a remedy for lingering liability. This week’s proposal is preventive: it seeks to eliminate the circumstances in which such liability arises. Protecting the mishap victim and protecting the seller need not be mutually exclusive objectives. The government recognised predicament of the seller who delivers his vehicle to an authorised dealer. Can we now extend that comfort to the seller who finds his own buyer?
+
+(The writer is a business journalist specialising in insurance, corporate history.)
+
+Published on December 27, 2026
+
+---
+
+### Chasing the ghost price trap
+*Vaishali R Venkat · business*
+
+“Festive sale: 40% discount,” reads a board outside a showroom. Tempted by the sign, Mangala steps inside and picks up a graceful sari tagged at ₹15,000, now slashed to ₹9,000. Just moments earlier, she had spotted the exact same sari in the neighbouring shop for ₹15,000 and walked away, her brain quietly whispering that the price was far too steep. Here, seeing ₹9,000 next to the struck-out ₹15,000, she smiles with delight at the bargain.
+
+In a flash of instant gratification, she swipes her credit card and ₹9,000 vanishes from her kitty. Mangala hasn’t bought a sari; she has just bought a discount.
+
+So, what flipped the switch for Mangala and why the sudden change of heart? Nothing about the sari itself changed, the silk didn’t get finer, the weave didn’t grow richer and her wardrobe didn’t suddenly spring an emergency. The only shift was how the price tag was framed. That first ₹15,000 planted a stake in her mind, turning ₹9,000 from an expensive splurge into an irresistible bargain. In the rush to grab the deal, she never pauses to check whether the sari is actually worth ₹9,000 on its own.
+
+## Anchoring bias
+
+Economists call this anchoring bias, our habit of latching onto the very first number we see and judging every figure after it against that mental benchmark, even when it has nothing to do with true value.
+
+That same mental trap catches us smack in the stock market arena, where the stakes are higher and mistakes linger far longer. Imagine a stock trading at ₹1,200 slides to ₹850 after a string of weak quarterly results. A single slash now plays two different tricks on two different minds.
+
+The investor who originally bought at ₹1,200 refuses to sell, clinging to their old purchase price in the hope of simply breaking even, even though the business has deteriorated sharply and there is no hope of revival. Meanwhile, a new buyer who earlier passed on the stock at ₹1,200 rushes in at ₹850, convinced they have spotted a bargain. Both are steering by yesterday’s price tag instead of today’s reality and neither has paused to ask the only question that truly matters: what is this business actually worth right now? The missing piece of the puzzle: the current ‘value’ of the business, not just the stock price.
+
+## Assess real worth
+
+From silk saris to share prices, our wallets suffer whenever we let a stranger’s first number do our thinking for us. Whether you are browsing a festive showroom or scanning a stock ticker, the escape route from ‘anchoring bias’ is the same. Ignore the crossed-out tag, forget old purchase price and strip away yesterday’s numbers. Before spending or investing a single Rupee, ask one clean question: If I were seeing this for the first time today, what would I willingly pay for its real worth? Cut the anchor. A bargain is only a bargain when the value is real.
+
+(The writer is an NISM & CRISIL-certified Wealth Manager and certified in NISM’s Research Analyst module)
+
+Published on December 27, 2026
+
+---
+
+### Nick Cannon called out for 'Raising the Cannons’ by ‘Supernanny’ star Jo Frost
+*TOI Entertainment Desk · entertainment*
+
+Netflix’s Raising the Cannons drew criticism from family-focused host Jo Frost, who said the series should foreground children’s needs and parents’ accountability. Nick Cannon had not commented. The December 18 premiere follows his life balancing work and health with co-parenting 12 children across ...
+
+[Read full article](https://timesofindia.indiatimes.com/web-series/news/english/supernanny-star-jo-frost-calls-out-nick-cannon-for-comments-on-raising-12-kids-says-a-narcissistic-man-becomes-the-center-of-the-story/articleshow/137075597.cms)
+
+---
+
+### NASA's Curiosity rover had gone five years without taking a selfie to limit wear on its arm
+*TOI Science Desk · science*
+
+Image credit:NASA/JPL-Caltech/MSSS/ jpl.nasa.gov
+
+Curiosity certainly knows how to go the distance, even when it comes to outlasting Opportunity!In a remarkable achievement, NASA's Curiosity rover has now become the longest-operating mission on the surface of Mars, breaking the record previously held by the Mars rover Opportunity.According to a report by NASA's Jet Propulsion Laboratory (JPL), managed by Caltech, dated December 23, 2026, the rover marked the milestone after completing 5,112 Martian days, also known as sols, on the Red Planet. And what better way to celebrate this achievement than with a selfie?The photograph is not just any other, as it comes after a five-year break from selfies, during which engineers had been limiting the use of its robotic arm to prevent unnecessary wear and tear on its braking system.
+
+However, with the record approaching, the team found a way to adapt its movements and bring the rover's familiar self-portrait back to life.
+
+### **A selfie five years in the making**
+
+Unlike an ordinary photograph, taking a selfie on Mars is quite a complicated affair. Curiosity uses its Mars Hand Lens Imager (MAHLI), a camera attached to the end of its seven-foot-long robotic arm, to photograph itself. Much like a selfie stick, the arm has to move through several different positions to capture the rover from multiple angles.
+
+The latest self-portrait was assembled from an initial set of 57 images taken on December 11, when Curiosity had completed its 5,101st Martian day. Each photograph required a separate movement of the robotic arm, with the images later stitched together on Earth.A second series of photographs was captured on December 17 using the rover's Mast Camera, or Mastcam, to fill in the surrounding scenery at the top of the picture.
+
+The colours were also adjusted to recreate the lighting conditions as they would appear to the human eye on Earth.The resulting photograph shows the dust-covered rover standing in a valley nicknamed Valle Grande, with a butte known as Cordillera rising behind it. The location is also where Curiosity recently drilled a rock sample in which scientists noticed rice-grain-sized flakes made of crystallised sediment.
+
+### **How engineers made the photograph possible**
+
+The five-year gap between Curiosity's selfies was not simply a matter of the rover forgetting to strike a pose. Its robotic arm relies on braking mechanisms to control its movements, and engineers have been careful about how frequently these are used.In recent years, NASA's Jet Propulsion Laboratory team has primarily reserved movements of the arm for scientific activities, reducing unnecessary strain on the braking system.
+
+This meant that a photograph requiring dozens of individual movements needed a little more planning.Joseph Carsten, a rover driver at NASA JPL who had choreographed the arm movements for Curiosity's very first selfie in 2012, adapted the process for the latest photograph. His approach reduced the demand on the rover's brakes to an amount comparable to what would be required during an ordinary day of scientific operations.Reflecting on the achievement, Carsten said, "The rover self-portrait is such an iconic and inspiring set of images. It's a highlight of my career that I’ve been able to follow it from inception through its various iterations on Curiosity, adapt it for Perseverance, and now be part of this latest version."He also described the milestone as a testament to the people who built and operated Curiosity, which continues to collect valuable scientific data even after surpassing every other Mars surface mission in operational longevity.
+
+### **A curious journey**
+
+Curiosity first landed in Gale Crater in 2012, beginning a mission to investigate the planet's geology and determine whether ancient Mars could once have supported microbial life. Since then, it has continued to explore the Martian landscape, sending back photographs and scientific observations that help researchers understand the planet's past.Its latest record also follows another milestone in this journey.
+
+On August 26, 2026, the rover reached an elevation of 3,281 feet (one kilometre) during its ascent of Mount Sharp, which rises approximately three miles (five kilometres) above the floor of Gale Crater.To understand this, it is important to know that a Martian day is slightly longer than an Earth day, lasting about 24 hours and 39 minutes. Curiosity's 5,112 sols therefore represent years of continued operations in an environment far removed from the one in which it was built.
+
+And while the latest selfie may appear to be a simple photograph, it captures something much larger: years of engineering, scientific exploration and the efforts of the people who continue to keep a robotic explorer working millions of miles away from home.
+
+---
+
+### Budget 2027: 80C Is Now 'Section 123', And Experts Want Its Rs 1.5 Lakh Limit Doubled After 12 Years
+*NDTV Profit News · general, business*
+
+An increase in the permissible limit could offer individuals additional room to save and invest without facing the same tax burden.
+
+[Read full article](https://www.ndtvprofit.com/business/budget-2027-80c-is-now-section-123-and-experts-want-its-rs-1-5-lakh-limit-doubled-after-12-years-12507173)
+
+---
+
+### Flight cancelled but no alert? Hyderabad consumer forum orders SpiceJet, EaseMyTrip to pay over 50,000 after complaint | Mint
+*Livemint · economy*
+
+The District Consumer Disputes Redressal Commission-III in Hyderabad ordered SpiceJet and EaseMyTrip to pay consumers over ₹50,000 after the companies failed to inform them about their flight that had been cancelled over a month before their scheduled departure.
+
+According to the _Times of India (TOI),_ five passengers travelling from Varanasi to Hyderabad found just a day before their journey that their SpiceJet flight had been cancelled five weeks earlier.
+
+When the issue went to the District Consumer Disputes Redressal Commission\-III, Hyderabad, it held SpiceJet and online travel portal EaseMyTrip responsible for failing to notify the passengers about the cancelled flight.
+
+It directed the two companies to jointly pay ₹25,568 towards additional airfare, ₹15,000 as compensation and ₹10,000 towards litigation costs, the _TOI_ reported.
+
+## What happened exactly?
+
+The complainant, J Narasimhulu, reportedly claimed that five confirmed tickets were booked via EaseMyTrip for ₹19,190 on June 24, 2025.
+
+The SpiceJet flight was scheduled to depart Varanasi at 3.05 pm on August 16 and arrive in Hyderabad at 4.55 pm.
+
+However, the passengers learnt on the evening of August 15 that the flight had been cancelled.
+
+On enquiry, they discovered that SpiceJet had cancelled it on July 12, but neither the airline nor the travel portal had informed them.
+
+With no alternative arrangements offered, the five booked Air India Express tickets for August 16, paying ₹47,253, an additional ₹28,063 over the original fare.
+
+## Complaint lodged
+
+Following this, the passengers lodged a complaint on AirSewa portal on August 16, seeking reimbursement for the difference, _TOI_ reported.
+
+EaseMyTrip refunded ₹15,195 on August 18 and another ₹6,490 on August 20 after the passengers objected to the shortfall.
+
+The passengers then approached the consumer commission seeking the remaining amount and compensation.
+
+## What happened at consumer commission?
+
+SpiceJet did not file its response, and its right to do so was forfeited.
+
+Meanwhile, EaseMyTrip argued that it was only an online intermediary and had no control over flight schedules or cancellations.
+
+The commission rejected the companies' defence and observed that SpiceJet had cancelled the flight five weeks in advance but failed to inform passengers as required under the Directorate General of Civil Aviation (DGCA) regulations.
+
+"SpiceJet preserved a sphinx-like silence for thirty-four days after cancelling the flight, leaving five passengers completely oblivious until the eve of their journey," the bench observed, terming it a deficiency in service.
+
+The commission also held EaseMyTrip responsible, stating that the portal was duty-bound to communicate the cancellation and process a full refund.
+
+It noted that the company had acknowledged its mistake in an email and initially refunded only part of the amount due.
+
+## How to file a complaint with consumer commission in Hyderabad?
+
+One can file an online complaint through the e-Jagriti portal. e-Jagriti enables consumers to file complaints, track case statuses, and access judgments online. The platform plays a vital role in digitizing consumer commissions and empowering citizens by providing easy access to legal remedies.
+
+One can also file an offline complaint a the filing counter of the appropriate Consumer Disputes Redressal Commission. Many people also try pre-litigation mediation via the National Consumer Helpline (call 1915 or 1800-11-4000).
+
+## How to file online:
+
+Step 1. Open the e-Jagriti Platform (Ministry of Consumer Affairs).
+
+Step 2: Create an account, select the relevant Telangana/Hyderabad commission tier, and fill out the complaint details.
+
+Step 3. Upload PDFs of your complaint and evidence, pay the prescribed fee online (UPI, net banking, or card), and save your case/acknowledgment number.
+
+## How to file offline in Hyderabad
+
+For State Commission matters in Hyderabad, check the Telangana State Consumer Disputes Redressal Commission details:
+
+• Address: Eruvaka Building, Khairatabad, Hyderabad – 500 004
+
+• Phone: (040) 2339 4399
+
+• Working hours: 10:30 AM – 5:00 PM on working days (excluding Telangana government holidays)
+
+• Limitation: Generally, file within 2 years from when the cause of action arose.
+
+## Court Fee:
+
+· value of the goods or services and compensation: Above ₹20 lakh and up to ₹50 lakh : Rs. 2,000/-
+
+· Above ₹50 lakh and up to ₹1 crore: Rs. 4,000/-
+
+· Demand Draft in the name of “Telangana State Consumer Disputes Redressal Commission, Hyderabad” payable at Hyderabad only. Check more details on the procedure to file complaint here
+
+### About the Author
+
+Livemint
+
+For about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on all the listed companies on BSE and NSE, startups, mutual funds, Union ministries, geopolitics, and untapped human interest stories from around the world, helping our readers to stay informed on the latest developments around the globe. Our Coverage Areas 1. Companies: Comprehensive news and analysis on listed and unlisted companies, corporate announcements, corporate chatter, C-suite, business trends, hiring alerts, layoffs, work-life balance, world's top billionaires and richest and more. 2. Personal finance: Insights into mutual funds, small savings schemes like - PPF, SSY, post office savings scheme, stock to watch, personal loans, credit cards, top bank FDs, real estate, income tax and more. 3. Politics: Comprehensive coverage of general elections, state elections and bypolls, Lok Sabha, Vidhan Sabha, Parliament, PMO, PIB, finance ministry, home ministry, among other union ministries and government departments. 4. National News: From metro cities like Delhi, Mumbai, and e to untapped stories from rural India, we cover human interest, health, education, crime and courts, and law and order, among other areas of public interest. 5. Economy: In-depth analysis of India's macro and micro-economic indicators like- GDP, inflation, forex, fiscal deficit, current account deficit, interest rate cycle, economic recovery, RBI circulars, indirect taxes, GST, Insolvency and Bankruptcy imports, exports and everything that impacts Indian economy. 6. Geopolitics: Well-rounded and deeply researched coverage on US News, Oval Office European Union, Ukraine Russia War, middle-east crisis, royal families and global leaders like - Donald Trump, Vladimir Putin, Kim Jong Un, Xi Jinping and premiers of other leading economies in the world. Meet the Team 1. Gulam Jeelani, Political Affairs Editor 2. Sugam Singhal, Senior Assistant Editor 3. Chanchal, Assistant Editor 4. Sanchari Ghosh, Chief Content Producer 5. Pratik Prashant Mukane, Chief Content Producer 6. Sayantani Biswas, Chief Content Producer 7. Ravi Hari, Deputy Chief Content Producer 8. Garvit Bhirani, Deputy Chief Content Producer 9. Akriti Anand, Senior Content Producer 10. Jocelyn Felix Fernandes, Senior Content Producer 11. Swastika Das Sharma, Content Producer 12. Mausam Jha, Content Producer 13. Riya R Alex, Trainee Content Producer
+
+---
+
+### 20-year-old IIT Madras student builds wastewater startup, impresses Anand Mahindra
+*India Today Education Desk · general*
+
+Anand Mahindra’s appreciation can put a young entrepreneur in the spotlight. For 20-year-old Piyush Jha, an IIT Madras student and founder of clean-tech startup Vasudeva Innovations, the recognition also brought attention to a journey that began with his experiences growing up in Mumbai’s slums.
+
+Mahindra recently praised the startup’s VarunaX bioelectrochemical reactor, which is designed to treat industrial wastewater without energy-intensive blowers or a connection to the electricity grid. He highlighted its low-supervision requirements and compact, container-based design, saying that making green solutions commercially viable could be an important contribution to India’s sustainability journey.
+
+Jha thanked Mahindra for amplifying the startup’s work. In his response, he recalled his roots in Mumbai’s slums and described the recognition as a moment he would carry with him for life. The exchange was reported by Hindustan Times in its coverage of Mahindra’s post on X.
+
+Screenshot of Anand Mahindra's tweet.
+
+### FROM MUMBAI'S SLUMS TO A CLEAN-TECH STARTUP
+
+Jha’s interest in water management is rooted in his childhood experiences. According to his profile on the _beVisioneers fellowship_ platform, he grew up in Mumbai’s slum communities, where he witnessed the consequences of poor sanitation and contaminated water.
+
+In an interview with _PTI_, Jha spoke about the circumstances that shaped his entrepreneurial journey. He recalled that his mother arranged a second-hand laptop for him during the Covid-19 pandemic, allowing him to research and work on his ideas.
+
+He went on to establish Vasudeva Innovations in 2023. The company’s VarunaX system is intended to address some of the challenges associated with conventional industrial wastewater treatment, including high energy consumption, infrastructure requirements and space constraints.
+
+### WHAT MAKES THE VARUNAX REACTOR DIFFERENT?
+
+According to the company’s project description on beVisioneers, VarunaX uses electroactive microorganisms, an air-cathode reactor design and IoT-enabled monitoring to break down pollutants in wastewater. Its modular approach is intended to make treatment systems easier to deploy.
+
+Mahindra also highlighted the reactor’s containerised design, which can reduce the need for extensive civil construction at industrial sites. He said the system occupies about half the space of a conventional treatment plant with equivalent capacity.
+
+The beVisioneers profile records some early progress: the project has treated 5,200 litres of wastewater and received a conditional purchase order or letter of intent for a 50,000-litre wastewater treatment plant from an MSME. These are milestones reported on the fellowship platform, rather than independently verified performance figures.
+
+### WHAT HAS PIYUSH STUDIED?
+
+Jha’s education has also taken an unconventional route. According to his LinkedIn profile, he studied computer science at Dwarkadas J. Sanghvi College of Engineering and scored 98.66 percentile in the Maharashtra Common Entrance Test (MHT-CET).
+
+He is currently enrolled in the Indian Institute of Technology Madras’ four-year online Bachelor of Science programme in Data Science and Applications. His LinkedIn profile lists the programme as beginning in May 2025 and expected to conclude in August 2028. The curriculum includes data science, machine learning, artificial intelligence and computational mathematics.
+
+The startup has also received recognition through the UNDP Youth Co:Lab National Innovation Challenge, according to the beVisioneers profile, which lists it among the initiative’s top 50 startups.
+
+For Jha, the attention from Mahindra is another milestone in a journey that connects a childhood shaped by water-
+
+\- Ends
+
+---
+
+### Cement makers ramp up capacity as slower growth, fuel costs squeeze margins
+*PTI · business*
+
+India's cement industry is heading into 2027 with an expanding production base but mounting pressure on profitability, as capacity additions accelerate even while demand growth moderates, prices remain volatile and elevated fuel costs erode earnings per tonne.
+
+Cement volumes are expected to grow 6-7 per cent in the current financial year, down from 8.6 per cent in FY26, according to ICRA. The industry, however, is set to add 30-34 million tonnes per annum (MTPA) of capacity in FY27, intensifying the challenge of ensuring that fresh investments translate into higher sales and sustainable returns.
+
+The mismatch between capacity creation and demand growth comes after an uneven period for construction activity, industry officials said.
+
+Heavy rains and labour shortages disrupted work at project sites, while expensive petcoke and diesel raised production and transportation costs.
+
+Price increases implemented by several manufacturers in October also proved difficult to sustain, with some of the gains reversing in November.
+
+Industry volumes in November were estimated to have remained flat year-on-year, reflecting the sluggishness in demand despite expectations of a recovery in construction activity.
+
+ICRA expects operating earnings for its sample of large cement manufacturers to decline 8-14 per cent to Rs 820-870 per tonne in FY27, highlighting the pressure on profitability even as producers expand their manufacturing footprint.
+
+The January-March quarter will be an important test for the industry, with housing construction and public infrastructure spending expected to support demand. However, the extent to which companies can pass on higher costs and sustain price increases amid fresh capacity coming on stream will determine the industry's earnings trajectory.
+
+## CAPACITY RACE GATHERS PACE
+
+The country's largest cement producer, UltraTech Cement, continued to strengthen its lead, with domestic grey cement capacity at 204.7 MTPA.
+
+In December, the company approved an investment of Rs 13,779 crore to add another 30 MTPA of capacity. Once its two planned expansion programmes are completed, UltraTech's planned domestic capacity will rise to 267.5 MTPA.
+
+The expansion underlines the company's long-term demand outlook, even as near-term volume growth and realisations face pressure.
+
+Adani Cement, operated through Ambuja Cements, is also pursuing an aggressive capacity expansion strategy.
+
+The group added 4.6 MTPA at Dahej, Salai Banwa and Kalamboli, taking its consolidated cement capacity to 113.5 MTPA in September. It is targeting 119 MTPA by March 2027 and 155 MTPA by FY30.
+
+The expansion is accompanied by efforts to integrate its cement operations and improve operating efficiencies. In December, the tribunal sanctioned the mergers of ACC Ltd and Orient Cement Ltd into Ambuja Cements.
+
+The consolidation is expected to provide an opportunity to rationalise operations and improve freight and procurement efficiencies. The extent of the benefits from integrating the businesses will be a key factor to watch in 2027.
+
+## EFFICIENCY AND ALTERNATIVE FUELS IN FOCUS
+
+Beyond adding capacity, cement manufacturers are increasingly focusing on logistics, energy efficiency and alternative fuels to contain costs and improve their environmental footprint, officials said.
+
+Adani Cement has begun deploying heavy electric trucks at its Sanghi facility and plans to increase the fleet to 410 by March 2027.
+
+The group is also testing the use of renewable electricity in another part of the manufacturing process through a project in Andhra Pradesh, where solar power is being used to dry alternative kiln fuels rather than replace the main kiln flame.
+
+These initiatives reflect the industry's efforts to reduce dependence on conventional energy sources and improve operational efficiency, although their impact on overall production costs will depend on the scale of deployment.
+
+## EXPANSION MEETS PROFITABILITY CHALLENGE
+
+The pressure on earnings is evident across several large manufacturers, even those reporting strong volume growth, officials said.
+
+Shree Cement's domestic sales volumes increased 18 per cent in the September quarter, but its consolidated EBITDA per tonne declined 8 per cent to Rs 966.
+
+The fall in per-tonne earnings came despite a higher contribution from premium products, as rising fuel costs offset some of the benefits from improved product mix and sales growth.
+
+Dalmia Bharat has reached 54.7 MTPA of capacity following the addition of assets in central India. Its immediate priority is to improve utilisation at the newly added facilities, while projects in Belgaum, Pune and Andhra Pradesh could take its capacity to around 67 MTPA by FY28.
+
+The emphasis on utilisation is significant in a market where capacity is expanding faster than expected demand growth. Bringing new plants closer to optimal operating levels will be essential to generating returns on the investments.
+
+JK Cement, meanwhile, reported volume growth of around 19 per cent in the September quarter as capacity commissioned in March ramped up.
+
+The company plans to add another 7 MTPA across Jaisalmer, Bikaner and Bhatinda by the first half of FY28, further strengthening its manufacturing presence.
+
+## DEMAND RECOVERY HOLDS THE KEY
+
+The industry's expansion plans reflect confidence in India's medium-term cement demand, supported by housing, infrastructure development and public capital expenditure.
+
+However, the near-term operating environment remains challenging. Slower volume growth, intermittent construction disruptions, volatile fuel costs and an inability to sustain price increases have combined to weigh on profitability, officials said.
+
+With 30-34 MTPA of fresh capacity expected in FY27, competition for market share could intensify, particularly in regions where supply additions outpace demand.
+
+For cement manufacturers, therefore, the next phase of growth will not be determined by capacity creation alone. The ability to improve plant utilisation, contain logistics and energy costs, sustain pricing discipline and generate higher earnings per tonne will be equally important, they said.
+
+The industry's central challenge heading into 2027 is increasingly clear: selling more cement may be achievable, but earning more from every tonne will be considerably harder.
+
+Published on December 27, 2026
+
+---
+
+### Hackers hit Jio Payments Bank vendor, steal Rs 3.63 crore in 17 minutes
+*Kazi Nasir · general*
+
+Jio Payments Bank is the latest bank to be hit in a recent wave of cyberattacks in the country. It reportedly lost Rs 3.63 crore after cybercriminals compromised a third-party software system that handles transactions for the bank's agents. The fraud involved more than 100 unauthorised transfers to multiple bank accounts. Navi Mumbai Cyber Police have managed to freeze around Rs 68 lakh so far.
+
+The month of December has seen a rise in cyberattacks on Indian banks. Jio Payments Bank is the fifth to report a cyber incident in recent days, after Bank of Maharashtra, Bank of India, Kotak Mahindra Bank and Punjab & Sind Bank.
+
+According to the FIR, the suspicious activity was detected on December 19 between 2:48 pm and 3:05 pm, after which the bank's fraud risk team tried to stop the transfers. However, the transactions continued through the Immediate Payment Service (IMPS) platform. The bank's nodal manager subsequently filed a complaint with the Navi Mumbai Cyber Police on December 24. The case has brought attention to the risks that can arise when banking operations depend on external service providers.
+
+### How did hackers access Jio Payments Bank's system?
+
+The alleged cyber fraud involved EpikInDiFi Software & Solutions Pvt Ltd, a third-party company entrusted with managing transactions for the bank's service provider agents, also known as Business Correspondents.
+
+Jio Payments Bank had provided virtual accounts to these agents to facilitate cash withdrawals and commission payments. The software company's computer system was connected to the bank's network to manage these transactions.
+
+Investigators suspect that cybercriminals compromised this connected system and used it to transfer money from the virtual accounts to multiple beneficiary accounts without authorisation. The affected computer system was reportedly located at Dhirubhai Ambani Knowledge City in Koparkhairane, Navi Mumbai.
+
+The software company eventually shut down the compromised system, bringing the unauthorised transfers to a halt.
+
+According to Navi Mumbai Cyber Police, the funds were transferred to several mule accounts spread across different parts of India. These are bank accounts used by fraudsters to receive and move money obtained through illegal activities.
+
+Senior Inspector Vishal Patil said the police had managed to freeze around Rs 68 lakh transferred to these accounts. He added that most of the primary mule accounts were traced to Baramulla in Jammu and Kashmir and Rajasthan.
+
+However, the recovery is not complete. Some of the money had already been withdrawn by the fraudsters, according to the police.
+
+The investigation is now focused on tracing the remaining funds, identifying the account holders and finding out how the attackers gained access to the software company's system. The case has been registered under relevant provisions of the Bharatiya Nyaya Sanhita and the Information Technology Act.
+
+\- Ends
+
+---
+
+### Budget 2027: Why Your FD Interest Is Taxed More Than Stock Gains, And Whether That Will Change
+*NDTV Profit News · general, business*
+
+Under the existing tax framework, FD interest is included in the investor's total taxable income.
+
+[Read full article](https://www.ndtvprofit.com/business/budget-2027-why-your-fd-interest-is-taxed-more-than-stock-gains-and-whether-that-will-change-12507687)
+
+---
+
+### Budget 2027: You Pay STT Even When You Lose, And LTCG When You Win. Is The Govt About To Change Both?
+*NDTV Profit News · general, business*
+
+While nothing has been confirmed yet, there are reports that the government may consider easing LTCG tax and STT to boost investor sentiment.
+
+[Read full article](https://www.ndtvprofit.com/business/budget-2027-you-pay-stt-even-when-you-lose-and-ltcg-when-you-win-is-the-govt-about-to-change-both-12507691)
+
+
+---
+
 ## 26 December 2026
 
 ### Kavach, signalling upgrades help cut consequential train accidents by 95% in a decade
