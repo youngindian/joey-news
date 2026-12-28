@@ -1,5 +1,286 @@
 # Editorials archive — 2026-09
 
+## 28 September 2026
+
+### In need of an overhaul: on the Election Commission of India’s press note
+*The Hindu · Editorial*
+
+The Election Commission of India’s (ECI) press note on Saturday, following revelations that Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi had recorded 14 objections to decisions under Chief Election Commissioner Gyanesh Kumar, reads like damage control to manage perceptions. It concedes their complaints, but only administrative ones. Agenda will be circulated before meetings, and the minutes afterwards, while officers’ foreign trips will require the ECI’s approval. It also implicitly admits the flawed implementation of the Special Intensive Revision (SIR). Electoral Registration Officers (EROs) are to launch a “special drive” to enrol anyone “whose name has got left out”. But there is no remorse for an exercise that struck lakhs of genuine electors off the rolls in West Bengal and has marauded from State to State. Those deleted are simply asked to reapply as though they were new applicants. There is no answer to Mr. Sandhu’s question on who authorised 16.1 lakh appeals to remove voters whom judicial officers had included in West Bengal.
+
+India’s institutions have largely held, except in dark periods such as the Emergency, when an executive emboldened by legislative strength ran roughshod over the Constitution and a shamelessly permissive judiciary let it do so via ADM Jabalpur. The ECI under Mr. Kumar has overseen the removal of more than 13 crore names from draft rolls through the SIR which, as this daily has repeatedly argued, shifts the onus of enrolment from the state to the elector, deletes names before it verifies and imposes onerous conditions for re-entry. It got away with this because the Supreme Court declined for months to decide whether the exercise was constitutional. When it finally ruled on May 27, the SIR was already a settled fact in Bihar, West Bengal and other Phase 2 States. The judgment, reminiscent of ADM Jabalpur’s deference to the state, engaged the SIR in theory and not in practice. It read a provision for exceptional, targeted revisions as a licence for a State-wide sweep. While it assured voters already on the rolls that they were still presumed eligible, the SIR made them prove it all over again. And it brushed aside its 1995 ruling that every removal must be individually reasoned. Events since then indicate the damage done — over nine in 10 appeals decided by West Bengal’s tribunals have restored deleted voters months after the Assembly polls; and in one third of Delhi’s seats, the draft rolls have fewer electors than those who voted in 2025. The ECI’s press note changes very little. The ECI must be reconstituted by a selection committee that does not give the government an overriding majority. Anything less would be a travesty of institutional democracy.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/in-need-of-an-overhaul-on-the-election-commission-of-indias-press-note/article71516004.ece)
+
+---
+
+### New equilibrium: on the recalibration of U.S.-China ties
+*The Hindu · Editorial*
+
+On the surface, Chinese President Xi Jinping’s Washington visit appeared to be more about ceremony than substance. President Donald Trump rolled out the red carpet, personally welcoming the Chinese leader at the base where he landed. The last time that a U.S. President accorded such an honour to a foreign leader was when John F. Kennedy welcomed British Prime Minister Harold MacMillan in 1962. Mr. Trump also laid out a grand state dinner at the White House, inviting some of the biggest names in tech and business in the U.S. Beyond the optics, the concrete outcomes from the Trump-Xi talks were modest. The most immediate one was an agreement for both leaders to meet twice this year at the APEC summit in Shenzhen and the G-20 in Miami, marking an unusual four meetings in one year, with Mr. Trump having visited Beijing in May. Both sides also agreed to operationalise a board of trade and investment. No new trade agreement was reached, although both have extended for another two months the trade truce agreed to at Busan last year as well as an arrangement for a $30 billion reciprocal tariff reduction. China reaffirmed its commitment to buy $17 billion worth of agricultural products annually, but offered no new ones. Other long pending issues such as semiconductors, rare earths and U.S. arms sales to Taiwan appear deferred for now. Both did, however, announce the establishment of a new dialogue on Artificial Intelligence and the opening of a channel for incidents, amid growing concerns over the consequences of an unregulated AI race.
+
+The modest outcomes from the Xi visit should not obscure the broader shift that recent U.S.-China engagement has underlined. The agreement between the world’s two biggest powers to pursue what they call a constructive relationship of strategic stability based on fairness, respect and reciprocity points to a new equilibrium. Their relationship certainly remains beset by serious structural challenges and will remain one marked by rivalry. At the same time, both sides appear eager to set a floor to ensure a rivalry that is more managed, stable and predictable. Countries in the region will be watching closely how this may temper an “America First” Washington’s appetite to push back against China in waters far from home. New Delhi will need to carefully watch this evolving new equilibrium. The recent U.S. tariff threats aimed at India have offered a stark contrast to the measured language with which Washington has been engaging Beijing. For long, a strand of Indian strategic thinking has been predicated on the assumption that U.S. strategy in the region was centred on the idea of a relationship with India as a bulwark against Chinese influence. That assumption increasingly appears open to question.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/new-equilibrium-on-the-recalibration-of-us-china-ties/article71515985.ece)
+
+---
+
+### Kashmir as India’s gateway to Eurasian opportunity
+*The Hindu · Opinion*
+
+India stands at a critical demographic crossroads. With one of the world’s largest youth populations, the country possesses an immense economic advantage. Yet, a youthful population becomes a genuine demographic dividend only when young citizens are educated, skilled, gainfully employed and provided with meaningful opportunities. Otherwise, that demographic promise risks turning into social disillusionment.
+
+China, despite its comparable population, is moving in the opposite demographic direction. Decades of low fertility have accelerated the ageing of its population. India, by contrast, possesses an extraordinary reservoir of young people entering the workforce. The central question is whether the country can create the economic opportunities and infrastructure needed to harness this potential.
+
+[Read full article](https://www.thehindu.com/opinion/lead/kashmir-as-indias-gateway-to-eurasian-opportunity/article71516745.ece)
+
+---
+
+### DC Edit | CEC-SIR Issues Could Be A Rallying Point For Opposition
+*Deccan Chronicle · Editorial*
+
+The logical discrepancies evident in the special intensive revision (SIR) of the voters’ list rolled out across the country by the Election Commission (EC) appear to offer the Opposition parties a rallying point, going by the response of various players in that space. True, it may help the Opposition harvest some political dividend but it should recognise the fact that the agitation they plan to launch must help undo the damage the EC has done to the electoral system in the country and doing justice to its victims. It must develop the agitation into a democratic exercise in which even those in the ruling alliance feel like participating.
+
+The INDIA bloc has already demanded the resignation of Chief Election Commissioner (CEC) Gyanesh Kumar for the series of missteps the EC has made while rolling out the SIR. It has called a meeting of its partners on September 30 to decide its future course of action. The alliance, more than three years old, has not yet shown signs of becoming a stable platform with a common minimum programme; instead, it continues to be a a part-time mechanism that comes to life when the occasion demands. The 2024 Lok Sabha election was the only instance in its existence when it showed some kind of cohesion. And the experiment paid off, too. Apart from that, the partners have no qualms about fighting one another, even at the cost of losing and allowing their political opponents to win.
+
+The parties, however, appear to have realised the danger that awaits the country if the CEC is allowed to continue with the work in the way he has been doing. CPM general secretary M.A. Baby has taken the initiative to bring all those parties that are opposed to the BJP and the NDA, including the Biju Janata Dal of Odisha, the Tamil Vetri
+
+Kazhagam of Tamil Nadu and the YSR Congress of Andhra Pradesh. The CPM leader has also spoken to his party’s bête noire in West Bengal, Mamata Banerjee and her party, forgetting the dangerous pitfalls his party could encounter in the state politics because of this bonhomie. Political realities appear to have dawned on Ms Banerjee, too, following her electoral setback and the subsequent split in the party, which has resulted in a softer approach towards the INDIA alliance.
+
+Attempts are also on to rope in the AAP, the estranged partner of the INDIA bloc, into the platform.
+
+It may be true that the EC, by admitting its wrongdoings, has given the given the Opposition a legitimate issue over which to agitate but the larger issue is the erosion of the EC as an institution. It has unjustifiably put 13 crore Indians on notice with respect to their voting rights; it conducted elections based on the faulty electoral rolls; it introduced extra-legal measures linking SIR to the enrolment of new voters; it bypassed basic democratic procedures in its own functioning. The actions of the present commission have undone the credibility it has built over the decades.
+
+The larger Opposition must go to the people explaining to them the need to resist the plans and processes to undermine democracy in the country. It is not just an INDIA-plus that must fight the illegal and unconstitutional actions of the EC; the Opposition must aim at forming a national movement that can reverse the unjust actions and send a message that such attempts will not be tolerated in the future as well.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-cec-sir-issues-could-be-a-rallying-point-for-opposition-1991361)
+
+---
+
+### DC Edit | Endless Wars, With Few Pauses
+*Deccan Chronicle · Editorial*
+
+It appears that the wars of the new millennium are endless. A more than four-year-long engagement in Europe might seem a trifle in terms of time in a continent that saw wars lasting up to 100 years. But, as an uncertain world teeters from one crisis to another currently, what has changed is not whether wars end or pause, but how the players are reshaping the battlefield with asymmetrical warfare as Iran and its proxies have done with a measure of success.
+
+The Indian Army chief’s take on warfare is interesting in that he still gives primacy to physical territorial control as the ultimate measure of military triumph. The theory is hardly contestable, and Russia’s Vladimir Putin would vouch for it as he seeks land in Ukraine.
+
+The ground reality — as seen in the fight for control of the waters of the Strait of Hormuz and incidents in the Bab al-Mandab Strait — is somewhat different as drones and missiles are calling the shots in a new kind of warfare which calls for unusual responses in defence as well as in attack.
+
+The Army Chief concedes that drones, which are being manufactured more cheaply than ever before, are challenging the traditional war manuals as they force the use of missiles launched from shield systems that cost millions.
+
+India is aware of these developments, and the Army has made several moves to pep up and prep its drone warfare and missile shield capabilities that represent ongoing military preparedness manifested in eternal vigilance which, of course, is the price to be paid for national security.
+
+The current conflicts in Europe and West Asia must be offering reams of knowledge of what today’s tech-driven wars look like and how they are leading to changing strategies on the ground and in war rooms. As far as the general’s strident call for greater self-reliance goes, the Army Chief is bang on target even if the incessant delays in deliveries by domestic manufacturers are a ready cause of concern.
+
+‘Be prepared for anything’ should be the slogan in these troubled times in which technological rivalry in AI and such is known to be driving battle plans too. And territory has taken on a different meaning when they are reachable by air.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-endless-wars-with-few-pauses-1991346)
+
+---
+
+### ABVP’s Dusu Win Isn’t End Of Student Storm
+*Deccan Chronicle · Opinion*
+
+The victory of the Akhil Bharatiya Vidyarthi Parishad (ABVP) in three of the top four posts of the Delhi University Students Union (Dusu) elections on September 19 has come as reassuring news for the rattled Bharatiya Janata Party (BJP), which was confronted with the Cockroach Janta Party (CJP)-triggered July 20 tsunami of a protest leading to the resignation of Union education minister Dharmendra Pradhan. Union home minister Amit Shah was exultant over the Dusu poll outcome when he described it as the defeat of “anti-national forces”, while BJP president Nitin Nabin had described it as the victory of “nation first” youth. It is evident that the two top BJP leaders were extremely relieved by the ABVP victory. It shows that the two leaders felt the BJP was indeed under a cloud, and the Delhi University students’ union election results cleared the skies for them.
+
+For the last two months, BJP’s top brass was in a dilemma as to whether they should take the Gen Z revolt seriously. There was the defiant group which felt the protests were a flash in the pan and should not be taken too seriously. The party is in the process of lulling itself into complacency, assuming that not all students belong to ‘Gen Z’ in terms of mind space, and that the youngsters, especially the first-time voters, can be lured into the BJP’s Hindutva camp.
+
+The ABVP’s electoral success in one of north India’s major university campus, however, has given an opportunity to the BJP leaders to reassess the magnitude of the Gen Z disenchantment with the Narendra Modi government. Dissatisfaction with the National Eligibility Cum Entrance Test (NEET) was only a trigger and the reasons for youth anger are wide-ranging.
+
+It is possible to argue that the parent body of ABVP is the RSS, and not the BJP, and an ABVP victory should reflect the credentials of the RSS and not the BJP. Of course, the ABVP and the BJP are siblings because the BJP, too, has been spawned by the RSS. In the case of the July Gen Z protests, the RSS sarsanghchalak, Mohan Bhagwat, was more conciliatory than BJP leaders including Prime Minister Narendra Modi. The young protesters confronted the BJP and the Prime Minister. They had nothing much to say about the RSS. And the youngsters did not think of the ideological equations between the RSS and the BJP. So, in many ways, the RSS was not on the radar of student anger.
+
+The question remains whether Messrs Shah and Nabin have shown undue haste in appropriating the ABVP’s victory for the BJP. For the ideological opponents of the Sangh Parivar, there is not much of a difference between the RSS, BJP, ABVP, Vishwa Hindu Parishad (VHP), Bajrang Dal (BD) and the countless others. And the victory of ABVP, and by extention, of the RSS, in the Delhi University students’ union elections is also a victory of the BJP because they all subscribe to the same noxious majoritarian ideology which equates Hinduism with nationalism.
+
+The Shah-Nabin response shows that the BJP feels that it does not have to change its course or trim its sails. It can continue to harp on its divisive Hindutva agenda in the belief that it brings the party political and electoral dividends as it has done in elections over the past decade. Of course, no one can disturb the illusions of others. They will only fall away due to an internal shake-up.
+
+Interestingly, CJP’s Saurav Das pointed out that the results showed the ABVP victory was not an absolute one and that there was substantial opposition. For one, the winning margins were much too narrow compared to previous years. And the interesting phenomenon of the person who won the vice-president’s post by a margin of over 16,000 votes being a rebel of the National Students Union of India (NSUI) of the Congress showed the miscalculation of the main Opposition party and the general sentiment among the students in the many colleges of Delhi. Saurav warned that the Opposition groups will have to join hands. If they remain scattered, then the ruling administration will continue to be where it is.
+
+It is possible to extrapolate the north Indian political situation — with the two states of Uttar Pradesh and Punjab going into Assembly elections next year — because many of the Delhi University students come from different parts of north India. This would indeed be a speculative exercise; a kind of reading of the tea leaves, as it were. It would, however, be a mistake for the BJP leaders to believe that the storm is behind them and that it has not left any wreckage and traces of destruction. There is a strange sense of unease all over the place and across all sections of society because of the perceptible economic stress and distress despite the headline growth figures for Q1 of FY2026-27. As a matter of fact, the government and its political chieftains are clinging to the growth figures like a drowning man clutching at a straw. The global stresses, whether from US President Donald Trump’s tariff war or the war in West Asia, are...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/abvps-dusu-win-isnt-end-of-student-storm-1991337)
+
+---
+
+### If It Ain’t Broke, Break It: How We Ruined India We Built Over Decades
+*Deccan Chronicle · Opinion*
+
+Corruption and bribery are two words that are interchangeable. Or are they? Bribery, as we use the word today, is of 16th-century origin and is defined as an “act of magistrates taking money for corrupted services”.
+
+Note that corruption is part of that definition, and it is a much older word, of Latin origin. Its meaning has little to do with the exchange of money for favours. It is defined as an “act of becoming putrid; dissolution, decay”.
+
+Bribery is an individual act; corruption is, in addition to bribery, the decaying and rotting of institutions. This is the distinction and it is a major one.
+
+The Economist Intelligence Unit, part of the Economist magazine, produces a crony capitalism index every few years. It measures how large a part of the economy has been surrendered to making individuals rich by manipulating policy, a practice known as rent-seeking.
+
+In 2016, crony capitalism accounted for three per cent of India’s GDP. In 2023, the last year in which this was measured, it had doubled. This may or may not be bribery but it is certainly corruption, because the power and legitimacy of the state is being eroded and misused to enrich chosen individuals.
+
+The state can decay and rot in other ways. It is important to understand that for something to rot, it has to exist fully in the first place. Indian democracy is a project that has taken a long time to build. Books have been written about what a monumental exercise the introduction of adult franchise was and how the first rolls were drawn up. And how much of an effort was made to try and include individuals, including those who were only to be found on footpaths at night. Innovations like election symbols were introduced to encourage those who could not read to participate.
+
+Credibility was built over time. Parliament tried to halt defections by elected members. The power to arbitrarily dismiss state governments was taken away from the Centre in 1994. In the same period, we finally said goodbye to one of the most persistent problems of electoral democracy in India: booth capturing and ballot stuffing. This happened with the introduction of the voting machine.
+
+A short time before that, and older readers will remember this, the Election Commission became for the first time a body that asserted itself against the government. This happened first under a maverick individual named Seshan, but it continued when the government tried to shackle him by adding two other commissioners to make it a panel of three.
+
+Progress could be seen in democratic institutions becoming more efficient, credible and trustworthy. Corruption is allowing this institution to rot and decay for individual benefit.
+
+That progress has been undone in the areas of defections and dismissals. Today, entire parties are bought out across India, from west to east. No matter whom one chooses to vote for, often the result is that the same people continue to control everything.
+
+The damage done to the institution of the Election Commission is likely to be permanent, as is the harm it has inflicted on the rolls.
+
+A future government, even if well-meaning, will have no way to undo what is unfolding before us and what has already been done.
+
+Either the entire SIR process must be vitiated (in which case it also vitiates those elections that have happened after the assault on the voter rolls) or all of the crores of individuals who have been erased must be added after they personally and individually validate themselves to the satisfaction of the state. Under what rules can this happen? Will those new rules mean that we have two tiers of voters, those who cleared SIR and those who came through another route? This is a problem that is not going away.
+
+Remember that it all began without a proximate trigger. Nobody had proven or even claimed that India’s voter rolls were damaged beyond repair and needed to be fixed with this blunt and violent instrument requiring voters to prove their authenticity through ancestry. This is a gratuitous exercise in which a hammer has been taken to our voter lists just as casually as it was taken to our currency a decade ago.
+
+There is an American saying that goes “if it ain’t broke, don’t fix it”. This earthy line tells us that if something is functioning it does not require to be meddled with. But that does not accommodate the idea of malice. If it ain’t broke, break it is the version we are living under.
+
+Though it was imperfect, and we have looked at some of the ways in which it was, Indian democracy was our crown jewel when we engaged with the world. It was messy and chaotic, but it was real and honest and true. We could confidently tell ourselves we were a democratic state. One man, one vote, and so on. Can we now?
+
+The decades of institution-building before the BJP won its majority in 2014 was a giant crumple zone.
+
+The assault on institutions — courts, universities, the election system, pluralism, political culture, media — took a whole decade because the...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/if-it-aint-broke-break-it-how-we-ruined-india-we-built-over-decades-1991354)
+
+---
+
+### Measure success in enforcement, not speed
+*Deccan Herald · Editorial*
+
+The promise of a 30-minute building-plan approval under Nambike Nakshe 2.0 is an attractive proposition for a city where obtaining civic permissions has meant long delays, paperwork, and repeated visits to government offices. Launched by Bengaluru Development Minister Krishna Byre Gowda, the system uses automated checks to approve eligible residential plans without routine manual scrutiny. It currently covers sites up to 50x80 feet, with up to four dwelling units, in select areas of the Greater Bengaluru Authority (GBA). The underlying principle is sound. For standard residential buildings, several requirements — setbacks, floor area, height and coverage — are rule-based calculations that software can verify far faster than a file moving from desk to desk. Integration with e-Khata and property databases should also reduce paperwork. The larger promise is that fewer human touchpoints will mean reduced opportunities for discretion, middlemen, and corruption.
+
+But reform must not create more problems than it solves. Homeowners may accept a reasonable wait if the process is predictable, transparent, and free of unnecessary hurdles. The experience of e-Khata is a warning. Intended to simplify property transactions, the digital system instead became a harrowing experience for citizens, plagued by delays and complaints of bribery that also prompted Lokayukta raids. Many government e-services suffer from server downtime and captcha mismatches that frustrate users. The trouble with Permanent Residence Certificates during the SIR exercise is a recent reminder. Technology should ease governance, not complicate it.
+
+Bengaluru: ‘Nambike Nakshe’ rolled out across city Nambike Nakshe 2.0 must, therefore, be backed by a robust system, an effective grievance mechanism, and an auditable trail explaining why any application was rejected or delayed. Otherwise, a scheme meant to eliminate a physical queue could simply create a longer digital one. More importantly, sanctioning a plan is only the beginning, as Bengaluru’s larger problem is deviation from approved plans. The’“trust, but verify’ model will work only if verification is real. The government should link every auto-approved plan to mandatory inspections at appropriate stages of construction and make compliance a condition for the Occupancy Certificate. A unique QR code displayed at every such construction site could allow residents and inspectors to access the sanctioned plan and verify whether construction conforms to it. Speed is welcome, but without enforcement it will only accelerate violations. Nambike Nakshe 2.0 should be judged not by how quickly a sanction is issued, but by whether it delivers lawful buildings, cleaner administration, and fewer avenues for corruption. For Bengaluru, that would be the truer measure of success.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/measure-success-in-enforcement-not-speed-4161880)
+
+---
+
+### SC draws the line between faith and fiat
+*Deccan Herald · Editorial*
+
+The Supreme Court’s ruling on the singing of Vande Mataram underlines the importance of freedom of conscience and of religion guaranteed by Article 25 of the Constitution. The petition, filed by Carnatic vocalist T M Krishna, challenged the 2026 amendment to the Prevention of Insults to National Honour Act, which prescribed penalties for preventing or obstructing the singing of Vande Mataram, or disturbing a gathering singing it. A bench led by Chief Justice of India Surya Kant said that those who refused to sing the song because it went against their conscience could not be punished. The Union government has made singing all six stanzas of the song mandatory at official and ceremonial functions. While accepting the first two stanzas as the National Song in 1937, the Congress had left out the last four as they were invocations to Hindu deities. The governments after Independence have continued this scheme.
+
+Referring to its 1986 judgment in Bijoe Emmanuel vs State of Kerala, which protected schoolchildren who declined to sing the National Anthem on religious grounds while standing respectfully, the apex court reiterated that freedom of religion and expression includes the right to remain silent. It ruled that those who refuse to sing the song on grounds of conscience should not face criminal prosecution. It said that the new law would be governed by that judgment. The question was whether the State can force a person to demonstrate patriotism by prescribing a standard and tools for it. The government extended the song knowing that the extended section would hurt the religious sentiments of the minorities, and made its rendition a test of patriotism.
+
+Vande Mataram row: SC says its status stands, but ‘you can’t thrust’ itThere is a difference between the refusal to sing the song and preventing its singing or causing disturbance at the function where it is sung. The law must recognise this difference, and it should not be lost in its implementation. The refusal to sing should not be construed as disturbance. The court said it would not rule on the decision to declare the full Vande Mataram as the National Song, which it said is in the domain of the executive and the legislature, but only on the imposition of the penalty. While it has done well to order that there should not be any penalty for not singing the song, it should also address the question of whether the National Song of a secular State should contain words that hurt the religious sentiments of some citizens. National symbols should embody shared values of a nation, and should not be used to target sections of the people.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/sc-draws-the-line-between-faith-and-fiat-4161843)
+
+---
+
+### Battle for reality | Why power wants to bury the news
+*Deccan Herald · Opinion*
+
+There is a curious thing about journalism: Everyone seeking power calls us dead but still wants to control it.
+
+Authoritarians attack it, oligarchs try to buy it, propagandists mimic it. Powerful tech platforms filter the news you read to build their $-billion empires, simultaneously making journalism look insignificant and small.
+
+Not to be left behind, governments intimidate, sue, sometimes jail, and spy on the people trying to bring you the facts. They also shut publishers and their publications down.
+
+If journalism and independent truth were so truly irrelevant, so very much dead, why would so much money, political energy, and fury be spent trying to bury it? It is an important question.
+
+The rich were always more powerful than the poor. Governments abused their authority. Businesses bought influence over institutions; courts failed to protect the unprotected. Even the Fourth Estate was balancing its act. Journalism was never as pure as journalists sometimes like to remember it. But the system was at least recognisable.
+
+Power had physical addresses. Governments existed inside (mostly) recognised borders. Newspapers had editors. Companies had owners. Laws could, at least theoretically, be enforced within jurisdictions.
+
+Then Big Tech happened. The balance changed faster than our institutions could adapt. A new uber-class with galactic wealth and power, some of them greater than the overwhelming majority of governments on Earth, run the show. They shape communication between billions of people, determine which information will travel and which information will disappear into the void. A true operating system of our modern world, they built infrastructure that underpins politics, commerce, culture, knowledge, and pretty much everything else. If they stop, our modern world stops.
+
+How newsrooms can fight the climate crisisWe should not be surprised by the collision of power happening right now. These systems, old and new, were created in different centuries, according to profoundly different rules.
+
+These indeed are extraordinarily chaotic times — and the news media appear to be the prize trophy every power badly wants.
+
+This friction is only starting and will likely cause huge conflicts and suffering. The battlefield on which much of this struggle is being fought is the information environment itself.
+
+The very people declaring journalism dead or irrelevant understand something that parts of our own industry often forget: Information is the most powerful technology ever invented by our human race.
+
+The battle for humanity’s future is quickly recognised as a battle over perceived reality. Control what people know, and you influence what they believe. Influence what they believe, and you shape what they fear, whom they trust, how they vote, what they buy, whom they hate, and, ultimately, what kind of power they will accept as legitimate.
+
+This is why repeated declarations that the news media are dead should make journalists ready for the fight of our lifetime. The trust crisis is real and wasn't just inflicted on journalism. Although we, journalists, editors, and publishers were, and are, subject of an extraordinarily broad and powerful attack, there is no running away from the fact that our own industry helped create the crisis.
+
+Long before Big Tech captured the advertising market, too many news outlets forgot about the essence of public service. Readers were treated like metrics, coverage was turned into content, and outrage became the business model.
+
+It was our own mistakes that allowed Big Tech to exploit them.
+
+Our future depends on our ability to explain to our communities that a modern information society needs reliable journalism in much the same way it needs functioning courts, schools, electricity grids, and clean water systems. You notice infrastructure most clearly when it stops working. And we are already beginning to discover what happens when the information infrastructure fails.
+
+Power and the press: What a summer of dissent tells IndiaOur self-evident truths remain:
+
+Truthful, verified information in the public interest cannot be negotiable. Independence from political and commercial power cannot be a slogan used only when convenient. Our relationship with the communities we exist to serve must sit at the foundation of everything we do.
+
+We must strive to become radically better at explaining how we know what we know. We must find inner strength to acknowledge errors, show evidence where possible, to listen more and to listen very carefully.
+
+Trust is not something we are entitled to inherit from previous generations of journalists. Every generation must keep renewing it.
+
+Technology itself is not our enemy. That would be both foolish and hypocritical — we use it every hour of every day of our modern lives. Technology has allowed journalism to reach audiences we could never have imagined. AI will transform reporting, analysis, translation, investigation, and distribution in ways we have only begun to understand.
+
+The question is not whether technology will shape journalism — of course it will. The question is whether the power created by technology will remain contestable, and whether we, the media, can rise to that challenge of keeping this power in check, for the benefit of everyone.
+
+We may have to change our form, the way we function and the way we reach audiences, but we cannot abandon our purpose.
+
+It is not about us, the news media, possessing an unchecked power; quite the opposite. The purpose of our existence is to ensure that nobody does.
+
+News platforms will come and go. Business models will come and go. But will there still be someone whose job it is to find out what is true — and tell everybody else, regardless of who would rather they didn’t — that is the question on which so much of our reality depends.
+
+On World News Day, amid all the anxiety about our future, perhaps that is the promise journalism needs to make again.
+
+Not that we are always right, not that we deserve to survive because we have existed for a long time, and not that people should simply trust us.
+
+We believe it is much more demanding of us: We will stand with the communities we serve rather than above them. We will do the work. We will show how we did it. We will correct ourselves when we fail.
+
+And, above all, we will strive to keep the light of shared reality on.
+
+(This opinion piece was commissioned as part of the World News Day, a worldwide campaign highlighting the essential role of journalism in providing facts and clarity.)
+
+Branko Brkic is Founder, Project Kontinuum and Tina Brown is editor, author, and founder of Truth Tellers, the Sir Harry Evans global journalism summit.
+
+[Read full article](https://www.deccanherald.com/opinion/battle-for-reality-why-power-wants-to-bury-the-news-4162212)
+
+---
+
+### Football's enduring controversies show why journalism matters
+*Deccan Herald · Opinion*
+
+It was thanks to journalists, initially from The Times and Financial Times, that FIFA President Gianni Infantino’s proposal to sell off the World Cup was revealed. Valued at $20 billion, the FIFA Forward Enterprise (FFE) subsidiary envisaged managing commercial and operational rights for all FIFA competitions. Aiming to raise 20% of the company’s value ($4.2 billion) from investors, the plan would have effectively handed over the beautiful game to private interests.
+
+Only a small inner circle knew about the idea; FIFA had made no public announcement, and even some of the organisation's top officials only learned of it through media coverage. Within days of it becoming public, and with mounting pressure from all corners of the footballing world (including many of FIFA’s own member associations), the plan was scrapped.
+
+But the story is not going away.
+
+Scrapped is not the same as gone — and neither have the governance failures that made such a damaging attempt possible.
+
+Given the wider criticism of Infantino’s proximity to the US administration — in the build up to the World Cup (see the December 2025 FIFA Peace Prize), during the tournament (the US president personally called Infantino to rescind a US player’s red card), and after (one of the leading figures in the FFE scheme was Joshua Kushner, brother of the US president’s son-in-law) — scrutiny will surely continue.
+
+Journalists don't give up easily. They will keep probing the secrecy around FIFA's affairs because it is the public's right to know how, and in whose interest, football’s future is being designed and where the game's billions of dollars in revenue are ending up.
+
+Would you like your news with or without hallucinations?Yet almost none of that persistence made the headlines. The reporting that brought the plan to light, much like the work that will keep the story alive, goes almost entirely unnoticed.
+
+News organisations are very good at telling other people's stories, yet we have not been even remotely as good at telling our own. That is one reason why, on September 28 each year, news organisations across the globe come together to mark World News Day — to make visible the work that is poured into every story.
+
+The FIFA investigation is a case in point. Having spent most of my life in journalism, I know how much effort goes into such a story, and how rarely audiences get to see behind the curtain.
+
+Someone had to notice, investigate, verify, and then publish the facts. Journalists have been doing this kind of diligent work on FIFA for years, one investigation building on the last. It’s what makes a level of scrutiny like this possible.
+
+And while football may offer a rather vivid example that interests billions of people, the need for verified information now reaches into literally every challenge society faces.
+
+This is a time of polycrisis where wars, climate change, pressure on democracy, and technological disruption overlap, reinforce, and energise one another. People need more than an endless supply of information. They need facts they can trust, context that helps them understand what is happening, and journalism that holds power to account — whether that power sits in government or the offices of a sports federation.
+
+The growth of artificial intelligence makes that task ever more urgent. AI does not produce trusted information, it inherits it. Behind every reliable AI-generated answer, someone first had to discover, verify, and take personal and legal responsibility for the information. The FIFA story is a clear example: no algorithm broke that story, because there was nothing yet to summarise. No pundit, content creator or influencer either. Someone had to go looking before anyone had confirmed there was even a story there at all. No machine, no commentator can do that for us — that is the job of a journalist.
+
+I will not pretend our industry has always deserved the public's trust, or that we have earned it equally everywhere. We get things wrong. We are sometimes slow to correct ourselves. But nobody else was going to tell you about FIFA's plan, and I suggest that is worth remembering the next time you weigh up whether journalism deserves your confidence and support.
+
+Of course, good journalism also extends far beyond the world of sport. And a family deciding what to do in the face of a devastating wildfire is relying on the same basic element football fans relied on before the FIFA story broke: that someone, somewhere, checked before publishing. That difference, between a fact someone verified and one that nobody did, shapes what we believe and often how we act — about a warning to evacuate, an announcement of a ceasefire, the calling of an election, or a vaccine to counter the spread of a new pandemic, etc.
+
+World News Day exists because that difference is worth explaining plainly and out loud, not to ask for your loyalty, but to show you the work behind the headlines that usually stays invisible. The action on the pitch was there for everyone to see, but journalists opened doors behind which the real decisions were being made, far from the public interest. It’s why I ask you to think about this now, before the next crisis arrives and you feel there is nowhere to turn. Journalism exists to give you the facts that shape what matters. To better understand the world, choose trusted journalism.
+
+(This article is shared to mark World News Day, a worldwide campaign highlighting the essential role of journalism in providing facts and clarity.)
+
+Stig Ørskov is CEO, World Association of News Publishers (WAN-IFRA).
+
+[Read full article](https://www.deccanherald.com/opinion/footballs-enduring-controversies-show-why-journalism-matters-4162184)
+
+---
+
 ## 27 September 2026
 
 ### The RTI’s shift to a ‘right to deny information’
