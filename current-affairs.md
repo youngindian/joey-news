@@ -1,3 +1,521 @@
+## 28 December 2026
+
+### N Chandrasekaran's 3rd term at Tata Sons faces legal uncertainty ahead of February expiry
+*India Today Business Desk · general*
+
+N Chandrasekaran's return for a third term as Tata Sons chairman is facing a legal challenge, with a dispute between Tata Trusts and the company's board raising questions over whether his reappointment will go through before his current tenure ends in February 2027.
+
+The Tata Sons board approved Chandrasekaran's reappointment for another five years on September 17. However, two Tata Trusts have challenged the validity of that decision before the Bombay High Court, arguing that the board's use of a casting vote to approve his appointment violated the company's Articles of Association.
+
+The uncertainty has deepened because Tata Sons has also been unable to hold its annual general meeting (AGM), leaving shareholder approvals pending. According to a Moneycontrol report, the Bombay High Court's January 21 hearing assumes significance as the company faces a deadline to resolve the issues surrounding Chandrasekaran's directorship and reappointment.
+
+His current five-year term as executive chairman ends on February 20, 2027. The board's September resolution proposes another five-year term, from February 21, 2027, to February 20, 2032. However, the legal challenge means the reappointment is yet to be settled.
+
+### WHY ARE TATA TRUSTS CHALLENGING CHANDRASEKARAN'S REAPPOINTMENT?
+
+The dispute centres on a board meeting held on September 17, when Tata Sons approved Chandrasekaran's reappointment for a third term.
+
+The resolution was supported by four directors and opposed by Tata Trusts Chairman Noel Tata. Chandrasekaran abstained from voting.
+
+Harish Manwani, who chaired the meeting for the agenda item, exercised his casting vote after a split between the two Tata Trusts-nominated directors, Noel Tata and Venu Srinivasan.
+
+The Sir Dorabji Tata Trust and RD Tata Trust subsequently approached the Bombay High Court, challenging the validity of the resolution. They have argued that the casting vote violated Article 121 of Tata Sons' Articles of Association, which requires the affirmative vote of a majority of the trust-nominated directors.
+
+Tata Sons has defended the decision, arguing that a disagreement between the two trust nominees should not be allowed to obstruct the functioning of the company's board.
+
+The Bombay High Court has not yet ruled on the validity of the September 17 resolution. It had earlier declined to grant interim relief to the trusts on November 27, allowing a Tata Sons board meeting scheduled for November 30 to proceed, subject to the outcome of the pending applications, Moneycontrol reported.
+
+### WHY IS THE TATA SONS AGM DELAY ADDING TO THE UNCERTAINTY?
+
+The legal dispute over Chandrasekaran's reappointment is unfolding alongside a separate problem: Tata Sons has been unable to hold its 108th AGM.
+
+The meeting was originally scheduled for August 18 but was adjourned because the required quorum was not present. The Registrar of Companies subsequently granted the company a three-month extension, setting December 31 as the deadline to hold the meeting.
+
+The delay is linked to restrictions imposed by the Maharashtra Charity Commissioner on the Sir Ratan Tata Trust, one of Tata Sons' largest shareholders. These restrictions have prevented the trust from holding meetings and taking decisions required for its participation in the AGM, according to the report.
+
+Tata Sons' Articles of Association require the presence of a representative jointly nominated by the Sir Ratan Tata Trust and Sir Dorabji Tata Trust to constitute a valid quorum at a shareholders' meeting.
+
+The two trusts hold 23.56% and 27.98% stakes in Tata Sons, respectively, while Tata Trusts collectively own around 66% of the holding company.
+
+The AGM was also supposed to consider Chandrasekaran's reappointment as a director, as he was due to retire by rotation. Shareholders are yet to approve the company's FY26 financial statements and a proposed dividend of Rs 4,474.58 crore.
+
+### CAN CHANDRASEKARAN CONTINUE AS A DIRECTOR AFTER DECEMBER 31?
+
+The delay in holding the AGM has created a separate legal question over Chandrasekaran's position as a director from January 1, 2027.
+
+According to Moneycontrol, two different legal interpretations have emerged.
+
+One view, supported by people close to Tata Sons, is that Chandrasekaran will not automatically cease to be a director simply because the AGM has not been held by December 31. Under this interpretation, his retirement by rotation would take effect only when a duly convened AGM is held and shareholders consider his reappointment.
+
+A different interpretation, cited by people close to Tata Trusts, is that a director due to retire by rotation could cease to hold office once the statutory deadline for holding the AGM expires.
+
+One option being considered under the latter interpretation is for Tata Sons to appoint Chandrasekaran as an additional director from January 1. However, this could raise further legal questions because the AGM for FY26 would still be pending.
+
+Moneycontrol also reported that Tata Sons could explore approaching the National Company Law Tribunal (NCLT) for relief if it misses the December 31 deadline. Under Section 97 of the Companies Act, the tribunal can direct a company to convene an AGM and modify quorum requirements in certain circumstances.
+
+### WHY THE JANUARY 21 COURT HEARING MATTERS
+
+The January 21 hearing before the Bombay High Court is important because the legal challenge to Chandrasekaran's reappointment remains unresolved, while his current term is due to end on February 20.
+
+Even if he continues as a director after December 31, his continuation as executive chairman beyond February 20 is a separate issue. His reappointment for another five years would have to clear the applicable shareholder approval requirements.
+
+Tata Sons had followed this process during Chandrasekaran's previous reappointment in 2022. The board approved his second term in February that year, and shareholders ratified it at an extraordinary general meeting in April.
+
+However, the ongoing restrictions on the Sir Ratan Tata Trust and the resulting quorum problem could make it difficult for Tata Sons to convene another shareholders' meeting.
+
+The January hearing could therefore prove important in determining how the company moves forward with the disputed board resolution and pending shareholder approvals.
+
+For now, Chandrasekaran has not been removed from his position, and the court has not invalidated his reappointment. The legal challenge and the AGM deadlock, however, have left his proposed third term unresolved.
+
+\- Ends
+
+---
+
+### Nvidia-linked Megaspeed charged with money laundering over $161.8 million server deal
+*India Today Business Desk · general*
+
+Singapore-based cloud computing company Megaspeed International has been charged with two money laundering offences involving computer servers worth USD 161.8 million. The company, which was earlier a cloud partner of US chipmaker Nvidia, is accused of helping transfer the servers despite allegedly knowing that they were linked to criminal proceeds.
+
+According to local media reports cited by PTI, the charges relate to two transactions involving another company, Aperia International, and a third firm, Superphi. The alleged transactions took place between January 11 and February 16, 2024.
+
+Court documents cited by The Straits Times show that Aperia International allegedly sold 512 Dell H800 servers worth USD 142.8 million to Superphi in the first transaction. These servers are suspected to have been bought using criminal proceeds.
+
+In the second transaction, Megaspeed allegedly worked with Aperia to transfer another 64 Asus H800 servers, valued at USD 19.04 million, to Superphi.
+
+Prosecutors allege that Megaspeed went ahead with the transfers despite having reasonable grounds to believe that the servers were linked to criminal activity involving Aperia Cloud Services (II).
+
+The company faces two charges under Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, Channel News Asia (CNA) reported.
+
+### COURT HEARING ADJOURNED TO FEBRUARY 2027
+
+Megaspeed was represented in court by Senior Counsel Sreenivasan Narayanan. No other company representative was present during the hearing.
+
+Narayanan told the court that the summons had been served by email on Christmas Eve, but the charges were not attached. He sought an eight-week adjournment to review the charges and take instructions.
+
+Deputy Public Prosecutor David Koh did not oppose the request. The court has now adjourned the matter to February 22, 2027.
+
+Under Singapore law, companies found guilty of money laundering can face a fine of up to SGD 1 million or twice the value of the criminal proceeds involved, whichever is higher.
+
+### SINGAPORE INVESTIGATING MEGASPEED AND LINKED FIRMS
+
+The latest charges come amid a wider investigation into Megaspeed and several other companies.
+
+On December 21, Singapore's Senior Minister K Shanmugam said the Attorney-General's Chambers (AGC) had found a legal basis for potentially taking further action against Megaspeed. Investigators were also examining whether the company had been involved in false declarations made by other companies facing charges.
+
+The government has appointed an inspector under the Companies Act to examine Megaspeed and several associated firms.
+
+Singapore's Ministry of Home Affairs (MHA) said last month that the Singapore Police Force (SPF) and Singapore Customs had launched an independent investigation in February 2025. The probe covers several companies, including Megaspeed, and their key officers over suspected false declarations involving server purchases.
+
+Megaspeed was incorporated in Singapore in 2015 as 7Road International and changed its name in 2023. The company was earlier headed by Chinese businesswoman Alice Huang and became an official Nvidia cloud partner in the Asia-Pacific region in November 2023.
+
+Huang was investigated over her role as the company's then-CEO, chairperson and one of its key controllers.
+
+In February this year, the SPF and AGC concluded that there was insufficient evidence to charge her over the suspected false declarations. However, the police found that she had knowingly provided inaccurate information to play down her role in the company.
+
+She was issued a stern warning and barred from re-entering Singapore. She later left the country after retrieving her passport.
+
+### NVIDIA CUTS TIES AS US ADDS COMPANY TO TRADE BLACKLIST
+
+Megaspeed has also faced scrutiny from US authorities over possible violations of export controls.
+
+The US government began investigating the company in 2024. Following an on-site inspection and an interview with Huang in June 2025, Nvidia placed Megaspeed on its internal 'no-sell' list.
+
+The US government subsequently added the company to a trade blacklist last month.
+
+The case attracted further international attention last month after Nvidia co-founder and CEO Jensen Huang acknowledged having an extramarital affair with Alice Huang.
+
+US officials have also suspected Alice Huang of having links to Chinese intelligence. Beijing has rejected the allegation, while Singapore has clarified that she was never investigated for espionage.
+
+On December 8, the US Justice Department accused Megaspeed of using intermediaries to divert advanced Nvidia AI chips to China. It indicted three executives from other companies for allegedly helping acquire and route the servers.
+
+However, neither Megaspeed nor its officials have been charged in the US case.
+
+In November, Singapore Prime Minister Lawrence Wong said that while the country does not enforce unilateral US export controls, it would not allow companies to use Singapore as a channel to bypass them.
+
+\- Ends
+
+---
+
+### Nothing Phone (4c) With a 5,200mAh Battery Debuts in India at This Price
+*Dhruv Raghav · technology, mobile*
+
+Nothing Phone (4c) replaces the Phone (4b) as the company’s most affordable handset.
+
+[Read full article](https://www.gadgets360.com/mobiles/news/nothing-phone-4c-price-in-india-launch-sale-date-specifications-features-12520367)
+
+---
+
+### This Rs 21.40 lakh SUV accounts for 54% of Mahindra's electric car sales
+*Auto Today · general*
+
+## The Mahindra XEV 9S has emerged as the company's best-selling electric SUV, contributing more than half of its electric car sales between January and November 2026.
+
+The Mahindra XEV 9S contributed 54% to the company's electric car sales between January and November 2026.
+
+New Delhi,Dec 28, 2026 12:09 IST
+
+Mahindra has had a strong run in the electric passenger vehicle segment in 2026, with the XEV 9S emerging as its biggest sales driver. The electric SUV, which was launched in November 2025, accounted for approximately 54% of the company's electric car sales between January and November 2026.
+
+Mahindra sold 74,578 electric cars during the 11-month period, registering a 92% year-on-year increase over the 38,841 units sold between January and November 2025. The company's electric portfolio currently comprises the BE 6, XEV 9e and XEV 9S, with the latter contributing 40,267 units to the overall tally.
+
+### Mahindra XEV 9S sales performance
+
+The XEV 9S started 2026 on a relatively slow note, with 612 units sold in January. However, demand picked up considerably in the following months, with monthly sales crossing the 3,000-unit mark in February.
+
+Sales continued to gain momentum, crossing 4,000 units for the first time in June. The SUV maintained a strong run through October, when it recorded its highest monthly sales of 4,865 units. Mahindra sold 3,960 units in November.
+
+### Mahindra XEV 9S price and variants
+
+The Mahindra XEV 9S was launched in November 2025, with prices starting at Rs 20.65 lakh (ex-showroom) without the 11.2kW charger. With the charger, the entry-level variant is priced at Rs 21.40 lakh. The range-topping variant costs Rs 30.15 lakh without the charger and Rs 30.90 lakh with it.
+
+The electric SUV is available with three battery pack options: 59kWh, 70kWh and 79kWh. Depending on the variant, power output goes up to 285.5 PS, while peak torque is rated at 380Nm. The more powerful versions can accelerate from 0 to 100kph in 7 seconds, while the 59kWh variants complete the sprint in 7.7 seconds. The top speed is electronically limited to 202kph.
+
+Mahindra claims a real-world driving range of up to 500km. The XEV 9S also supports DC fast charging, with a 20–80% charge taking as little as 20 minutes, depending on the battery pack and charger capacity. Multiple levels of regenerative braking, Boost Mode and one-pedal driving are also available, alongside four drive modes: Default, Range, Race and Everyday.
+
+### Mahindra XEV 9S features
+
+One of the biggest highlights of the XEV 9S is its technology-rich cabin. It gets a coast-to-coast triple-screen arrangement comprising a digital instrument cluster, central infotainment touchscreen and a dedicated front passenger display. Rear occupants also get two additional screens, along with BYOD (Bring Your Own Device) mounting capability.
+
+The cabin features a panoramic skyroof, soft-touch materials and laminated acoustic glass. Even the entry-level variants get sliding and reclining second-row seats, an openable panoramic sunroof, wireless phone charging and multiple climate functions, including Keep Mode, Camp Mode and PawPal.
+
+Higher variants add a 16-speaker Harman Kardon audio system with Dolby Atmos, dual-zone climate control, leatherette upholstery, multi-colour ambient lighting and an AR-based VisionX head-up display. Other features include Boss Mode for the co-driver, ventilated front and second-row seats, a Lounge Desk and second-row sunshades.
+
+With 40,267 units sold in the first 11 months of 2026, the XEV 9S has established itself as the backbone of Mahindra's electric passenger vehicle portfolio. Its contribution of approximately 54% to the company's electric car sales underlines the importance of the three-row electric SUV in Mahindra's growing EV ambitions.
+
+****Subscribe to Auto Today Magazine****
+
+\- Ends
+
+---
+
+### Yes Bank shares rocket 14% in two sessions. Here’s what technical charts are suggesting - The Economic Times
+*Veer Sharma · general*
+
+Shares of Yes Bank climbed past Rs 21 on Monday, rising another 7% and extending their rally to a second consecutive session. The stock has gained 14% over the past two sessions after the private lender announced that its board would meet on December 30 to consider raising funds through equity shares or equity-linked securities, according to a stock exchange filing on Sunday.
+
+The development comes as Japan’s Sumitomo Mitsui Financial Group (SMFG) looks to acquire a controlling stake in the Indian lender.
+
+Japan's SMBC eyes driver's seat at Yes Bank with 51% holding
+
+## Buy, sell or hold Yes Bank stock?
+
+Virat Jagad, Senior Technical Analyst at Bonanza, said Yes Bank is currently trading between an ascending support trendline and a descending resistance trendline. The stock has rebounded from its rising support trendline and is trading above its long-term moving average, although it remains below its short-term moving average. Bullish momentum is improving, with the Relative Strength Index (RSI) standing at 75.64.
+
+“Immediate resistance is placed at Rs 24-25. Fresh buying can be considered on a sustained breakout above Rs 25, preferably supported by strong trading volumes, which could trigger further upside. Until then, the stock may continue to consolidate within the broader range,” he added.
+
+## Yes Bank stake
+
+ET reported on December 25 that Sumitomo Mitsui Financial Group’s banking arm, Sumitomo Mitsui Banking Corporation (SMBC), is considering raising its stake in Yes Bank to more than 51%, more than doubling its existing holding. The proposed transaction would involve an open offer to minority shareholders and require approval from the Reserve Bank of India (RBI).
+
+SMFG President and CEO Toru Nakashima said the Japanese lender was comfortable with its current investment in Yes Bank but remained open to increasing its stake, depending on available opportunities and the Indian bank's preferences, Bloomberg reported.
+
+“But if there’s an opportunity to increase our stake further - and that will also depend on what they want - we don’t necessarily see 25% as the upper limit,” Nakashima said in an interview with Bloomberg.
+
+Yes Bank's December 30 board meeting is the first formally announced step following reports of the proposed acquisition. However, the lender has not explicitly linked the fundraising proposal to SMBC's plans in its exchange filing.
+
+SMFG is looking to invest up to Rs 40,000 crore in fresh capital, apart from the payment to shareholders under the proposed open offer, ET reported, citing people familiar with the matter.
+
+Japan's SMFG confirms it is considering raising its stake in Yes Bank
+
+SMBC, Japan's second-largest bank, currently holds a 24.99% stake in Yes Bank through SMFG. The Japanese lender is expected to make an open offer to acquire an additional 26% stake from minority shareholders. If fully subscribed, the offer would take its holding to around 51%, with the payout estimated at Rs 16,078.6 crore, based on the market prices used in ET's earlier calculation.
+
+SMBC received in-principle approval from the RBI in January to establish a wholly owned subsidiary in India by converting its existing branches into a locally incorporated banking entity. The process is expected to be completed by March 2027.
+
+_Disclaimer: This article has been written by Veer Sharma, who is not a SEBI-registered Research Analyst or an Investment Adviser. Veer Sharma and his/her ‘relative(s)’ (as defined under Section 2(77) of the Companies Act, 2013) do not hold any financial interest in the companies mentioned in this article as of the date of publication. The views/recommendations mentioned in this article, wherever applicable, are those of the respective SEBI-registered Research Analyst/brokerage and have been reproduced/reported with due attribution. They should not be construed as the views or recommendations of The Economic Times Digital or the journalist. Readers are advised to consider the original research report and make their investment decisions based on their own assessment. Brokerage disclaimers_
+
+here
+
+---
+
+### From summer protests to year-end shifts: How India's political fortunes swung in 2026 - The Economic Times
+*Rishav Chatterjee · general*
+
+For much of the summer, the political narrative around Prime Minister Narendra Modi's government was one of mounting pressure. A youth-led movement over examination paper leaks brought thousands onto the streets, the Opposition escalated its 'vote chori' campaign against the Election Commission, and Parliament struggled through a session marked by repeated disruptions. An attempt to push through a major delimitation package had already failed in the Lok Sabha.
+
+By December, the picture had changed. The Bharatiya Janata Party had ended the Trinamool Congress's 15-year rule in West Bengal, retained Assam and helped the National Democratic Alliance stay in power in Puducherry. And after its initial legislative setback, the government secured parliamentary passage of a revised delimitation package, which received overwhelming support from both houses. Together, the electoral results and the legislation have reshaped the political landscape ahead of the next round of state contests and the 2029 general election.
+
+## Bengal changes the electoral map
+
+The most consequential electoral shift came in West Bengal, where the BJP won 208 of the 294 Assembly seats, ending Mamata Banerjee's three consecutive terms in office. The Trinamool Congress was reduced to 80 seats, marking a dramatic reversal from its 2021 tally of 215.
+
+Union Home Minister Amit Shah felicitates West Bengal chief minister Suvendu Adhikari after the BJP legislature party meeting, in Kolkata
+
+For the BJP, Bengal represented a breakthrough in a state where it had built a substantial electoral presence but had repeatedly failed to translate it into government. The victory extended the party's reach in eastern India and gave it control of one of the country's largest states. It also altered the political equation in a region where the Trinamool had been among the most prominent opponents of the BJP.
+
+The BJP also retained Assam, with the NDA winning 102 of the state's 126 seats, including 82 for the BJP. In Puducherry, the AINRC-led NDA secured 18 of the 30 seats and returned to power.
+
+Assam Chief Minister Himanta Biswa Sarma holds up a traditional brass Xorai while greeting supporters at a public rally
+
+The Assembly contests, however, did not produce a uniform result for the BJP and its allies. The Congress-led United Democratic Front won 99 seats in Kerala, returning to power, while Tamilaga Vettri Kazhagam, led by actor Vijay, emerged as the largest party in Tamil Nadu with 108 seats. The results underlined the continuing influence of regional parties and state-specific political calculations, even as the BJP expanded its footprint in the east.
+
+\*Tamil Nadu Chief Minister and Tamilaga Vettri Kazhagam (TVK) chief C Joseph Vijay joins hands with Congress MP and Lok Sabha LoP Rahul Gandhi
+
+  
+
+## A summer that tested the government
+
+The electoral gains followed a period of public discontent that centred on education, employment and the integrity of competitive examinations. The cancellation of NEET-UG 2026 after allegations of a question-paper leak triggered protests by students and aspirants across the country. The controversy widened into a movement demanding accountability from the examination system and the resignation of the then Education Minister Dharmendra Pradhan.
+
+The Cockroach Janta Party (CJP), a satirical online movement that emerged as a reaction to certain comments made by Chief Justice of India Surya Kant, became an organising force behind the demonstrations. While the Chief Justice subsequently clarified that his remarks referred to individuals entering professions using fraudulent degrees, and not the country's youth, a campaign had already begun taking shape.
+
+Thousands joined protests in Delhi and elsewhere, bringing wider frustrations over job opportunities, examination security and access to education into the political debate. Pradhan resigned in July after weeks of demonstrations, marking a political setback for the government**.**
+
+Activist Sonam Wangchuk, waves as he was shifted to a hospital from Jantar Mantar, in New Delhi
+
+The Opposition mounted a separate challenge over electoral rolls. Congress leader and Leader of Opposition in the Lok Sabha, Rahul Gandhi's 'vote chori' campaign targeted the Election Commission's Special Intensive Revision of voter lists, alleging irregularities in the addition and deletion of names. The controversy intensified after reports of differences within the poll panel over the exercise.
+
+Leader of Opposition in the Lok Sabha Rahul Gandhi climbs atop police barricades after being stopped by security personnel during a protest march from Parliament towards the Election Commission of India (ECI) office, demanding the resignation of Chief Election Commissioner Gyanesh Kumar
+
+The Congress and other Opposition parties demanded greater transparency and accountability, while the Election Commission defended the revision as an exercise to update electoral rolls. The issue became a recurring flashpoint through the second half of the year.
+
+## Delimitation: From parliamentary defeat to passage
+
+The government's most visible legislative setback came in April, when its first attempt to push through a delimitation-linked constitutional amendment failed to secure the special majority required in the Lok Sabha. The Constitution (131st Amendment) Bill was defeated on April 17, leaving the government short of the numbers needed to proceed with the proposed exercise.
+
+The defeat exposed the difficulty of securing support for changes to parliamentary representation, particularly amid concerns among states about the implications of population-based delimitation. Southern states had raised questions about whether states that had achieved greater population control could lose relative representation to faster-growing northern states.
+
+The government returned with a revised package in November, introducing three Bills that linked women's reservation to a fresh delimitation exercise while providing for a uniform 50% increase in the number of Lok Sabha and Assembly seats in every state and Union Territory. The revised constitutional amendment passed the Lok Sabha on December 1 by 363 votes to 166 and the Rajya Sabha on December 3 by 177 votes to 65. The three laws received presidential assent on December 12.
+
+Prime Minister Narendra Modi with women MPs following the adoption of the delimitation bill in the Lok Sabha
+
+The revised framework seeks to address the concerns around the redistribution of parliamentary representation by keeping the relative share of states in Lok Sabha seats broadly unchanged until 2051, while increasing the number of seats across states and Union Territories by 50%. It also provides the mechanism for implementing one-third reservation for women in Parliament and state legislatures. The actual redrawing of constituencies will follow through a Delimitation Commission.
+
+The passage marked a significant reversal from April's defeat and gave the government a major legislative achievement at the end of a year in which it had faced sustained political pressure. It also reopened a debate that will shape the country's electoral geography: how to expand representation while balancing population changes, federal interests and the demand for women's reservation.
+
+## The next electoral test
+
+The combination of the Bengal victory, the retention of Assam and Puducherry, and the passage of the delimitation package leaves the BJP and the NDA entering 2027 with a different political landscape from the one that followed the 2024 general election.
+
+But the gains have not erased the challenges visible during the summer. The youth protests exposed deep concerns around examination integrity and jobs; the SIR controversy kept the Election Commission under political scrutiny; and the Kerala and Tamil Nadu results showed that the BJP's electoral expansion remains uneven.
+
+Defence Minister Rajnath Singh, Uttar Pradesh Chief Minister Yogi Adityanath, Deputy CMs Keshav Prasad Maurya and Brajesh Pathak, and others, attend an appointment letter distribution ceremony
+
+The next major test comes in Uttar Pradesh, where Assembly elections are due in 2027. The state sends 80 members to the Lok Sabha, the largest contingent of any state, and will be central to the political calculations leading up to the 2029 general election.
+
+Samajwadi Party President Akhilesh Yadav is being greeted by party supporters and workers, in Ayodhya
+
+After a year in which Bengal changed hands and Parliament approved a new framework for representation, the contest in Uttar Pradesh will be watched as the next measure of how far the political shifts of 2026 can travel.
+
+---
+
+### Ohio family loses $306,000 Tennessee home to road project; judge dismisses lawsuit after demolition
+*TOI World Desk · politics*
+
+The Races bought a Pigeon Forge home in 2022, unaware officials had approved a road route. In 2024, the city condemned the property for the Westside Connector, took possession and demolished it. A state court set compensation at $490,000, far below the couple’s $3-million request. A federal judge di...
+
+[Read full article](https://timesofindia.indiatimes.com/world/us/an-ohio-family-bought-a-tennessee-house-for-306000-and-renovated-it-unaware-a-road-route-through-it-had-been-approved-nine-months-earlier-the-city-demolished-it-and-a-judge-has-now-dismissed-their-lawsuit/articleshow/137080525.cms)
+
+---
+
+### Sock Drive Ends After 10 Years: Aiden Silverton ends campaign after 20,836 items; hopes to keep helping others
+*TOI World Desk · politics*
+
+After seeing a homeless man's torn sock in Kentucky, Aiden Silverton began gathering supplies. His family matched his first $40 contribution, and neighbors soon joined. The campaign provided clothing and blankets to a soup kitchen and students. In its tenth year, it collected over 6,000 items, bring...
+
+[Read full article](https://timesofindia.indiatimes.com/world/us/at-7-a-kentucky-boy-spent-40-of-his-paper-route-money-on-socks-after-seeing-a-homeless-man-with-holes-in-his-and-10-winters-later-the-17-year-old-has-collected-more-than-20000-items-for-people-in-need/articleshow/137075595.cms)
+
+---
+
+### India asks its nationals in Bangladesh to restrict their movements & avoid areas of protests amid Hasina's homecoming - The Economic Times
+*ET Online Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print · general*
+
+India on Monday issued an advisory asking its nationals in Bangladesh, including students, to exercise caution, restrict their movements and avoid areas witnessing protests and demonstrations amid the evolving security situation. It has also advised Indian students to remain inside their hostels or campuses if the situation worsens.
+
+Catch live updates from Hasina’s homecoming here
+
+"In view of the evolving security situation in Bangladesh, all Indian nationals, including students, are advised to exercise utmost caution, restrict their movements and avoid areas where protests/demonstrations are taking place. Indian students are also advised not to leave their hostel/campus premises in the event of any deterioration in the situation."
+
+This comes as former Bangladesh prime minister Sheikh Hasina entered the immigration lounge of the Petrapole land port in Bengal on her way to her homeland, notwithstanding the death sentence she faces in her country.
+
+****Precautions to follow:****
+
+• Stay alert to your surroundings and remain vigilant, especially in areas frequented by foreigners.
+
+• Avoid crowded places and all non-essential travel, especially around campuses.
+
+• All Indian nationals are advised to keep their travel documents up to date.
+
+• Closely follow reliable local news and official advisories, and act promptly on the instructions of the local authorities.
+
+In case of any emergency, the High Commission of India, Dhaka and the Assistant High Commissions of India may be contacted on the following 24x7 helpline numbers:
+
+****High Commission of India, Dhaka****  
++880-1958383679, +880-1958383680, +880-1937400591
+
+****Assistant High Commission of India, Chittagong****  
++880-1814654799
+
+****Assistant High Commission of India, Khulna****  
++880-1812817799, +880-1321157997
+
+****Assistant High Commission of India, Rajshahi****  
++880-1708492919
+
+****Assistant High Commission of India, Sylhet****  
++880-1313076411
+
+**Hasina's holds press conference after 2 years  
+**
+
+"My heart lies in Bangladesh," said Hasina at the Petrapole land port in Bengal.
+
+Speaking to reporters before entering the Petrapole land port terminal here, in her first public appearance after 28 months, she demanded the withdrawal of the ban on her Awami League party.
+
+She accused the previous Muhammad Yunus-led interim administration of destroying her country's democratic system, unleashing violence against political opponents and preventing her return.
+
+"You may be wondering why I am going back despite knowing that I have been sentenced to death. I am doing so because my heart lies in Bangladesh. I am the daughter of a freedom fighter. How can I be happy staying away from Bangladesh?" she told reporters.
+
+The former Bangladesh prime minister said her political struggle had been aimed at uplifting people economically and claimed that her government had transformed Bangladesh into an economic powerhouse.
+
+"My fight was for the people. It was to economically uplift them. We had built the future for Bangladesh, but our political system was destroyed without any reason."
+
+Claiming that the situation in Bangladesh had deteriorated, she alleged that people were being shot, while members of the BNP and Jamaat-e-Islami were moving around with arms.
+
+"Where is the security? They are entering people's homes and raping them. People who were involved in the Liberation War (of 1971) are being killed," she alleged.
+
+Hasina also accused the Bangladesh authorities of blocking all avenues for her return and preventing her supporters from exercising their political rights.
+
+"The Bangladesh government has been seeking my extradition from India. So I decided to return. But now, when I have decided to go back, they are hatching conspiracies to stop me."
+
+Accusing the previous Yunus-led administration of undermining democratic institutions, Hasina said the interim government had levelled "false allegations" against her and her party to justify its ban.
+
+"Muhammad Yunus has destroyed the democratic institutions in the country," she said.
+
+"We aim to get the ban on the Awami League lifted. The Awami League has not committed any crime," she said. "I will return to my country, no matter what. No matter what punishment they give me, I will go back."
+
+Questioning the violence perpetrated against her party's supporters, Hasina said she was prepared, knowing well the consequences. "When I am going back despite knowing that they have given me the death sentence, why has violence been unleashed on us?" she posed.
+
+Hasina also accused the BNP of unleashing violence against innocent civilians to destabilise the country.
+
+Claiming that the people of Bangladesh were going through difficult times, Hasina alleged that the BNP-led regime had unleashed violence against innocent civilians to destabilise the country.
+
+Referring to the 2024 protests that led to her ouster, she said her government had accepted all demands raised by the protesters, but alleged that their actual intention was to destabilise her government. "We accepted all the demands in 2024, but their main intention was to overthrow the government."
+
+Hasina also targeted BNP leader Tarique Rahman (now Bangladesh's prime minister), claiming that he had given an undertaking that he would not participate in politics when he left Bangladesh.
+
+Recalling her family's ties with India, Hasina said her entire family was assassinated in 1975, following which she had to take shelter in India. "I returned to Bangladesh in the 1980s for the people of the country. Even now, I want to return to the people of Bangladesh."
+
+Hasina said she had to leave Bangladesh in 2024 but had always intended to return, adding that she believed she had a responsibility to protect the country's democratic system.
+
+Hasina fled to India in August 2024 after weeks of student-led protests ended her 15-year rule. She was sentenced to death in absentia by the International Crimes Tribunal (ICT) in November 2025 over the crackdown on protesters.
+
+Bangladesh revoked Hasina's diplomatic passport after she fled to India. Her lawyers sought fresh travel documents from the Bangladesh High Commission in New Delhi in November this year, but the request was declined.
+
+For two years now, Dhaka has been seeking Hasina's extradition from India under a bilateral treaty, while New Delhi maintains the request is being processed.
+
+Notwithstanding a death sentence Hasina faces in her country, she has vowed to cross into Bangladesh -- a move that could trigger anything from an immediate refusal of entry at the border to a standoff.
+
+Bangladesh witnessed widespread violence over the weekend, which left at least three people dead and several injured. One of the victims was a police sub-inspector who was shot dead allegedly by Awami League activists in clashes.
+
+---
+
+### Carlsberg India shares jump 3%, extends rally above IPO price; will the stock say cheers to 2027? - The Economic Times
+*Debaroti Adhikary · general*
+
+The shares of Carlsberg India jumped more than 3% on Monday, extending gains on their second day at Dalal Street following a decent market debut last week, with brokerages remaining bullish for the popular beer maker while investors get ready to welcome the new year 2027.
+
+Carlsberg India shares jumped to Rs 519.25 apiece on NSE on Monday morning, marking more than 22% rise from the IPO price of Rs 425 apiece. This comes after the stock debuted with around 20% premium at Rs 509 apiece on Thursday.
+
+The gains over the two days have added more than Rs 590 crore to the total market capitalisation of the company, pushing it closer to Rs 29,920 crore. Notably, the stock soared as much as 24% from the IPO price on its listing day, before erasing some of the gains by the end of the debut day.
+
+This comes after the Tuborg beer-maker’s Rs 3,673 crore initial public offering (IPO) saw strong investor interest during its three days of public bidding, being subscribed nearly 392 times between December 17 and December 21 at a price band of Rs 404-425 per share. The maiden issue of the company entirely comprised an offer for sale (OFS) by promoter South Asian Breweries.
+
+## Should you buy, sell or hold Carlsberg India shares?
+
+Nirmal Bang last week initiated coverage on the shares of Carlsberg India with a ‘Buy’ rating and a target price of Rs 573, implying an upside potential of 35% from the issue price of Rs 425 apiece. The domestic brokerage pointed out that the company is part of the Carlsberg Group, which has a 178-year legacy and presence across more than 120 markets, with a portfolio comprising Carlsberg, Tuborg and 1664 Blanc. This provides access to globally established brands and a strong platform in India's organised beer market.
+
+Elara Capital also has a ‘Buy’ rating on the shares of Carlsberg India with a target price of Rs 560 apiece. The domestic brokerage said that the company consistently led the beer industry in EBITDA margins since FY20, driven by its premium product mix, with Carlsberg Elephant serving as its flagship brand in the premium segment. Its lean cost structure and stronger presence in highly profitable states have also supported margins ahead of peers, it added.
+
+Carlsberg has emerged as India's second-largest brewer through disciplined market selection, capital-efficient manufacturing and strong on-ground execution, said HDFC Securities as it assigned a ‘Buy’ rating on the stock with a target price of Rs 600 apiece, implying 41% upside potential from the issue price.
+
+Choice Institutional Equities also initiated coverage on Carlsberg India with a Buy rating and a target price of Rs 560, implying 33% upside. The brokerage sees new product launches and capacity expansion driving the company's next phase of growth.
+
+_Disclaimer: This article has been written by Debaroti Adhikary, who is not a SEBI-registered Research Analyst or an Investment Adviser. Debaroti Adhikary and her ‘relative(s)’ (as defined under Section 2(77) of the Companies Act, 2013) do not hold any financial interest in the companies mentioned in this article as of the date of publication. The views/recommendations mentioned in this article, wherever applicable, are those of the respective SEBI-registered Research Analyst/brokerage and have been reproduced/reported with due attribution. They should not be construed as the views or recommendations of The Economic Times Digital or the journalist. Readers are advised to consider the original research report and make their investment decisions based on their own assessment. Brokerage disclaimers_ _here__._
+
+---
+
+### BSP names 15 more candidates for UP polls, total tally reaches 101
+*India Today News Desk · general*
+
+## BSP president Mayawati announced her party will contest the UP Assembly polls on its own and will not enter into an alliance. Elections to the 403-member Uttar Pradesh Assembly are due early next year, though the official schedule has not yet been announced.
+
+BSP president Mayawati announced her party will contest the UP Assembly polls on its own . (File Photo: ITG)
+
+Lucknow,Dec 28, 2026 11:59 IST
+
+The Bahujan Samaj Party (BSP) on Monday released its fifth list of candidates and constituency in-charges for 15 Uttar Pradesh Assembly seats, taking the number of nominees announced so far to 101 ahead of the 2027 elections, the Press Trust of India reported.
+
+BSP president Mayawati has said the party will contest the elections on its own and will not enter into an alliance with any other political party. Elections to the 403-member Uttar Pradesh Assembly are due early next year, though the official schedule has not yet been announced.
+
+According to a party statement cited by PTI, the latest list covers constituencies across 15 districts, including Azamgarh, Mau, Banda, Meerut, Muzaffarnagar, Gautam Buddh Nagar, Sitapur, Hardoi, Barabanki, Ghazipur, Jaunpur, Basti and Lucknow.
+
+The prominent names include Manish Tripathi from Atraulia in Azamgarh, Kusum Chauhan from Mau Sadar, Baldev Prasad Verma from Naraini (SC) in Banda, Atulveer Singh from Meerut, Rohit Sharma from Dadri in Gautam Buddh Nagar and Rajesh Kumar Singh from Jaunpur.
+
+The BSP has also named Rajendra Prasad Mishra from Shahabad in Hardoi, Talib Nazeer Qureshi from Kursi in Barabanki, Krishna Kumar Rajbhar, also known as Manoj Rajbhar, from Jakhanian in Ghazipur, Anil Bansal, also known as Bobby Kumar Gurjar, from Meerut Cantt and Ram Singh Pasi Pradhan from Mohanlalganj (SC) in Lucknow.
+
+The party released its fourth list of candidates and constituency in-charges for 16 Assembly seats on December 19, taking the number of nominees announced over four days to 86. It had issued three lists on December 16, 17 and 18, naming 25, 25 and 20 candidates and constituency in-charges, respectively, PTI reported.
+
+The lists announced so far include candidates from different social groups, including Dalits, Brahmins, Muslims and members of backward classes.
+
+With its fifth list, the BSP has announced nominees for 101 seats as it prepares to contest the 2027 Uttar Pradesh Assembly elections independently.
+
+\- Ends
+
+---
+
+### Two spacewalks in three days: Indian-origin astronaut fixes Space Station glitch
+*India Today Science Desk · general*
+
+## Anil Menon and Joshua Kutryk completed their second spacewalk in three days to replace a failed ISS cooling pump. The six-hour operation advanced efforts to restore the station's external thermal control system.
+
+A picture of India origin Nasa astronaut Anil Menon during a previos spacewalk. (Photo: Nasa)
+
+New Delhi,Dec 28, 2026 11:57 IST
+
+Nasa astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk have completed a second spacewalk in three days outside the International Space Station (ISS), advancing efforts to replace a failed cooling pump and restore normal operations of the station’s external thermal control system.
+
+The astronauts concluded their six-hour-and-nine-minute spacewalk after carrying out critical repair work on one of the station’s external cooling loops.
+
+The external cooling loops has unexpectedly shut down, forcing astronauts and flight controllers to power down several pieces of equipment aboard the ageing flying laboratory.
+
+The mission marked the 103rd US spacewalk and the 288th spacewalk in support of the space station’s assembly, maintenance and upgrades.
+
+The latest excursion followed an earlier spacewalk on December 24, when the astronauts encountered a stuck spool positioning device that prevented them from disconnecting some of the fluid lines attached to the failed pump module.
+
+During the latest operation, Menon and Kutryk first dismantled a pivoting lever, known as a bail handle, attached to a quick disconnect. The mechanism provides the mechanical leverage required to engage, lock or release pressurised fluid lines.
+
+With the handle removed, the astronauts freed the stuck spool positioning device, allowing them to disconnect the remaining fluid lines.
+
+The duo disconnected two of the four fluid lines and two of the five electrical connections still attached to the failed pump module before loosening the bolts securing it to the station. They then removed the faulty unit and temporarily secured it to a bracket on the station’s truss structure.
+
+> Astronauts @Astro\_Anil and @Astro\_Kutryk completed a spacewalk at 1:23 p.m. EST today continuing to replace a failed pump module on the space station. A third spacewalk to complete thermal maintenance is scheduled for no earlier than Tuesday, Dec. 29. More... https://t.co/H1o0dHTjoz— International Space Station (@Space\_Station) December 27, 2026
+
+The astronauts next prepared the replacement pump module, removing its bolts and transporting it to the port-side truss. They installed the spare in the location vacated by the failed unit, bolted it into place and connected all five electrical cables.
+
+As the astronauts returned to the Quest airlock, ground teams conducted an aliveness test, successfully performing a brief spin-up of the replacement pump’s motors.
+
+The repair is a critical step in restoring the station’s cooling capabilities. The ISS relies on external cooling loops to regulate temperatures and maintain the operating conditions required for its equipment and systems.
+
+However, the replacement is not yet fully operational. Nasa plans a third spacewalk, likely pn December 29, to complete the installation.
+
+During US spacewalk 104, astronauts will connect the four remaining fluid lines to the spare pump module, relocate the failed unit to a permanent storage platform on the station’s port truss and complete any remaining cleanup work.
+
+The latest outing was Menon’s seventh spacewalk and Kutryk’s fourth, bringing the station’s ongoing maintenance effort closer to completion.
+
+\- Ends
+
+---
+
+### India issues security advisory for nationals in Bangladesh
+*Mallika Soni · general*
+
+Indian students in Bangladesh have been asked to remain on their respective campuses if the security situation worsens.
+
+[Read full article](https://www.news18.com/india/india-issues-advisory-for-nationals-in-bangladesh-amid-evolving-security-situation-urges-caution-10485768.html)
+
+
+---
+
 ## 27 December 2026
 
 ### All about fixed income laddering
