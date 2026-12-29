@@ -1,3 +1,788 @@
+## 29 December 2026
+
+### 'If we make personal remarks, he may not like it': RLD hits back after Azam Khan targets Shami
+*Karan Manral · general*
+
+RLD general secretary Malook Nagar hit back at SP leader Azam Khan for making personal remarks about cricketer Mohammed Shami, who is now an RLD leader. Khan had questioned Shami’s ability to represent Muslims, citing his estranged wife Haseen Jahan during his remarks.
+
+[Read full article](https://timesofindia.indiatimes.com/india/if-we-make-personal-remarks-he-may-not-like-it-rld-hits-back-after-azam-khan-targets-shami/articleshow/137130862.cms)
+
+---
+
+### Perijove Covid variant: What we know about its spread, symptoms and risk
+*Ankita Upadhyay · business*
+
+The emergence of the Perijove (PJ.2.1) sub-lineage of Omicron, marked by a sudden accumulation of genetic changes in the virus, has drawn the attention of global health authorities. While the variant is spreading across countries and has several changes in its spike protein, the World Health Organization (WHO) has not found evidence so far that it causes more severe disease or poses a higher public health risk.
+
+In its risk evaluation published on November 19, 2026, WHO classified PJ.2.1 as a variant under monitoring. The assessment points to the need for continued genomic surveillance, but says the available evidence does not indicate that the variant poses an additional risk to public health compared with other currently circulating variants.
+
+## What is the Perijove variant?
+
+PJ.2.1 is a sub-lineage of the JN.1 family of Omicron. It is informally referred to as Perijove and is descended from the MC.10.1.7 lineage. The earliest available genetic sequence of the variant was collected on May 25, 2026.
+
+WHO has identified 24 amino-acid differences in its spike protein, the part of the virus that enables it to enter human cells. The emergence of the variant has been described as a “saltation event” — a sudden evolutionary leap involving substantial genetic changes.
+
+Laboratory studies indicate that PJ.2.1 binds more strongly to the human ACE2 receptor than some other circulating variants, including XFG and NB.1.8.1. However, stronger receptor binding in laboratory conditions does not, by itself, establish that a variant spreads more easily among people.
+
+## How widely has it spread?
+
+The proportion of PJ.2.1 sequences among global SARS-CoV-2 submissions increased from 1 per cent in epidemiological week 33 of 2026 to 11.6 per cent in week 41, according to WHO.
+
+As of November 8, 2026, a total of 722 sequences had been submitted from 18 countries to the GISAID database. Canada accounted for 25.7 per cent of the sequences, followed by the US at 13.8 per cent and France at 13.5 per cent.
+
+These figures reflect the proportion of submitted sequences, not the prevalence of the variant in the population. The actual spread may differ because countries vary in the extent of genomic testing and reporting.
+
+## Does it cause different symptoms?
+
+There is currently no confirmed evidence that PJ.2.1 causes a distinct set of symptoms compared with other circulating Covid-19 variants.
+
+Common symptoms of Covid-19 include fever, sore throat, cough, runny or blocked nose, headache, muscle aches and fatigue. Some people may also experience breathing difficulties, nausea or diarrhoea.
+
+Symptoms alone cannot establish whether a person is infected with PJ.2.1 or another variant. Identifying the specific lineage requires genomic sequencing.
+
+## Is it more severe or better at evading immunity?
+
+WHO has not found evidence so far that PJ.2.1 causes more severe disease. However, clinical data on hospitalisations, intensive care admissions and deaths linked specifically to the variant remain limited.
+
+The assessment also found no substantial additional antibody escape compared with contemporary variants. In one laboratory study involving plasma from 36 recipients of an LP.8.1-adapted vaccine, PJ.2.1 did not show greater antibody evasion than most of the variants tested.
+
+Another study involving 22 participants found that antibody neutralisation titres against PJ.2.1 increased 2.8-fold after vaccination with an XFG-adapted mRNA vaccine. These are laboratory findings and do not provide estimates of vaccine effectiveness in the real world.
+
+WHO has also reported no evidence that the variant reduces susceptibility to direct-acting antiviral treatments or affects the performance of existing antigen and molecular diagnostic tests.
+
+## What precautions should people take?
+
+Dr Rajesh Kumar, Director – Internal Medicine, Paras Health, Gurugram, said the emergence of a new variant should be assessed through scientific evidence, including transmission patterns, clinical outcomes and immune response, rather than triggering unnecessary alarm.
+
+“At present, it is important for people to remain informed without giving in to unnecessary panic,” he said.
+
+He advised people to maintain hand hygiene, practise respiratory etiquette and ensure adequate ventilation. Those experiencing symptoms such as fever, cough, sore throat or fatigue should seek medical advice, particularly if they belong to vulnerable groups.
+
+Older adults and people with compromised immunity or underlying health conditions should remain cautious.
+
+WHO has assessed the additional public health risk from PJ.2.1 as low globally, although it has expressed low confidence in this assessment because clinical data remain limited. It has recommended continued genomic surveillance and further research to track the variant’s evolution and understand its potential impact.
+
+Published on December 29, 2026
+
+---
+
+### Bengaluru Suburban Rail To Run Kolkata Metro-Style AC Trains, First Prototypes Due By November 2027
+*Arun Dhital · politics*
+
+Commuters on Bengaluru's upcoming suburban rail network will travel in air-conditioned three-coach trains modelled on those of the Kolkata Metro.
+
+Chennai's Integral Coach Factory (ICF), which will build them, has opened bidding for two contracts, one covering train design and the other propulsion systems.
+
+Prototypes are due in November 2027, but an industry source questioned whether that date can be met.
+
+"With the term of the design contract being 12 months, it is highly unlikely that ICF can roll out the prototype by 2027. Manufacturing and rollout need a minimum of one year from the finalisation of the design," a source was quoted as saying by _Moneycontrol_.
+
+The design consultancy is worth around Rs 52 crore. Industry sources named Medha, EC Engineering and Italy's Blue Engineering as possible contenders.
+
+Tender documents set a top operating speed of 80 kmph. Each train will seat 155 people and hold up to 1,100 under the heaviest crowding. Six- and nine-coach formations can be introduced if demand grows, and stations are being designed to handle the longest of these.
+
+The leading coach will have wheelchair spaces and cycle stands, along with foldable seats to free up room. Every coach will have eight automatic sliding doors. Dynamic route maps, LCD information screens, fire detection systems and front and rear cameras are also planned.
+
+ICF secured the Rs 1,513.75 crore order for 153 coaches in May 2026 and signed a memorandum of understanding with the project's implementing agency in September.
+
+The 25-km Mallige Line, linking Benniganahalli and Chikkabanavara, is slated to open first, with December 2028 as the target.
+
+**Please click here to add** _**Swarajya**_ **as your preferred and trusted news source on Google**
+
+---
+
+### Travel plans for 2027? Here is a list of long weekends to look forward to
+*India Today Information Desk · general*
+
+The new year brings a fresh opportunity to plan holidays, travel and time with family. For people who enjoy taking short breaks without using too many leave days, the holiday calendar plays an important role. A holiday falling on a Friday or Monday can turn an ordinary weekend into a three-day break, making it easier to plan a quick getaway.
+
+In 2027, people following a regular Monday-to-Friday work schedule can look forward to four major long weekends based on the Central Government's holiday calendar. These breaks will come in March, April, May and October, coinciding with festivals and important occasions.
+
+From a Good Friday break in March to a Diwali weekend in October, the year offers several opportunities to take a break from work. However, the actual holidays may differ depending on state government notifications, workplace policies and regional festivals. The following dates are based on the Central Government holiday calendar for Delhi and New Delhi.
+
+### MARCH 26 TO MARCH 28: GOOD FRIDAY LONG WEEKEND
+
+The first major long weekend of 2027 will arrive in March. Good Friday will be observed on March 26, which falls on a Friday. It will be followed by Saturday, March 28, and Sunday, March 28.
+
+This gives people three consecutive days off without requiring an additional leave day, provided their workplace follows a regular Saturday and Sunday holiday schedule.
+
+March will also be an important month for festival celebrations, with Holi falling on March 23 in the Central Government calendar. Those planning a longer break can consider combining the Holi and Good Friday holidays with additional leave.
+
+### APRIL 17 TO APRIL 19: MAHAVIR JAYANTI BREAK
+
+The second long weekend will fall in April. Mahavir Jayanti will be observed on Monday, April 19, 2027.
+
+Since April 17 and April 18 fall on Saturday and Sunday, respectively, people can enjoy a three-day break from April 17 to April 19.
+
+The occasion marks the birth anniversary of Lord Mahavira, the 24th Tirthankara of Jainism. People can use this break to plan a short trip or spend time with family.
+
+### MAY 15 TO MAY 17: BAKRID LONG WEEKEND
+
+May will bring another three-day break as Id-ul-Zuha, also known as Bakrid or Eid al-Adha, falls on Monday, May 17.
+
+With Saturday, May 15, and Sunday, May 16, preceding the festival, people can plan a three-day holiday without taking additional leave.
+
+Bakrid is an important festival observed by Muslims across the country. The festival is marked by prayers, family gatherings and acts of charity. Since the date of the festival can depend on moon sightings, people should check the final local holiday notifications before making travel bookings.
+
+### OCTOBER 29 TO OCTOBER 31: DIWALI WEEKEND
+
+The fourth major long weekend will arrive in October, around Diwali. The festival of lights will be celebrated on Friday, October 29, followed by Saturday, October 30, and Sunday, October 31.
+
+This will give people another opportunity to enjoy three consecutive days off. Diwali is one of India's biggest festivals and is celebrated with family gatherings, decorations, prayers and festivities.
+
+People planning to travel during this period should consider making bookings early, as the festive season generally sees increased travel demand.
+
+### OTHER IMPORTANT HOLIDAYS TO MARK IN 2027
+
+Apart from these four long weekends, several national and religious holidays will fall throughout the year. However, not all of them will create extended breaks.
+
+Here are some important dates to remember:
+
+Occasion
+
+Date
+
+Day
+
+Republic Day
+
+January 26
+
+Tuesday
+
+Eid-ul-Fitr
+
+March 10
+
+Wednesday
+
+Holi
+
+March 23
+
+Tuesday
+
+Ram Navami
+
+April 15
+
+Thursday
+
+Buddha Purnima
+
+May 20
+
+Thursday
+
+Muharram
+
+June 16
+
+Wednesday
+
+Independence Day
+
+August 15
+
+Sunday
+
+Janmashtami
+
+August 25
+
+Wednesday
+
+Gandhi Jayanti
+
+October 2
+
+Saturday
+
+Dussehra
+
+October 9
+
+Saturday
+
+Guru Nanak Jayanti
+
+November 14
+
+Sunday
+
+Christmas
+
+December 25
+
+Saturday
+
+Some festival dates may vary depending on regional observances and moon sightings.
+
+### HOW TO MAKE THE MOST LONG WEEKENDS IN 2027
+
+Planning holidays can help people save money and avoid last-minute travel arrangements. Those looking to make the most of the four long weekends can start by checking their company's leave policy and identifying dates that can be combined with existing holidays.
+
+March offers an opportunity for a particularly long break by combining Holi and Good Friday with additional leave. Similarly, people can use the April and May holidays to plan short domestic trips.
+
+However, it is important to remember that the Central Government holiday calendar does not automatically apply to every private organisation or state government office. Some states also observe additional regional festivals and public holidays.
+
+Before booking tickets or accommodation, check your organisation's official holiday list and confirm the dates applicable to your location.
+
+\- Ends
+
+---
+
+### After the GTA 6 hype, Sony quietly alerts PlayStation users that their data can train AI
+*Kazi Nasir · general*
+
+PlayStation users may need to take a closer look at Sony’s latest privacy policy. The company has updated its terms to allow the use of players' personal information to develop and train artificial intelligence (AI) and machine learning models. The bigger concern? While Sony offers several privacy controls, there does not appear to be a clear option for users to stop their personal information from being used for AI training.
+
+According to a report by gaming outlet Inven Global, Sony Interactive Entertainment (SIE) informed PlayStation users about the policy change through an email sent in late December. However, the updated policy had already taken effect on September 29, 2026. The email also said that users did not need to take any action for the changes to apply.
+
+### What personal data can Sony use to train AI?
+
+The updated privacy policy explains that Sony may use personal information to improve its services and develop new technologies. This includes “developing and training artificial intelligence and machine learning models”.
+
+But what exactly counts as personal information here? The policy covers more than your name, email address or PlayStation username. It also includes billing details, date of birth, profile information, voice and text messages, user-generated content, activity streams, reviews and information shared through surveys and beta gameplay tests.
+
+According to the report, the policy also covers information 
+
+Sony has not clearly explained which of these information categories it intends to use for AI training or how the data will be selected. That leaves users with questions about how their personal information could be used.
+
+There is also no clear AI-specific opt-out option mentioned in the updated policy. So, even if you are comfortable sharing some information to keep PlayStation services running, you may not have a separate choice to prevent its use for AI development.
+
+### Can PlayStation users opt out of data sharing?
+
+Sony does offer privacy settings that let users control some of the information they share. PlayStation accounts have two main data-sharing options: Full and Limited.
+
+The Full setting allows users to share behavioural data with Sony to help it improve and personalise their experience. The Limited option restricts sharing to information needed to operate core PlayStation features and services.
+
+Users can also turn off personalised content and request details about the personal information Sony holds about them. However, these controls do not appear to provide a direct way to opt out of AI model training.
+
+The policy change also comes amid growing questions about how gaming companies use player data to develop AI features. Sony has previously filed patents describing AI systems that could learn from gameplay behaviour and even take over controls when players get distracted. These are patent ideas, not confirmed PlayStation features.
+
+\- Ends
+
+---
+
+### Can artificial rain clean out pollution? The science behind Delhi's cloud seeding
+*India Today Science Desk · general*
+
+Delhi's latest attempt to fight air pollution has brought cloud seeding back into focus.
+
+An aircraft released 22 specialised flares into clouds over the National Capital Region on December 27 in an attempt to trigger rainfall, which officials subsequently linked to overnight showers and an improvement in air quality.
+
+A man walks near the India Gate amid rain, in New Delhi. (Photo: PTI)
+
+The marked improvement in the AQI and the overnight rainfall has prompted questions; how does cloud seeding work, and can artificial rain really help clear the toxic air hanging over cities?
+
+Cloud seeding is a weather-modification technique that involves introducing tiny particles into existing clouds to encourage precipitation.
+
+It, however, does not create clouds or manufacture rain from clear skies. Instead, it attempts to accelerate natural processes that turn moisture already present in clouds into raindrops or ice crystals.
+
+An aircraft fires flares during cloud-seeding trial, in New Delhi. (Photo: PTI)
+
+### HOW DOES CLOUD SEEDING WORK?
+
+Clouds contain tiny water droplets that need to combine and grow before they become heavy enough to fall as rain. What cloud seeding does is introduce particles that help this process along, helping bring the rain quicker.
+
+> Claims and counterclaims have emerged over Delhi’s cloud-seeding experiment, with the Delhi government attributing the morning showers to cloud seeding, while the IMD says the rainfall was caused by a Western Disturbance. India Today's @Sonal\_MK with more details. #ITVIdeo #Delhi #CouldSeeding @anjalipandey06— IndiaToday (@IndiaToday) December 29, 2026
+
+To create rain in the skies, there are two commonly used approaches: hygroscopic and glaciogenic seeding.
+
+Hygroscopic seeding uses materials, generally salts, that attract moisture and encourage smaller water droplets to collide and merge into larger ones. As these droplets grow, they can eventually become heavy enough to fall as rain.
+
+On the other hand, glaciogenic seeding targets colder clouds containing supercooled water droplets.
+
+Materials such as silver iodide encourage ice crystals to form. These crystals grow by collecting surrounding moisture and can eventually fall as snow or rain, depending on atmospheric conditions.
+
+An infographic illustrates how cloud seeding works. (Photo: India Today)
+
+### HOW DID DELHI DO CLOUD SEEDING?
+
+Delhi combined both these approaches on December 27, when a Super King Air B200 aircraft conducted the ninth cloud-seeding sortie under Delhi's Pollution Mitigation Programme.
+
+The aircraft completed 12 releases over 97 minutes, successfully deploying 22 flares across several locations in Delhi-NCR.
+
+These flares comprised 12 hygroscopic and 10 glaciogenic flares.
+
+Rainfall followed overnight and Delhi's AQI subsequently improved to 165 at 9 am on December 29, compared with 326 on December 27.
+
+However, the India Meteorological Department (IMD) attributed the showers to an active western disturbance.
+
+> #WATCH | Delhi: Rain lashes parts of the national capital; visuals from Terminal 3 of IGI Airport. (Visuals shot at 6:30 am) https://t.co/QTMo9QQUje— ANI (@ANI) December 28, 2026
+
+### CAN ARTIFICIAL RAIN CLEAN THE AIR?
+
+Regardless of the reason, rainfall played its role in improving the air.
+
+Rainfall can temporarily reduce pollution through a process called wet deposition. As raindrops fall, they capture suspended particles, including PM2.5 and PM10, and carry them towards the ground. Stronger winds can also help disperse pollutants.
+
+China has used cloud seeding extensively, including in efforts to increase rainfall in pollution-affected regions.
+
+Delhi, however, has struggled to demonstrate similar results.
+
+> #WATCH | Today, a trial seeding flight was done from IIT Kanpur to Delhi via Meerut, Khekra, Burari, Sadakpur, Bhojpur, Aligarh, and back to IIT Kanpur, in which cloud seeding flares were fired between Khekra and Burari and over the Badli area using pyro techniques. This flight was the proving flight for checking the capabilities for cloud seeding, the readiness and endurance of the aircraft, the capability assessment of the cloud seeding fitments and flares, and coordination among all involved agencies: Delhi Minister Manjinder Singh Sirsa Source: Office of Manjinder Singh Sirsa— ANI (@ANI) October 23, 2025
+
+The capital's October 2025 trials with IIT Kanpur failed to produce significant rainfall.
+
+The World Meteorological Organisation (WMO) cautions that cloud-seeding outcomes depend heavily on cloud characteristics and atmospheric conditions.
+
+While it may offer temporary relief, it cannot replace sustained efforts to control pollution at its source.
+
+\- Ends
+
+---
+
+### FarEye Technologies IPO: Company files draft papers with SEBI for offer for sale
+*PTI · business*
+
+FarEye Technologies, backed by Microsoft, Elevation Capital and DHL, has filed draft papers with Sebi for an IPO comprising an offer for sale of 4.82 crore shares.
+
+FarEye Technologies Ltd, a delivery management software platform backed by Microsoft, Elevation Capital and DHL, has filed draft papers with markets regulator SEBI for an initial public offering (IPO).
+
+The proposed IPO is entirely an offer for sale (OFS) of 4.82 crore equity shares by promoters and existing shareholders, according to the draft red herring prospectus (DRHP) filed on Monday.
+
+The selling shareholders include the company's promoters, along with investor shareholders TCV Luxco Fareye S.Ã r.l., Elevation Capital V Ltd, 23i Pvt Ltd, Eight Roads Ventures India III LLP, The Fundamentum Partnership Fund I, Microsoft Corporation and DF International Partners II LLC.
+
+The share sale will provide an opportunity to selling shareholders to monetise their investment, while FarEye will not receive any proceeds from the IPO.
+
+## Cloud-based delivery management platform
+
+Incorporated in 2009, Noida-based FarEye is a global enterprise software company that provides cloud-based delivery management solutions through a software-as-a-service (SaaS) platform.
+
+Its technology enables businesses to manage the entire delivery lifecycle, from order placement and delivery planning to routing, tracking, customer communication and returns.
+
+For the year ended March 31, 2026, FarEye's platform powered more than 1.95 billion delivery transactions across business-to-consumer, direct-to-consumer, business-to-business and retail and wholesale channels.
+
+## Returns to profit in June quarter
+
+During the June 2026 quarter, the company reported a profit after tax of Rs 2.78 crore against a loss of Rs 10.64 crore. Its revenue from operations rose 27 per cent to Rs 74.24 crore in the three months ended June 2026 from Rs 58.5 crore year-earlier.
+
+As of June 30, 2026, the company had 145 active customers, with its platform operational across 64 countries. Its customer base includes Blue Dart Express Ltd, Amway India Enterprises Pvt Ltd and Electrolux Consumer Products Inc.
+
+## Global delivery software market expands
+
+According to an industry report by 1Lattice cited in the DRHP, the global enterprise cloud delivery management software market expanded to USD 2.8 billion in 2025 from USD 0.6 billion in 2019, registering a CAGR of 29 per cent. The market is projected to reach USD 5.9 billion by 2030.
+
+The report highlighted that last-mile delivery accounts for 41 per cent of overall supply chain costs, while failed deliveries can more than double last-mile expenses due to the need for repeat delivery attempts.
+
+ICICI Securities, Motilal Oswal Investment Advisors and SBI Capital Markets are the book-running lead managers to the issue.
+
+Published on December 29, 2026
+
+---
+
+### 2 killed as SUV tumbles down icy Himachal road, dashcam captures deadly incident
+*India Today News Desk · general*
+
+Two tourists were killed and two others injured after an SUV skidded on an icy road and plunged down a slope in Himachal Pradesh's Kinnaur district. The horrific accident was caught on the dashcam of a car that was following the SUV. The chilling visuals showed the car making its way up the slope before losing control, swerving towards the crash barriers and plunging downhill.
+
+The crash occurred amid heavy snowfall in Kinnaur's higher reaches, where slippery roads have disrupted traffic and left several tourists stranded. The occupants of the SUV -- a Mahindra Scoprio -- included two couples and the crash killed one of them, according to Chandigarh-based off-roader and social media personality Rattan Dhillon, who shared the dashcam footage of the crash shot on his friend's car.
+
+> A heartbreaking incident captured on my friend’s dashcam. The Scorpio involved is known to us. Four people two couples were inside the vehicle. One couple tragically lost their lives on the spot, while the other couple remains in critical condition. Their families are still trying to reach Malling Nallah. From what we know, the vehicle was running on stock tyres without snow chains, and excessive speed on icy roads made it impossible to maintain control. I sincerely hope this video serves as a lesson to others before another family has to endure such an unimaginable loss. Stay safe!!— Rattan Dhillon (@ShivrattanDhil1) December 29, 2026
+
+Dhillon pointed out that, according to initial information available to him, the Scorpio was travelling without any specialised tyre equipment meant for icy roads.
+
+A second video, recorded on a phone by a bystander, captures the vehicle flipping over repeatedly as it hurtles down the slope, before coming to a stop.
+
+Meanwhile, dozens of vehicles and tourists were stranded in the area as snowfall continued in the upper reaches. Local residents stepped in to help move stranded tourists to safer locations.
+
+### SNOWFALL DISRUPTS LIFE ACROSS HIMACHAL
+
+The snowfall has severely affected normal life across Himachal, with roads becoming slippery and traffic movement disrupted. Electricity and drinking water supplies have also been hit in several areas, while temperatures have fallen below zero.
+
+Residents said the weather conditions had made it difficult to manage even basic daily needs and urged the state government and district administration to restore road connectivity and essential services.
+
+According to the State Emergency Operations Centre, at least 201 roads, including two national highways, were blocked across Himachal Pradesh on Monday.
+
+Lahaul-Spiti accounted for 154 blocked roads, while 31 were in Chamba. Six roads were blocked in Kullu, four in Mandi, two in Una and one each in Shimla and Sirmaur.
+
+The Meteorological Department had issued an orange alert for heavy snowfall in Chamba, Kullu, Kinnaur and Lahaul-Spiti on Monday. It also warned of dense fog and cold wave conditions in Una, Bilaspur, Hamirpur and Mandi till January 1.
+
+Several educational institutions in parts of Chamba and Lahaul-Spiti remained closed. The weather department has forecast a wet spell in the state till December 31.
+
+\- Ends
+
+---
+
+### What Phuket's 7-year transformation taught Zerodha's Nithin Kamath about Goa tourism
+*India Today Trending Desk · general*
+
+## Nithin Kamath criticised Phuket's growing crowds, traffic and relentless construction after a recent visit. His post highlighted the trade-off between tourism income, local quality of life and preservation.
+
+Nithin Kamath shared a post about Phuket. (Photos: Nithin Kamath/X)
+
+New Delhi,Dec 29, 2026 12:27 IST
+
+A destination that once offered quiet island roads and a slower pace of life is now leaving Zerodha founder Nithin Kamath questioning whether he wants to return.
+
+After a recent visit to Thailand’s Phuket, Kamath has expressed disappointment over the island's rapid transformation, pointing to relentless construction, growing crowds and worsening traffic that he believes have taken away much of its charm.
+
+Sharing his experience on social media, Kamath said he had spent the last few days riding around Phuket on a two-wheeler and was taken aback by several things.
+
+“I've been visiting regularly for the last 7 years, and Phuket has changed dramatically, and not for the better. The crowds have grown, the traffic has increased, and there's relentless construction everywhere,” he wrote.
+
+Describing the island's transformation, Kamath said what was once a “quaint and peaceful island” had become another chaotic tourist destination. The experience was disappointing enough for him to say he did not think he would visit again.
+
+His post also questioned the larger idea of development that prioritises expansion and attracting more visitors, sometimes at the cost of what makes a place appealing in the first place.
+
+“We humans have this insatiable desire to grow and build, and in the process we end up destroying all the things that are beautiful and worth preserving,” he wrote, adding that building more was not necessarily a good thing.
+
+Kamath also brought Goa into the conversation, amid discussions about the Indian holiday destination losing tourists to Phuket.
+
+He questioned whether fewer visitors were necessarily a bad thing if it meant preserving local quality of life and the character of a place. At the same time, he acknowledged that a drop in tourist numbers could affect the livelihoods of people dependent on the industry.
+
+**See the post here:**
+
+> I've been riding around Phuket on a two-wheeler for the last few days, and I'm shocked by the sheer amount of construction here. I've been visiting regularly for the last 7 years, and Phuket has changed dramatically, and not for the better. The crowds have grown, the traffic has increased, and there's relentless construction everywhere. What was once a quaint and peaceful island has turned into another chaotic tourist destination. I don't think I'll visit again. We humans have this insatiable desire to grow and build, and in the process we end up destroying all the things that are beautiful and worth preserving. Growing and building new things isn't always a good thing. A lot of people are talking about how Goa is losing out to Phuket. But having seen Phuket, I don't know, maybe losing some of the crowd isn't really a bad thing for the local quality of life, or for preserving the place. And yes, I'm well aware that fewer tourists means less income for a lot of people. But think about the trade-off here. If you end up ruining everything while trying to attract more people, what's the whole point of it? And I understand there's a whole lot of hypocrisy in me saying this, considering I'm part of the very same problem. But it's been running on my mind for the last few days.— Nithin Kamath (@Nithin0dha) December 28, 2026
+
+He also admitted that he was part of the very problem he was questioning, calling out the hypocrisy in his own argument.
+
+The post has garnered over 164k views and prompted discussions about overtourism and unchecked construction.
+
+Several users shared similar experiences of congestion at popular tourist destinations, with some pointing to places where even covering a distance of two kilometres by car can take more than 26 minutes.
+
+\- Ends
+
+---
+
+### HDFC Bank shares falls, annual streak at risk
+*BL Mumbai Bureau · business*
+
+HDFC Bank shares fell 0.71 per cent to ₹851.50 at noon on Tuesday on the National Stock Exchange (NSE), down ₹6.05 from the previous close of ₹857.55.
+
+The stock opened higher at ₹861.40 and touched ₹862.80 before slipping to a low of ₹850.60. About 93.72 lakh shares worth ₹803.49 crore had been traded.
+
+Sell orders made up 71.70 per cent of pending quantity. The session coincides with the expiry of December futures and options contracts.
+
+With two trading days left in 2026, the stock is down 14.17 per cent for the year, compared with a 3.31 per cent fall in the Nifty 50. The lender is on track to end a 12-year run of positive annual returns. Reports attributed the year’s pressure to investor caution over leadership transition, governance concerns and business outlook.
+
+Over one week, the shares have lost 1.62 per cent, against the Nifty’s 0.73 per cent decline. Over one month, however, their 0.76 per cent fall is smaller than the index’s 1.28 per cent drop.
+
+The stock is about 15 per cent below its 52-week high of ₹1,006.40, recorded on January 5, and 27 per cent above its low of ₹669.20 on October 28.
+
+Technical commentary on the Bank Nifty places immediate support at 63,000 and resistance at 63,500.
+
+HDFC Bank’s market capitalisation stood at ₹13.14 lakh crore, with a price-to-earnings ratio of 16.53.
+
+Published on December 29, 2026
+
+---
+
+### Isro has 99 backlog vacancies, Centre says special recruitment drives underway
+*India Today Education Desk · general*
+
+The Indian Space Research Organisation (ISRO) has 99 backlog vacancies in reserved category posts, the government has informed the Lok Sabha, adding that steps have been initiated to fill the vacant positions through special recruitment drives.
+
+In a written reply to Unstarred Question No. 615, raised by Shri Raja A. on December 23, 2026, Minister of State in the Ministry of Personnel, Public Grievances and Pensions and the Prime Minister's Office, Dr Jitendra Singh, said that the Department of Space had sensitised ISRO centres and units to fill backlog vacancies for Scheduled Castes (SCs), Scheduled Tribes (STs) and Other Backward Classes (OBCs) on a priority basis.
+
+According to the reply, the Department currently has 99 backlog vacancies in reserved categories. Of these, the written and skill tests for filling 32 vacancies in administrative areas have already been completed, and the preparation of panels is underway.
+
+### ISRO STAFF STRENGTH: SANCTIONED VS EXISTING
+
+The government also shared details of sanctioned and existing staff strength in the Department of Space and ISRO.
+
+In the Scientific and Technical (S&T) cadre, the sanctioned strength stands at 14,680, while 13,111 personnel are currently in position.
+
+In the administrative cadre, which includes the Department of Space, ISRO, autonomous bodies and Central Public Sector Enterprises (CPSEs), the sanctioned strength is 4,359, against an existing staff strength of 3,162.
+
+The reply further stated that against a total sanctioned reserved quota of 4,412 posts, 3,595 are currently occupied.
+
+### SPECIAL RECRUITMENT DRIVES TO ADDRESS BACKLOG
+
+The Department said ISRO centres and units have been directed to prioritise filling reserved backlog vacancies in accordance with Government of India and Department of Personnel and Training (DoPT) guidelines.
+
+Special recruitment drives have been undertaken by ISRO units to fill reserved posts, with further action initiated to fill the remaining backlog vacancies.
+
+### NO FIXED DEADLINE FOR FILLING VACANCIES
+
+Asked when all reserved category posts would be filled, the government did not provide a specific timeline.
+
+The Department of Space said it would endeavour to fill all vacancies, including those under reserved quotas, at the earliest.
+
+\- Ends
+
+---
+
+### Mahindra Beacon to offer soft-close doors, frameless windows, debut on January 11
+*Auto Today · general*
+
+Mahindra's upcoming flagship electric SUV, the Beacon, will feature soft-close doors and frameless windows for both front and rear occupants. The latest teaser released by the automaker offers a closer look at these premium additions, giving the SUV a more upmarket appeal ahead of its scheduled debut on January 11, 2027.
+
+### Mahindra Beacon gets soft-close doors
+
+One of the key highlights of the latest teaser is the Beacon's electrically operated soft-close door mechanism. Unlike conventional car doors, which need to be pushed firmly to engage the latch completely, this system takes care of the final movement automatically. Once the door reaches the first stage of the latch, an electric mechanism pulls it in until it shuts completely and sits flush with the body.
+
+The teaser demonstrates this operation, showing the gap between the door and the adjoining body panel gradually narrowing as the mechanism draws the door in. The feature allows occupants to close the doors without applying much force, adding an element of convenience generally associated with luxury vehicles.
+
+While soft-close doors are not entirely new to the premium car segment, their inclusion in the Beacon is noteworthy.
+
+The teaser also confirms frameless windows for both rows of doors. With the doors open and the glass rolled up, the exposed upper edges of the windows are clearly visible. The glass retracts into the doors when rolled down, leaving the upper door section without a conventional frame. This treatment lends the SUV a cleaner and more contemporary side profile.
+
+### Mahindra Beacon exterior design
+
+Beyond these features, the latest visuals offer another look at the Beacon's exterior styling. The SUV gets rectangular, body-coloured pop-out door handles that sit flush with the body when not in use. Digital outside rear-view mirrors replace conventional ORVMs, while a large glass roof adds to its premium appearance.
+
+At the front, the Beacon features an upright design with a muscular bonnet and prominent creases. A glossy black panel connects the slim headlamp units, while vertically extending C-shaped LED daytime running lamps form its distinctive lighting signature. An illuminated Mahindra Electric Origin logo is positioned on the body-coloured front panel. The lower bumper features substantial black inserts and a contrasting silver-finished section.
+
+The side profile is characterised by large dual-tone alloy wheels, pronounced wheel arches, black body cladding and sculpted door panels. The frameless windows and flush-fitting handles further contribute to the uncluttered appearance.
+
+At the rear, individual chrome-finished letters spelling out BEACON are positioned across the sculpted tailgate. Slim horizontal LED elements extend towards the centre, while vertical light strips run along the outer edges. Horizontal slats around the rear quarter glass and a prominent roof spoiler complete the design.
+
+### Mahindra Beacon interior and features
+
+Measuring over 4.7 metres in length, the Beacon will sit above the XEV 9S and become Mahindra's most premium electric SUV. It will be the fourth model in the brand's Electric Origin portfolio, alongside the BE 6, XEV 9e and XEV 9S.
+
+The electric SUV will be underpinned by Mahindra's INGLO architecture and is expected to feature a three-row, seven-seat configuration. Its relatively upright proportions and extended roofline suggest a greater emphasis on passenger space and practicality compared to the coupe-inspired BE 6.
+
+Spy images of test vehicles have offered an early glimpse of the cabin. The expected layout includes a three-screen dashboard, comprising a digital instrument cluster, a central infotainment touchscreen and a separate display for the front passenger. A floating centre console, minimalist dashboard layout and Mahindra's two-spoke steering wheel with the Infinity logo are also expected.
+
+On the equipment front, the Beacon could feature Level 2+ ADAS, a head-up display, a 360-degree camera system, automated parking assistance and a powered tailgate. However, Mahindra is yet to confirm the final equipment list.
+
+### Mahindra Beacon battery and powertrain details
+
+The powertrain specifications remain under wraps. The Beacon is expected to borrow the 59kWh and 79kWh battery packs offered with the BE 6.
+
+Rear-wheel-drive and dual-motor all-wheel-drive configurations are also possibilities. However, the final driving range figures could differ from those of the BE 6, considering the Beacon's larger dimensions and additional seating capacity.
+
+Mahindra says the Beacon name draws inspiration from a guiding light, reflecting the direction it intends to take with its electric vehicle portfolio. With its three-row layout, conventional SUV proportions and premium features, the Beacon is expected to target buyers looking for a spacious and technology-rich electric SUV. More details, including its specifications, battery options and variant-wise equipment will emerge at its debut on January 11, 2027.
+
+****Subscribe to Auto Today Magazine****
+
+\- Ends
+
+---
+
+### After Hasina's failed bid to return to Bangladesh, trade resumes at South Bengal's border land ports
+*PTI · business*
+
+A Border Security Force (BSF) official crosses a checkpoint terminal for trucks to be inspected before departing from India at the India-Bangladesh international border of Petrapole (file photo) | Photo Credit: REUTERS/SAHIBA CHAWDHARY
+
+Trade resumed at the Petrapole and Ghojadanga land ports in West Bengal's North 24 Parganas district on Tuesday, a day after ousted Bangladeshi prime minister Sheikh Hasina's failed attempt to return to her country through Petrapole, an official said.
+
+Goods transport has been disrupted in the two South Bengal facilities amid tension over Hasina's attempt to return since Sunday.
+
+Cargo movement at Petrapole began at 8.30 am, Land Port Authority Manager Kamlesh Saini told PTI, confirming that trucks were moving across the border.
+
+The passenger movement process also resumed shortly before 11 am, though no passenger had been cleared to cross over to the zero point till then.
+
+An official said Benapole, the Bangladeshi side of the land port, is awaiting approval from higher authorities to accept passenger movement.
+
+Kartik Chakraborty, secretary of the Petrapole Clearing Agents Association, said goods transport was proceeding normally and had not been affected by a drivers' strike announced for Tuesday.
+
+Chakraborty said around 600-700 trucks had remained stranded at the border after Benapole suspended operations on Sunday and Monday amid the political developments surrounding Hasina's attempted entry into the country.
+
+Many of the stranded trucks are carrying perishable goods, which need to be transported across the border at the earliest, officials said.
+
+At Ghojadanga, another key land port in the district, clearing staff association representative Joydeb Sarkar also confirmed that goods movement has resumed.
+
+At its counterpart, Bhomra land port in Bangladesh, the clearing agents denied accepting goods from the other side of the international border on Monday.
+
+The resumption is expected to provide relief to transporters and exporters whose consignments were held up during the closure.
+
+Published on December 29, 2026
+
+---
+
+### Central government releases ₹3,300 crore more for Chennai Metro Phase 2 to fast-track 2028 completion target
+*Swarajya News Staff · politics*
+
+The Central Government has released an additional ₹3,300 crore for the Chennai Metro Rail Phase 2 project since August 2025, bringing the total disbursement to **₹14,545. 91 crore** since the project was formally sanctioned in October 2024. The fresh tranche accelerates one of India's most ambitious urban transit expansions, covering 118. 9 km across three new corridors in the Tamil Nadu capital.
+
+The scale of central funding marks a dramatic reversal from the funding impasse that plagued the project for years. As recently as September 2024, Tamil Nadu Finance Minister Thangam Thennarasu urged the Centre to release its share, stating that not a single rupee had been disbursed. The Union Cabinet's decision in October 2024 to approve the project as a central sector initiative unlocked the funding pipeline entirely, restructuring the project as a 50:50 joint venture between the Union and Tamil Nadu governments.
+
+The Centre had already disbursed ₹8,219. 57 crore by August 2025 — comprising ₹5,219. 57 crore in FY2024–25 and ₹3,000 crore in the first tranche of FY2025–26. The latest release of approximately ₹3,300 crore since then brings the cumulative total to ₹14,545. 91 crore, as confirmed in a Ministry of Housing and Urban Affairs response in Parliament. For FY2025–26 alone, **₹8,445. 80 crore** has been allocated — the highest for any metro project in India this year.
+
+Construction progress has responded to the sustained funding. Chennai Metro Rail Limited (CMRL), the implementing agency, reported physical progress of 54. 62%, up from 44. 33% reported in August 2025. The three corridors — Madhavaram to SIPCOT (Corridor 3, 45. 8 km), Light House to Poonamallee Bypass (Corridor 4, 26. 1 km), and Madhavaram to Sholinganallur (Corridor 5, 47 km) — are being executed simultaneously, with civil work on underground stretches and elevated viaducts advancing at pace.
+
+The **₹63,246 crore** project is funded through a mix of central and state equity and multilateral loans, with the Centre financing approximately 65 per cent of the total cost. Once Phase 2 becomes fully operational, Chennai will have a total metro network of 173 km, connecting the city's northern and southern extremities and linking densely populated suburbs to central commercial hubs. Full commissioning is targeted for 2028–29, with partial sections expected to open earlier.
+
+---
+
+### Policies put electronics sector in top gear in 2026, exports to cross $60 billion by FY27-end
+*PTI · business*
+
+The Indian electronics sector shifted gears in 2026 from assembly to value-driven manufacturing, with stronger government support, and is accelerating towards crossing USD 60 billion in exports during the current fiscal year, according to industry and government sources.
+
+According to the electronics components makers' body Elcina, total electronics exports have reached $45.59 billion in the first eight months of the current fiscal year -- almost 94 per cent of the total exports of $48 billion recorded in the full fiscal year of 2026.
+
+"If 2026 was the year of approvals, 2027 should be the year of execution. Electronic goods exports were $45.59 billion in April-November 2026, up 46.65 per cent year-on-year, becoming the third-largest export segment," Elcina Secretary General Rajoo Goel told PTI.
+
+While smartphones continue to be the poster boy of electronics production in India, the rest of the segment is also catching up fast.
+
+"We expect electronics exports to cross $60 billion this fiscal year at conservative estimates," a government official said.
+
+Of the total exports in the current fiscal year, mobile phone exports from the country have accounted for $20 billion till October -- about 70 per cent of $29.5 billion exports recorded in FY26 and the rest is non-smartphone based export.
+
+Electronics production reached about ₹13.11 lakh crore in FY26, up 15.8 per cent from ₹11.32 lakh crore.
+
+Goel said the conversation "is no longer only about how many devices we make, but how much of what goes inside them that we design and make in India."
+
+"It was the year policy attention moved decisively from assembling products to building components, semiconductors, design and the supply chain behind them," he said.
+
+The government's strong intent to push electronics production with greater value addition was seen starting from the 2026-27 Union Budget.
+
+The Budget raised the Electronics Component Manufacturing Scheme (ECMS) outlay from ₹22,900 crore to ₹40,000 crore, in an unprecedented move by the government.
+
+In July, the Cabinet approved design and made in India chip-focussed scheme Semicon 2.0 with an outlay of ₹1.27 lakh crore, about $14 billion, and the Mobile Phone Manufacturing Scheme (MPMS) with ₹62,500 crore, about $7 billion.
+
+Goel said states added their own support. Andhra Pradesh amended its semiconductor policy in November and Gujarat launched Semiconductor Policy 2.0 on December 21.
+
+ECMS approvals reached 118 projects in November, covering 34 products in 16 states, with about ₹77,000 crore of investment.
+
+Five out of 12 units under Indian Semicon Mission commenced production as of September.
+
+The year saw the commencement of commercial production at semiconductor units of Micron (Sanand), Kaynes, CG Semi, CDIL Semiconductor (Mohali) and Suchi Semicon (Surat). Almost the entire production at these units are meant for export.
+
+The International Semiconductor Industry Group (ISIG) General Manager India and Head of Power Semiconductor Shalu Agarwal said India is at an important inflection point in its semiconductor journey.
+
+"What began as a strategic ambition supported by government incentives and investment commitments is progressing towards manufacturing, technology development and ecosystem creation. India's semiconductor market is estimated at approximately USD 62-64 billion in 2026, with the potential to reach USD 200 billion by 2035," she said.
+
+Agarwal said growth in AI and data centres, electric vehicles, and automotive electronics, renewable energy, industrial automation, telecom and consumer electronics will drive demand for processors, memory, connectivity devices and power semiconductors.
+
+Indian Electronics and Semiconductor Association President Ashok Chandak said Micron's Sanand facility has also started exporting India-assembled memory products, putting India on the global semiconductor manufacturing map of making complex chips.
+
+He said the first phase of the India Semiconductor Mission has attracted committed investments of about Rs 1.64 lakh crore (about USD 19 billion) across approved projects.
+
+"The Rs 1.275 lakh crore (about USD 14 billion) Semicon 2.0 programme, approved in 2026, provides further momentum by expanding the focus to semiconductor design, equipment, materials, research and development, manufacturing, and talent development," Chandal said.
+
+According to Elcina, successful implementation of the ECMS, Semicon 2.0 projects over the next 2-3 years will by itself enhance domestic value addition from 10-15 per cent to more than 30 per cent, giving great resilience to the ESDM (electronics system design and manufacturing) sector.
+
+He said 2026 was a landmark year for India's trade agreements, though they are at different stages.
+
+These include Oman CEPA from June 1, UK CETA from July 15, and the New Zealand FTA from October 20. The Oman and UK agreements were signed in 2025; New Zealand was signed in April 2026.
+
+The India-EU FTA on December 16, expected to take effect in 2027, is the mother of all FTAs with potential to enhance India's exports to EU by $75 billion in next five years and preferential market access on 96.8 to 97 per cent of EU tariff lines, Goel said.
+
+Negotiations concluded for India-Canada CEPA on December 12, with signing targeted in 2027 and significant achievement was substantial conclusion of the India-US Interim Bilateral Trade Agreement, announced in mid-December.
+
+"These agreements can widen export markets and support trusted supply chains. The benefit to electronics will depend on product-level tariffs, rules of origin and standards," Goel said.
+
+Besides trade agreements, the Indian electronics factory shop floor got the taste of geopolitics as it looked to deepen value addition.
+
+Tight memory chip supply driven by AI demand raised costs, the West Asia conflict, and China's export controls created uncertainty.
+
+"AI data-centre demand diverted global capacity towards high-end memory. By April, some Indian manufacturers were reported to be cutting output by 10-20 per cent and the pressure on prices continued through the year. Smaller manufacturers have the least room to absorb such shocks," Goel said.
+
+He said 2026 showed that supply security is now as important as cost.
+
+"Geopolitical tensions, trade restrictions and rapidly increasing demand from AI infrastructure have created significant pressure on semiconductor and memory availability, driving up component costs.
+
+"This highlights the importance of supplier diversification, strategic procurement partnerships, product design optimisation and domestic component manufacturing," GX Group CEO and Founder Paritosh Prajapati said.
+
+He said 2027 should be a year of execution, translating policy commitments into operational manufacturing capabilities.
+
+"We see significant opportunities in fibre broadband, 5G, AI data centres, optical communication and photonics. India should not simply be in a race to become the world's largest manufacturing hub," Prajapati said.
+
+The West Asia conflict disrupted shipping and raised logistics and input risks. China's export control and supply chain measures raised concern over access to machinery, inputs and rare-earth materials.
+
+Published on December 29, 2026
+
+---
+
+### Parliament Told 18 UDAN Airports Have Zero Scheduled Flights — Uttar Pradesh Alone Accounts For Six Idle Terminals
+*Arjun Brij · politics*
+
+India's flagship regional aviation programme is facing sharp scrutiny after the government disclosed to Parliament that 18 airports built and operationalised under the Regional Connectivity Scheme (RCS)-UDAN currently have no scheduled flight operations.
+
+At the same time, 191 routes have been discontinued following the expiry of their three-year Viability Gap Funding (VGF) support. The Ministry of Civil Aviation made the admission in a written reply to the Rajya Sabha on 28 December.
+
+The figures land heavily when set against the public money spent. Government data shows that Rs 707.91 crore was spent developing 16 of the 18 silent airports, with no expenditure figures provided for Jamshedpur in Jharkhand and Shivamogga in Karnataka.
+
+Sikkim's Pakyong Airport attracted the highest single outlay at Rs 178.75 crore, followed by Kushinagar in Uttar Pradesh at Rs 108.22 crore and Rupsi in Assam at Rs 88.79 crore.
+
+Uttar Pradesh alone accounts for six of the grounded airports — Kushinagar, Aligarh, Azamgarh, Chitrakoot, Shravasti and Moradabad.
+
+Minister of State for Civil Aviation Murlidhar Mohol cited multiple factors for the 191 discontinued routes: aircraft grounding caused by supply-chain disruptions, the full closure of certain airline operations, aviation turbine fuel prices elevated by geopolitical pressures, and low passenger demand on specific corridors.
+
+Of the 693 routes that have been operationalised under UDAN since its launch in October 2016, only 322 are currently active. Across the life of the scheme, 174 lakh passengers have flown on 3.74 lakh flights.
+
+The government has not closed the door on the dormant airports. Mohol confirmed that all 18 airports qualify as unserved or underserved and are eligible for consideration in the ongoing UDAN 6.0 bidding round, with airlines able to submit proposals for reactivation.
+
+Airlines that join the next round will benefit from reduced charges on landing, parking and navigation to lower the cost of operating thin routes.
+
+The disclosures come as the Union Cabinet has approved a modified UDAN scheme running from 2026-27 to 2035-36 with a total outlay of Rs 28,840 crore, targeting 120 new destinations and four crore additional passengers over ten years.
+
+The revised programme also earmarks Rs 12,159 crore to develop 100 airports from existing unserved airstrips and Rs 10,043 crore in fresh VGF support for airlines.
+
+**Please click here to add** _**Swarajya**_ **as your preferred and trusted news source on Google**
+
+---
+
+### 8th Pay Commission fitment factor: Level 10 employees may get ₹35,000 HRA; check calculations - 8th Pay Commission: Can Level 8 employees get up to ₹30,000 in HRA?
+*ET Online · finance*
+
+Dec 29, 2026, 12:21:19 PM IST
+
+1/7
+
+## 8th Pay Commission: Can Level 8 employees get up to ₹30,000 in HRA?
+
+House rent allowance (HRA) is a major component of central government employees' salaries. Under the 7th Pay Commission, HRA rates were initially fixed at 24%, 16% and 8% for employees living in X, Y and Z category cities, respectively. These rates were increased to 30%, 20% and 10%, respectively, when dearness allowance (DA) reached 50% in January 2024. Under the 8th Pay Commission, employees' HRA amounts could increase depending on the fitment factor and revised HRA rates.  
+
+ET Online
+
+2/7
+
+## What are employees' associations demanding on 8th CPC HRA?
+
+The National Council of Joint Consultative Machinery (NC-JCM), staff side, has recommended HRA rates of 40% for X-category cities, 35% for Y-category cities and 30% for Z-category cities. The employee association has also recommended linking HRA to dearness allowance (DA), so that HRA increases with every DA hike. Currently, HRA rates are fixed at the beginning of each Pay Commission cycle.  
+
+ET Online
+
+3/7
+
+## How will the fitment factor affect HRA under the 8th Pay Commission?
+
+The HRA rates under the 8th Pay Commission will be known only after the recommendations are finalised and notified. However, a higher fitment factor could result in a higher HRA amount because HRA is generally calculated as a percentage of basic pay. A higher fitment factor increases basic pay, which can also increase the HRA amount.  
+
+ET Online
+
+4/7
+
+## What is the current HRA for Level 7–10 employees?
+
+Before estimating the possible HRA under the 8th Pay Commission, it is important to understand the minimum HRA that Level 7–10 employees currently receive under the 7th Pay Commission.  
+
+ET Online
+
+5/7
+
+## What assumptions are used for revised HRA calculations?
+
+For the estimated calculations, the original 7th Pay Commission HRA rates of 24% for X- category cities, 16% for Y-category cities and 8% for Z-category cities have been considered. The calculations examine four possible fitment factors: 2.0, 2.15, 2.24 and 2.57.  
+
+ET Online
+
+6/7
+
+## How much HRA could Level 9 employees get under different fitment factors?
+
+The estimated HRA for Level 9 employees has been calculated using fitment factors ranging from 2.0 to 2.57.  
+
+ET Online
+
+7/7
+
+## How much HRA could Level 10 employees get under different fitment factors?
+
+The estimated HRA for Level 10 employees has been calculated using fitment factors ranging from 2.0 to 2.57.  
+
+ET Online
+
+---
+
+### Vijay Varma on the gender divide: ‘Your worldview is so limited if you don’t include theirs’
+*Unknown · general*
+
+At a recent roundtable, Vijay Varma used the polarising reactions to Obsession and even the changing dynamics of video games to make a larger point about the gender divide.
+
+[Read full article](https://www.indiatoday.in/newsmo/short-videos/vijay-varma-on-the-gender-divide-your-worldview-is-so-limited-if-you-dont-include-theirs-3070645-2026-12-29)
+
+
+---
+
 ## 28 December 2026
 
 ### N Chandrasekaran's 3rd term at Tata Sons faces legal uncertainty ahead of February expiry
