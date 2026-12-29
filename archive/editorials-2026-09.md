@@ -1,5 +1,312 @@
 # Editorials archive — 2026-09
 
+## 29 September 2026
+
+### Light on truth: on the Tamil Nadu G.O. and RTI
+*The Hindu · Editorial*
+
+Protests by political parties and transparency activists have derailed the surreptitious rollout, in Tamil Nadu, of a regressive decision to exempt the Public (Law and Order) Department from the purview of the Right to Information Act, 2005. On September 21, the State government issued a Government Order (G.O.) exercising powers under Section 24 (4) of the RTI Act to notify the department as an “intelligence and security organisation” to which the provisions of the Act shall not apply. While the G.O. surfaced in the public domain only on September 27, strikingly, the Public Department’s designated authorities under the RTI Act had instantly begun citing it to deny information to applicants as early as September 22. This betrayed a system that is shy of investing in transparency. Unsurprisingly, State Law Minister C.T.R. Nirmalkumar was initially defensive about the government’s unilateral decision, which, in any case, required the State to have it placed before the legislature (Section 24 (5), RTI Act). He claimed that the ambit of the exemption was not sweeping enough to shield the entire department, but was intended to prevent the sharing of sensitive information relating to district-level inquiries into incidents of communal clashes and the like. However, shortly thereafter, he announced the G.O.’s withdrawal, without explaining why.
+
+While the State’s afterthought is welcome, the episode has again exposed the political class’s penchant for maintaining secrecy in administrative affairs. Chief Minister C. Joseph Vijay, whose promise of change came as a breath of fresh air, should have known better. It is concerning that the establishment desired to insulate itself from transparency by amending an Act which, in any case, emphatically enables non-disclosure of information through a long list of exemptions under Section 8. Even otherwise, designated information officers of central/State institutions have displayed an uncanny skill in being economical with the truth, delaying responses or bouncing off queries from RTI Act applicants, citing vague reasons. Besides, concerns about the Digital Personal Data Protection Act diluting the RTI Act further have been widely articulated. It is worrying that the Satark Nagrik Sangathan’s 2024-25 report card on Information Commissions found a backlog of over 41,000 appeals and complaints before the Tamil Nadu State Information Commission (TNSIC), as of June last year. Yet, the TNSIC is functioning with only half of its sanctioned eight Information Commissioners and has no Chief Information Commissioner. Instead of seeking to defeat the intent of a piece of legislation enacted to empower citizens with access to information, the Tamil Nadu Government would do well to strengthen the TNSIC. After all, only an administration that does not fear transparency can be the true harbinger of change.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/light-on-truth-on-the-tamil-nadu-go/article71520062.ece)
+
+---
+
+### Silver lining: on the Samarkand Chess Olympiad and India
+*The Hindu · Editorial*
+
+When the Indian men finish as the runner-up and the women secure third place in one of the world’s biggest sporting events, it calls for celebration. But, when the fact is that those performances did not quite live up to the expectations, it says a lot about the reputation India enjoys as a chess giant. The Indians’ show at the Chess Olympiad, which concluded at Samarkand on Sunday, is no doubt commendable, as they retained the Gaprindashvili Trophy, awarded to the best country overall, and claimed six individual medals as well. In a tournament in which more than 200 countries took part, that is no small feat. Still, for a nation that had won both the open and women’s titles two years ago in Budapest, the failure to defend even one is a bit of a disappointment. The Indian men were seeded second, while the women had the top billing. So, the men played according to their ranking, as the host Uzbekistan, the only country that could challenge India when it comes to the depth of young chess talent, emerged as the champion. The clash between the two teams was the most anticipated one at the tournament, and it was always going to be crucial. So it proved.
+
+Uzbekistan beat India in the sixth round, moved into the sole position, and inched towards the gold; not even a shocking defeat to Germany mattered in the end. The Indian women’s winning run had been stopped in the fifth round, by Poland. They had to fight hard then to win even bronze. The Chinese women were the deserving winners, even though they had not fielded some of their best players. That four Indian women — out of the five — won individual medals proves it was a fine team effort, and yet B. Savitha Shri stood out. The Chennai teenager was making her Olympiad debut, coming in place of the vastly experienced D. Harika, who chose to stay away this time, and she was brilliant right through the event. Of her 10 games, she won eight and drew the other two. Savitha deserves all the support she requires to make further progress on the chessboard. Remember, India does not have the kind of bench strength in women’s chess that it possesses in the men’s game. D. Gukesh, though playing on the fourth board, could not have timed his individual silver better: after becoming the youngest World champion in history in 2024, he has had a tough time. He is defending his crown against Uzbekistan’s Javokhir Sindarov in the match starting in Geneva on November 24. The Olympiad would only have helped him recover some of his confidence and persistence.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/silver-lining-on-the-samarkand-chess-olympiad-and-india/article71524249.ece)
+
+---
+
+### Waves of rain: on Odisha and intense rain events
+*The Hindu · Editorial*
+
+Odisha is experiencing one of its most intense monsoons, recording 1,453 mm of rainfall between June and September 25 this year, a 29% excess. The reason is the unusually large number of atmospheric systems, including 11 over the Bay of Bengal, the latest making landfall near Kalingapatnam on September 23. The IMD had forecast that India would receive 90% of the long-period average partly because an El Niño was expected to develop; the State had finished June itself with a 47% deficit. However, rainfall in the region came to be dominated by the weather systems, which also repeatedly delivered rain without giving locals time to recover. By the State’s estimates, 5.2 lakh people had been affected by July 30 and another 13.5 lakh by August 27. At least 60 locations have so far received more than 100 mm of rain in 24 hours, with the runoff swelling multiple rivers and threatening more floods downstream, including in Bhadrak and Jajpur, and landslides in hilly areas. When a previous bout of rain has already saturated the soil and topped local storage, a new bout could lead more immediately to runoff. While the State’s south is predominantly highland and confronts slope failure risks, its coast is a depositional plain of multiple deltas, rendering a terrain with low gradient through which water does not readily drain into the sea.
+
+The efficacy of the State’s long-standing policy to have zero casualties remains to be seen, especially given the extent to which the ongoing season will stress the drain design and maintenance deficiencies that the CAG had flagged in 2024. Other important data include the eventual crop and infrastructure damage assessments and the peak levels of the Baitarani, Budhabalanga, Jalaka, and Rushikulya rivers after the 11th system fades. A study in May by the Odisha University of Agriculture and Technology, based on data from 1901-2020, reported that both maximum one-day and five-day rainfall bursts were becoming more common even as the frequency of heavy-rain days was dipping. The State has been renowned for its disaster management protocols. However, the recurrent waterlogging in urban hubs such as Berhampur and the disruption of inter-State highways and rail networks suggest that its evacuation protocols outpace its civic engineering, with significant room to improve socio-economic and infrastructural resilience. Climate change is also increasingly correlated with more protracted monsoon withdrawal and intense rain events. Taken together, Odisha needs to pivot from anticipating isolated seasonal anomalies to preparing for repeated intense downpours.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/waves-of-rain-on-odisha-and-intense-rain-events/article71520081.ece)
+
+---
+
+### Indian academia’s drift from reason to ritual
+*The Hindu · Opinion*
+
+At their core, educational institutions are intended to be ‘temples of empiricism’. Their entire legitimacy rests on a single, unforgiving premise: that truth is discovered through observation, experimentation, and peer-reviewed verification, not through revelation, tradition, or charismatic authority. The scientific method thrives on questioning, falsifiability, and rigorous doubt — virtues that stand in direct opposition to belief, spiritualism, and uncritical reverence. This is not a mere aesthetic choice or a harmless nod to cultural heritage; it is a profound philosophical contradiction. This raises a disquieting question: when an academic institute prioritises spiritual performance and political deference over intellectual rigour, does it erode the very foundation of its own mission?
+
+Silencing academia, weakening democratic spaceReason versus reverenceKnowledge advances not by revering the past, but by challenging it. Newton’s famous “shoulders of giants” line was half-jest—not a call to worship, but to build critically on past work. History shows this: Galileo, Darwin, and Einstein each overturned once-sacred truths. This relentless, iconoclastic spirit is the engine of human knowledge.
+
+When a university or research body such as the Indian Institute of Technology (IIT) introduces feudalistic, socially hierarchical etiquette — requiring students to bow before dignitaries and formal functions such as convocations suffused with religious incantations — it transmits a deeply corrosive message. Consider the 2026 convocation ceremony, in August, at IIT Delhi, where Prime Minister Narendra Modi was the chief guest. Reports surrounding the ceremony highlighted two practices that drew criticism: students were reportedly instructed on how far to bow while receiving medals from the Prime Minister, and were reportedly asked to stand during Vedic chants.
+
+The ceding of academic freedom in universitiesIn a secular, democratic republic, these are ideological statements with far-reaching consequences. By doing so, the institution subtly endorses the idea that the state and its functionaries operate under a supernatural mandate, a concept antithetical to the rational, evidence-based framework of a modern republic.
+
+The bowing protocol resurrects a pre-modern, courtly hierarchy that has no place in an institution ostensibly committed to meritocracy and intellectual emancipation. It infantilises the graduating students, reducing them from autonomous, critical thinkers to supplicants seeking the favour of a political figure. Yet, it is precisely here that the ceremony reveals its deepest irony: the Prime Minister — a self-avowed votary of his religious practices — used his address to urge students to question conventional wisdom and challenge accepted traditions. The dissonance between the ritual performance and the rhetorical exhortation could hardly be more pronounced. This performative contradiction reveals the ceremony for what it is: a carefully orchestrated spectacle of power, where the substance of the message is sacrificed for the optics of reverence. The spirit of the Constitution requires us to value democratic equality over feudal submission.
+
+The incongruity of caste and scienceImplications for institutional integrityBy reintroducing ritualised submission into academic life, we are resurrecting an intellectual straitjacket. When a student is compelled to bow before a political figure on a dais, the message is that authority is to be obeyed, not interrogated. When a scientific convocation opens with a religious prayer, it is implied that the supernatural has a seat at the table of empirical inquiry.
+
+Defenders will call these practices mere “cultural flourishes” — innocent tributes to India’s ancient past, meant to ground students and teach respect. But that argument falters the moment we examine it. The old guru-shishya paradigm, for all its reverence, demanded unquestioning obedience — the student absorbing the master’s word without debate. Modern pedagogy has moved on. It is built on Socratic dialectic — on the clash of ideas; on rigorous, respectful dissent.
+
+The ‘Dimaagi Naxal’ debate needs more precision, not more political heatThe performative traditionalism often serves a political function. By wrapping themselves in the cloak of ancient culture, institutions deflect scrutiny and discourage dissent. Critics can be branded as “westernised”, “anti-national” or a recently added epithet, “Dimagi Naxal (intellectual extremist”) for objecting to what is, in essence, a breach of academic ethics. This rhetorical strategy is intellectually dishonest; it conflates so-called cultural pride with uncritical obedience, and tradition with truth. The result is a climate of fear — where academics and students self-censor, wary of being branded traitors for defending institutional integrity. Most Indian researchers today are too afraid to question government overreach, including their academies, for fear of retaliation.
+
+The politics of calling minds ‘Naxal’The “Free to Think 2026” report published by Scholars at Risk (SAR) — an international network that monitors education communities worldwide — presents a comprehensive assessment of the challenges confronting India’s academic landscape. Based on data from July 1, 2025, to June 30, 2026, the report assesses academic freedom in India as “severely restricted.” The report says that India’s Academic Freedom Index score fell from 0.38 in 2022 to 0.14 in 2025, leaving it in the “severely restricted” category. This is attributed to deterioration to systematic government interference in university governance, suppression of dissent among faculty and students, and a pervasive climate of fear and self-censorship across Indian campuses.
+
+The report says that the central government, led by the ruling Bharatiya Janata Party, has expanded its authority over higher education through the University Grants Commission (UGC). Measures include relaxing academic qualification criteria for Vice-Chancellors and accelerating the casualisation of the academic workforce by removing the 10% cap on non-permanent or contract-based faculty appointments. These policy shifts eliminated the previous limit on contractual faculty positions under the 2018 regulations. The report highlights that government interference in university operations — such as exerting influence over administration, curricula, and management — undermines institutional autonomy and standards of teaching; it also cites police violence against student protests as instances of direct repression of critical voices on campuses and outside.
+
+A call for vigilance and the Tagorean idealThe presence of spiritual rituals and hierarchical protocols in research institutions is no trivial matter. It is a canary in the coal mine of academic freedom. If a scientist can be compelled to bow to a politician, or to sit through religious chants before a lecture, we must ask: what other compromises await? Will research agendas be steered by political piety rather than public need? Will funding be allocated based on ideological alignment rather than scientific merit, thereby rewarding sycophants?
+
+If we are to preserve the integrity of scientific inquiry, we must insist that our universities remain sanctuaries of scepticism, not stages for spiritual theatre or political sycophancy. The future of knowledge, and indeed the future of a free and democratic society, depends on it.
+
+If we truly wish to honour India’s legacy of cultural renaissance and critical thought, we need only turn to Rabindranath Tagore. His poem “Where the Mind is Without Fear” — written under British rule — is not a relic of nostalgic pride, but an invocation for a future world: one where people think with courage, seek truth fearlessly, and live without narrow walls of division. That is one traditional link worth defending — and perhaps even chanting at a convocation. It is a hymn to intellectual courage and the relentless pursuit of truth, not the hollow verse used to silence and intimidate. Let us reclaim the free spirit of inquiry, ensure our academic landscapes remain true to their secular purpose, and help resurrect an education sector currently in a shambles — largely due to doctrinaire rigidity, corruption and misgovernance.
+
+C.P. Rajendran is a geoscientist and a communicator on science, politics, environment and education
+
+[Read full article](https://www.thehindu.com/opinion/lead/indian-academias-drift-from-reason-to-ritual/article71525149.ece)
+
+---
+
+### Time runs short for Iran and America
+*The Hindu · Opinion*
+
+It may be tempting to see the recent jerky resumption of negotiations between the Islamic Republic of Iran (IRI) and the United States as déjà vu. Similar attempts resulted in the June 17 Memorandum that unravelled within weeks, and the two belligerents resumed their respective blockades of the Strait of Hormuz and Iranian ports.
+
+The long-term implications of the U.S.-Iran dealA different moment nowSo, what is different this time? They have both realised that time is not on their side. Their respective domestic considerations make continuation of the seven-month-old war costly and unsustainable. In the short run, going by the past pattern, September 26 saw United States President Trump’s dismissal of Iran’s seven-point proposal, which may be an opening gambit seeking better terms and sequencing. While the Iranian initiative may betray their economic desperation, it also showcases their reasonableness to the Trump sceptics in America and the region who regard his “War of Choice” against Iran as ill-begotten.
+
+The November 3 mid-term congressional elections could upend Mr. Trump as a lame duck. Iranian hardliners, too, need to exhaust this option to justify their aggressiveness. In the longer run, Mr. Trump needs to salvage his legacy to match his extravagant promises. Similarly, the Iranian theocrats need to keep Gen Z engaged and avoid regional blowback from the coagulating mistrust. Thus, while retaining their braggadocio about final victory, each needs to move away from its maximalist obduracy and seek a “Hudna” or temporary peace. The impact of the unfolding imbroglio on the two belligerents as well as on Israel and Gulf states must be examined.
+
+Statistically, the U.S. has a quantitative premium and staying power vis-à-vis Iran: It has three times the population, 85 times the GDP and 20 times the military budget. Iran is also at a disadvantage in quality and modernity of weaponry, although its asymmetric strategy has blunted that edge. Washington has weaponised ‘Operation Economic Outcast’ against the already “maximum sanctioned” Iranian economy. Yet, the IRI has not “capitulated”, and the U.S. itself faces inflation, ammunition depletion, and isolation. Battle asymmetry aside, their respective combat histories are relevant. The Iran war has been an outlier from the usual U.S. military doctrine of battle dominance through “shock-and-awe”, tech superiority, and leveraging its global primacy through the global politico-financial architecture. The last battle that the U.S. fought as an underdog was its war of independence nearly 250 years ago, and hubris haunts it now. In contrast, Iranians have often been the underdogs to Greeks, Byzantines, Arabs and Ottomans. More recently, British and American manipulation for oil, and Iraq’s 1980 invasion of a fledgling IRI, still frame Iranian political discourse. Their Shia sect being a minority among the Sunni Muslims reinforces their sense of virtues in suffering and martyrdom. The legacy has made the IRI more determined to face enemies with grit, guile and gumption.
+
+The Iran conundrum and the decline of the WestThe political ecosystem in Iran is hardened, with dissent stifled and externalised to demonised America and Israel as the two Satans. Mr. Trump has been less successful in getting Americans and the allies abroad behind his trenchant anti-Iran rhetoric. This is partly due to his divisiveness, lack of coherent endgame strategy and inability to protect his allies’ security and economy. Triggering a decapitating war that ignored Iranian politico-military resilience and retaliatory capacity was a strategic blunder. It risked the closure of the two vital maritime choke points, rising hydrocarbon prices, and threatened to push American “hyperpower” into a forever conflict against a middle-ranked, but determined, Iran. Similarly, his recent strategy of inflicting economic pain on Iranians may also fail by making them rally around the flag. Occasional tanker attacks and the ongoing Yemen-Saudi scrimmage notwithstanding, seven months on, the two belligerents are currently licking their wounds.
+
+Uncertain path aheadTwo formidable unknowns loom before some educated projections can be made about the U.S.-Iran conundrum. First, although the Iranian seven-point proposal is based on the June 17 Islamabad memorandum, its precise contents are foggy. Second, the failure of the Islamabad memorandum, subsequent tit-for-tat attacks, the U.S. blockade, Operation Economic Outcast and fire-eating rhetoric since June 17 have deepened mutual mistrust, raising the bar for the modus vivendi required for a peace deal. These negatives are balanced by awareness that the continued stalemate would lead to a shared perdition of a hostile Congress blockading Mr. Trump and anti-establishment demonstrations pulling the rug under the Mullahs.
+
+Under a positive scenario, both sides can breathe easier and develop greater mutual empathy. Failure of the June 17 Grand Bargain would have presumably made them more realistic and incremental. So, instead of a race to the bottom, each would need to reluctantly adopt a “Live and Let Live” approach. Despite Mr. Trump’s rejection, signs, such as the Iranian leaders extending their stay in New York, Tehran’s flexibility about controlling the Strait of Hormuz and the use of Qatari mediation instead of alacritous Pakistani generals, seem tentatively positive. To be effective and beneficial to both sides, the deal would have to last at least till November 3, the election date.
+
+Trump is at a strategic dead end on Iran; the war will reshape Gulf’s security architecture: Johns Hopkins professor Vali NasrEven if this band-aid deal allows the two belligerents to staunch the haemorrhage temporarily, what guarantees its long-term sequel, say, after the Congressional elections? The IRI and the U.S. are certain to use the interregnum to “recharge their batteries” and get ready for the next round. Their mutual scepticism and contentious issues such as the nuclear and missile programmes, and the proxy non-state actors could impede any progress towards permanent normalisation. A “high noon” can be expected by mid-November.
+
+The sequel would depend on which of the two belligerents is able to hold his flock together. An inherently unpredictable Mr. Trump may only suspend the gamut of anti-Iran measures and keep his forces deployed in the region. Similarly, Iran is unlikely to let go of control of the Strait of Hormuz as future deterrence. To dissuade him from resuming military kinetics, Iran has already unveiled its possible escalatory ladder that includes advanced weaponry, a possible al-Houthi blockade of Bab al-Mandeb, retaliatory attacks on America’s Gulf allies and hints of pre-emptive strikes. Simultaneously, Tehran has sought a regional diplomatic reset through an interim supervisory arrangement with Oman on the Strait of Hormuz, to be endorsed by other Gulf littoral states.
+
+Wider regional consequencesThe past two years have brought Israel and Iran into two direct no-holds-barred wars. Intense drone and missile attacks have convinced Israeli public opinion that Iran constitutes an existential threat. On its part, Iran is unlikely to forgive the Lesser Satan for the assassination of its last Supreme Leader. Their resultant intense regional geopolitical competition, particularly in the Levant, would outlast any Tehran-Washington peace deal, giving their two-millennia-old civilisational animus a new edge. Although the October 27 Knesset elections may see hawkish anti-Iran Prime Minister Benjamin Netanyahu replaced, any successor is likely to be hostile to an Iran pursuing a nuclear duality. Iran can be expected to rely on its proxies and asymmetric arsenal to create a balance of power with Israel equipped with state-of-the-art U.S. weapons. In the long run, time would favour the one with better innovative skills. While Israel is a “Startup Nation”, Iran has also been impressively inventive under pressure.
+
+In Iran, Trump faces the limits of American power | AnalysisOther regional countries in the Arabian Peninsula, Iraq and Jordan, were caught in the crossfire and suffered considerable collateral damage under Iranian retaliation. Their hydrocarbon exports and other economic activities have been stifled. In most cases, their extensive forex reserves are likely to help them tide over the turbulence. However, their long-standing security reliance on the U.S. would call for a thorough reappraisal. Among the uncertainties they need to tackle is the future of oil, now more tightly tied to geopolitics than the supply-demand equilibrium.
+
+In this war, “time” has emerged as an element even more slippery and opaque than oil.
+
+Mahesh Sachdev is is a retired Indian Ambassador, specialising in West Asian and oil issues
+
+[Read full article](https://www.thehindu.com/opinion/lead/time-runs-short-for-iran-and-america/article71520750.ece)
+
+---
+
+### DC Edit | Will Tata Sons Continue To Pose Risk After Merger?
+*Deccan Chronicle · Editorial*
+
+Tata Trusts’ proposal to merge two Tata Group operating companies with Tata Sons offers the Reserve Bank of India (RBI) an opportunity to resolve the long-running dispute over the listing of the Tata Group holding company. The issue should not be reduced to whether the Tatas have devised another way to avoid an IPO. The more important question is whether Tata Sons will continue to pose the kind of financial-system risk for which the RBI mandated the listing of large non-banking financial companies (NBFCs) in the first place.
+
+Under the RBI’s Scale Based Regulation framework announced in 2021, NBFCs identified as belonging to the Upper Layer are subject to stringent regulation, including mandatory listing. The principle behind the framework is sound. Large financial companies that are leveraged and extensively interconnected with banks, bond markets and other financial institutions can transmit their problems across the financial system. Greater disclosure, governance standards and market discipline are therefore justified to prevent ripple effects on the broader economy.
+
+The RBI’s own methodology shows that systemic risk, rather than size alone, is core to this categorisation. Quantitative factors account for 70 per cent of the assessment. Size and leverage have a weight of 35 per cent, interconnectedness 25 per cent and complexity 10 per cent. Interconnectedness includes borrowings from financial institutions and securities issued to them, apart from an NBFC’s financial-system assets.
+
+When the regulations were issued, Tata Sons was a Core Investment Company (CIC) NBFC, which means a company whose sole purpose is investment in other entities without any operating business of its own. But Tata Sons repaid its entire debt, which ended the issue of leverage. It offered to surrender its NBFC status, but the RBI rejected the offer, which made the listing of Tata Sons mandatory.
+
+However, through the merger of two operating companies, Tata Sons seeks to move away from borrowing and lending, which come under the RBI’s regulatory jurisdiction. A company that trades in goods and services does not come under the RBI’s jurisdiction. Unless a company’s decisions affect the nation, it should have the liberty to choose how it wants to operate. Listing should not become an end in itself, detached from the systemic-risk considerations that produced the requirement.
+
+After the proposed merger of Tata Electronics Systems Solutions and Tata Consulting Engineers with Tata Sons, the parent company will have nearly 65 per cent of its revenue coming from its own business. If Tata Sons genuinely becomes an operating company and no longer qualifies as an NBFC, the consequences of its former NBFC status cannot logically be allowed to pursue it indefinitely.
+
+The RBI’s mandate is to protect financial stability, not to force Tata Sons to list. It must, therefore, provide a transparent exit route to all its regulated entities that enables them to exercise their constitutionally guaranteed liberty to choose their area of operations. Equally, Tata Sons cannot demand special treatment merely because its shareholders prefer to remain private. If it does not want to face public scrutiny, it must cease to pose the risk that the RBI’s 2021 regulations envisaged.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-will-tata-sons-continue-to-pose-risk-after-merger-1991703)
+
+---
+
+### The Messy Tango Of EC’s ‘Three Musketeers’
+*Deccan Chronicle · Opinion*
+
+For many observers, they could have been the three musketeers of Indian democracy, with their timeless motto, ‘all for one, and one for all”, as they aimed to be fiercely autonomous. Between them, the trio of the Election Commission of India (ECI), Gyanesh Kumar, Sukhbir Singh Sandhu, and Vivek Joshi, are the three mandarins who decide which Indian gets to vote in the elections, and whose name remains on the electoral rolls. But recent events and revelations show that they stopped marching in unison, or in a formation. Mr Sandhu and Mr Joshi clashed with Mr Kumar. The former duo felt that Mr Kumar transgressed a do-not-cross, red “constitutional line” when the ECI denied registrations to 97 voters in Goa. It did seem like a fight that should have never happened. Mr Sandhu and Mr Joshi are believed to be the choices of Prime Minister Narendra Modi, and Mr Kumar is that of Home minister Amit Shah.
+
+Gyanesh Kumar, a 1988-batch IAS officer from the Kerala cadre, entered the Home ministry’s Kashmir division in 2016 when Rajnath Singh held the Cabinet portfolio. Three years later, under HM Amit Shah, he joined the machinery that handled responsibilities related to Article 370 and Ayodhya Temple. The turning point in the career of another 1988-batch IAS from Uttar Pradesh Cadre, Sukhbir Singh Sandhu, came when he fell out with then UP chief minister Mayawati in the late 1990s, and was transferred within a month of becoming the district magistrate of Noida. He shifted to Punjab on interstate deputation. He worked with chief ministers of Punjab (Parkash Singh Badal), and Uttarakhand (Pushkar Singh Dhami), and Cabinet minister Nitin Gadkari. Vivek Joshi is a junior, a 1989-batch IAS from Haryana Cadre, who was considered a “colourful” and an “interesting” bureaucrat on the state Secretariat’s fourth floor. Due to the imbroglio related to seniority issues among several 1990-batch IAS officers for the top post, Mr Joshi, a senior by a year, was appointed chief secretary, Haryana.
+
+Now, for the major political twists that led the trio to the ECI. In March 2024, according to then Leader of Opposition Adhir Ranjan Chowdhury, Mr Shah proposed Mr Kumar’s name as election commissioner. As Uttarakhand chief secretary, Mr Sandhu pushed the uniform civil code, an issue close to Amit Shah’s heart. But he was possibly the PM’s choice. While becoming chief secretary, Haryana, Mr Joshi was reportedly assured by a senior PMO official of a later reward and, barely three-and-a-half months later, he became election commissioner. Consider some other possibilities. Gyanesh Kumar and Sukhbir Sandhu are from the same batch, yet being batchmates did not stop their infighting. Vivek Joshi is from the 1989 batch, but being a junior did not stop him from taking on a senior. Among the civil servants, the 1988-batch WhatsApp group is silent on Mr Kumar but supportive of Mr Sandhu.
+
+Gujarat: Politics Behind Political Power
+
+Before Gujarat wakes up each morning, Prime Minister Narendra Modi is up-to-date with the previous day’s events. It is believed that the main Gujarati newspapers reach the PM around 6 am. He reads, makes calls, and seeks feedback. Gandhinagar, Gujarat’s Capital, begins its day knowing that New Delhi is watching. Bhupendra Patel is chief minister, and the BJP controls 162 of the 182 Assembly seats. Yet Mr Modi and Home minister Amit Shah are enormously influential in the state’s politics. The more intriguing question: who runs the administrative machinery? The state has an IAS cadre of 328 officers, but power rests with a smaller circle. Around chief secretary Manoj Kumar Das are Anju Sharma, ACS, general administration; Sanjeev Kumar, principal secretary, CMO; Vikrant Pandey, additional principal secretary, CMO, and; T. Natarajan, a senior bureaucrat with expertise in finance and economic policy. There is an existing governance model, a “KK system” built around Kuniyil Kailashnathan, who worked with several CMs, including Mr Modi until the latter became PM, spent 18 years around the CMO, and became a powerful gatekeeper. He retired, and the perplexing question is: Will the model survive?
+
+As Delhi shifts, diplomats hedge
+
+Something has unsettled Delhi’s political certainty. The Gen Z mobilisation, battle over Election Commission and combative Opposition changed the atmosphere. Foreign diplomats are unable to ignore the new realities. Couple these with a curious development: diplomats are deepening contacts with Congress’ Rahul Gandhi and Opposition leaders. One is not sure if the ambassadors wish to keep alternate channels open or feel that the political landscape may change. In this context, the meeting this May between Rahul Gandhi and the heads of mission of 27 European Union members was an unusual engagement. September witnessed separate meetings with the Australian high commissioner Philip Green and Russian Ambassador Denis Alipov. Mr Green has worked in intelligence, is an expert in Indo-Pacific strategy, and has worked...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/the-messy-tango-of-ecs-three-musketeers-1991672)
+
+---
+
+### US-China Thaw: Pomp, Pander; India Frozen Out
+*Deccan Chronicle · Opinion*
+
+Chinese President Xi Jinping’s Washington summit with US President Donald Trump, on September 24-25, elicited global interest. Having prematurely left the Brics summit in India, weeks earlier, the state of President Xi’s health was widely debated. That his wife firmly held his left hand, as he descended from the plane, confirmed some health issues.
+
+President Trump, on the other hand, broke protocol to both receive him at the Joint Base Andrews and arrange a red-carpet reception with an air force flyover. No US President had greeted a foreign dignitary at the airport for 64 years. He had termed his previous summit in China as a G-2 encounter, implying they were the two premier powers globally. Although they are the top two global economies, with multiple rising powers, geopolitics goes beyond them.
+
+India has always dreaded such a formulation as it relegates rising powers like itself into a lower stratum. This deviates from the past US handling of China, especially since the 2007 creation of the Quad, having India, Australia, Japan and the US as members. The clear though unstated objective of that group was China containment. President Trump during his first presidential term (2016-20) adopted a more muscular and competitive approach towards China, in line with the Quad objectives. India assumed that closer engagement with the US reflected the US seeing India as vital for balancing China’s rise. Especially in play was China’s aggressive regional posturing, across the East and South China seas, impacting US allies like Japan and Republic of Korea etc.
+
+President Trump’s second term has brought disruptive global policies including weaponised tariffs, mishandling of old alliances like Nato, pampering Russia and China and the irrational backing of Israel, including a joint attack on Iran, etc. Despite his pre-election boasting about ending the Ukraine war in days and hosting Russian President Vladimir Putin, he failed to mediate a ceasefire and a peace deal. In fact, he triggered global energy disruption by joining Israel in its February 28 Iran attack, killing their Supreme Leader and misreading Iranian resilience.
+
+Consequently, President Trump has seen his domestic popularity plunge to 32 per cent, five weeks before crucial midterm elections. Thus, hosting and pandering to the Chinese President was as much to salvage his domestic standing as to discuss bilateral and international issues.
+
+The US agenda covered obtaining more rare earth minerals from China, and having China buy more US agricultural goods, to appease the US farmers before the midterms. The US also wanted to discuss the Chinese trade and energy supply relationship with Iran, besides urging them to push Iran to accept a peace deal. Also on the table was the fate of the trade truce, worked out in Korea last year, valid till November 10. Lingering over the discussion was the US Congress’ approval of up to 100 per cent tariffs by the US President on countries buying Russian oil. China happens to be the top importer, with India next.
+
+China had a similarly self-serving agenda, despite President Xi’s call to discuss “progress of humanity”. Primarily China sought to project having attained parity with the US globally. President Xi is apparently seeking a fourth term during the Chinese Communist Congress next year. Although he has no rivals, an elevated global stature would facilitate his move. China also planned to discuss Taiwan and press the US to delink from the Taiwanese demand for independence. Although the US publicly disagrees with that demand, it has never formally debunked it. China also proposed inviting 100,000 American students as well as supplying two pandas to a zoo in Atlanta, Georgia.
+
+Both sides agreed to discuss the future of artificial intelligence or AI. There is consensus that the summit was more about pomp and show than tangible achievements or path to future relations. President Trump called President Xi “strong, vibrant and fit”. Beyond the agenda items, the US side provided eye-catching protocol, with President Trump hosting, besides the traditional banquet on September 24, private tea. He also escorted his Chinese guest during his National Archives visit. One tangible success was the extension of the trade-truce by two months, now up to January 10, 2027, though China sought a two-year extension. China is naturally concerned about the US imposing punitive tariffs for buying Russian oil. China had meanwhile threatened to restrict exports of new rare-earth items like erbium, needed for fibre optics cables.
+
+As the two leading powers in developing AI, its discussion was inevitable. China perceives US raising AI’s potential risks as a ploy to restrain China from achieving parity. The debate in the US has been stirred by some top executives resigning over dangers of uncontrolled AI development. Dario Amodei, chief executive of Anthropic, has sought global slowdown, curtailed chip-making sales to China, pointing out...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/us-china-thaw-pomp-pander-india-frozen-out-1991653)
+
+---
+
+### A steep price for offensive speech
+*Deccan Herald · Editorial*
+
+The Karnataka High Court’s recent decision to quash a complaint against a shopkeeper in Athani is an important affirmation of personal liberty, setting a safeguard against private citizens acting as proxies for public figures and invoking criminal jurisdiction. The case arose after Imtiyaz Nuruddin Chinchali placed barricades outside his shop. The complainant, a social worker, alleged that the shopkeeper made derogatory remarks against Prime Minister Narendra Modi when questioned. The Athani police registered charges of ‘obstruction of a public way and intentional insult likely to provoke a breach of peace’. A petty dispute over a barricade was thus bundled with an alleged speech offence, giving the matter a criminal dimension.
+
+Justice Venkatesh Naik of the Dharwad bench held that Section 352 of the Bharatiya Nyaya Sanhita (BNS) requires an insult to be directed at the complainant with the knowledge that it is likely to provoke them to break the public peace. Here, the alleged remarks were directed at a third party. The unexplained four-day delay in filing the complaint further raised doubts about the motive. Surprisingly, the State defended the case without first establishing that basic legal ingredients were satisfied. The court relied on the Supreme Court’s ruling in Mohammad Wajid v. State of U.P. (2023), which clarified that mere abuse, discourtesy, or rudeness does not constitute intentional insult unless accompanied by the requisite intention or knowledge to provoke disorder. The danger in such cases is that the process itself becomes punishment. Once an FIR is registered, an individual faces investigation, questioning, legal costs, and prolonged uncertainty, even when the allegations do not amount to an offence. This burden is especially harsh when provisions meant to protect public order are misapplied.
+
+The Shaheen School case in Bidar offers another illustration. There too, the court found that the material did not satisfy the requirements of sedition or other offences invoked against the school management. Taken together, these rulings underline an important protection: criticism, offensive speech, or minor disputes cannot automatically be converted into criminal cases without the statutory elements of an offence. The Athani order does not endorse what was allegedly said, nor does it suggest that offensive speech should escape scrutiny. Rather, it reinforces a fundamental principle of criminal law: coercive action must rest on clear statutory grounds. The State’s power to investigate and prosecute is considerable; using it without meeting the law’s basic requirements risks turning a remedy meant to protect society into an instrument of harassment.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/a-steep-price-for-offensive-speech-4163123)
+
+---
+
+### Pointed charges, selective response
+*Deccan Herald · Editorial*
+
+The measures announced by the Election Commission of India (ECI) to address concerns over the Special Intensive Revision (SIR) of electoral rolls and the Commission’s functioning have only strengthened fresh charges against the body and the contentious voters’ scrutiny it introduced last year. These announcements came in response to last week’s media reports about dissent recorded by two election commissioners – Sukhbir Singh Sandhu and Vivek Joshi – against some of the arbitrary decisions taken by Chief Election Commissioner (CEC) Gyanesh Kumar. While revealing internal differences regarding the Commission's processes, the reports heightened existing public concerns over the integrity and legality of the roll revision.
+
+A statement issued by the ECI after a meeting on Saturday said its contents had the approval of the “full Commission”. It said the agenda of the Commission’s meetings would now be circulated in advance, and their minutes would be issued. This must be read along with the charge that some ECI decisions were taken without consensus. The Commission has also softened its position on some procedures. It has announced a special drive to enrol voters left off the rolls. Fresh voter registration will be made easier, and a committee of experts will review ECINET's functioning. Voters who have been issued notices will not need to attend hearings; Booth Level Officers (BLOs) can visit to verify documents. The ECI’s shift in position indirectly validates the reported concerns raised by the two commissioners.
+
+These measures raise more questions, while leaving some old ones unanswered. The ECI claims the declaration attached to Form 6 for including new voters—which was amended to require applicants to state if their parents were included in the previous SIR—had the Supreme Court's approval. But no judgment has upheld this specific, additional provision, which Commissioner Sandhu described as illegal and unauthorised. The Commission is also silent on an important question: Who authorised the filing of over 16.1 lakh appeals against the inclusion of voters in West Bengal? The changes proposed by the Commission do not neutralise the illegality of the revision process or make up for the inconvenience it has caused the voters. They are an admission of operational discrepancies in the constitutional body. Far from being a credible defence, they have amplified calls to halt the SIR and hold CEC Gyanesh Kumar accountable for its failings.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/pointed-charges-selective-response-4163130)
+
+---
+
+### Congress' revival hinges on more than Rahul Gandhi's charisma
+*Deccan Herald · Opinion*
+
+This is poetic justice. For 12 years, the Right-wing has been lampooning Congress leader Rahul Gandhi, and trying to wreck his political career even before it took shape. But Gandhi persevered.
+
+He brushed aside loathsome insults the way we would brush aside household flies, and relentlessly held the Bharatiya Janata Party (BJP)-led Narendra Modi government responsible for its acts of omission and commission. At a time when no one, wracked as they were by fear of retribution, dared to take on the government, Gandhi held it to account. His is a sole voice of dissent amidst a chorus of sickening adulation of the ‘supreme leader’.
+
+And he succeeded in this task. He focused on mending crevices in the body politic which are the legacy of BJP’s politics of divide and rule. He made common cause with people on the streets: cobblers and carpenters, mechanics and workers, children and young people. He jolted people from their anxiety-induced slumber.
+
+Karnataka: Congress protests against SIR, demands CEC’s removalRecently, he joined hands with protesting young people at Jantar Mantar, without appropriating the movement from student leaders. He launched Chattron ki Goonj.
+
+He wrought a victory and how! Everywhere, his arrival and presence on the stage was welcomed by cheering crowds of young people. Indians, who had once been reduced to consumers of sickening and sordid descriptions of Rahul Gandhi, shrugged aside these calumnies. They now admire and acclaim him.
+
+He deserves applause for his determination, his democratic spirit, his commitment to accountability of the government, and his empathy with the ‘wretched of the earth’.
+
+Yet uneasiness remains. Never before in India’s electoral history has a democratic leader of the Opposition had to counter a ruling party whose second name is cynicism and amorality. The BJP is bereft of a sense of ethics, or even of civility in politics.
+
+In a little more than two years, general elections will be held, and the Congress led by Gandhi will have to compete with a ruling party that has thrown out of the window all notions of integrity of democratic politics. His popularity is not questioned, but his party needs more than personal charisma to win the elections.
+
+For one, the Congress’ organisation is in a shambles. At the level of state politics, for example in Punjab, two Congress leaders compete for the leadership of the party. This is a phenomenon we have seen in Karnataka and in Kerala.
+
+There is something wrong with a party if it reveals its internal rifts and ugliness when elections are near. Differences provide a god-sent opportunity to the cash-rich BJP to buy defectors.
+
+The party’s response to internal wars is ad hoc. Its normal response is to send someone to the election-bound state to bring peace to warring leaders.
+
+'Vote chori' direct attack on Constitution; BJP, RSS, EC committed act of treason: Rahul GandhiUnfortunately, this is the same Congress that until the 1960s was known for its skill in negotiating, persuading, and arbitrating between leaders of various groups who represented different opinions. Celebrated political sociologist Rajni Kothari termed this the ‘Congress system’. India, he wrote, does not need an Opposition; the Opposition is within the party. Today all mechanisms of negotiation and arbitration have broken down. The Congress is synonymous with the personalisation of politics.
+
+This phenomenon goes back to the late 1960s and 1970s when Prime Minister Indira Gandhi eroded the party organisation, and replaced it with her own leadership. She was India’s first populist leader. The bureaucracy and the judiciary were instructed to be committed to her party ideology.
+
+The party organisation deteriorated, and loyalty to the party was replaced by unquestioning allegiance to the leader. The outcome was expected. Congress leaders competed for proximity to Indira Gandhi. From a party that had mobilised millions during the freedom struggle, the Congress became a durbar. It remains a durbar, united by the Gandhi family, no second-rung leaders, no party organisation to speak of, not even a properly elected working committee to plan policies.
+
+Today the party cannot afford to rely upon one leader to garner votes, it needs skilled election analysts and managers who can focus on what needs to be done. If the CWC is fairly and democratically elected, then allocation of tickets will not degenerate into civil war.
+
+Much more needs to be done, but let us concentrate on one issue. Criticising the government is important, but it is not enough. Where does the Congress stand on the various issues it attacks, privatisation of national assets, for instance?
+
+BJP-RSS have hollowed out education system; Rahul Gandhi standing with students: CongressThe Congress must draft a preliminary manifesto, where it makes clear its position on the following: sanctity of the Constitution, independence of institutions, equality of all religious groups, and non-discrimination based on caste, gender, language, sexual preferences, and other arbitrary distinctions. Equality of opportunity and elimination of background inequalities must form the core of the manifesto.
+
+The Congress needs to focus on redistribution and recognition.
+
+Above all, it must do away with the explosive emphasis on patriotism or unity. Patriotism, as Samuel Johnson remarked, is the last refuge of a scoundrel. If the party commits to justice, freedom, equality, and solidarity, it does not need to emphasise unity. Unity will follow distributive justice and recognition. The only way a society can be held together is through justice. That is perhaps one way in which the Congress can score over a party that shrouds its indifference to justice in the vocabulary of hyper-nationalism.
+
+Neera Chandhoke is former professor of political science, Delhi University. (X: @ChandhokeNeera)
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/congress-revival-hinges-on-more-than-rahul-gandhis-charisma-4163545)
+
+---
+
+### Don’t shrink a girl’s world. Expand a boy’s morals
+*Deccan Herald · Opinion*
+
+Within three days of the Astha Kunj rape, the Internet had its lessons ready.
+
+A 17-year-old was allegedly gang-raped in the Delhi park on September 21 by three men posing as policemen. By the weekend, a former Army major was posting a video urging girls to master a CO2 air pistol. Lady Shri Ram College moved classes online after police and one of the accused exchanged fire near its back gate, and some students said their parents had asked them to come home. Karate, pepper spray, daylight hours, no parks, no going out alone. The list changes a little each time. The audience never does.
+
+None of this is silly, and it helps to say so. A girl who knows how to break a grip and to trust her alarm has something real. The best evidence is a Canadian trial of first-year university women, where a course of four three-hour units brought down the number of rape cases over one year was lower for the resistance group over the control group. It was a taught course with practice, not a weekend karate camp. Parents who enrol their daughters after a case like this are using the only tool anyone has handed them.
+
+'Painful parallels to Nirbhaya case': Supreme Court takes cognisance of minor's gang-rape in bus in Delhi-NCR The trouble starts with what the tool is asked to do. In 2012, after Nirbhaya, the Delhi Police registered 706 rape cases and said that all but 26 victims knew the accused. At the same press conference, the commissioner said 8,180 girls had received self-defence training. Fourteen years later, the accused was known to the survivor in 96.8% of registered rape cases in 2024, out of 29,536. A punch to the groin is hard to land on an uncle, a classmate, or a boyfriend.
+
+Look at who gets the homework. Girls get a curfew, a class and a route home. Boys get nothing. The Justice Verma Committee, set up after 2012, called rape an expression of power, and rejected chemical castration because it ignores the social roots of the crime. It also recommended sexuality education for children and childhoods that are not gendered. Parliament amended the criminal law, but years later Sabrang India noted that not all of the committee's recommendations had been implemented. Scroll through this week's advice and the education part is almost nowhere to be found.
+
+Talking to boys is hard to do well, and the evidence is modest. In a Mumbai trial across 46 schools, cricket coaches were trained to talk to boys aged 10 to 16 about respect and about speaking up when friends harass girls. After a year, their players showed bigger gains in gender-equitable attitudes than boys with untrained coaches, and marginally less negative bystander behaviour. That is a study of attitudes, not a fall in rapes.
+
+Meanwhile the burden slides quietly. On Monday, the Supreme Court took up the Delhi-NCR cases and said parks and buses cannot become high-risk zones through poor lighting and weak surveillance, calling it a systematic failure of law enforcement and administration. The Delhi Development Authority has ordered controlled entry after sunset, more CCTV and better lighting in its parks. Those are demands on institutions.
+
+Jamui molestation case: Bihar CM Samrat Choudhary faces criticism for revealing minor girl's identityAfter a medical student was gang-raped in Durgapur, West Bengal's chief minister said colleges should not let girls out at night, because they must protect themselves too. Advice like that carries an unspoken exemption. Someone stays in. Someone else keeps his evenings, his shortcuts, and his walk through the park, and is never asked to change any of it.
+
+Telling girls to stay in is also the cheapest response on offer, since it asks nothing of the police, the DDA, or any man. A family that pulls its daughter out of a paying-guest room has acted. The man who was never told that a girl's silence is not consent has not been asked anything.
+
+Teach girls to fight if they want to learn, and light the parks. Then put one more question beside every karate video this week: what is a 15-year-old boy being taught right now? If the answer is nothing, we have already decided who is supposed to change, and it is not him.
+
+Amit Kumar works in the corporate sector, and writes on politics and society.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/dont-shrink-a-girls-world-expand-a-boys-morals-4163560)
+
+---
+
+### Give me land, lots of land: When farmland, forests and tribal land become political prizes
+*Deccan Herald · Opinion*
+
+The words ‘Give me land, lots of land’ take me back to a song from yester years, which was oft referred to in my family. While the first few words might mislead, as the lyrics continue — Give me land, lots of land and the starry skies above; don’t fence me in—it becomes clear that the song is a celebration of open spaces and nature.
+
+Today’s politicians would probably be happy with just the first few words, as across the country all political parties seem to be obsessed with land.
+
+It would be best to start close to home where the farmers are protesting against the grandiose Bidadi township project. The agitation is on for over a year, but there is no sign of the government agreeing to the farmers’ plea to spare their land for cultivation. Nobody knows whether the farmers will succeed in saving their lands, but one can only wonder about a government which treats those who grow our food with so little respect.
+
+The government and the Opposition held a special meeting to discuss the Kasturirangan Report, which gave its recommendations in 2013 on the protection of the ecologically sensitive zone (ESZ) in the Western Ghats. These recommendations were sought after the Madhav Gadgil Report, 2011, which was found to be too stringent. The Gadgil Report focused on the need for strong conservation and treated the entire Western Ghats as ecologically sensitive. The Kasturirangan Committee was constituted after the government faced criticism and stakeholder reservations about the Gadgil Report. The Kasturirangan Report attempted to balance conservation with development and identified around 37% of the Ghats as ecologically sensitive.
+
+The Karnataka Legislative Assembly unanimously agreed to reject the Kasturirangan Report in its present form and seek a year’s time to conduct a Keralam-like physical survey of the affected 1,449 villages. The political leaders have clearly not read either of the reports and have amnesia about the 2018 Keralam floods and the 2024 Wayanad landslides. Madhav Gadgil had famously warned that the Western Ghats were ‘a ticking time-bomb’ and even identified the zones that would be affected first, suggesting a complete ban on quarrying and construction in these areas. The report was so explosive that the government refused to release it until a court order forced them to do so. Six states rebelled against the Gadgil Report that stated 64% of the Western Ghats to be ecologically sensitive areas.
+
+Karnataka CM Shivakumar asks Centre for ‘balanced approach’ to coastal, Western Ghats normsUnderstandably, there is vote bank politics at play in the state – a fear of being perceived as insensitive to the plight of landowners and those who eke out a livelihood from these areas. The unsaid aspect could also be the real estate potential of these tracts of land. The sincerity test for Karnataka’s politicians will be in their ability to unite in educating the people about the greater environmental threats from further diluting the Kasturirangan recommendations.
+
+In neighbouring Puducherry, there is an attempt to divide (and perhaps destroy) Auroville, an international township set up by Mirra Alfassa, better known as the ‘Mother’, who was a French follower of the philosopher, revered as Sri Aurobindo. The township with 300 acres of farmland has to now deal with its biggest slice of 135 acres, known as Annapurna Farm, being hived off to IIT Madras to set up its ‘sustainability campus’. Mukul Wasnik, as chairman of the Parliamentary Standing Committee on Education, cited one of the 16 panel recommendations that had mentioned protecting Annapurna Farms and offering an alternative site for this campus. Wasnik has sought transparency and a halt to eviction, as Annapurna, which does organic farming, makes up the granary of the township and also its dairy farm.
+
+The land, which was purchased by devotees, is now up for grabs, as the fine print in the memorandum of understanding indicates their repurposing to private companies. Fissures among the members of the township have been brewing ever since the BJP came to power in the Union Territory, with swathes of trees being illegally cut in the dead of the night a few years ago, inside Auroville. However, the irony cannot be missed of the Congress batting for Auroville while its chief minister in Karnataka is going all out to convert farm land in Bidadi.
+
+The plight of tribals in Madhya Pradesh, Odisha, and Jharkhand is probably even more pitiable, as their land is rich in minerals, which are being leased out to corporates. Displacement has become the lot of so many of these beleaguered people, who are forced to sell their land and then work as labourers on the land that they earlier owned.
+
+Will a day dawn when politicians will stop viewing land as real estate and let people who own it live on it with dignity?
+
+The author is an independent writer and a keen observer of politics.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/give-me-land-lots-of-land-when-farmland-forests-and-tribal-land-become-political-prizes-4163450)
+
+---
+
 ## 28 September 2026
 
 ### In need of an overhaul: on the Election Commission of India’s press note
