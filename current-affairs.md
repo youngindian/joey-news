@@ -1,3 +1,602 @@
+## 30 December 2026
+
+### whatsapp party popper animation 2027: How to Get the WhatsApp Disco Ball for 2027: WhatsApp rolls out special New Year animation; check steps to activate it on Android and iPhone - The Economic Times
+*Trending Desk · general*
+
+WhatsApp is adding a festive touch to conversations ahead of New Year 2027 with a special disco ball animation accompanied by colourful confetti. The seasonal feature brings a little celebration to chats, allowing users to welcome the new year with a simple emoji reaction.The new animation features a disco ball with the number 2027 displayed underneath it, while colourful confetti falls across the chat screen. The feature is available on both Android and iPhone, although it is being rolled out gradually. Users can activate the animation by reacting to a message with the Party Popper emoji.
+
+## How to Get the WhatsApp Disco Ball for 2027
+
+1\. Update WhatsApp: Open the Google Play Store on Android or the App Store on iPhone and check whether an update is available.
+
+2\. Open a chat: Launch WhatsApp and open any individual or group conversation.
+
+3\. Select a message: Press and hold any message in the conversation to bring up the emoji reaction bar.
+
+4\. Tap the Party Popper emoji: Select the 🎉 emoji from the available reactions.
+
+5\. Watch the animation: If the feature is enabled on your account, a disco ball displaying 2027 will appear, accompanied by colourful confetti covering the chat screen.
+
+## Why Is the WhatsApp Disco Ball Not Showing Up?
+
+If you have updated WhatsApp but cannot see the disco ball animation, there is no need to worry. The feature is being rolled out gradually, which means it may not be available to all Android and iPhone users at the same time.
+
+Here are a few things you can try:
+
+-   Check whether you are using the latest version of WhatsApp.
+-   Close and reopen the application.
+-   Try reacting to a message with the Party Popper emoji again.
+-   Wait a few days if the animation is still unavailable.
+
+## Is the WhatsApp 2027 Disco Ball a Permanent Feature?
+
+No. The disco ball animation is a temporary seasonal feature introduced to celebrate the arrival of 2027. WhatsApp plans to remove the animation after the New Year celebrations, although an exact removal date has not been announced.Users who have access to the feature can enjoy it during the festive period without downloading additional stickers or applications.
+
+## Can You Get the WhatsApp Disco Ball Without Updating the App?
+
+Updating WhatsApp is recommended to ensure that you have the latest seasonal features. However, installing the latest version does not guarantee immediate access because the rollout is account-dependent.
+
+Also, avoid clicking on suspicious links or downloading third-party applications claiming to activate the disco ball. The animation is triggered directly through an emoji reaction within WhatsApp.
+
+## Can You Use the WhatsApp Disco Ball Animation in Group Chats?
+
+Yes. The 2027 disco ball animation is not restricted to individual conversations. Users can use it in WhatsApp group chats by reacting to an existing message with the Party Popper emoji. This makes the feature particularly useful for family groups, office conversations and friends' groups where people exchange New Year wishes.
+
+## When Will WhatsApp Remove the 2027 Disco Ball Animation?
+
+The disco ball animation is a temporary addition designed specifically for the New Year celebrations. It is not expected to remain a permanent part of WhatsApp's chat interface. WhatsApp plans to remove the animation after the New Year celebrations, potentially during the first week of January 2027. However, the messaging platform has not announced an exact date for its removal.
+
+---
+
+### 'Not a single weak moment': PM Modi lists India's big wins in growth, security and infra in his 2026 report card - The Economic Times
+*ET Online Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print · general*
+
+Prime Minister Narendra Modi on Wednesday described 2026 as "the year India delivered", highlighting India's economic growth, poverty reduction, trade agreements and internal security gains in a 17-slide year-end review shared on Instagram.
+
+The PM, in his post, listed achievements across several sectors and ends with a call for an even bigger push in 2027.
+
+Titled around the theme of delivery, the carousel opens with the tagline "Not a single weak moment". It brings together figures on poverty reduction, economic growth, infrastructure, agriculture, defence, sports and heritage, presenting the government's assessment of the country's progress during the year.
+
+## From poverty reduction to women's reservation
+
+The presentation starts with India's poverty reduction record, claiming that nearly 50 crore people were lifted out of poverty between 2011 and 2023.
+
+One of the slides describes this as "one of the largest poverty reductions in its history". It features an image of Modi handing over a symbolic house key bearing the words "Mera Ghar, Mera Samman" under the Pradhan Mantri Awas Yojana-Urban.
+
+The poverty figure is also reflected in the World Bank's October 2026 Poverty and Equity Brief. It estimates that 49.6 crore people moved above the lower-middle-income poverty line of $4.20 a day between 2011 and 2023.
+
+On women's political representation, the presentation says India delivered a path to one-third reservation for women in the Lok Sabha and state Assemblies after 30 years of "empty promises". A photograph of Modi with women parliamentarians at Parliament's Makar Dwar accompanies the claim.
+
+## 7.9% GDP growth and six trade deals
+
+Economic growth occupies a prominent place in the review. Despite global crises and trade uncertainties, India recorded 7.9% real GDP growth in the second quarter of FY27, the presentation says.
+
+It also highlights six landmark trade deals, pointing to agreements with the US, Canada and the European Union as opening opportunities across nearly half of the global economy.
+
+The presentation also lists the India-New Zealand Free Trade Agreement, which was concluded in nine months. Trade agreements with Oman and the United Kingdom formally came into force during the year, it says.
+
+## Naxal-free districts and security gains
+
+Internal security is another major focus of the year-end review.
+
+The presentation describes the elimination of Left-Wing Extremism (LWE) as "a decisive end to a nearly six-decade challenge". It says India delivered 126 Naxal-free districts, bringing the number of LWE-affected districts to zero.
+
+On Jammu and Kashmir, the review highlights what it describes as a new era of peace after 35 years of terror. One slide claims there are now zero India-born terrorists remaining in the region.
+
+Another slide points to 12 consecutive months without any operational fatalities among CRPF personnel in 2026, calling it a historic first in 47 years.
+
+## Agriculture, freight corridors and clean energy
+
+The presentation also highlights India's agricultural growth, stating that the country recorded average annual agricultural growth of 4.5% over an entire decade for the first time since Independence.
+
+In infrastructure, it marks the completion of the 1,506-km Western Dedicated Freight Corridor after a 20-year delay. With the Eastern and Western corridors operational, India now has a combined dedicated freight network of nearly 2,850 km, according to the presentation.
+
+The review also features the 500 MWe Prototype Fast Breeder Reactor at Kalpakkam attaining first criticality, along with the demonstration of next-generation missile defence capabilities.
+
+## Green hydrogen trains, women's hockey gold and Sarnath
+
+The transport and sports sectors also feature in the 17-slide presentation.
+
+It highlights the launch of what it describes as the world's longest and most powerful broad-gauge green hydrogen trains. It also mentions the introduction of the first Vande Bharat train offering semi-high-speed travel on overnight journeys.
+
+On green infrastructure, the presentation points to the completion of one of Asia's longest wildlife elevated corridors. The project is designed to protect wildlife while reducing the Delhi-Dehradun travel time from more than six hours to 2.5 hours.
+
+In sports, the review celebrates the Indian women's hockey team's gold medal at the 2026 Asian Games, ending a 44-year wait.
+
+The presentation also highlights Sarnath's recognition as India's 45th UNESCO World Heritage Site, adding the ancient Buddhist site to its list of cultural achievements.
+
+His year-end review concluded with a message looking ahead to the next year: "2026 was big in delivery! 2027, Let's Go Bigger!"
+
+---
+
+### Rs 51.5 crore for student well-being as IIT Bombay alumni reunite after 25 years
+*India Today Education Desk · general*
+
+The Indian Institute of Technology (IIT) Bombay's graduating Class of 2001 has pledged Rs 51.5 crore towards holistic student well-being as part of its 25th anniversary celebrations. Announced during the institute's Alumni Day 2026, the contribution is the largest pledge by an individual batch towards student wellness at IIT Bombay.
+
+More than 240 alumni returned to the campus to mark their Silver Jubilee reunion, 25 years after graduating. The celebrations included visits to their former academic departments, an emotional farewell to Hostels 6 and 9, and a retro-themed gala attended by alumni and their families.
+
+The contribution will support several initiatives aimed at improving campus life and strengthening wellness resources for current and future students.
+
+### WHERE WILL THE RS 51.5 CRORE BE USED?
+
+According to IIT Bombay, the pledged amount will support multiple initiatives focused on holistic student well-being. These include enhancing the institute's existing Flourishing Hub, funding a digital wellness application and establishing a dedicated Wellness Lab.
+
+The contribution will also help modernise campus sports facilities and address other critical institutional needs.
+
+Representatives of the Class of 2001 said the pledge was intended to address everyday challenges faced by students, including digital isolation and gaps in mental health support.
+
+"By bringing together wellness tools, modern sports infrastructure, and institutional aid, our goal is to strengthen campus life for generations of students to come," representatives of the batch said, as reported by IIT Bombay.
+
+The institute has described the contribution as a Legacy Project, an initiative adopted by batches celebrating their Silver Jubilee to benefit IIT Bombay and its wider community.
+
+### IIT BOMBAY HIGHLIGHTS ROLE OF ALUMNI IN STUDENT DEVELOPMENT
+
+Speaking at Alumni Day on December 27, 2026, IIT Bombay Director Professor Shireesh Kedare highlighted the role of alumni in shaping the institute's journey towards 2035.
+
+He outlined priorities such as AI-enabled experiential learning, industry-linked research and multidisciplinary frontier research. He also emphasised the importance of strengthening student well-being and providing personalised support to students on campus.
+
+The institute also launched the sixth edition of its GO IIT Bombay initiative for 2026–27, inviting alumni to contribute towards hostels, scholarships and student well-being.
+
+The Class of 2001's pledge highlights the continuing role of alumni contributions in supporting institutional development and improving the student experience.
+
+\- Ends
+
+---
+
+### Sonamarg Rescue Operation: Over 1,000 Stranded People Evacuated Amid Winter Emergency | News18
+*News · general*
+
+Severe winter weather has triggered a major emergency across Jammu and Kashmir, Ladakh and Himachal Pradesh, with the death toll rising to 28 following avalanches, landslides and winter storms.The extreme weather conditions have affected several areas since Saturday, December 26, 2026, bringing fres...
+
+[Read full article](https://www.news18.com/videos/india/sonamarg-rescue-operation-over-1-000-stranded-people-evacuated-amid-winter-emergency-news18-10488786.html)
+
+---
+
+### No duplicate voters: Poll body's fact-check amid row over UP electoral roll
+*Samarth Srivastava · general*
+
+The Uttar Pradesh Chief Electoral Officer (CEO), Navdeep Rinwa, on Tuesday said physical verification of all 28 individuals flagged on social media over alleged duplicate voter registrations in Kushinagar confirmed that they were residents of the district. Amid allegations of duplicate entries in the electoral rolls of Uttar Pradesh and Bihar, he also announced intensive verification across 30 border districts to prevent voters from being registered in two states.
+
+Addressing a press conference in Lucknow, Rinwa said the inquiry was ordered after a complaint surfaced on social media on December 26, followed by a post by Congress leader Rahul Gandhi on December 27. Reports from the concerned District Election Officers were received by December 28.
+
+Two lists circulated on social media contained 26 and five names, with three names common to both. Of the 28 individuals verified, 27 were found living in Kushinagar, while the remaining person had died but was also a permanent resident of the district.
+
+Officials examined the 2003 electoral roll, family registers, bank records, ration cards and other documents. The 2003 roll contained the names of six individuals and relatives of eight others. Officials also interacted with residents and collected geo-tagged photographs and supporting documents.
+
+A report from Bihar is awaited to establish whether these names also figure in the electoral roll of the Valmikinagar Assembly constituency in West Champaran.
+
+### BLO DENIES ENROLLING BIHAR RESIDENTS
+
+Rinwa also addressed a video circulating in connection with the 331-Tamkuhi Raj Assembly constituency. Former Booth Level Officer (BLO) Rabri Devi said in a written statement that the incumbent BLO had refused to include the names of people residing in Bihar in Uttar Pradesh's electoral rolls. She alleged that the video created a misleading impression by showing only a portion of the conversation.
+
+The incumbent BLO, Kiran Devi, also denied filling out forms for Bihar residents, saying all names in Ward No. 55 belonged to local residents and were included after physical verification.
+
+### CHECKS ORDERED IN 30 BORDER DISTRICTS
+
+The CEO said District Election Officers in all 30 border districts were directed on December 28 to intensify verification and ensure that no voter was registered in two states.
+
+Letters have also been sent to the Chief Electoral Officers of Bihar, Jharkhand, Chhattisgarh, Madhya Pradesh, Haryana, Uttarakhand, Rajasthan and Himachal Pradesh, as well as Delhi, seeking coordinated verification.
+
+Rinwa also shared details of action on duplicate voter complaints filed by the Samajwadi Party (SP). Of the 1,76,684 entries flagged in October 2026, 96,526 were found not to be duplicates, while electoral rolls were updated for the remaining 80,158.
+
+In a complaint received on November 22, the SP flagged another 1,65,188 entries. Of these, 85,750 were found to be non-duplicate. Action has been completed in 78,767 of the remaining 79,438 cases, while 671 are still pending.
+
+Rinwa said all complaints were being examined to ensure eligible voters were not excluded and no one was registered in more than one place.
+
+\- Ends
+
+---
+
+### PlayStation Privacy Policy Update Allows Sony To Use Gamers' Data For AI Development
+*Mashable News Staff · technology*
+
+Sony has changed the privacy policy on their PlayStation accounts in India and elsewhere to include the ability for Sony to utilise the personal info to develop AI technology. They have started to notify the account holders via email. Some people seem to have got the notification in early Dec but most seem to have had them around Xmas time.
+
+It is not clear what kind of info will be used. Sony states that nothing needs to be done by the user for the new terms to take effect but does not give the option to opt out of having their info used for AI development.
+
+> PlayStation has changed its privacy policy to allow Sony to use players’ personal information to train AI models There is currently no dedicated option to opt out of AI training https://t.co/aTBGElDaSf
+> 
+> — Dexerto (@Dexerto) December 29, 2026
+
+## Sony's Revised PlayStation Privacy Policy Has Been Active Since September
+
+On Dec 26th, the Gadgets 360 team got an email from Sony regarding some changes made to its PlayStation Account Privacy Policy. It seems that Sony has revised and added to some parts to give more detail as to what happens with personal info when providing their service.
+
+They have explained that the info can be used to help them build, improve and refine new technology like AI type stuff. They have also combined all the different regional policies into one global policy.
+
+The notification was sent out in Dec but the actual change happened on the 29th Sept, so the change was there for almost 3 months before people found out about it.
+
+Also, Sony did not ask for any consent from the user. In the email it says “No action is needed from you for these changes to take effect”.
+
+When tech companies update their privacy terms they tend to send out similar notifications however the lack of an opt out option raises some questions on how much control PlayStation users really have over their info being used for AI purposes.
+
+Sony’s privacy docs list various types of info that they collect like name, email address, residential address, phone number, country or region, login info, payment info, date of birth and profile info such as picture and language.
+
+They also collect info 
+
+**Also See: Microsoft CEO Satya Nadella Questions AI’s Growing Influence, Stresses Need for Human Control: Here's Why**
+
+---
+
+### Mumbai family struggled to get back flat for 34 years. Court offers silver lining
+*Dipesh D Tripathi · general*
+
+The Bombay High Court has dismissed a 34-year-old dispute involving a flat, ruling that a buyer cannot stake claim to a property by merely paying a token amount and must prove the financial capacity to pay the outstanding amount both at the time of the agreement and thereafter.
+
+Setting aside a 2018 lower court order, Justice Sandeep V Varne said that merely expressing willingness to complete a transaction or issuing legal notices are not enough to prove readiness to pay.
+
+The bench directed the seller's side to give back the token amount of Rs 3.51 lakh, along with simple interest at 9 per cent per annum, calculated from the time of the agreement signing in March 1992. The amount must be deposited with the High Court within six weeks. The bench also said that the interim restriction preventing the creation of third-party rights over the property will continue until the amount is deposited.
+
+The case is about the ownership of a 1,598-square-foot flat in south Mumbai's posh Churchgate neighbourhood, including reserved parking space for a car. The property originally belonged to Taraben Manishankar Vyas, who was around 78 years old in 1992.
+
+Under the agreement, the Vashani family had agreed to purchase the property for Rs 65 lakh and paid an initial amount of Rs 3.51 lakh. The remaining Rs 61.49 lakh was to be paid within 45 days of obtaining permission from the Income Tax Department.
+
+However, instead of paying the outstanding amount, the buyers sent two legal notices in June and July 1992 and subsequently filed a suit seeking specific performance of the agreement in August that year.
+
+The litigation continued for over 25 years before the City Civil Court ruled in the buyers' favour in February 2018, allowing them to acquire the property upon payment of the outstanding amount and an additional Rs 2 crore. The seller's daughter, Naina Shantilal Dave, challenged the order before the High Court.
+
+The High Court agreed with the seller's arguments, emphasising that readiness and willingness are distinct requirements in a claim for specific performance. It noted that the buyers had failed to produce a single bank statement, loan sanction letter or income tax return during the decades-long litigation to demonstrate that they had the financial means to complete the transaction.
+
+During cross-examination, it also emerged that the buyers were engaged in the garment business and had allegedly borrowed money from a relative even to arrange the initial payment of around Rs 3.51 lakh.
+
+The court further took note of the fact that the buyers could not deposit the amount within the stipulated period after the 2018 decree and subsequently sought an extension. In 2020, they also withdrew approximately Rs 2.61 crore deposited with the court.
+
+Another significant consideration during the hearing was the property's market value. The seller's counsel, senior advocate Nimesh Mehta, relied on a sale deed of a similarly sized flat in the same building, which had been sold for approximately Rs 8 crore.
+
+The bench noted that the disputed flat was also worth around Rs 8 crore in 2018. It questioned the justification for directing the transfer of such a valuable property for approximately Rs 2.65 crore.
+
+Setting aside the City Civil Court's 2018 order, the High Court dismissed the buyers' claim for specific performance.
+
+\- Ends
+
+---
+
+### How to break free when someone grabs you
+*Unknown · general*
+
+How to break free when someone grabs you
+
+[Read full article](https://www.indiatoday.in/newsmo/short-videos/how-to-break-free-when-someone-grabs-you-3071460-2026-12-30)
+
+---
+
+### IITian whose father ran a tea stall was once told he couldn't crack JEE; his first startup failed & burned through 60% of funds, but today he leads AI company with 1,500+ clients - The Economic Times
+*Trending Desk · general*
+
+Rejections, financial setbacks and failed business ideas did not stop Ashesh Jain from pursuing his ambitions. Today, the IIT Delhi alumnus is the co-founder and CEO of Coram AI, an artificial intelligence-powered physical security startup operating at more than 1,500 sites. In a heartfelt post on X, Jain reflected on his journey, the people who believed in him when others did not, and the importance of acknowledging those who supported him along the way.
+
+Sharing his experiences ahead of the New Year, Jain recalled how his parents initially doubted whether he could clear the Joint Entrance Examination (JEE), one of the most competitive entrance examinations in India.
+
+"When I was 12 or 13, I told my parents I wanted to take one of the most competitive exams in the world. They said there was no way I'd clear it," he wrote.
+
+Around 10 years later, when he applied for PhD programmes in the US, most universities rejected his applications. A decade after that, he faced another round of rejections while trying to raise money for his startup.
+
+"I've heard no a lot. But each time, someone also said yes, and I don't think I've thanked them enough," Jain said.
+
+## From father's tea stall to IIT Delhi: Ashesh Jain's early journey
+
+Recalling his childhood, Jain said his family had limited financial resources to support his education. His father had started his business with a tea stall and continued running it for nearly 40 years.
+
+Despite the financial difficulties, his parents allowed him to leave home at the age of 15 to prepare for the IIT entrance examination.
+
+"My parents still let me leave home at 15 to study for that exam. We barely had enough money for my education. My dad had started with a tea stall, and he ran his business for about 40 years," he wrote.
+
+Jain eventually cleared the examination and secured admission to IIT Delhi, where he studied electrical engineering. He also recalled that he had used a computer for the first time only at the age of 18.
+
+His journey towards higher education in the US was not straightforward either. Most of the universities he applied to rejected his applications, but Cornell University accepted him into its computer science PhD programme.
+
+"Cornell let me into a computer science PhD. I was an electrical engineer who had used a computer for the first time at 18," he wrote.
+
+Two years into his doctoral programme, his research adviser moved to Stanford University, and Jain moved with him. His experience there also changed his career ambitions.
+
+"That's where I learned that people will give you money to take risk. Until then, I wanted to be a professor," he said.
+
+## Hundreds of investors rejected his startup idea
+
+Jain's entrepreneurial journey also involved considerable setbacks. He and his co-founder, Peter Ondruska, initially started a remote-driving technology business. However, their first idea did not work as expected.
+
+Jain said it took the team eight months to realise that the business idea was not right, by which time they had spent around 60% of their available funds.
+
+Despite the uncertainty, he decided to take another shot at building a company. He said his team, including the first six or seven engineers who had worked with him at Lyft and Zoox, continued to support him.
+
+Recalling how the team approached its next venture, Jain said its first customers agreed to buy the product even before it had been developed.
+
+"Our first customers signed and agreed on a price before we had built anything. They bought a product that didn't exist yet," he wrote.
+
+After facing hundreds of investor rejections, some investors eventually backed the company.
+
+## Coram AI now operates at over 1,500 sites
+
+Looking back at how far the company has come, Jain said Coram AI now has around 200 employees and its AI-powered physical security platform operates at more than 1,500 sites.
+
+Despite the progress, Jain admitted that he is not particularly good at celebrating achievements. He said he usually moves on to solving the next difficult problem without pausing to appreciate what he has accomplished.
+
+"I'm bad at celebrating. I usually solve one hard problem and go straight to the next one. So before 2027 starts, I wanted to stop and say thank you," he wrote.
+
+He ended his post with a question for his followers: "Who took a chance on you when most people wouldn't?"
+
+## Social media users share their own startup journeys
+
+Jain's post prompted several users to share their experiences of dealing with rejection, uncertainty and the challenges of entrepreneurship.
+
+One user shared their own experience of building businesses, writing, "The path I followed also had twists and turns. Now at my 14th startup. Never easy, but always interesting, with so many great people along the way."
+
+Another user said Jain's journey offered encouragement during a difficult phase of their career.
+
+"Inspiring, sir! Right now I'm in a phase of figuring things out, with occasional moments of low morale and uncertainty. Journeys like yours give hope!!" the user commented.
+
+_Disclaimer: This article is based on a user-generated post on X. ET.com has not independently verified the claims made in the post and does not vouch for their accuracy. The views expressed are those of the individual and do not necessarily reflect the views of ET.com._
+
+---
+
+### Omitted reporting UK bank account in India tax filing? Here is what you need to do | Mint
+*Harshal Bhuta Published · economy*
+
+## To determine whether your UK bank account falls within the first category of FAST-DS 2026, it is necessary to examine whether it qualifies as an undisclosed foreign asset.
+
+Bank account value is calculated by adding deposits made from the date of opening until 31 March 2026, excluding transfers funded by withdrawals from the same account.
+
+**I have been an NRI residing in the UK since January 2024. In February and March 2024, I sold some listed US shares which I had invested in when I was an Indian resident. Being in the UK, I credited the proceeds to a newly opened UK bank account, which I use for personal expenses. Since I was a resident of India for Indian tax purposes for FY24-25, I disclosed the capital gains in my tax return for FY23-24 and paid tax on them, but inadvertently omitted reporting the UK bank account in Schedule FA. Under which category of FAST-DS 2026 (Foreign Assets of Small Taxpayers – Disclosure Scheme) can I declare the account?**
+
+_\-Name withheld on request_
+
+Broadly, FAST-DS 2026 covers two categories of declaration: (1) undisclosed foreign assets and income, with an aggregate value limit of ₹1 crore as on 31 March 2026; and (2) foreign assets not disclosed in Schedule FA, with an aggregate value not exceeding ₹5 crore as on 31 March 2026, where such assets were acquired out of income that has already been subjected to tax or while the taxpayer was a non-resident.
+
+To determine whether your UK bank account falls within the first category of FAST-DS 2026, it is necessary to examine whether it qualifies as an undisclosed foreign asset.
+
+The term ‘undisclosed foreign asset’ under FAST-DS 2026 refers to an asset located outside India and held in the taxpayer’s name, for which the taxpayer has no satisfactory explanation regarding the source of the investment. In your case, the funds credited to the UK bank account are identifiable as proceeds from the sale of foreign investments, and the 
+
+However, the UK bank account falls within the second category under FAST-DS 2026, which covers foreign assets not disclosed in Schedule FA, where the income used to acquire the assets has already been offered to tax. Accordingly, you are eligible to declare the account under this category, provided its value as on 31 March 2026 does not exceed ₹5 crore.
+
+For this purpose, the FAST-DS Rules, 2026 prescribe a specific method for valuing a bank account. The value is determined by adding all deposits made into the account from the date of its opening until 31 March 2026, excluding deposits made out of withdrawals from the same account.
+
+If the UK bank account’s value does not exceed ₹5 crore, you would be eligible to declare it under FAST-DS 2026 by paying the prescribed fee of ₹1 lakh.
+
+_**Harshal Bhuta is co-founder and country co-head of International Tax and FEMA at Ascentium India, a Singapore-headquartered professional services firm.**_
+
+---
+
+### AI could soon record your office conversations for your boss, warns Otter AI CEO
+*India Today Education Desk · general*
+
+## Your office meetings may no longer be the only conversations being recorded. Otter.ai's CEO Sam Liang has a bigger vision for workplace AI, where assistants could listen throughout the working day and make conversations searchable.
+
+Otter.ai's CEO Sam Liang has a bigger vision for workplace AI, where assistants could listen throughout the working day and make conversations searchable. (Photo: Website/otter.ai)
+
+New Delhi,Dec 30, 2026 11:41 IST
+
+Imagine walking into your office, discussing a project with a colleague or speaking to your manager, only to realise that an AI assistant may be listening to every word. And unlike today's meeting bots, which usually join scheduled calls, this one could remain switched on throughout the working day.
+
+This is the future that Otter.ai CEO Sam Liang believes workplaces could be heading towards. In an interview with _Fortune_ at the Web Summit in Lisbon, Liang discussed the possibility of AI assistants continuously recording workplace conversations and storing them in searchable databases.
+
+The idea could change how companies document meetings, manage information and even assess employee productivity. But it also raises an uncomfortable question: how much of your workday should your employer be able to hear?
+
+### FROM MEETING BOTS TO ALL-DAY LISTENERS
+
+Otter.ai is known for its AI meeting assistant, which joins online meetings, records discussions and creates transcripts and summaries.
+
+Liang wants to take this technology beyond scheduled meetings. Instead of recording individual discussions, AI assistants could eventually capture workplace conversations throughout the day.
+
+The recordings could then be connected across teams and projects, creating a searchable collection of workplace discussions.
+
+In practical terms, a manager looking for details about an earlier project discussion would not have to go through hours of meeting recordings. An AI assistant could retrieve the relevant conversation instead.
+
+Liang has described this larger vision as a corporate knowledge engine, which could bring together information from hundreds or even thousands of meetings.
+
+### YOUR PRIVATE CONVERSATIONS AND AI
+
+However, continuous recording brings privacy concerns into focus. Employees may not be comfortable knowing that everyday workplace conversations could be stored and accessed later.
+
+Liang believes AI itself could help address some of these concerns. The technology, he explained, could identify conversations that should not be recorded or information that needs to be removed.
+
+He also said his own tests suggested that AI could distinguish between personal and professional conversations.
+
+But whether such a system can reliably protect private discussions, and how employees would consent to being recorded, remain important questions.
+
+### WHY BOSSES MAY WANT THIS
+
+For company leaders, the attraction goes beyond keeping meeting records.
+
+Liang believes AI could help businesses understand how much employee time goes into meetings and whether those discussions actually deliver results.
+
+He also pointed to the problem of overlapping meetings. When executives have several discussions scheduled at the same time, they could send their AI assistants to record the meetings they cannot attend personally.
+
+The bigger question is whether employees will accept this level of workplace monitoring.
+
+Liang acknowledged that people may take time to adjust to the idea, comparing the resistance to early concerns around internet banking.
+
+For now, this remains a vision of how workplace AI could evolve, not an established practice across offices. But if it becomes reality, the office conversation may never be quite as private again.
+
+\- Ends
+
+---
+
+### Akhilesh Yadav Hints at Congress Alliance for UP Polls
+*Prisha Vibhavari · general*
+
+His remarks come at a time when SP & Congress are yet to reach a consensus on seat allocation, with differences emerging over pace of negotiations & exchange of candidate details.
+
+[Read full article](https://www.news18.com/india/jan-ka-gathbandhan-hona-hai-akhileshs-big-remark-amid-suspense-over-sp-congress-alliance-ahead-of-up-polls-10488724.html)
+
+---
+
+### Chandigarh sanitation worker quit his job to fight municipal elections, while a tea seller shut her two shops to go door to door seeking votes; both win from their wards to become elected councillors - The Economic Times
+*Trending Desk · general*
+
+Sumeri Lal left his sanitation job with the Chandigarh Municipal Corporation to contest elections. Sonia Duggal shut her two tea shops to spend time campaigning for votes. Both have now won their respective wards and will enter the same municipal corporation as elected councillors.
+
+Duggal, who ran two tea shops to support her family, won Ward 29 on a Bharatiya Janata Party (BJP) ticket. Lal, who worked as an outsourced sanitation employee with the corporation, won Ward 9 on a Congress ticket.
+
+While Duggal had to put her businesses on hold during the election campaign, Lal gave up his job to enter the electoral contest. Both had been involved in public life before they decided to contest the polls, according to Times of India.
+
+## ****Why Sumeri Lal Left His Job****
+
+Unlike Duggal, Lal was already working with the municipal corporation before he entered the election contest. He worked as an outsourced sanitation employee and later quit his job to contest the civic polls.
+
+Lal's association with sanitation work goes back two generations. Both his father and grandfather worked as sanitation employees.
+
+### You Might Also Like:
+
+His father also spent around 40 years taking up the rights and interests of sanitation workers. His work for the community influenced Lal, who gradually developed an interest in politics and public life.
+
+Lal subsequently took up sanitation work himself. Having worked in the sector, he had firsthand experience of the problems that sanitation employees faced in their working lives.
+
+He decided to contest the election to represent the concerns of the community. Before entering the electoral contest, he left his job with the corporation.
+
+Lal contested Ward 9 on a Congress ticket and won. He will now return to the civic body as an elected councillor.
+
+## ****How Sonia Duggal Started Her Two Tea Shops****
+
+For Duggal, selling tea was a way to contribute to her family's income. She started her businesses at a time when her household was going through financial difficulties and she wanted to earn a living of her own.
+
+She runs two tea shops under the name ‘Mrs India Chai’, one in Chandigarh's Sector 38 and the other in Sector 23. The two outlets helped her meet her family's expenses.
+
+Duggal's mother also works as a sanitation employee. Alongside running her tea shops, Duggal spent time on community work in the city.
+
+During the COVID-19 lockdown, she reportedly set up a non-governmental organisation to help people in need. She also worked towards educating children living in slum areas.
+
+Her association with the BJP goes back around eight to nine years. After joining the party, she became active in its Scheduled Caste Morcha and took part in organisational work before getting a chance to contest the municipal elections.
+
+## ****Why She Shut Both Shops During Polls****
+
+Once Duggal began campaigning for the civic elections, she had to take time away from her businesses. She temporarily closed both tea shops to go out and seek votes in Ward 29.
+
+The campaign also brought another financial challenge. Duggal did not have enough money to meet the expenses of contesting the election on her own. Her party and supporters helped her finance the campaign.
+
+The two shops that she had set up to support her family remained closed during this period. She had to attend to her election commitments instead of running the outlets.
+
+Duggal eventually won Ward 29 on the BJP ticket. She will now represent the ward in the Chandigarh Municipal Corporation.
+
+## ****Which Wards Did They Win?****
+
+Duggal and Lal contested from two different wards and on tickets from two different political parties. Duggal won Ward 29 for the BJP, while Lal secured Ward 9 for the Congress.
+
+The Chandigarh State Election Commission's official notification, issued on December 27, lists Lal as the elected Congress councillor from Ward 9 and Sonia as the BJP's elected representative from Ward 29.
+
+Polling for the 35 wards of the Chandigarh Municipal Corporation took place on December 23. A repoll was held at one polling station in Ward 19 on December 27 after a malfunction in an electronic voting machine prevented officials from retrieving the voting data.
+
+The final notification confirmed the elected representatives from all 35 wards. The results included victories for the BJP, Congress, Aam Aadmi Party, Shiromani Akali Dal and Independent candidates.
+
+For Lal, the election result means a return to the corporation where he once worked as a sanitation employee. His father had spent decades taking up the concerns of sanitation workers, and Lal had cited his experience in the sector as a reason for entering public life.
+
+Duggal, meanwhile, will take up her responsibilities as the representative of Ward 29 after campaigning for votes with both her tea shops temporarily shut.
+
+(with TOI inputs)
+
+---
+
+### Can SP pull off a 2024 repeat in UP? Akhilesh invokes reservation, Constitution fears
+*Avinash Kateel · general*
+
+Samajwadi Party chief Akhilesh Yadav is once again revolving the political battle of Uttar Pradesh around two words — Constitution and reservation — that proved beneficial for him and the Congress in the 2024 Lok Sabha election. Akhilesh appears keen to revive the narrative that helped the Opposition turn the BJP's ambitious _400-paar_ campaign into a source of anxiety among Dalits and backward classes, contributing to the ruling party's failure to secure a majority on its own. But, at the same time, repeating the same electoral script might also not be easy this time.
+
+Addressing a press conference in Lucknow on Monday (December 28), Akhilesh accused the **BJP of deliberately raising the prospect of ending reservations** and changing the Constitution drafted by BR Ambedkar. He alleged that the ruling party had assigned its leaders to speak about abolishing reservation because it did not want to provide jobs, which would also entail implementing reservation provisions.
+
+"BJP is openly getting its members to declare that reservation will be abolished. What it actually means is that the government does not want to provide jobs because providing employment would also mean implementing reservation," he said.
+
+The SP chief also accused the BJP of being fundamentally opposed to the Constitution, reservation and his PDA (_Pichhde, Dalit, Alpsankhyak_) political formulation.
+
+"Sometimes they talk about changing the Constitution and sometimes about abolishing reservation. The BJP is fundamentally opposed to the Constitution, reservation and the PDA," he said.
+
+The Kannauj MP was referring to a **controversial statement made by BJP leader Udaybhan Karwariya**, a two-time former BJP MLA from Bara constituency in Prayagraj on December 24, 2026.
+
+"If we can remove Article 370 from Kashmir, why can't we remove reservation from India?" Karwariya said while drawing a comparison. He further added that India should become "_Aarakshan-mukt Bharat_ (reservation-free India)" by 2047, when the country completes 100 years of Independence.
+
+The remarks by Akhilesh are significant because they echo the campaign that helped the **SP-Congress alliance make substantial gains in Uttar Pradesh in 2024**, reducing the BJP to 33 seats in a state where it had won 62 in 2019. The SP won 37 seats and the Congress six, taking the INDIA bloc's tally to 43 in the politically crucial state.
+
+Akhilesh's latest intervention, therefore, is not merely an attack on the BJP's record. It is also an attempt to bring back a political argument that helped consolidate sections of Dalit and OBC voters behind the Opposition in the last general election. The question is whether the same fears can produce a similar political response when the BJP has other electoral instruments, including its welfare outreach and the appeal of Chief Minister Yogi Adityanath.
+
+The challenge for Akhilesh, however, is that the political landscape has changed since 2024. The BJP is attempting to build a parallel narrative around welfare delivery, particularly through the Mukhyamantri Kamal Yojana, while Yogi Adityanath continues to enjoy considerable personal support.
+
+(Graphic: India Today Magazine)
+
+### THE _400-PAAR_ GAMBLE OF THE BJP THAT BACKFIRED IN 2024
+
+The 2024 Lok Sabha election became a striking example of how a campaign slogan can become a political liability. The **BJP's target of winning more than 400 seats**, initially projected as a symbol of electoral strength, was turned by the opposition into a warning about the possible consequences of giving the party an overwhelming parliamentary majority.
+
+The remarks of several BJP leaders about the need for a two-thirds majority to amend the Constitution provided ammunition to Akhilesh and Rahul Gandhi. Former MPs Anantkumar Hegde, Lallu Singh and other **BJP leaders made statements about constitutional amendments**, which the opposition linked to the possibility of ending reservations.
+
+The Congress-led INDIA bloc's argument was that a BJP victory with 400-plus seats could enable it to alter the Constitution and undermine the reservation system. The BJP rejected the allegation and maintained that it had no intention of ending reservations.
+
+But the message found an audience, particularly among Dalits and backward communities.
+
+The results reflected the scale of the setback. The BJP's tally in Uttar Pradesh fell from 62 seats in 2019 to 33 in 2024, while the SP won 37 and Congress six.
+
+Nationally, the BJP finished with 240 seats, below the majority mark of 272, although the NDA retained power with its allies.
+
+### WHEN THE BJP'S OWN REVIEW ACKNOWLEDGED THE DAMAGE
+
+The Opposition's Constitution narrative was not merely an explanation offered by its leaders after the election. It also figured in the BJP's internal assessment of its Uttar Pradesh performance.
+
+According to an Indian Express report published in 2024, the BJP's post-election review identified the Opposition's campaign around reservation and the Constitution as one of the factors behind its losses.
+
+"Around 8% of votes from Dalits and OBCs got cut off due to the Opposition's campaign on reservation and the Constitution," a BJP leader was quoted as saying.
+
+Another BJP leader estimated that around 6% of Jatav Dalit votes had shifted towards the SP-Congress alliance because voters believed the BSP was not contesting effectively against the BJP.
+
+The report also cited a senior BJP functionary who said that a substantial section of Kurmi OBC votes had moved towards the opposition despite efforts by BJP leaders from the community.
+
+The review is significant because it suggests that the BJP itself recognised the difficulty of countering the perception that its proposed parliamentary majority could threaten reservation.
+
+The electoral shift was also about the opposition successfully connecting constitutional anxieties with wider questions of representation and social justice. Akhilesh's PDA formulation, bringing together backward classes, Dalits and minorities, gave that argument a political framework.
+
+UP-based political analyst Dr Shilp Shikha Singh, speaking to India Today Magazine in its post-election analysis, **highlighted the significance of the Dalit vote shift towards the INDIA bloc**, fuelled by a perceived threat to the constitutional architecture of reservations.
+
+### WHY AKHILESH YADAV MIGHT NOT YIELD SIMILAR RESULTS LIKE 2024
+
+Akhilesh is attempting to revive that argument at a time when the BJP is building a different kind of voter outreach in Uttar Pradesh. The Mukhyamantri Kamal Yojana, which **provides financial assistance and credit support to women** for self-employment, is emerging as an important part of the ruling party's welfare pitch ahead of the 2027 Assembly election.
+
+The scheme has also become a point of attack for Akhilesh. At Monday's press conference, he accused the BJP of trapping poor women in debt under the guise of financial assistance. He alleged that verification procedures were being used to delay payments and that women could eventually face pressure to repay the money.
+
+The allegation gives the SP chief an opportunity to challenge the BJP's women-centric welfare outreach. But the scheme's early reception presents a challenge to that counter-narrative.
+
+India Today Digital reported on December 26, citing a VoteVibe survey of women voters in Uttar Pradesh, that **BJP's support among women had increased** from 48.6% before the introduction of the scheme to 58.7% afterwards.
+
+Akhilesh's latest remarks reveal that he wants to make reservation and the Constitution central to the political debate once again.
+
+The 2024 election showed how the Opposition could turn the BJP's own campaign narrative into an electoral vulnerability. Whether Akhilesh can recreate that political moment will depend on more than repeating the same slogans.
+
+The Constitution and reservation might again become the battleground in Uttar Pradesh. But this time, Akhilesh is not fighting the BJP's _400-paar_ campaign. He is up against a welfare narrative and a Chief Minister who continues to be popular.
+
+\- Ends
+
+---
+
+### Isro finalises test vehicle design, launch and landing site for reusable rocket
+*India Today Science Desk · general*
+
+The Indian Space Research Organisation (Isro) has finalised the design configuration of its Low Altitude Test (LAT-01) vehicle, a key step towards advancing reusable rocket technologies, vertical landing capabilities and future human spaceflight systems.
+
+The space agency has completed the vehicle's trajectory design and Descent and Ascent Profile (DAP) design, while releasing the vehicle data book.
+
+The configuration was finalised after evaluating parameters including a 30-tonne touchdown mass, hovering requirements, centre of gravity, stage stability, infrastructure constraints and integration requirements.
+
+The test vehicle is being developed as a low-cost platform to demonstrate and validate technologies through in-flight experiments. These include testing the Crew Escape System (CES) for the Gaganyaan human spaceflight programme, air-breathing propulsion technologies, Vertical Take-off and Vertical Landing (VTVL) capabilities and potential applications in space tourism.
+
+Isro has also made progress on the vehicle's structural and propulsion systems. Several structures, including the Equipment Bay, Propulsion Bay, Inter Tank Structure and engine protection plate, have been realised along with the propellant tanks.
+
+Preliminary Design Review (PDR) has been completed for new structures, including the ballast mass and upper and lower base shrouds, with purchase orders placed for their fabrication.
+
+The landing leg system has also completed its PDR, with fabrication drawings released, marking progress towards developing the vehicle's landing capability.
+
+On the avionics front, the Navigation, Guidance and Control (NGC) and Telemetry, Tracking and Command (TTC) architectures have been finalised, and realisation of avionics packages has commenced. The integrated navigation system configuration has also been completed.
+
+The propulsion system is advancing towards testing, with a throttleable Vikas engine test article ready for closed-loop demonstration hot tests. Such tests will be critical in validating engine control and thrust modulation required for controlled flight and landing operations.
+
+Isro has also identified the launch complex and landing site at the Satish Dhawan Space Centre (SDSC) in Sriharikota, with site layouts finalised. Vehicle integration arrangements at the site have been completed, while access platforms are being realised.
+
+The next major milestone is the second developmental flight of the Test Vehicle, TV-D2, which will carry the Crew Escape System and a simulated Gaganyaan Crew Module. The flight is designed to further validate crew safety systems under flight conditions.
+
+Isro said the realisation of the stage for the TV-D2 mission has been completed, with the launch planned during the first quarter of the 2027-28 financial year.
+
+The test vehicle programme is expected to support India's broader ambitions in reusable launch systems, human spaceflight and advanced rocket technologies.
+
+\- Ends
+
+
+---
+
 ## 29 December 2026
 
 ### 'If we make personal remarks, he may not like it': RLD hits back after Azam Khan targets Shami
