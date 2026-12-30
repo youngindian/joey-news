@@ -1,8 +1,118 @@
 # Editorials
 
-_Last updated: 2026-12-29 08:44 UTC_
+_Last updated: 2026-12-30 08:24 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
+
+## 30 December 2026
+
+### Poverty reduction, the need to move beyond numbers
+*The Hindu · Opinion*
+
+The World Bank’s Poverty and Equity Brief, released in October 2026, indicates that extreme poverty decreased from 27.1 % in 2011-12 to 2.6 % in 2023-24 based on the international poverty line of $3 per person per day (2021 purchasing power parity, approximately ₹60). During the same period, poverty as defined by the lower-middle-income poverty line of $4.2 (approximately ₹85) per day decreased from 57.7% to 16.1%. Approximately 496 million individuals were able to move above this threshold. These statistics demonstrate a substantial improvement in measured household consumption and standard of living. Real GDP in India grew significantly during this time.
+
+However, the extent to which GDP growth translated into household income gains has often been uneven. The relatively low employment-intensity of growth, persistent informality in the workforce, and concerns regarding real wage growth pose questions as to the degree to which economic growth has provided secure livelihoods. The central question is whether the reduction in poverty represents a sustainable improvement in economic security or simply movement across statistical poverty thresholds.
+
+In addition to improvements in monetary poverty, non-monetary poverty indicators have also improved. According to NITI Aayog, multidimensional poverty declined from 29.17% in 2013-14 to 11.28% in 2022-23. Improvements in access to sanitation, electricity, drinking water, housing, and financial inclusion have contributed to improved living conditions. Food security programmes, subsidised consumption, and other social protection mechanisms have also played an important role in supporting household welfare.
+
+The improvements in both income based and other measures indicate that poverty reduction was a result of the interaction between economic growth and public interventions rather than by solely market-driven trickle down of growth.
+
+There are three main channels through which economic growth can lead to poverty reduction. The first channel is the employment and income channel, where expanding economic activity provides employment opportunities. The effectiveness of this channel depends upon the productivity, remuneration, and security of the employment created. The second channel is the consumption channel, where increased household incomes and better access to goods/services raise living standards. The third channel is public provisioning, which includes food security, employment support, health care, housing, and other welfare interventions that supplement household purchasing power and reduce vulnerability. It is important to assess the relative contributions of each of these channels to understand the nature and sustainability of poverty reduction in India.
+
+[Read full article](https://www.thehindu.com/opinion/lead/poverty-reduction-the-need-to-move-beyond-numbers/article71869823.ece)
+
+---
+
+### Sheikh Hasina’s stalled return deepens India-Bangladesh stalemate
+*Deccan Herald · Editorial*
+
+Sheikh Hasina’s stalled attempt to return home on Monday exposes the political fault lines in Bangladesh and the diplomatic impasse between India and that country.
+
+The former Prime Minister, who fled to India in August 2024 in the wake of a student uprising, reached the border after announcing she would cross into Bangladesh. There was drama at the border as she found the gates closed and faced stone-throwing from the other side. Indian security personnel escorted her back, and she said she would try to return.
+
+Hasina said Bangladesh remained her home, and she was prepared to face punishment, even the death penalty imposed on her. It was a strange spectacle: a former head of government waiting at the border of a country where she is wanted, but being denied entry.
+
+India cites foiled assassination plot to justify security cover for Sheikh Hasina at Bangladesh borderHasina probably knew she would not be allowed into her country but insisted on trying for political reasons. The series of events and statements over the past few weeks has made her party, the Awami League, more visible, though it is under a ban.
+
+Hasina called upon her party’s leaders and supporters to be ready for her return, leading to some mobilisation. There is a message for Prime Minister Tarique Rahman and the Bangladesh Nationalist Party (BNP). By refusing to accommodate the Opposition and adopting a vindictive approach, the Bangladesh government is following the same policies that led to Hasina's ouster.
+
+Hasina is answerable for the wrongs and crimes committed during her reign, but she deserves a fair trial. By denying democratic space to her and her party, the government has only deepened the political conflict.
+
+Hasina’s presence in India and the Bangladesh government’s demand for her extradition continue to prolong the diplomatic stalemate between the two countries. Prime Minister Rahman’s visit to India has been deferred twice. The Ganga Water Treaty, involving stakes for both countries, has expired without a replacement.
+
+The Bangladesh government says it wants Hasina extradited, but the process, which typically takes a long time, has not started. It did not clear Hasina’s travel papers when she submitted them at the High Commission in New Delhi.
+
+The government, at the moment, may not want her in Bangladesh, whether in jail or as an active politician. It might not want to carry out the death sentence, which would invite international opprobrium and risk Hasina becoming a martyr. For India, easing the deadlock is vital as it continues to navigate unfriendly corners of the neighbourhood.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/sheikh-hasinas-stalled-return-deepens-india-bangladesh-stalemate-4271730)
+
+---
+
+### When affection turns into harassment: Karnataka crowds endanger wild tusker Bheema
+*Deccan Herald · Editorial*
+
+Even as human-animal conflict intensifies in parts of Karnataka, with an elephant killing four people in Kodagu within hours, another tusker has been winning hearts through his gentle demeanour.
+
+Bheema, an approximately 50-year-old wild elephant roaming the coffee plantations and borderlands of Hassan and Chikkamagaluru districts, has become something of a folk hero.
+
+His recent visits to Kodlipet town in Kodagu have further endeared him to residents. So much so that when the forest department planned to capture him as part of Operation Gaja in early December, locals protested, forcing officials to abandon the move.
+
+However, the affection is increasingly taking an irresponsible turn. Sightings of the tusker routinely attract crowds, with motorists stopping in the middle of roads, people gathering around him, shouting his name and thrusting mobile phones towards him for social media videos.
+
+Some even attempt to feed him, despite repeated warnings from forest officials to maintain a safe distance. What people mistake for affection is harassment of the animal.
+
+Blocking his path, surrounding him with noise, and invading his space can cause stress and provoke an unpredictable response. The irony is that those who campaigned to keep Bheema free could end up endangering him.
+
+Karnataka forest department drops plan to capture elephant BheemaHerd is a menace in Chikkamagaluru, but one bond is hard to sever: Bheema A wild elephant's calm disposition should never be mistaken for domestication. Its behaviour can change suddenly in response to perceived threats, loud noises, approaching vehicles, or people getting too close.
+
+A bull's hormonal changes during musth can make it particularly volatile. Even elephants accustomed to human contact, including captive animals, have turned on their mahouts.
+
+A wild tusker weighing several tonnes can cause fatal injuries with a single defensive movement. No amount of familiarity or affection makes approaching one safe. If Bheema is provoked into attacking someone, the blame is likely to fall on the animal rather than those who harassed him. He could then be captured, confined to an elephant camp, or even pressed into service in processions and festivities. An animal that has enjoyed the freedom of the Malnad landscape could end up paying for human folly.
+
+The forest department must continue monitoring his movements and educating residents, but enforcement alone cannot ensure coexistence. People must stay inside their vehicles, avoid blocking his path, refrain from shouting or feeding him, and move on without turning every sighting into a spectacle. Genuine affection for wildlife demands restraint, not intrusion.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/when-affection-turns-into-harassment-karnataka-crowds-endanger-wild-tusker-bheema-4271731)
+
+---
+
+### India and Bangladesh: Anatomy of a failed relationship
+*Deccan Herald · Opinion*
+
+Not many people would know that ‘Trust, but verify’ is a Russian adage — doveryay, no proveryay. But United States President Ronald Reagan popularised it during Cold War arms-control negotiations with his Soviet counterpart, Mikhail Gorbachev. Reagan had a fetish for one-liners, which is a common trait of people with a sense of inadequacy about their intellectual limitations.
+
+Researchers found that the saying took shape in Soviet-era political usage echoing earlier Bolshevik phrasing and appeared in the Soviet communist party organ Pravda in a 1938 issue in a lead article titled ‘The Bolshevik Style of Work – Trust and Verify’, which stated, interestingly, that ‘only the enemy has an interest in spreading the theory and practice of blind distrust... Trust, and at the same time verify, supervise, provide timely assistance, encourage initiative — this is the true path of Bolshevik upbringing.’
+
+Of course, Reagan instinctively saw potential in the saying when Suzanne Massie, a writer on Russian culture, taught it to him, and went on to use it frequently as an original thought to burnish his image as a dogged ‘cold warrior’.
+
+That said, trust deficit and the inability or unwillingness to verify could indeed be the cause of most conflict situations in international politics. India’s quest to inflict a strategic defeat on its neighbour Bangladesh is at the core of their current-day confrontation, played out on December 28 in broad daylight, on India’s border with Bangladesh.
+
+It could well be that New Delhi faces a difficult choice as Sheikh Hasina’s return to Bangladesh, which the deposed prime minister genuinely desires, would also be the beginning of a normalisation of bilateral ties. But Dhaka would rather prefer her to remain in India, confident that New Delhi will never extradite her, and the preferred denouement would only demoralise the cadres of her Awami League over time and deprive India of a genuinely friendly platform in Bangladeshi politics.
+
+Sheikh Hasina’s stalled return deepens India-Bangladesh stalemateMeanwhile, the professed desire of the two countries to normalise the relationship cannot be put to the test. There is angst on both sides that in the absence of a dialogue, certain vital issues affecting the core interests cannot be addressed, but on the other hand, there is a cloud of suspicion about whether the other party genuinely seeks normalisation at all under the current political dispensation.
+
+Arguably, the current state of play in the relationship will not suit either side, but the big question is who will climb down from the high horse first, as memory gets mixed with desire, and national pride and honour complicate the emergent situation. Neither side is confident about the other’s intentions. Domestic politics severely delimit the space to manoeuvre, as both governments tap into the animated suspension of relations for gaining political consolidation at home. New Delhi’s ‘tough love’ towards the inexperienced Bangladesh Prime Minister Tariq Rahman failed to impress him, while his perceived intransigence in aligning with Pakistan annoys India’s elite.
+
+Dhaka is hanging tough and creating a firewall to push back against perceived Indian attempts to humiliate it, but at the same time seeks a cordial, mutually beneficial relationship with New Delhi in its own interests. Whereas, the prevailing mood in New Delhi is imbued with hubris that India can do without a working relationship, if push comes to shove.
+
+An Indian daily took note over the weekend that ‘Dhaka is looking to mend ties with New Delhi.… Bangladesh High Commission officials told Business Standard that the foreign offices of the two countries were discussing a possible visit by Rahman between January 14 and 21. Dhaka hopes the visit will help resolve outstanding bilateral issues, including the 30-year Ganga Water Sharing Treaty, which expired on December 12. It is also keen to revive trade and investment, restore travel by Bangladeshi medical tourists and pilgrims, and restart stalled connectivity projects.’
+
+The daily added, ‘The Ministry of External Affairs declined to comment on discussions surrounding Rahman’s possible visit.’ Presumably, the security establishment is the problem, licking its wounds after the intelligence failure to figure out the colour revolution that ousted Sheikh Hasina two years ago and has since been choreographing a pathway to return her to power in a regime change.
+
+New Delhi is adept at playing the ‘Muslim card’ in politics, which brought rich dividends in the recent elections in West Bengal and spawned a triumphalist narrative that the Hindu nationalist government should ‘bare its fangs’, as a top politician and party ideologue in the Kolkata set-up wrote recently, to make Dhaka recognise India’s towering regional supremacy as the provider of security.
+
+Bangladesh recently observed its 55th anniversary of independence. In India, too, the day was commemorated, but to mark the Indian Armed Forces' military victory over Pakistan in the 1971 India-Pakistan War and the liberation of Bangladesh. Honestly, what is left to celebrate today as the remains of the day? Certainly, India’s strategic calculus floundered. Neither could India inflict a ‘strategic defeat’ on Pakistan, which is in many ways a much stronger military adversary today, nor could it make a reliable friend of Bangladesh.
+
+India cites foiled assassination plot to justify security cover for Sheikh Hasina at Bangladesh borderReagan got away with dissimulation because nothing succeeds like success, and he went on to claim victory in the Cold War while the impending Soviet implosion loomed large on the horizon. New Delhi seems clueless about any such ‘big picture’; whereas, Rahman at least has a resounding signature slogan: Dilli noy, Pindi noy, noy onno kono desh; sobar agey Bangladesh (‘Not Delhi, not Pindi, not any other country — Bangladesh first’.)
+
+This has been a dismal failure of leadership in New Delhi. Senior Bangladeshi officials reportedly sought information about Hasina’s movements, but New Delhi kept mum. They spotted Indian security personnel escorting her to the border in a convoy of government vehicles. The government has a lot to explain about what it stood to gain by staging such a clumsy pantomime.
+
+M K Bhadrakumar is a former diplomat.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the view of DH).
+
+[Read full article](https://www.deccanherald.com/opinion/india-and-bangladesh-anatomy-of-a-failed-relationship-4272117)
+
+---
 
 ## 29 December 2026
 
@@ -20,6 +130,104 @@ Contrary to the narrative of cultural ethos invoked in the Bill, empirical data 
 Karnataka shows a similar trajectory: its cattle population dropped from 108 lakh in 1992 to 84.6 lakh in 2019, a decline of 22%. In fact, cattle population growth has been healthier in States without slaughter bans because, when given the freedom to cull, farmers make economically rational decisions and realise fair returns by legally selling surplus cattle. Given the availability of such data, Karnataka should have reviewed the Act with farmers’ livelihoods, culling behaviour and economic interests as its primary considerations.
 
 [Read full article](https://www.thehindu.com/opinion/lead/a-cow-protection-bill-that-misses-the-bigger-picture/article71865937.ece)
+
+---
+
+### DC Edit | Endless Violence Scars Manipur Life
+*Deccan Chronicle · Editorial*
+
+The ambush in Manipur’s Kamjong district on Monday that claimed the lives of seven persons of the Tangkhul Naga community, who included the leaders of its civil society organisations, points to the simple but unsettling ground reality that rule of law has stopped influencing affairs in the state’s villages riven as they are by sectarian and historical divisions.
+
+Attempts to end the bloodbath can happen only when the governments at the Centre and in the state are able to convince the people of all the warring communities that violence hardly helps solve issues and that the grievances of each of the factions will be settled as per the law and in time.
+
+While reports can be economical about the truth of the incident for which Kuki armed groups are alleged to have been responsible, the unmistakable inference one can draw from repeat incidents of such violence is that communities have ceased to lay their faith in the state and its machinery and instead have chosen to engage groups to look after themselves.
+
+Each group may have its own rationale in maintaining such a mechanism but the collective tale they tell the rest of the country is that the state’s agencies have proved unequal to the task of maintaining law and order and giving protection to the lives and properties of the citizens.
+
+Democracy has proved to be a success model for human beings of various ethnicities and routes for their coexistence and working towards shared prosperity. But the necessary condition that precedes the success of democracy is a framework which treats everyone equal and with equal respect. The events in the border state in the last three years, however, do not point to the existence of one such fair arrangement; it has proved to be one-sided on most occasions.
+
+That wrong has to be righted before peace is brought to the talks table as the top of the agenda. The governments must now act in concert without loss of time in restoring the people’s faith in the state administration so that its villages see no more bloodshed.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-endless-violence-scars-manipur-life-2018472)
+
+---
+
+### DC Edit | Trump’s Latest Cuba Action Makes Him A Global Threat
+*Deccan Chronicle · Editorial*
+
+The air strikes against Cuba by the US are a blatant violation of international law. They are the eighth in a series of barefaced aggression that the US President Donald Trump, the world’s foremost war monger, had ordered. Calling it a pre-emptive military strike, as F-35s dropped 32 bombs on four buildings in the Havana Harbour area without breaching Cuban airspace while following the new US military doctrine against drones and missiles, is risible.Military experts analyzing images released by the US administration believe they are of the supermarket or e-commerce site variety that amateurs may use for a hobby which cost well under $100 each. To call Cuba a military threat to the US would rate as the funniest story of the year if not for the US breach of the rules of international order and territorial sovereignty outraging the right-thinking parts of the world.
+
+Cuba is the eighth country against which Mr Trump has ordered military strikes since returning to office in Jan. 2025, with Somalia, Iraq, Yemen, Iran, Syria, Nigeria and Venezuela being the earlier ones.
+
+And to think he is the one who feels most offended that he has not been given the Nobel Peace prize. An ignoble war prize is probably what he and his itchy bombing finger deserves.
+
+The ‘regime change’ strategy of the US is old hat now. It appears to have given successive US Presidents since the 1950s a handle to intervene in places like Korea and Vietnam while the notorious Bay of Pigs invasion in 1961 only led to the Soviet Union parking missiles on the island. History has witnessed the consistent failure of the regime change strategy towards bringing any relief to beleaguered people.
+
+Even after 65 years, Cuba remains a repressive and cruel communist regime that has pursued damaging economic policies, abused human rights, oppressed political opponents and dissidents and will continue to do so despite the US efforts such as the naval blockade that has starved the people of essentials and oil. But who has the right to intervene even if they are militarily supposed to be the most powerful nation on the globe?
+
+The lack of a sensible basis to Mr Trump’s strategic interventions with military action was shown up in Iran where despite a regime change that came about with the killing of Ayatollah Ali Khamenei all that the US got was a stalemate in an asymmetrical warfare astutely fought by the victim nation to the extent that it is largely believed now that the US lost yet another war from Vietnam to Afghanistan.
+
+The timing of the attack was also such that the US President may have tried to keep at bay, at least for a while, of Congress taking up the issue as the US Constitution empowers only the Congress to declare war on another country. With the Democrats set to enjoy the majority in both Houses starting in the New Year, Mr Trump will succeed in presenting it with a fait accompli.
+
+This is not just an American problem because whatever Mr Trump does by way of military interventions has a deleterious effect on an interconnected world. What it has done most of all is further destroy the international order. It is laughable then that Mr Trump is the leader who promised to solve the Ukraine war problem the day he came back to office. The world may not care whether Mr Trump is accountable to his Congress, but it certainly must worry over his being the biggest ever threat to world peace.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-trumps-latest-cuba-action-makes-him-a-global-threat-2018449)
+
+---
+
+### House Given To Wife, Haryana’s De-facto CM To Depart Soon?
+*Deccan Chronicle · Opinion*
+
+Sometimes, the tiniest official order carries the largest political message. On December 23, 2026, Dr Sonia Trikha, member of the Haryana Public Service Commission, got a new house. Or rather, she became an official resident of the house she was staying in. The Haryana chief secretary’s office allotted Government House No. 79, Sector 7, Chandigarh, to Dr Trikha, wife of Rajesh Khullar, a retired 1988-batch IAS officer who serves as chief principal secretary to the chief minister of Haryana. The husband-wife duo resides in the house, but the allotment was in Mr Khullar’s name. For Dr Trikha now, the house and address remains the same; but it is allotted in her name.
+
+For nearly 11 years, Mr Khullar has virtually been the state’s de facto CM, first under former CM Manohar Lal Khattar and now under CM Nayab Singh Saini. Mr Khullar’s 1988-batch cohort includes Gyanesh Kumar, chief election commissioner, Dr S.S. Sandhu, an election commissioner, and Sardar Taranjit Singh Sandhu (IFS), Delhi’s lieutenant governor. Mr Khullar is sharp and attentive, and rarely antagonises anyone. Yet his administrative instructions can send spasms and shivers down the spines of the most state bureaucrats. Political pundits credit him with being the chief architect of BJP’s comfortable victory in the 2024 state Assembly elections, despite odds.
+
+Now, look at the Gujarat connection. On December 11, 2026, Rakesh Gupta, a 1997-batch Haryana-cadre IAS officer who hails from Gujarat, was named principal secretary to CM Saini and given charge of 14 departments, the same number as Mr Khullar’s portfolio. It was when Mr Gupta was away on 15 days’ leave that the December 23 order to allot the specific house to Dr Trikha appeared. Coincidence or a move in a larger rearrangement? For years, Haryana’s power corridors buzzed with the names of three Ks: former CM Khattar, Khullar and Arun Kumar Khanna, an influential RSS functionary. But is the Gujarat lobby moving in now? Is there a move to prepare for Mr Khullar’s departure, possibly to Delhi?
+
+BSNL’s new chief: Revival or infra-share?
+
+The Modi government has appointed Tarun Chhabra, former Nokia country head, as CMD of Bharat Sanchar Nigam Ltd (BSNL) for three years. An electrical and telecom engineer from NIT Kurukshetra, Mr Chhabra holds an MBA from Delhi University’s Faculty of Management Studies. With over three decades of experience, he worked with Siemens, Motorola, Nokia Siemens Networks, and Samsung Electronics, before he joined Nokia in 2017, and became its India head in April 2024. His move to BSNL came after a selection exercise initiated by the DoT under secretary Amit Agrawal, a 1993-batch Chhattisgarh-cadre IAS officer.
+
+Mr Agrawal served nearly nine years in the Prime Minister’s Office (2004-2013). According to informed sources, he played a role in bringing Mr Chhabra to BSNL. These are interesting times for the state-owned BSNL, which got three revival packages of Rs 3.22 lakh crore. By July 25, 2026, BSNL had installed 98,550 indigenous 4G sites. Its proposed five-year capital expenditure of Rs 77,000 crore envisages another 2,00,000 4G sites and 5G deployment. Operational break-even is targeted for FY2028-29.
+
+Yet, BSNL has leased 1,441 towers to Vodafone Idea (Vi), in which the government holds 49 per cent equity. Roaming arrangements in Delhi and Mumbai allow BSNL subscribers to use Vi's network. Infrastructure sharing generates revenues, but can it undermine BSNL’s ambitions? Mr Chhabra needs to convert towers into subscribers, revenues and profits.
+
+The changing Republic of Babus
+
+It was, of course, a year of technology, even for the civil services. More importantly, 2026 was a year of tech-led bureaucratic recalibration. The Centre rewrote and rewired its administrative machinery through Mission Karmayogi 2.0, which was extended for the 2026-31 period with an allocation of Rs 760 crore. The iGOT (Integrated Government Online Training) platform had more than two crore registered users, and 19 crore course completions. Competency, performance, effectiveness and digital delivery became the novel words in the governance lexicon. e-HRMS 2.0 (Electronic Human Resource Management System), which manages employees’ service records, leaves, transfers and promotions, now covers 21 lakh employees across 98 ministries and departments. SPARROW (Smart Performance Appraisal Report Recording Online Window), the online performance appraisal system, expanded to 1,246 organisations. ‘Naipunya Kosh’ introduced a competency framework, while Samadhan Didi brought AI-powered grievance redressal mechanisms into 22 languages. At the chief secretaries’ conference, Prime Minister Narendra Modi urged the states to align their development agenda with the ideals of Viksit Bharat 2047.
+
+Despite the tech-led makeover, the old power equations remained active. The esteemed club of secretary-level members continues to be reshaped through empanelment and coveted assignments. The Extension Raj, or...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/house-given-to-wife-haryanas-de-facto-cm-to-depart-soon-2018516)
+
+---
+
+### Indian Skies Demand Safety Over Speed
+*Deccan Chronicle · Opinion*
+
+Flight operations across India — now the world’s third-largest aviation market — are facing severe disruption from downbursts, high-velocity downdrafts that trigger dangerous low-altitude wind shear. Unlike routine altitude dips from headwinds during level cruise, these sudden gusts can sharply destabilise a flight path, leaving the sector in unprecedented turmoil.
+
+To grasp the core of the issue, let us briefly examine four accidents across four different locations. These incidents reveal why and how the current crisis in Indian aviation demands a course correction on a war footing. Airport chaos, flight safety lapses, poor operator discipline, manufacturing bottlenecks, and a monopolistic market — all taken together, these factors paint a rather dismal picture.
+
+There is an urgent need for the hundreds of Indians in the aviation business to recognise that aerial operations represent a serious, high-stakes, zero-margin-for-error service industry. It is not a cash-only, profit-driven enterprise like the East India Company of the colonial era in Mumbai, Kolkata, Surat and Chennai, nor is the modern airline business a local grocery market. Indifference or irresponsibility — whether on the ground or in the air — can only end in catastrophe, as the following accidents clearly demonstrate.
+
+On May 2, 1953, a BOAC-operated de Havilland Comet 1 crashed within five minutes of taking off from Calcutta Airport after flying straight into "a violent thunderstorm, with heavy rain and high winds." The aircraft was climbing at an estimated altitude of 7,000 feet when it went down, killing all 43 people aboard.
+
+Thirteen years later, on March 5, 1966, another BOAC flight—a Boeing 707—broke up in Japanese airspace after encountering an abnormally strong gust of wind, killing all 124 people on board. Both accidents underscore a fundamental truth about the serious business of aviation: professionalism, precision, and focus cannot be substituted by money, cash flow, or profits.
+
+In India today, two recent fatal crashes continue to haunt the aviation industry and passengers alike, particularly as no official accident reports have yet been released into the public domain. On Thursday, June 12, 2025, an Air India Boeing 787 crashed just 32 seconds after takeoff from the Ahmedabad runway. The tragedy, which claimed 260 lives both on board and on the ground, feels even more acute because veteran pilots, senior professionals, and leading experts have consistently raised serious questions about the American manufacturer of the aircraft itself.
+
+The high-profile crash of a chartered Learjet — operated by the private firm VSR Ventures — during its second landing approach at the Baramati airstrip on Wednesday, January 28, 2026, has once again exposed the unpredictable vulnerabilities and serious fault lines within India’s largely privatised domestic aviation sector. Before the situation becomes dire, the Indian establishment must discard its over-enthusiasm for speed of expansion and concentrate more on flight safety first which it should adopt as its motto. It’s got to be ingrained in the mind of policymakers that the foremost factor in safe flying is quality and qualification which needs to be imbibed by and inculcated in each individual manning every branch of Indian aviation.
+
+The Directorate General Civil Aviation, in its preliminary response on February 25, flagged airworthiness oversight, flight ops and flight management system concerns and grounded four VSR Learjet aircraft. As pressure for revelation of inquiry reports of both air crashes pile up from all corners the discomfiture of the state does not seem to be ending any time soon.
+
+In this context, the world recently witnessed another horrific chartered Learjet crash on Sunday, November 1, 2026, in Florida, USA, where the aircraft plunged in a vertical, nose-down attitude at over 50,000 feet per minute. This tragedy proves once again that aviation is no child’s play. There is zero margin for traders, fortune-seekers, the unqualified, or cash-sharks masquerading as airline operators—in aviation, you are either flying or you are dead.
+
+Compounding matters today, a pan-India cyber failure triggered widespread flight cancellations during the peak holiday travel rush, resulting in colossal passenger revenue losses and panic among millions of Indian air travellers. Simultaneously, alarming reports have surfaced regarding the critical financial condition of two of India's highest-profile private carriers, IndiGo and SpiceJet, alongside the potential entry of a total novice, non-aviation corporate into an industry where failure is the norm and success the exception to the rule.
+
+Thus, from a precarious existence of much-touted private carriers to airport ops, cyber failure leading to pan-India flight disruption and deteriorating flight safety issues, and absence of indigenous passenger jet aircraft manufacturing capability, a crisis-like situation is emerging. Sooner or later, this...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/indian-skies-demand-safety-over-speed-2018535)
 
 ---
 
@@ -22336,199 +22544,6 @@ Srinath Sridharan is a corporate adviser and independent director on corporate b
 (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
 
 [Read full article](https://www.deccanherald.com/opinion/what-did-we-turn-the-public-sector-banker-into-4166509)
-
----
-
-## 30 September 2026
-
-### State of anticipation: on Jammu and Kashmir and Statehood
-*The Hindu · Editorial*
-
-In a resolution passed on September 28, the Jammu and Kashmir Assembly called upon the Government of India for the “immediate and urgent restoration of full Statehood” to the nearly seven-year-old Union Territory (UT). The erstwhile State of J&K was downgraded and carved out into two UTs in 2019 when the Centre decided to end the region’s close to 70 years of special constitutional status. Chief Minister Omar Abdullah moved the resolution with a reminder of the past resolutions adopted by the Assembly over the demand of special status. It mentioned the greater autonomy resolution of June 26, 2000, and the special status resolution of November 6, 2024. Other than the 29 BJP legislators, the members of the 90-member House broadly supported the resolution after an intense and high-pitched debate on Statehood and special status. It was a rare bid by Mr. Abdullah on Statehood since he won the election two years ago. Both the ruling alliance parties, the Congress, CPI(M) and Independents, as well as the Opposition parties, including the Peoples Democratic Party, J&K Peoples Conference, Aam Aadmi Party and Awami Ittehad Party extended their support to the demand. The Centre itself laid down a three-step path for the restoration of Statehood: delimitation, election and Statehood. The Supreme Court of India had sought the restoration of Statehood “as soon as possible”, while Prime Minister Narendra Modi had promised the same “at the appropriate time”, both in Parliament and outside it. Still, the wait has been too long for not only the people of J&K, but for all those who value democracy and federalism.
-
-Ideological positions aside, the downgrading of J&K from a full-fledged functional State to a UT was unprecedented and unhealthy. No doubt, J&K went through three decades of tumultuous times, as militant violence and deaths became the order of the day. However, the 2024 elections were an unprecedented departure from the past. Voters in Kashmir shunned boycott politics and J&K recorded 63.88% voting. It was the most peaceful election with not a bullet fired, a first in the past three decades, The Centre should have reciprocated the people’s faith in the democratic set-up by empowering the legislature they voted for. The first step in that direction is the restoration of Statehood. The scarred and painful past of J&K needs healing. It is high time that the Court’s direction on Statehood be respected and implemented without delay. An empowered legislature rather than the streets, should become the space for conversation with the Centre on J&K. J&K should not be allowed to drift away from the federal and democratic process in India. To predicate restoration of Statehood on the end of militancy is, as Mr. Abdullah indicated, equivalent to giving Pakistan and its strategy of state-sponsored terrorism a say in the matter.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/state-of-anticipation/article71524628.ece)
-
----
-
-### DC Edit | Bad Air, But Delhi Has A Plan
-*Deccan Chronicle · Editorial*
-
-If Delhi recorded an unusually low temperature of 21°C, the lowest in this month since 2008, it does not mean that cool climes have returned to the nation’s capital. Its reason something else and dreadful: pollution. It could perhaps be the sign of the worsening air quality that the people are going to suffer in this winter.
-
-Air quality in Delhi-NCR starts worsening from mid-September. And all the usual suspects will make their presence felt regularly: stubble burning which aggravates air pollution as the winter peaks and festival fireworks, especially around Diwali. Both the government and the judiciary regularly come up with measures to control the phenomenon but little impact is felt in the air. The result is that the nation’s capital often ranks among the world’s most polluted cities, with AQI levels exceeding all limits.
-
-The government has now introduced new controls to stop the toxic blanket of smog from choking Delhi. Among the prohibited activities are all dust-generating demolition and outdoor civil construction activities which will be effective from November 1 to January 31. A complete ban is being put on other construction and demolition activities from December 10 to January 20.
-
-There will also be strict implementation of the “no PUCC, no fuel” rule. Vehicles registered outside Delhi not meeting BS-VI emission standards, except CNG and EV vehicles, will be prohibited from entering the city. Staggered office hours, coupled with the introduction of work-from-home for 50 per cent of the government staff, will reduce peak-hour traffic and vehicular emissions. Connecting over 2,000 industrial units to online emission monitoring systems will enhance oversight.
-
-Still, while the government’s action plan appears structured, its real-time efficacy relies heavily on inter-state synchronisation as it is estimated that activities within the nation capital region account only for 30 per cent of its pollution. The entry bans on non BS-VI vehicles will require rigorous checking at the borders of Uttar Pradesh and Haryana. Extended restrictions on construction labour could threaten daily livelihoods. Resident associations and site contractors must be taken on board to ensure that drone surveillance on open biomass or waste burning produces desired results.
-
-While Delhi will try to control pollution sources within its jurisdiction, sustained improvement in air quality will require coordinated action across the region.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-bad-air-but-delhi-has-a-plan-1991762)
-
----
-
-### DC Edit | India-US Ties May Never Be Same
-*Deccan Chronicle · Editorial*
-
-The push for a G-2 domination of global geopolitics was made clear in US President Donald Trump playing up to China during Mr Xi Jinping’s visit. The optics may have seemed greater than the outcome from the second US-China meeting this year. But, as two more meetings are to follow, at APEC and G-20 summits before the 2026 calendar runs out, the emerging message is that the world’s two biggest economies have agreed to manage their rivalry constructively.While the complex binary of global politics heads towards a convergence that could be mutually beneficial, what remains irksome is the US view of the India-Pakistan binary which dictates that the dictatorial army chiefs of Pakistan should be eternally preferred partners rather than the truly democratically elected leaders of India.When foreign minister Jaishankar spoke in New York about the US not fully empathising with India even as it was taking periodical blows from state-sponsored terrorism from across the border, he was stating a bigger truth which is that India’s ties with the US are not going to reclaim any of the old levels so long as Mr Donald Trump is in office to the end of 2028.The India-US trade deal negotiations are dragging as India, with its concerns swelled by small farm holdings and hundreds of millions of individual dairy farmers, finds it impossible to make compromises to seal an agreement that has long been on the horizon. Meanwhile, Mr Trump, who went to war with Iran in tandem with Israel, goes on and on about how he brought the India-Pakistan military exchanges to a halt in May 2025.Regardless of the friendship Mr Trump professes with Prime Minister Modi, the truth is that he is sold on Pakistan, with the nation’s sweet talkers covering up their doubtful peace-making skills that have been seen to go nowhere in settling the Iran conflict, not to mention a sweet deal for the Trump family in cryptocurrency personally melded by the decorated field marshal.
-
-India can do little to shake Pakistan’s hold on Mr Trump but the greater challenge may be to find a balance that keeps strategic ties with the US in Quad as well as its military supplies intact. Accepting that middle ground in global geopolitics is all that India may have left. As a middle power in a world riven with distressing conflicts, India must accept that it needs to look after its own strategic and trade interests worldwide first before it takes up the larger cause of the Global South.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-india-us-ties-may-never-be-same-1991971)
-
----
-
-### DC Edit | Judicial Review Can Only Help Undo SIR Excesses
-*Deccan Chronicle · Editorial*
-
-The decision of the Supreme Court of India to hear a public interest litigation (PIL) seeking a review of the functioning of the Election Commission of India (ECI) with respect to the conduct of the special intensive revision (SIR) of the electoral rolls across the country and to suspend the Chief Election Commissioner (CEC) Gyanesh Kumar if he is found to have been violating the relevant laws is an important milestone in the history of both constitutional institutions. The PIL, which the court has agreed to consider next week, also calls for the constitution of an inquiry commission headed by a former judge of the apex court or a special investigation team to affix responsibility for wrongdoings.It matters less as to what could be the outcome of the hearing, given that the demand for the suspension of the CEC or for the formation of a committee to investigate the actions of the ECI by the SC has no constitutional sanction. However, a judicial review of a process which has gone hopelessly awry under CEC Kumar can help restore the credibility of the institution and of the larger democratic practices in the country.The petitioner has a point when he quotes the recent newspaper reports about the two election commissioners differing with the CEC on the SIR. As per Section 17 (2) of the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023, “all business of the Election Commission shall, as far as possible, be transacted unanimously, and if the chief election commissioner and other election commissioners differ in opinion on any matter, such matter shall be decided according to the opinion of the majority”.If one were to go by the reports which have not been refuted point by point, it is obvious that the EC has functioned outside the mandate of the law. And the results are there for all to see: In a country that has 96 crore voters, 13 crores, about 15 per cent, have been struck off the electoral rolls! Such a purging exercise must have a logical and legal line of reasoning but the ECI has not come out with one yet. Lakhs of people are still waiting outside the court-appointed tribunals seeking re-entry into the list as they have been felled to a newly invented weapon called “logical discrepancy”. Hence this is a fit case for the apex court to ponder on.The political process that has now started in the country seeking answers from the ECI, however, should not wait for the judicial system to come to its aid. It is not for the first time that the ECI’s weird decisions on SIR have been brought to the notice of the court, yet it has offered no succour to the harried petitioners so far. The court even looked the other way when elections to state Assemblies were conducted based on the redacted voter lists, despite being requested to conduct them based on the old rolls. While it can indeed step in now, in a limited fashion, the struggle to clean up the mess the present ECI has created must go on, irrespective of the outcome of the PIL.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-judicial-review-can-only-help-undo-sir-excesses-1991974)
-
----
-
-### John J. Kennedy | Flexibility on Paper: NEP 2020’s Hidden Hurdles to Student Mobility
-*Deccan Chronicle · Opinion*
-
-Recently, India’s higher education policy promised students something quite attractive: flexibility. A student should be able to move between institutions, change programmes, accumulate credits, and, if necessary, leave education temporarily and return later. The National Education Policy 2020 made this idea central to undergraduate reform. The Academic Bank of Credits (ABC) was created to store credits and facilitate their transfer. As of July 2026, 2,899 higher education institutions were registered on ABC, while more than 700 universities and 6,600 colleges were offering multiple entry and exit options. The idea is commendable. However, the important question now is: How much mobility have students actually acquired?The latest All India Survey on Higher Education (AISHE), for 2023-24, provides a useful starting point. Among 1,278 responding universities, 69 per cent reported registration on ABC, while only 49 per cent reported offering multiple entry and exit. Only four per cent reported collaboration with other institutions for joint degree programmes. What do these figures reveal? Certainly, a gap between digital infrastructure and academic mobility. A student may have an account in a national credit system without having many institutions willing or able to accept the credits earned elsewhere. For mobility to work, credits earned at one institution must be acceptable towards the academic requirements of another. Curricula, course content, assessment, and academic calendars will also have to be compatible.It may be useful to remember here that under the UGC framework, ABC does not make credit transfer an automatic transaction between databases. Credits can be stored and transferred through the system, but the receiving institution retains a role in determining what can count towards its qualification. This is important because a database can make credits visible without making them portable in practice. Credits earned elsewhere may still fail to satisfy a compulsory academic requirement in a new programme of study.The latest government data show the scale of the digital system. By July 2026, the 2,899 registered institutions had 4.79 crore APAAR (Automated Permanent Academic Account Registry) IDs mapped to awarding institutions and 9.78 crore credit records mapped to learners. These are significant measures of infrastructure. They are not, however, measures of actual student mobility. The missing statistics are more important: how many students have transferred credits between institutions, how many have used transferred credits to complete a qualification, how many requests were rejected, and why? And here’s where the question of institutional hierarchy comes in. Where acceptance depends on the academic requirements of the receiving institution, students may not experience the same degree of mobility across institutions. However, unless equivalence rules are clear, students from less-resourced institutions could face greater uncertainty about whether their credits will be accepted. This is a possible risk, rather than an established national pattern, but it deserves attention as the system expands.Portability also has to be balanced with institutional autonomy. Universities need some freedom to decide what counts towards their degrees, but students should be able to know these requirements before they transfer. Clear and publicly available equivalence rules would reduce uncertainty and make credit mobility more predictable.The economic dimension is equally important. The latest nationwide household survey of education expenditure is from 2017-18. It reported average expenditure on the basic course of general-course students at Rs 5,240 in rural areas and Rs 16,308 in urban areas. For technical and professional courses, the corresponding figures were Rs 32,137 and Rs 64,763. These figures are too old to estimate present costs. They do, however, show why financial and geographical mobility cannot be separated from academic mobility. A student who transfers may have to change cities. That can mean rent, food, transport and hostel expenses. For some families this may be an inconvenience. For others it may make transfer impossible. A formal right to move therefore does not have the same practical value for every student. Flexibility on paper can coexist with limited choice in practice.There is another assumption worth examining. Mobility need not mean physical movement. Academic mobility can also mean changing programmes, combining courses, using recognised online learning, or pausing study and returning later without losing academic progress. A student should not have to relocate simply to access a different academic pathway. In this sense, the real test of flexibility is not how often students move but how freely they can shape their education. This is particularly important in a system of India’s scale. AISHE 2023-24 recorded 4.50 crore students, 1,289 universities and 48,246 colleges, with the Gross...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/john-j-kennedy-flexibility-on-paper-nep-2020s-hidden-hurdles-to-student-mobility-1991990)
-
----
-
-### Shikha Mukerjee | Why ECs Too Are To Blame for India’s Worst Electoral Crisis
-*Deccan Chronicle · Opinion*
-
-The total number of adults not eligible to vote in India, 13 crore by some accounts, which is 15 crore by others, is approximately the population of all men, women and children in countries like Mexico, Japan and the Democratic Republic of Congo. These adults are victims of the Election Commission of India’s purification of electoral rolls through a new fangled methodology, the software-driven Special Intensive Revision. The innovations in use of technology and the “logical discrepancies” could have been, in the overwhelming majority of cases, rectified had human intelligence been applied by the electoral registration officers in conjunction with the block-level officers, and that would have solved most of the problems. There is evidence to suggest that this is a truthful statement; in West Bengal, where the SIR controversy continues to rage, over 93 per cent of appeals to the Supreme Court-ordered adjudication tribunals, following discoveries of mostly “logical discrepancies,” have been found to have been filed by “eligible” voters. In other words, eligible voters were struck off the electoral rolls by the machinery of the ECI. There are confirmations of reports that voters who exercised their vote in West Bengal have now found themselves scratched off the electoral rolls, post the May elections. Reckoned at its current speed of disposing appeals, the tribunals could take 12 years or more to restore voting rights to some 37 lakhs of voters in West Bengal. If this is the consequence of the ECI’s innovations in one of India, what then will happen to the 13 crore or 15 crore adults living with uncretainty as the thrid phase of SIR nears its end? The question of who is responsible for this enormous mess is “problematic”, as Chirag Paswan, Union minister and leader of the Lok Janashakti Party, described it would be “if people begin to doubt the electoral process itself”. Is it the chief election commissioner, Gyanesh Kumar, or the trio, meaning the other two election commissioners, Messers Sandhu and Joshi, as well? The issue was raised by the news report in the Indian Express that, finally, shook the Indian political establishment which, it must be pointed out, already knew the consequences of the ECI’s decisions as the numbers of delisted voters zoomed. But was it just one man who led the assault on India’s free and fair election process or was it all three? The simple answer is all three. Regardless of how culpable Gyanesh Kumar is, neither of the two ECs quit office for the misdemeanours of the Election Commission. It is the Election Commission which has acted against the interests of the people, meaning that national interest has been dangerously compromised by the decisions of the trio selected to see that the machinery of elections runs without a glitch. As many as 13 crore or 15 crore glitches are not a pardonable mistake; the magnitude points to a reckless abuse of power amounting to irresponsibility, at the root of which is the 2023 law giving immunity from consequences to the ECs for decisions taken. If the two election commissioners, Sukhbir Singh Sandhu and Vivek Joshi, had differences with the chief election commissioner, who incidentally is not their boss, the difference between the three being of designation rather than authority, they had every reason, backed by the authority they enjoyed, to say so. Earlier election commissioners did. Legendary election commissioner T.N. Seshan challenged the appointment of M.S. Gill and G.V. Krishnamurthy. The Supreme Court rapped his knuckles for thinking his status was superior to his colleagues. In 2009, chief election commissioner N. Gopalaswami sent a 90-page report to the President asking for the removal of his colleague, election commissioner Navin Chawla. Differences of opinion are routine in a collegium-style commission or judiciary or even the Cabinet or as is so public, inside corporate boardrooms as in the Tata Trusts-Tata Sons case. Dissent, in writing, is another matter. Taking responsibility for dissenting is one step up, where resignation is the usual action taken. Neither Mr Sandhu nor Mr Joshi resigned; hiding behind a leak, these two individuals, guilty of gross violation of the law, did not make their views public and fall on the sword, as it were. These two ECs actually wrote official memos to the Cabinet Secretary of India, knowing that it was a grave transgression of the autonomy principle that underlies the constitutional provision that set up the Election Commission in the first place. Demanding the resignation or submitting a motion calling for the impeachment of CEC Gyanesh Kumar in the Lok Sabha and Rajya Sabha is good politics. Punish the guilty is what the law does and legislative power is all about making good laws. However, the impeachment in a sense absolves the CEC and, in fact, the trio of all responsibility for the SIR mess and the crisis of confidence in the public mind about the impartiality, neutrality and basic...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/shikha-mukerjee-why-ecs-too-are-to-blame-for-indias-worst-electoral-crisis-1991976)
-
----
-
-### Drought distress: Not the time for politics
-*Deccan Herald · Editorial*
-
-The Opposition Bharatiya Janata Party (BJP) and Janata Dal (S)’s decision to boycott the Karnataka delegation seeking drought relief from the Centre is difficult to justify. At a time when farmers need every possible avenue of support, their absence weakens the collective effort to secure assistance from New Delhi. The scale of the crisis leaves little room for one-upmanship. Karnataka has received 36% less rainfall than normal, with 177 of its 240 taluks declared drought-affected. Kharif crop losses are estimated at Rs 18,000 crore, while water scarcity and rural distress threaten livelihoods. Led by Chief Minister D K Shivakumar, the delegation seeks to impress upon the Prime Minister and Union Finance Minister the urgency of adequate and timely assistance. Leader of Opposition R Ashoka and Union Minister H D Kumaraswamy have dismissed the initiative as political theatre, questioning the need for an all-party delegation and citing travel costs. These objections lack substance, given the gravity of the situation. The state is seeking substantial financial support, and a united front would strengthen its case. The Opposition itself has sought compensation of Rs 25,000 to Rs 50,000 per acre, and this is the moment to press the issue before the Centre. Refusing to participate may make the demand appear rhetorical rather than genuine.
-
-The BJP has 17 of 28 Lok Sabha seats, giving it considerable parliamentary representation to advance Karnataka’s interests. Yet the state has repeatedly complained of inadequate central assistance and discrimination in the release of funds, with its BJP MPs facing criticism for failing to use their influence effectively. The suggestion that BJP leaders fear displeasing the central leadership remains a partisan allegation, but their refusal to participate does little to dispel the perception that party interests have prevailed over farmers’ needs. Tamil Nadu’s example of political parties setting aside differences on issues affecting the state offers a lesson worth emulating.
-
-The urgency of a united approach is reinforced by the experience of 2024, when Karnataka had to approach the Supreme Court over delayed drought relief. The Centre eventually sanctioned Rs 3,498.98 crore against the state’s demand for Rs 18,171 crore. This shortfall makes a forceful, collective representation all the more important. The opposition is entitled to hold the government accountable for its handling of the crisis. But criticism cannot substitute for constructive action when livelihoods are at stake. Farmers struggling with crop losses deserve better than political point-scoring from those elected to represent them.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/drought-distress-not-the-time-for-politics-4164511)
-
----
-
-### The imbalance in a split judgment
-*Deccan Herald · Editorial*
-
-Recent media reports on the functioning of the Election Commission of India (ECI) have drawn attention to the Supreme Court judgment on appointments to the Commission and the legislation enacted to scuttle that judgment. The verdict in Anoop Baranwal vs. Union of India (2023) proposed a three-member selection panel for ECI appointments, comprising the Prime Minister, the Leader of the Opposition (LoP) in the Lok Sabha, and the Chief Justice of India (CJI). This was to ensure a fair and unbiased selection process. The government soon enacted a law replacing the CJI with a Union cabinet minister nominated by the Prime Minister. A challenge to the law has now resulted in a split verdict by a two-judge bench, which last week referred the matter to the CJI for the formation of a constitutional bench. Justice Dipankar Dutta felt that the minister’s inclusion diluted the panel’s autonomy, made the LoP’s presence “largely ornamental”, and the ECI must not only be independent but also “appear to be independent”. Justice S C Sharma noted that the constitutional issues involved deserved consideration by a larger bench.
-
-It is unfortunate that the Court could not defend a constitutional bench’s judgment in Baranwal and instead referred the matter to another constitutional bench. The two judges said they did not want further delays in the case, but the split verdict will enable the government to continue making appointments to the Commission following the present procedures. Gyanesh Kumar was appointed as a Commissioner after the bill passed and was later elevated as the Chief Election Commissioner (CEC). The rest is contentious electoral history, marked by institutional bias in favour of the Bharatiya Janata Party (BJP)-led government, leading up to the Special Intensive Revision (SIR) of electoral rolls, which disenfranchised millions and caused much trauma and inconvenience to the voters.
-
-The Supreme Court pronounced the Baranwal judgment after many years of petitioning for an independent selection panel for ECI appointments. The government neutralised that judgment within a few months. Now, it may take many more years for a final decision on the matter to emerge from the Court, though the judges said they wanted to avoid pendency. Many elections will have been held by then under the current system. The Court’s failure to strike down the 2023 law and uphold its own judgment would be considered a missed opportunity to establish a fair and impartial process for selecting the Election Commission.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/the-imbalance-in-a-split-judgment-4164510)
-
----
-
-### Can Mamata Banerjee and Left copy the Keralam formula?
-*Deccan Herald · Opinion*
-
-Politics runs on possibilities. When Trinamool Congress (TMC) leader Mamata Banerjee picked up the phone to speak to CPI(M) general secretary M A Baby, something unthinkable for three decades became ordinary for an afternoon. There is no history of her speaking with a general secretary of the party she built her career against.
-
-In 1998, Banerjee walked out of the Congress because she believed the West Bengal unit had grown soft on the communists. From the birth of the TMC to the Bharatiya Janata Party's rise in the state after 2016, her political fight had one address. She brought down a Left Front that had ruled for 34 years. Until a few months ago, a civil conversation with the CPI(M)'s top leader was a category error.
-
-The I.N.D.I.A. bloc did not change that. What has changed is the ground under both parties. On May 4, her 15-year chief ministership ended. The BJP took roughly 207 of the 294 Assembly seats.
-
-Mamata Banerjee reaches out, but Congress, CPI(M) keen to keep TMC at arm’s length in BengalThe TMC did not survive the loss. Within a month, a majority of the TMC’s 80 MLAs installed expelled legislator Ritabrata Banerjee as Leader of the Opposition. In New Delhi, 20 of the 28 Lok Sabha MPs merged with the Nationalist Citizens Party of India and lined up behind the BJP-led NDA. Several Rajya Sabha members too left. On September 17, the Election Commission of India froze the TMC name and the symbol. The next day her Nandigram candidate, Sanchita Pradhan Dey, withdrew after meeting Chief Minister Suvendu Adhikari, leaving her without a nominee in the seat that made her a name in 2007. She said her faction would back the Congress. She is fighting for relevance, not only office.
-
-A personal vote cannot replace that organisation. To oppose the BJP nationally, she needs partners beyond her base. From 1998, she reduced the West Bengal Congress to a remnant, yet kept a working relationship with Sonia Gandhi and has built one with Rahul Gandhi. Mamata Banerjee reaching out to the CPI(M) is an admission that the map has shrunk.
-
-Baby's September 23 letter asked for a joint line on the ECI and Chief Election Commissioner Gyanesh Kumar, amid the dispute over the Special Intensive Revision (SIR) of electoral rolls. Banerjee wrote back, then called. Baby later said they had agreed to work together, and that she had spoken of a Delhi meeting after talks with Rahul Gandhi. She also said protest had become difficult under the new government. This is not an alliance. It is the first conversation in which both sides need something.
-
-Suvendu targets Mamata over Delhi visit, says she has 'Jamaat in one hand, dimagi naxals in other'The CPI(M) is not offering the strength it lacks. In West Bengal, it sits at the edge of the Assembly, and is absent from the Lok Sabha. It lost Tripura in 2018 and, in 2026, its presence in the Keralam Assembly was reduced to 35 seats. No Indian state is now run by a communist party.
-
-Indian politics has housed stranger tables. JD(U) leader Nitish Kumar ran governments with the BJP, and against it. The Samajwadi Party fought alongside BSP’s Mayawati a few times in the past. In West Bengal, the CPI(M) and the Congress shared a platform to stop Mamata Banerjee. In 1989, the BJP and the Left both gave outside support to the V P Singh's National Front government.
-
-The usable precedent is Keralam. There, the Congress and the Left are bitter political rivals at the state level, but come together to oppose the BJP at the national level.
-
-No one serious should expect a TMC-Left ‘understanding’ in West Bengal. Moreover, with Assembly polls a good five years away, it is too early to form such alliances. What is immediate is the 2029 general elections, and both the Left and the TMC are fighting for survival against a common political rival — the BJP.
-
-If the BJP settles into West Bengal, Mamata Banerjee risks the margin of a state she defined, and the Left risks remaining a memory with a flag. There is little sign the CPI(M) can rebuild here alone, or that Mamata Banerjee can rebuild a party from a frozen symbol and a personal vote.
-
-If her faction is crowded out of the opposition space, the Congress and the Left are the only older claimants left, and that’s a contest that can wait. The clearer bet is 2029, where anti-incumbency among the young and the expose about Kumar can snowball into a big anti-government campaign. Whether Mamata Banerjee and Baby can copy the Keralam model of political alliance will depend on poll arithmetic and personal egos.
-
-At the Centre they could still be useful to each other. In West Bengal they will remain rivals. The distance between those two facts is the size of the opening.
-
-(Sayantan Ghosh, the author of Battleground Bengal, teaches at St Xavier’s College (Autonomous), Kolkata.)
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/can-mamata-banerjee-and-left-copy-the-keralam-formula-4165015)
-
----
-
-### TACO Diplomacy | Bluff, bluster, and base rights
-*Deccan Herald · Opinion*
-
-Taco is an adorable hand-sized corn or wheat tortilla wrapped around a filling like meat or fish, and topped with salsa, onions, or cilantro. But when Wall Street traders popularised the acronym ‘TACO’ in their world of finance and politics to refer to the United States President Donald Trump’s changing rhetoric during the tariff war, it stood for ‘Trump Always Chickens Out’.
-
-Trump’s detractors are having a whale of a time lampooning that the signing of a trilateral agreement between the US, Denmark, and Greenland on September 22 was a ‘TACO moment’. An Austrian analyst argued in a riveting commentary that “What we were watching was not grand strategy at all. In a nutshell, it was the theatre of coercion performed against friends… Trump threatened allies, dramatized relationships that already provided the American military with access to necessary facilities, and then, after facing resistance, returned to the same diplomatic path that existed before he started stirring up conflict... TACO was served ice-cold, and everyone saw it.”
-
-Danish and European commentators and media outlets are almost unanimous in assessing the deal as beneficial for Copenhagen and Europe. But in geopolitical terms, Trump astutely exploited Europe’s desperate demand for a continued assertive US role to ward off the spectre of Russia’s surge that haunts Europe lately.
-
-'Remove from power evil, deceitful, and violent politicians': Iran urges US voters to vote out Trump allies in 26-page letterAt the core of the trilateral defence agreement is Copenhagen’s consent allowing the US to expand its military presence on the strategically important Danish island and effectively makes it inaccessible to non-Western countries. Trump all along understood that his maximalist position to make Greenland US territory was a non-starter. Succinctly put, the dealmaker asked for more and settled for what he really wanted.
-
-Interestingly, after the signing of the new agreement, when a journalist asked Trump if he was satisfied with the deal and whether he would try to seize Greenland again, the bluff master responded with a mysterious smile.
-
-The text of the agreement made it clear why Trump was so pleased. While Greenland notionally remains an autonomous region, a deep dive reveals that Washington has secured such broad, seamless rights that it is possible to speak of its vice-like grip over the island’s future in the medium and long-term scenario.
-
-First, Washington gains not only the right to modernise and expand the Pituffik (formerly Thule) air base, but also to establish two new facilities in Narsarsuaq and Mestersvig, as well as secure the legal possibility for expeditious establishment of additional military bases in future. Whereas, the revised 2004 version of the original 1951 US-Danish Treaty on Greenland had explicitly underscored that Pituffik base in the north of the island would be the only US military facility.
-
-Second, the new agreement singles out that the parties agree to deploy the next-generation Golden Dome missile defence system, although Russian officials have repeatedly called the Golden Dome, which involves deployment of interceptors into space, as ‘destabilizing’. Russian Deputy Foreign Minister Sergei Ryabkov told journalists in Moscow last week, “If they [Americans] take the path of pumping this region with some kind of systems, if they begin to introduce elements of their ‘Golden Dome’ concept there… this will already be a situation that requires military-technical compensatory measures, and our specialists will be fully prepared for this.”
-
-For the US, permanent basing of patrol aircraft and long-range UAVs in Greenland could be beneficial for monitoring the Northern Sea Route and, more broadly, for guarding the approaches to the US from the Arctic. The agreement guarantees the right of free movement of US armed forces, aircraft, and ships between its military installations on the island by land, air, and sea including in Greenland's territorial waters. Submarines are also allowed to move covertly under the ice without restrictions.
-
-Furthermore, the US effectively gains the right to block any attempts by non-NATO and non-EU countries to gain a foothold on the island, which is attractive, among other things, for its rare earth metals. And if Greenland exercises its right to self-determination to become an independent state, it is automatically obligated to remain a member of NATO and assume all military obligations as stipulated under the new Copenhagen Agreement with the US.
-
-Trump wrote on TruthSocial, “I am pleased to announce that the United States has entered into an agreement with Denmark and Greenland that gives the United States permanent control over security and other matters in Greenland, fully addressing all of the many concerns of the United States.” Trump has no more use for hyperbole.
-
-'Enemy knows Iran not after nuclear weapons': IRGC calls Donald Trump a big liar for hiding truth from AmericansTrump said the US would “immediately begin” the process of developing a large military presence in Greenland. The melting sea ice due to climate change is increasing the strategic importance of the Arctic, where an emerging northern sea route is set to become the shortest shipping lane connecting the Asia-Pacific and Europe. Situated between the Arctic Ocean and the North Atlantic Ocean, Greenland is strategically and geopolitically significant to the US as a crucial defence against missile attacks and submarine operations. Greenland is located in the middle of the Arctic Ocean that separates North America from Russia, and is also adjacent to the narrow strip of the northern Atlantic, with Iceland and the United Kingdom on the other side — known as the GIUK Gap — where the Russian navy could advance to the wider Atlantic Ocean undetected.
-
-Clearly, last week’s agreement, which also calls for an expanded NATO presence in Greenland, is very much directed at Russia and China by giving the US an eastern location for domain awareness, sustainment, and undersea access towards the Fram Strait. Simply put, the deal is about ‘closing the door’ before either Russia or China could gain access to the Arctic. The bigger US military presence would reduce opportunities for China and Russia to exploit ‘surveillance gaps’ and give NATO more warning and better options to respond.
-
-Suffice to say, the US hopes to make closer China-Russia co-operation harder to translate into military opportunity and advantage in this highly strategic region. Above all, according to analyses published by the Bulletin of the Atomic Scientists, Greenland lies directly underneath the shortest, most direct polar trajectories that ICBMs would take if fired between the US and nuclear adversaries like Russia or China.
-
-Has Trump retreated from the deep state's grand vision of land grab in Greenland with a view to flex muscle in the resource-rich Arctic and block Russian and Chinese navvies from accessing the Western Hemisphere? Not at all. On the other hand, it is highly unlikely he would have been able to secure partial control of Greenland with such iron-clad guarantees from Denmark, and its autonomy, so quickly had he not abrasively demanded more.
-
-M K Bhadrakumar is a former diplomat.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/taco-diplomacy-bluff-bluster-and-base-rights-4164969)
-
----
-
-### The unending journey of consciousness
-*Deccan Herald · Opinion*
-
-None among the keen students of history can ignore Vedic literature, because many of the questions raised by its seers remain relevant and unanswered. For example, the seer of the Nāsadiya Sūkta asks, ‘Ko addhā veda ka iha pravocat?’ — who can say or know how life came into being? This question still stares us all in the face, whether we are scientists or seekers.
-
-Spirituality is the subtlest field of supreme knowledge. This knowledge is also known as tattva-gyana, or self-realisation.
-
-Vedic hymns are arguably the most ancient documented queries to have appeared in human consciousness. Therefore, maintaining the sequence will do good to humanity. When seekers approach their own cognitive potential in a disciplined manner, this order becomes increasingly clear to them. This order passes through the fields of intellect, intelligence and prudence, ending in the field of wisdom. This is the trajectory of the journey of consciousness in the human frame. All of us, true seekers, can complete this journey here, and now while we are in human form.
-
-One can approach one’s supreme potential in a disciplined manner only by choosing to become a disciple. This necessitates the presence of a guru. Without the guru, how can a disciple exist? ‘Becoming’ a guru is possible only when the craving to become a disciple is so intense that it moves reality to emanate in the role of guru through one or another human being. None ‘becomes’ the guru. The guru is omnipresent consciousness, which emanates through a human frame when the cry is intense.
-
-Like the relationship between mother and child, the relationship between guru and disciple is born together. But this is not the right order in which to cite the example. Likewise, it is incorrect to say that the guru is like the sky (dvandvātītaṃ gagana sādṛśam). It is the other way round in reality: the sky is akin to the guru, as it possesses one of the guru’s attributes of being all-encompassing. But there are other attributes of the guru that are beyond the reach of the time-space continuum. These can only be experienced during the transcendental journey.
-
-The point I am trying to make is that, with the help of reasoning, cognition, examples and so on, one can go only so far. Ultimately, it is trust in a tested and chosen relationship that does the needful. Otherwise, one remains caught in beliefs and imaginary concepts. Moreover, after some time, cognitive fatigue takes over, and one becomes vulnerable to cognitive hijack.
-
-[Read full article](https://www.deccanherald.com/opinion/the-unending-journey-of-consciousness-4164514)
 
 ---
 
