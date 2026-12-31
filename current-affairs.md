@@ -1,3 +1,774 @@
+## 31 December 2026
+
+### Bank holiday tomorrow, January 1, 2027: Check cities where banks will remain closed on New Year’s Day | Mint
+*Shivam Shukla · economy*
+
+## Bank holiday tomorrow, January 1, 2027: Banks will remain closed in eight Indian cities on New Year's Day. Check the complete city-wise list, state-wise closures, online banking availability and other important bank holidays in January 2027.
+
+Bank holiday tomorrow, January 1, 2027: Bank branches in eight Indian cities, including Chennai, Kolkata and Aizawl, will remain closed on account of New Year's Day. (AI-generated image only for representational purposes)
+
+Banking institutions in several cities across the nation will remain closed tomorrow, 1 January 2027, on account of New Year’s Day. Still, it is important to note that the holiday will not be observed nationwide, as bank closures will vary by state and city.
+
+According to the January 2027 bank holiday calendar, branches will remain closed in eight cities spread across the nation. These are Aizawl, Chennai, Gangtok, Imphal, Itanagar, Kohima, Kolkata and Shillong.
+
+Customers planning to visit bank branches for common services such as cash deposits, withdrawals, cheque clearances, Know Your Customer (KYC) updates, or other similar banking work should check the applicable holidays before visiting.
+
+## **Bank holiday on 1 January 2027: City-wise list**
+
+The following cities will observe a bank holiday tomorrow, i.e., on New Year's Day:
+
+**City**
+
+**State**
+
+Aizawl
+
+Mizoram
+
+Chennai
+
+Tamil Nadu
+
+Gangtok
+
+Sikkim
+
+Imphal
+
+Manipur
+
+Itanagar
+
+Arunachal Pradesh
+
+Kohima
+
+Nagaland
+
+Kolkata
+
+West Bengal
+
+Shillong
+
+Meghalaya
+
+_Source: Reserve Bank of India (RBI), bank holiday calendar for 2027._
+
+## **Will online banking services remain available?**
+
+Now, it is a given that bank branches will remain closed in these cities across the country; still, customers and banking service users can continue to use digital banking facilities. UPI, mobile banking, internet banking, Immediate Payment Service (IMPS), National Electronic Funds Transfer (NEFT), and online bill payments will remain accessible.
+
+Furthermore, services that require a visit to a physical bank branch may have to wait until branches reopen. Customers should therefore plan cash-
+
+## **Other bank holidays in January 2027**
+
+Banks will also remain closed on several other days in January 2027. Apart from 1 January, banks will observe several holidays during the month for regional festivals and religious occasions, including Makar Sankranti, Pongal, Magh Bihu, Thai Poosam and the birth anniversaries of Swami Vivekananda and Netaji Subhas Chandra Bose. Republic Day on 26 January will be a nationwide bank holiday.
+
+Customers with urgent banking needs should consider completing branch-dependent transactions today, wherever possible. Those expecting to visit a bank on 1 January should also check alternative digital payment options to avoid disruptions to routine financial activities; clarity on these aspects is vital to ensure the meaningful use of banking services.
+
+In summary, customers and day-to-day bank service users should carefully check their respective banks' holiday calendars before visiting a branch tomorrow on New Year's Day to avoid inconvenience.
+
+### About the Author
+
+Shivam Shukla
+
+Shivam writes on personal finance, equity markets, and mutual funds. He has previously contributed to several leading publications, including Moneycontrol. He can be reached at shivam.shukla@htdigital.in
+
+---
+
+### IIT Madras to host defence intelligence summit, bring academia and industry together
+*India Today Education Desk · general*
+
+The Indian Institute of Technology Madras (IIT Madras) from January 2 to 4 host the Defence Intelligence Summit 2027. The summit, according to the institute, is as part of its annual technical festival, Shaastra.
+
+The three-day international conference will bring together experts from the defence sector, academia, industry, policy and technology to discuss the evolving role of intelligence and emerging technologies in national security.
+
+The summit seeks to create a platform for collaboration between researchers, defence professionals, policymakers and technology innovators, with a focus on developing an integrated and technology-driven approach to India's defence intelligence infrastructure.
+
+### AI, INTELLIGENCE TECHNOLOGIES TO BE KEY FOCUS AREAS
+
+According to the official summit website, this year's theme will focus on the shift towards digital methods in defence operations. Discussions will cover emerging areas such as artificial intelligence in defence intelligence, open-source intelligence (OSINT), signals intelligence (SIGINT), geospatial intelligence (GEOINT) and autonomous systems.
+
+The conference will feature expert-led panel discussions, keynote lectures, fireside chats, technical workshops and strategic networking sessions. These sessions are expected to explore how technological advancements can strengthen intelligence gathering, analysis and decision-making in modern defence operations.
+
+### REGISTRATION AND PARTICIPATION
+
+The Defence Intelligence Summit is scheduled to take place from January 2 to 4, 2027, at IIT Madras in Chennai. The organisers have invited students, researchers, industry professionals and individuals interested in defence technology and national security to explore participation opportunities.
+
+Further details about the conference, its programme, speakers and registration are available on the official website: https://summit.shaastra.org/.
+
+### NSG SHOWCASE AND DEFENCE TECHNOLOGY DEMONSTRATIONS
+
+One of the key attractions of the Defence Intelligence Summit 2027 will be a Special Forces Showcase organised in collaboration with the National Security Guard's (NSG) 27 Special Composite Group.
+
+According to the organisers, the showcase will feature more than 30 specialised defence systems and equipment, offering participants an opportunity to understand their applications in contemporary security operations. More than 20 NSG commandos are expected to participate in the showcase and interact with attendees.
+
+The event will highlight the growing role of specialised equipment, surveillance technologies and unmanned systems in strengthening operational preparedness and situational awareness.
+
+### INDUSTRY, ACADEMIA AND DEFENCE EXPERTS TO COME TOGETHER
+
+The summit will also provide opportunities for participants to engage with experts and organisations working at the intersection of defence, research and emerging technologies.
+
+The official website lists organisations including the Defence Research and Development Organisation (DRDO), the Manohar Parrikar Institute for Defence Studies and Analyses (MP-IDSA), the NSG, CyberPeace Foundation and Data Patterns among its partners.
+
+The listed speakers and special guests include Dr Paul McGarr, Srinivasagopalan Rangarajan, Sheena Rani R and Major Vineet Kumar.
+
+Through discussions, networking sessions and collaborative activities, the summit aims to connect academic research with industry requirements and real-world defence applications.
+
+\- Ends
+
+---
+
+### Bangladesh youths lured to Pakistan with job offers, kidneys taken at gunpoint
+*India Today News Desk · general*
+
+They went to Pakistan after being lured with job promises. Once there, they were allegedly held at gunpoint and had their kidneys forcibly removed. Several Bangladeshi youths are believed to have fallen prey to such organ trafficking rackets in Pakistan, according to a report by Bangladesh's Ekattor TV. While such activities by notorious Pakistani organ trafficking gangs are not new, an investigation has found an alarming rise in cases as well as the involvement of officials at the Bangladesh embassy in Islamabad.
+
+The modus operandi of these Pakistani gangs is simple. Vulnerable Bangladeshi youths, mostly between 20 and 25, are lured with job promises, offering salaries up to $750 (around Rs 70,000). Affordable hospital treatment is another factor. For poor Bangladeshis, visa costs, travel expenses and hospital treatment in countries such as China and Thailand are expensive.
+
+Pakistan, on the other hand, is an attractive destination, with no language barriers and accessible visas. Additionally, lax oversight by Pakistani authorities has allowed such trafficking rings to flourish.
+
+### APPLY FOR JOB, RETURN WITHOUT KIDNEY
+
+With kidney failures on the rise, a shortage of transplant organs has fuelled a black market that exploits vulnerable donors. In recent years, cash-strapped Pakistan has emerged as a hub of organ trafficking.
+
+Once in Pakistan, the victims are transported to private clinics for what are described as routine medical check-ups. After the victims are rendered unconscious, one of their kidneys is removed. They are then confined to isolated locations before eventually being repatriated to Bangladesh.
+
+The investigation by Ekattor TV has found that the racket involves people in both countries. Pakistan's Federal Investigation Agency (FIA) has also uncovered evidence linking several officials at the Bangladesh embassy in Islamabad to the racket, the report said.
+
+It has also been found that the kidneys allegedly removed from the victims were transplanted into other Bangladeshis. However, the recipients are kept unaware of the donors' identities.
+
+One of the victims who fell for the visa trap is Rifat Hasan (name changed). Hasan said he approached Zakir Hossain, a travel agent, to travel to China on a work visa. He claimed the agency told him that obtaining a Chinese visa would be easier if he travelled through Pakistan first.
+
+Rifat agreed to travel to Pakistan on a medical visa. But reality hit him hard when he arrived in Pakistan. Rifat said he soon found himself in a situation where he was forced to surrender his kidney to return home alive.
+
+Rifat's kidney was reportedly transplanted into Rafiqul Islam, a resident of Bangladesh's Kaliakair. Investigations have revealed that Zakir, one of the key players in Dhaka, arranged kidneys for patients in Bangladesh and Pakistan.
+
+The racket allegedly charges anywhere between Tk 30 and 50 lakh (Rs 23-38 lakh) for an entire package covering the donor's travel, transplant procedure and their return home.
+
+### A RACKET BEYOND BORDERS
+
+The issue has created a stir in Bangladesh.
+
+Under Bangladesh's Human Organ Transplantation Act, 2026, kidney donations are allowed only from close relatives or approved voluntary donors. Commercial trading, or buying and selling human organs, is illegal.
+
+After the report came to light, Bangladesh's ambassador to Pakistan told the media that Zakir's passport had been seized following complaints.
+
+However, Zakir, who is currently in Pakistan, has denied all allegations in an interview with Ekattor TV.
+
+Back in Bangladesh, several victims who returned home after losing their kidneys have lodged cases. Mohammad Rakibul Akhtar, superintendent of police at the Police Bureau of Investigation (PBI), has assured that each case will be investigated.
+
+### PAKISTAN ISI HAND IN RACKET?
+
+Earlier this year, Bangladeshi journalist Salah Uddin Shoaib Choudhury alleged that these trafficking gangs work in coordination with Pakistan's notorious spy agency ISI.
+
+"The perpetrators primarily target young men... Prior to their release, they are pressured into signing documents claiming that they voluntarily donated their kidneys to their relatives," Choudhury wrote in an article in Blitz.
+
+While trafficking in human organs from Bangladesh is not new, the recent revelations are particularly disturbing.
+
+\- Ends
+
+---
+
+### Amit Shah stirred up storm: Khawaja Asif jabs Bhutto for opposing Sindh split plan
+*India Today World Desk · general*
+
+A possible change in Pakistan's map has caused the rift in the country's ruling coalition to come out in the open with Defence Minister Khawaja Asif even invoking Amit Shah's speech to take a swipe at ally Bilawal Bhutto. "To whom are you sending this message? Following these remarks of yours, Amit Shah has stirred up a storm over there," Asif told ARY News, referencing Bhutto.
+
+Asif from the Pakistan Muslim League called out Bhutto, the chairman of the Pakistan People's Party, for the latter's opposition to Army chief Asim Munir-backed proposal to divide the country's four provinces into smaller states. If the plan goes ahead, then Karachi would be separated from Sindh.
+
+"India has been encouraged precisely because such voices are emerging from Pakistan – voices that speak of division. Such things embolden our enemies. They see that we are living in a divided house, where such emotional, divisive talk is taking place – rhetoric that could directly benefit India, Afghanistan, or any of our other enemies," Asif said, adding that while he wasn't questioning anyone's patriotism, conflicting statements provide an opportunity for the enemy.
+
+His remarks came after Home Minister Amit Shah urged the younger Sindhis not to forget the 1947 Partition horrors and pass it on to their future generations as lessons, so such injustice never happens again.
+
+"This is the very Indus culture that endured the onslaughts of Islam since 800 AD and worked to protect India. Starting from Raja Dahir's sacrifice till 1947, the Sindhi community protected India and sacrificed for 'swadharma'," Shah said during the stone-laying ceremony of the Sindhi Cultural Centre in Gujarat.
+
+He further said that the Sindhis assimilated themselves with Indian culture and made the country their own. "Many kinds of sacrifices happened on both borders of the country in this very way. Injustices happened, and to remember those injustices, our Prime Minister Narendra Modi started observing Partition Horrors Remembrance Day (August 14)."
+
+Shah said that after the Partition, millions became foreigners in their own land, with two choices placed before them: give up their religion, or leave behind all wealth, land, and business to come to India. "My Sindhi brothers abandoned trillions of rupees, but did not give up their religion or culture,” the Home Minister recalled, adding that the Sindhi community had protected India and its faith through generations.
+
+But in Pakistan, the ruling allies are at odds over the proposal to divide the country's provinces. Bhutto has fiercely opposed it saying that the PPP will never allow the proposal to pass. He even went on to say that he is ready to be hanged, poisoned, shot or even bombed. "Do whatever you have to do...we won't let," he said during an address on the death anniversary of his mother, Benazir Bhutto.
+
+Pakistan President and Bhutto's father, Asif Ali Zardari, echoed his son, saying he would rather have his "hand cut off" than sign any legislation separating Karachi from Sindh. Zardari's stance has put him in crossroads with Pakistan Interior Minister Mohsin Naqvi, who is close to Munir.
+
+Bhutto even accused India of orchestrating another attack on Pakistan, claiming Sindh could be its next target. He alleged that India wants to turn Sir Creek, along the Sindh-Gujarat border, into another territorial dispute, without providing any evidence.
+
+Zardari's open opposition has especially come as a surprise because as Pakistan's President he is constitutionally bound to represent the unity of the federation. Under the country's Constitution, any bill seeking to change provincial boundaries must obtain a two-thirds majority in both Houses of Parliament and the assembly of the province concerned before the President decides on the assent.
+
+Asim Munir has justified the division by citing better governance. However, for the PPP, the proposal is particularly delicate considering Sindh is the party's bastion. They fear that separating Pakistan's largest and most economically rich city, Karachi, from Sindh would dwindle the PPP's influence.
+
+\- Ends
+
+---
+
+### India proposes local battery storage equipment rules, allows imported cells
+*Reuters · business*
+
+India plans to boost domestic manufacturing of battery storage equipment while allowing imports of battery cells, including from China, under a proposed energy storage scheme.
+
+India plans to ​require battery storage containers and key electrical ‌equipment to be largely made locally ​but allow battery cell ⁠imports, including from China, under a ₹14,500 crore ($1.55 billion) energy storage scheme, according to ‌draft guidelines seen by Reuters.
+
+\* The draft, dated December ‌11, would also require developers ‌to ⁠use Indian-developed software to monitor ⁠battery safety and control when stored electricity is supplied to the grid, potentially reducing reliance ​on Chinese ‌equipment suppliers
+
+\* In November, India approved a subsidy scheme to develop 92 gigawatt-hours (GWh) of energy storage capacity by ‌2030/31, including 30 GWh of battery ​storage, 60 GWh of pumped hydropower and 2 GWh of ⁠emerging technologies
+
+\* Indian-made components must account for at least 40% ‌of the overall cost of a battery storage system, the draft said
+
+\* The draft also proposes subsidies of ₹15 lakh per megawatt-hour (MWh) for battery and pumped ‌hydropower storage projects, with support for pumped hydropower ​capped at ₹1.2 crore per megawatt (MW)
+
+\* Developers must commission ⁠battery storage projects within 15 months of ⁠signing power purchase or sale agreements, compared with 42 months ‌for pumped hydropower and 24 months for emerging technologies
+
+Published on December 31, 2026
+
+---
+
+### New Year trip, deadly skid, daughter left behind: Gurugram couple's Himachal tragedy
+*India Today News Desk · general*
+
+A newly purchased Scorpio carrying two couples from Gurugram plunged into a 200-foot-deep gorge after skidding on an icy road in Himachal Pradesh's Kinnaur district, killing the front-seated couple and leaving the other couple seriously injured. The victims, Sandeep Mehta and Sneha Yadav, both aged 36 and 35 respectively, were on a week-long Himachal trip with their relatives when the accident occurred near Maling Nala on the Kaza-Kinnaur road.
+
+The couple had left their eight-year-old daughter behind with family in Gurugram. The couple had travelled to Himachal Pradesh for a New Year holiday and were expected to return after January 1, but the trip ended in tragedy.
+
+### THE COUPLE WHOSE HOLIDAY ENDED IN TRAGEDY
+
+Sandeep Mehta, 36, worked at Volvo, while his wife Sneha Yadav, 35, was driving the Scorpio when the accident took place. The vehicle had reportedly been purchased in November this year.
+
+According to the information provided, Sneha, who enjoyed driving but had no experience navigating icy mountain roads, reportedly lost control of the SUV while attempting to overtake other vehicles. The SUV skidded on the ice before falling into the gorge within four to five seconds.
+
+Sandeep was seated beside Sneha in the front passenger seat. Both died at the spot.
+
+The couple's eight-year-old daughter had not accompanied them on the holiday and had been left with family. The family was expecting the couple to return after January 1.
+
+### TWO OTHER OCCUPANTS RESCUED
+
+The Scorpio was carrying another couple, M Srikant, 36, and his wife Namita Yadav, 34, who were seated in the back.
+
+Srikant, a project manager at British Airways, is Sneha's brother-in-law. He and Namita were rescued by local residents and the police. However, both were seriously injured.
+
+Namita and Srikant.
+
+### HOW THE ACCIDENT UNFOLDED
+
+The accident occurred near Maling Nala on the Kaza-Kinnaur road amid heavy snowfall in the higher reaches of Himachal Pradesh.
+
+Dashcam footage shared by Chandigarh-based off-roader and social media personality Rattan Dhillon showed the Scorpio travelling uphill before losing control, swerving towards the crash barriers and plunging down the slope.
+
+Dhillon said that, according to the initial information available to him, the vehicle was travelling without specialised tyre equipment meant for icy roads.
+
+A second video, recorded by a bystander on a mobile phone, captured the SUV flipping over repeatedly as it hurtled down the slope before coming to a stop.
+
+The snowfall had left roads slippery and disrupted traffic movement in the region, with dozens of vehicles and tourists stranded. Local residents stepped in to help move stranded tourists to safer locations.
+
+### FAMILIES PREPARE TO BRING BODIES BACK
+
+The tragedy has left the families in mourning. In Faridabad, Srikant's family was also preparing to deal with the aftermath of the accident. His brother had returned to India from the United States just a day before the crash.
+
+Meanwhile, Volvo's management has stepped in to coordinate the transportation of Sandeep and Sneha's bodies to Gurugram. Arrangements were being made with the help of dealers in Himachal Pradesh and Jammu and Kashmir to transport the bodies in a specialised vehicle.
+
+\- Ends
+
+(With inputs from Neeraj Vashistha)
+
+---
+
+### PM Kisan Scheme 25th instalment: Complete e-KYC, Aadhaar linking and land verification by 31 December to receive money | Mint
+*Sheetal Goel · economy*
+
+## Farmers awaiting the PM-KISAN scheme's 25th instalment should complete e-KYC, land record verification, Aadhaar seeding and NPCI mapping by 31 December to avoid possible payment delays. 
+
+PM Kisan Scheme 25th instalment: Complete e-KYC, Aadhaar linking and land verification by 31 December to receive money. (AI-generated image for representational purposes only)
+
+Farmers awaiting the next ₹2,000 instalment under the Pradhan Mantri Kisan Samman Nidhi (PM-Kisan) scheme should complete pending beneficiary verification formalities by 31 December to avoid possible payment delays. These include land record verification, Aadhaar seeding of bank accounts, NPCI mapping and e-KYC.
+
+According to a _Jagran_ report, the Agriculture Department is conducting a special campaign until year-end to help eligible farmers complete these requirements.
+
+“The department has clarified that if the process is not completed, the payment of the next instalment may be delayed,” it added.
+
+Officials from the Agriculture, Revenue and Panchayat departments are verifying beneficiary records at special camps. Farmers can complete pending formalities by visiting their nearest block development office, Panchayat Bhawan or Common Service Centre (CSC).
+
+The upcoming payment will be the 25th instalment under the scheme. The Centre has not yet announced its release date. The last payment, the 24th instalment, was released on 30 October, when the government transferred more than ₹18,690 crore to 9.34 crore farmers, according to the _PM Kisan website_.
+
+## What is PM-KISAN and how much money does it provide?
+
+Launched on 24 February 2019, PM-KISAN is a Central Sector scheme fully funded by the Union government. It provides income support of ₹6,000 annually to eligible landholding farmer families in three equal instalments of ₹2,000, transferred directly to their bank accounts every four months.
+
+The assistance is intended to help farmers cover expenses for agricultural inputs, including seeds, fertilisers, irrigation and farm equipment, as well as household needs.
+
+The scheme covers landholding farmer families across the country, irrespective of the size of their cultivable landholding. For eligibility purposes, a family comprises the husband, wife and minor children.
+
+## PM-KISAN: What key checks should farmers complete?
+
+To receive the money, land seeding, Aadhaar-bank account linking and e-KYC are mandatory for beneficiaries. Farmers should check the following:
+
+-   **Complete e-KYC:** This is mandatory for registered beneficiaries. Farmers can use OTP-based authentication on the PM-KISAN portal, biometric verification at a CSC or face authentication through the PM-KISAN mobile application.
+-   **Verify land records:** Ensure that land ownership details are correctly recorded and seeded on the PM-KISAN portal. If the records are incorrect or land seeding is pending, contact the concerned state revenue or agriculture office.
+-   **Check Aadhaar-bank linking:** Ensure that the bank account is linked to Aadhaar and enabled to receive Direct Benefit Transfer (DBT) payments.
+-   **Verify NPCI (National Payments Corporation of India) mapping and payment details:** Contact the bank to confirm that Aadhaar is mapped to the correct account for Aadhaar-based payments. Check whether any previous instalment has failed or remains under verification.
+
+## How to check PM-KISAN beneficiary status?
+
+-   Visit the official PM Kisan website.
+-   Under ‘Farmers Corner’, select ‘Know Your Status’.
+-   Enter the PM-KISAN registration number and CAPTCHA.
+-   Verify using the OTP sent to the registered mobile number.
+-   Check payment history, e-KYC status and other eligibility details.
+
+_Disclaimer: This is for informational purposes only. Please visit the official website for the latest updates._
+
+### About the Author
+
+Sheetal Goel
+
+Sheetal Goel is a Content Producer at Livemint, where she covers corporate developments, personal finance, business trends, markets, and SEBI-
+
+---
+
+### Eliminating Naxalism, setting target for drug-free India among key achievements in 2026: MHA - The Economic Times
+*ET Online Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print · business*
+
+Eliminating Naxalism from the country, announcement of eradicating drug menace by the end of 2029 and bringing back a number of fugitives to face trial were among major achievements of the Ministry of Home Affairs (MHA) in the year 2026.
+
+After declaring India Naxal-free on March 31, 2026, Home Minister Amit Shah has set a new deadline for security agencies: to make the country drug-free by December 31, 2029. The strategy focuses on identifying, disrupting and dismantling drug trafficking networks.
+
+Check out our 2026 year-end wraps: The big shifts, turning points and stories that shaped the year
+
+The plan has four key components: stronger enforcement, tighter control over precursor chemicals and synthetic drugs, reducing drug demand and harm, and improving institutional capacity and coordination.
+
+Agencies seized more than 12,461 quintals of drugs worth at least Rs 32,279 crore till November 2026 and destroyed 14,960 quintals valued at over Rs 22,613 crore. Despite these efforts, the authorities face a significant task in meeting the 2029 target.
+
+Under Operation Monsoon Thunder, a joint initiative by the Narcotics Control Bureau (NCB) and the US Drug Enforcement Administration (DEA) to tackle cross-border drug trafficking, agencies have made several arrests and shared data on more than 59,000 US subjects with the DEA.
+
+Among the major operations this year, authorities seized 349 kg of cocaine worth Rs 1,745 crore in the Mumbai region. In another operation, they recovered around 227.7 kg of Captagon valued at Rs 182 crore, marking India's first seizure of the synthetic drug. A joint maritime operation also led to the recovery of 526 kg of methamphetamine and heroin from an Iranian boat and the arrest of five Pakistani nationals.
+
+In the Northeast, raids at 38 locations across Assam, Mizoram and Manipur exposed hawala transactions worth Rs 100 crore.
+
+Authorities also froze 1,424 bank accounts suspected to be linked to the drug trade. Meanwhile, the NCB's conviction rate increased from 60.5% in 2024 to 68.6% in the first quarter of 2026.
+
+The campaign will also involve volunteers called 'Nashamukt Mitras', who are expected to reach one million educational institutions to spread awareness about drug abuse and prevention.
+
+The ministry said the six decades old Naxal insurgency was eliminated by March 31, meeting a target set in 2024. The emphasis has since shifted from security operations to development, particularly in Chhattisgarh's Bastar region, with a new target year of 2031.
+
+More than 200 former security camps are to be converted into public service centres. The government has also highlighted participation by 55,000 tribal people in the Bastar Pandum cultural festival as evidence of renewed engagement with the region.
+
+The 2026 became the first year in four decades in which no member of the Central Reserve Police Force was killed in a terrorist attack.
+
+In Jammu and Kashmir, the support network for militant groups has been substantially weakened, according to the government. The killing of a Lashkar-e-Taiba commander known as Musa eliminated the last of four senior commanders active since 2022.
+
+Security forces also killed Lateef Bhat, whom the government described as the LeT's last known active local militant in the Kashmir Valley.
+
+The crackdown on terrorists paced up during 2026 with authorities designating 23 additional people as terrorists, including 17 Pakistanis and six Indians. The government also banned the Shahzad Bhatti network as a terrorist organization, saying more than 40 of its modules had been dismantled.
+
+The year 2026 gave massive success to agencies in the pursuit of fugitives with the return of 11 narcotics fugitives from the United Arab Emirates, Turkey, Thailand, Singapore, Portugal, Azerbaijan and Oman.
+
+Among those brought back were Mohammad Salim Dola and Navpreet Singh from Turkey, and Virender Singh Basoya from the United Arab Emirates.
+
+A crackdown on cybercrime across eight states resulted in 49 arrests. The national cybercrime reporting portal recorded 26,268 complaints involving malicious mobile app files, with reported losses of about Rs 133 crore.
+
+Along the 1,610-kilometer Myanmar border, the government is pursuing a fencing project estimated to cost Rs 31,000 crore.
+
+In 2026, it also launched the second phase of the Vibrant Villages Program, with an allocation of Rs 6,839 crore, aimed at strengthening settlements along India's borders.
+
+In the Northeast, an agreement paved the way for a Frontier Nagaland Territorial Authority covering six districts.
+
+One of the key achievements of the ministry was to iron out differences among states on long pending disputes. Six states signed an agreement on the Kishau dam project, while Bihar and Jharkhand reached a settlement over the sharing of Sone River water.
+
+The ministry also worked on immigration system reducing the number of main visa categories from 13 to nine and aiming to establish foreigner registration offices in every state capital by 2027.
+
+In 2027, the MHA will have to deal with the challenge of demographic changes in the country.
+
+A high-level committee is examining demographic changes that the government attributes to illegal immigration and other abnormal causes. Its formation follows the demography mission announced by Prime Minister Narendra Modi on August 15, 2025.
+
+The panel, headed by retired Justice Prakash Prabhakar Naolekar, is expected to recommend a permanent mechanism for identifying, detaining and deporting illegal immigrants in a manner that is legal, fair and time-bound.
+
+In December, Home Minister Shah declared that "Detect, Delete and Deport will certainly be carried out", adding that political parties were free to oppose the policy.
+
+Census 2027, India's first digital census, is scheduled to complete its population count in early 2027.
+
+In 2027, the MHA will also have to begin with the process of redrawing electoral constituencies after a revised legislative package secured Parliament's approval with President Droupadi Murmu giving her assent on December 12, bringing the Delimitation Act into force.
+
+The legislation provides for reserving 33 per cent seats in Lok Sabha and state assemblies for women.
+
+---
+
+### Microsoft's voluntary exit programme ends today. How many employees are leaving?
+*India Today Education Desk · general*
+
+Microsoft's voluntary exit programme, which offered thousands of employees across India and other major markets a buyout package to leave the company, reaches its final departure milestone on December 31. However, the company has yet to disclose how many workers have actually opted for the offer, leaving the scale of the exercise unclear.
+
+The programme was offered to around 60,000 eligible employees across India, the United States, the United Kingdom and Canada. Employees at level 70 and below in participating organisations were eligible. Microsoft announced the offer in October, with departures expected to be completed by December 31.
+
+The voluntary buyout offer extended to Microsoft's workforce across four countries allowed eligible employees to leave the company rather than go through a conventional layoff process.
+
+While Microsoft had reportedly anticipated that 3,000 or fewer employees would take the offer, preliminary estimates suggested that participation could be higher, with between 3,000 and 4,800 employees reportedly signing up.
+
+However, these figures have not been confirmed as the final number of departures. Microsoft has also not publicly disclosed how many employees from India have accepted the offer.
+
+### HOW MANY MICROSOFT EMPLOYEES ARE EXPECTED TO LEAVE?
+
+The difference between Microsoft's initial expectations and the preliminary participation estimates makes the final numbers particularly important.
+
+The company had reportedly expected fewer than 3,000 employees to accept the offer, while early estimates pointed to a potentially higher number of sign-ups. The expected participation in Microsoft's voluntary buyout programme therefore remains an important point of comparison.
+
+A final breakdown could also offer a better understanding of which business divisions and geographical markets saw the highest participation. So far, there is no publicly confirmed department-wise or country-wise exit tally.
+
+### WHAT DOES THE EXIT PROGRAMME MEAN FOR MICROSOFT'S WORKFORCE?
+
+The voluntary departure exercise comes as Microsoft continues to invest heavily in artificial intelligence infrastructure and reshape its operations around AI.
+
+The company has been expanding its AI capabilities, including its Copilot offerings, while making changes across different business functions. Its voluntary exit programme was part of a broader workforce restructuring exercise, although the company has not established that the departures were directly driven by AI replacing employees.
+
+Unlike conventional layoffs, the programme allowed eligible employees to choose whether to accept the offer. The severance benefits and implications of declining Microsoft's buyout offer also formed an important part of the programme.
+
+For now, December 31 marks the end of the scheduled departure process, but the most important question remains unanswered: how many employees have actually walked away from Microsoft?
+
+\- Ends
+
+---
+
+### Trump signs order to end money transfers to Somalia from US
+*Reuters · business*
+
+US President Donald Trump (file photo) | Photo Credit: REUTERS/Eric Lee
+
+President Donald Trump barred money transfers to Somalia ⁠via the United States, the White House said on Wednesday, as his administration reiterated accusations, without evidence, that such transfers routinely help extremists and criminals.
+
+Trump ‌has called Somali immigrants "garbage" and labeled them as perpetrators of fraud in welfare programs in Minnesota. Immigrant rights ‌advocates have condemned him for using isolated fraud cases as ‌an ⁠excuse to collectively target the community.
+
+The White House ⁠released Trump's executive order on Wednesday, three days after his first mention of plans for it.
+
+The order prohibits money transfers to Somalia "from or through the United ​States, or from a US ‌person, wherever located, to protect US national security and stop the leakage of US resources abroad to terrorists," the White House said.
+
+However, a ban on remittances would cut off a ‌critical source of aid for Somalia's population, Mahamuud Moallim, commissioner of ​the government-run Somali Disaster Management Agency, said on Monday.
+
+Human rights advocates have raised concerns about rhetoric against Somali ⁠Americans by Trump and his Republicans allies, especially during election campaigns.
+
+They have also condemned his immigration crackdown in Minnesota, where Trump has ‌cast Somali Americans as a threat. Somali American groups have said such rhetoric has been dehumanizing and placed them at risk of attacks.
+
+Wednesday's order exempts official US government business, as well as some humanitarian assistance and commercial activities, the White House said.
+
+Global remittances, or direct payments via banks and money transfer companies, have ‌provided more than $2 billion a year to Somali families and institutions in recent ​years as direct aid to Somalia has fallen, say lenders the IMF and World Bank.
+
+Last month, international monitors ⁠estimated that hunger levels for more than 5 million people in ⁠Somalia would plunge to crisis levels or worse between October and December.
+
+In 2026, Somalia was projected to receive $2.8 ‌billion in remittances, or a fifth of its gross domestic product, according to the IMF. The US leads in such remittances, ​says data tracker the World Population Review.
+
+Published on December 31, 2026
+
+---
+
+### At Epstein's desert ranch, royals, stars, lawmakers mingled as girls faced abuse
+*India Today World Desk · general*
+
+A former British royal, Hollywood filmmaker and celebrities, politicians, billionaires and other influential figures visited or planned visits to convicted sex offender Jeffrey Epstein's secluded New Mexico ranch, where at least nine women and girls, including five minors, were sexually abused over 16 years, according to a new investigative report.
+
+The 332-page report, released on Wednesday by the New Mexico Survivors' Truth Commission, details how Epstein and his former girlfriend and accomplice, Ghislaine Maxwell, brought young women and girls to the sprawling Zorro Ranch, where they were subjected to sexual abuse between 1994 and 2010.
+
+Drawing on survivor testimonies, flight logs, employee statements and other documents, the commission identified several prominent personalities who visited or appeared to have planned visits to the property. It also accused law enforcement agencies of repeatedly failing to act on reports of trafficking and sexual abuse, allowing Epstein to avoid scrutiny for years.
+
+### EX-PRINCE ANDREW, WOODY ALLEN AMONG VISITORS
+
+A former ranch employee recalled seeing several prominent personalities at the estate, including disgraced former British Prince Andrew, Hollywood filmmaker Woody Allen, late country music star Naomi Judd, Transformers director Michael Bay and former New Mexico Governor Bill Richardson, the New York Post reported.
+
+A former housekeeper also recalled Andrew staying in a cottage on the property for around three days in 2000 or 2001. According to her testimony, Epstein was not present at the ranch during the royal's stay.
+
+Allen and his wife, Soon-Yi Previn, travelled to New Mexico aboard Epstein's private jet in March 2014 and appeared to have returned in 2016, the report said.
+
+It cited an email in which Previn, while coordinating the first trip, told Epstein: "I can't believe you're getting Woody to your ranch! Hallelujah!"
+
+In another email from March 2016, Epstein claimed he was spending time with Allen and Previn at the property. Several former employees also recalled seeing the filmmaker and his family at the estate, although it remains unclear whether they visited on multiple occasions.
+
+Richardson, who died in 2023, visited the ranch at least three times, according to the report. This contradicted his earlier indication that he believed he had visited the property only once. Documents reviewed by investigators confirmed visits in 2010 and 2016, news agency AP reported.
+
+Richardson's widow, Barbara Richardson, told the commission that she had accompanied her husband to the ranch for cocktails with Epstein and Maxwell. Recalling the experience, she said she had told her husband afterwards: "I'm never going back there. I think the guy's a jerk."
+
+The report also examined allegations involving Richardson and Epstein survivor Virginia Roberts Giuffre. Barbara Richardson said her husband had told her he had "never met the woman" after allegations that Giuffre had been trafficked to him became public.
+
+### CLINTON NAMED IN FLIGHT RECORDS
+
+Former US President Bill Clinton was also mentioned in the report, which identified him in flight logs as a passenger aboard one of Epstein's private jets travelling to or from New Mexico. However, the commission did not establish that Clinton had visited Zorro Ranch.
+
+Clinton has repeatedly denied visiting the property. A spokesperson for the former president said he had never been to the ranch and knew nothing about Epstein's activities there. The spokesperson also said Clinton had cut ties with Epstein two decades ago.
+
+Investigators identified 227 flights aboard Epstein-owned aircraft travelling to or from Albuquerque and Santa Fe between 1992 and 2019. However, they noted significant gaps in passenger records. Only two flight records specifically identified the ranch's private airstrip as either the departure or arrival point.
+
+Other prominent personalities mentioned in the report included renowned linguist Noam Chomsky and Santa Fe Institute President David Krakauer.
+
+Documents also indicated that billionaires Peter Thiel, Reid Hoffman and Leon Black had either planned or confirmed visits to the property.
+
+### EMPLOYEES SAW YOUNG WOMEN BUT DID NOT SUSPECT ABUSE
+
+The commission's nearly year-long investigation also gathered testimonies from former employees who described seeing young women frequently arriving at and leaving the ranch.
+
+Several workers said they did not believe the women were underage or in danger. One former housekeeper told investigators that she occasionally checked the women's identity cards while handling their laundry and found that those she checked indicated they were above 21.
+
+Another housekeeper said she had asked her husband, a deputy sheriff, about Epstein's conviction before taking up employment at the property. He reportedly told her that the charges were not "severe" and that it should be safe for her to work there.
+
+The commission said these accounts highlighted how Epstein's wealth, influence and powerful connections helped shield his activities from scrutiny.
+
+The report also criticised repeated failures by authorities to investigate allegations involving the ranch. It said officials repeatedly deferred to investigations in New York, Palm Beach in Florida and the US Virgin Islands, leaving alleged offences in New Mexico largely unexamined.
+
+### EPSTEIN AVOIDED SEX OFFENDER TAG IN NEW MEXICO
+
+After pleading guilty in Florida in 2008 to prostitution-
+
+However, the report said Epstein and his attorneys had "manipulated the federal patchwork of sexual offender registration laws across the country" to avoid registering in New Mexico.
+
+Epstein was found dead in his New York jail cell in August 2019, a month after being arrested on federal sex trafficking charges.
+
+His estate sold Zorro Ranch in 2023 to the family of Texas businessman Don Huffines. The property was subsequently renamed San Rafael Ranch, with its new owners planning to operate a Christian retreat there.
+
+\- Ends
+
+---
+
+### From cautious to bullish: Global brokerages raise India bets as 2026 progresses
+*ANI · business*
+
+Global brokerages, which began 2026 with a cautious outlook on Indian equities amid elevated valuations, subdued earnings growth and global economic uncertainties, gradually turned more optimistic towards the Indian market as the year progressed, with improving corporate earnings, easing macroeconomic risks and more reasonable valuations driving a shift in sentiment.
+
+The changing stance of major global financial institutions, including HSBC, Jefferies and Goldman Sachs, reflected the evolving assessment of India's economic and investment prospects through the year, as geopolitical developments, crude oil prices and domestic growth conditions influenced their outlook.
+
+At the beginning of the year, HSBC Global Research maintained a neutral stance on Indian equities, citing expensive valuations and limited earnings momentum. In January, the brokerage stated, "We are neutral on Indian equities given still elevated valuations, modest earnings growth and mixed technicals."
+
+The outlook turned more cautious in May following the escalation of the Middle East conflict, which heightened concerns over energy prices. HSBC identified oil-importing markets, including India and Indonesia, as less preferred investment destinations amid elevated energy costs.
+
+However, as crude oil prices moderated and corporate earnings prospects improved, the brokerage began revising its assessment. In July, HSBC upgraded Indian equities to 'Neutral' from 'Underweight', citing lower crude oil prices, improving earnings prospects and the return of foreign investor flows. The shift gathered further momentum towards the end of the year.
+
+In November, HSBC upgraded India to 'Overweight' from 'Neutral', pointing to resilient corporate earnings, improving growth prospects and more reasonable valuations following a prolonged period of market correction and underperformance against emerging markets.
+
+In its Asia-Pacific equity strategy report, HSBC also highlighted improving earnings momentum, strong credit growth and policy measures supporting economic growth and currency stability. Jefferies followed a similar trajectory, although it maintained an 'Underweight' position on India for most of 2026, favouring North Asian markets that were benefiting from the artificial intelligence investment cycle.
+
+The brokerage, however, reversed its stance in November, upgrading India to 'Overweight' from 'Underweight' and raising its portfolio allocation from 12 per cent to 17 per cent. The change reflected improving earnings expectations, with Jefferies citing rare upward earnings revisions in India and a rotation in global investment flows away from the concentrated artificial intelligence trade.
+
+Meanwhile, Goldman Sachs' changing growth forecasts highlighted how global geopolitical developments and energy market uncertainties shaped expectations for India's broader economic performance during the year. In February, Goldman Sachs Research projected India's real gross domestic product (GDP) growth at 6.9 per cent in 2026 and 6.8 per cent in 2027, both above consensus estimates.
+
+The brokerage expected the India-US trade deal, easier financial conditions and healthier corporate balance sheets to gradually support a private investment cycle. However, the escalation of the Gulf conflict in March prompted a sharp downward revision in its assessment. Goldman Sachs cut its 2026 growth forecast to 5.9 per cent from its pre-conflict estimate of 7 per cent, citing concerns over India's foreign exchange position, inflation and fiscal balance due to its dependence on imported energy.
+
+The outlook improved again in June following the US-Iran peace deal and a decline in crude oil price expectations. Goldman Sachs subsequently raised its 2026 GDP growth forecast to 6.8 per cent, citing reduced macroeconomic risks and stronger domestic economic conditions.
+
+By November, the brokerage had turned considerably more optimistic, projecting India's economic growth at 7.9 per cent in 2026 and 7.2 per cent in 2027, while cautioning about the possibility of higher inflation and further monetary tightening by the Reserve Bank of India.
+
+The trajectory of these assessments over the year highlights a notable shift in global investor perception of India. While elevated valuations, limited earnings growth and geopolitical uncertainties weighed on sentiment at the beginning of 2026, improving corporate performance, stronger growth expectations and a correction in market valuations gradually strengthened the investment case.
+
+The upgrades by HSBC and Jefferies in November, signalled renewed confidence in Indian equities, indicating that global brokerages increasingly viewed India as an attractive investment destination towards the close of the year.
+
+Published on December 31, 2026
+
+---
+
+### December 31 Sports Bulletin 2026: Nathan Lyon In Australia's India Plans, Sooryavanshi Breaks Into T20I Top 15, Carlsen Creates History
+*Subhashish Sarkar · sports*
+
+The sporting world witnessed a dramatic mix of historic achievements, rising stars and significant developments as 2026 approaches its final chapter. While Australia's preparations for the upcoming India tour have brought veteran spinner Nathan Lyon back into the spotlight, teenage Indian batting sensation Vaibhav Sooryavanshi has achieved a major milestone by breaking into the top 15 of the ICC Men's T20I batting rankings.
+
+Meanwhile, Magnus Carlsen once again demonstrated his dominance in world chess by capturing a record-extending 10th World Blitz Championship, while New Zealand cricket great Kane Williamson received one of the highest honours in his country.
+
+From Manchester United's comfortable Premier League triumph to heartbreaking news from Brazilian football, here is a look at the major sporting developments in the December 31 Sports Bulletin.
+
+**1). Nathan Lyon 'In The Plans' As Australia Juggle Spin Options For India Tour**
+
+Veteran Australian off-spinner Nathan Lyon remains in Australia's plans for the upcoming five-Test tour of India, with head coach Andrew McDonald confirming that the experienced campaigner is being considered for the crucial Border-Gavaskar Trophy series.
+
+Lyon has been overlooked for Australia's ongoing home Test series against New Zealand, with selectors experimenting with several spin options, including Corey Rocchiccioli, Mitchell Swepson, Todd Murphy and Matthew Kuhnemann.
+
+However, Australia's spin combination has faced fresh uncertainty following injuries to key players. Rocchiccioli suffered a finger injury during his Test debut, while Kuhnemann has also been dealing with a hamstring problem.
+
+Speaking after the third Test against New Zealand in Melbourne, McDonald indicated that Australia would like to have Lyon available for the India assignment.
+
+"He's in the plans, so I'll tick that off and say we'd like him to be in India," McDonald said.
+
+Australia are scheduled to begin their five-match Test series against India in January, with the opening encounter set to take place in Nagpur.
+
+Lyon's experience could prove particularly valuable in Indian conditions, where his ability to extract turn and maintain control over long spells has traditionally made him an important part of Australia's bowling attack.
+
+However, the final composition of Australia's spin department remains uncertain, with selectors expected to assess the available options before announcing the touring squad.
+
+**2). Vaibhav Sooryavanshi Breaks Into Top 15 Of ICC T20I Rankings**
+
+India's teenage batting sensation Vaibhav Sooryavanshi has achieved another significant milestone in his rapidly growing international career by breaking into the top 15 of the latest ICC Men's T20I batting rankings.
+
+The 15-year-old left-handed opener has climbed an impressive 27 places to reach 14th position, registering a career-best ranking following his outstanding performances against Sri Lanka.
+
+Sooryavanshi played all three matches in India's recently concluded T20I series against Sri Lanka, making valuable contributions at the top of the batting order.
+
+His rise in the rankings was particularly influenced by an explosive 25-ball 66 in the series, showcasing his aggressive approach and ability to dominate international bowling attacks.
+
+The youngster has accumulated 410 runs in T20 internationals in 2026, maintaining an impressive strike rate of around 201.
+
+Meanwhile, India's Abhishek Sharma continues to occupy the top position in the T20I batting rankings, although he now shares the No. 1 spot with Pakistan's Sahibzada Farhan. Both batters have 883 rating points.
+
+Sooryavanshi's latest achievement represents another important step in his promising career and further highlights India's growing depth in T20 cricket.
+
+**3). Manchester United Beat Sunderland 2-0 as Rashford and Fernandes Shine**
+
+Manchester United ended their calendar year on a positive note with a comfortable 2-0 victory over Sunderland in their Premier League encounter at Old Trafford.
+
+Marcus Rashford and captain Bruno Fernandes were on target as United secured three important points and registered consecutive league victories for the first time this season.
+
+United made an excellent start, with Rashford opening the scoring in the second minute. His early strike provided the hosts with the perfect platform to control proceedings.
+
+Fernandes had an opportunity to extend the advantage from the penalty spot in the first half but saw his effort saved.
+
+However, the Portuguese midfielder made amends in the second half, finding the back of the net in the 67th minute after receiving a delicate lay-off from Rashford.
+
+United continued to control the contest and maintained their defensive discipline to secure another clean sheet.
+
+The victory provided a timely boost for the Red Devils as they looked to build momentum heading into the new year.
+
+**4). Magnus Carlsen Makes History With Record 10th World Blitz Championship**
+
+Magnus Carlsen has once again underlined his extraordinary dominance in chess, winning his 10th World Blitz Championship title in Istanbul.
+
+The Norwegian grandmaster defeated Turkish teenager Ediz Gurel 2.5-0.5 in the final to add another remarkable achievement to his already illustrious career.
+
+Carlsen faced a determined challenge from the 18-year-old Gurel but demonstrated his experience and composure when it mattered most.
+
+The Norwegian won the opening game after Gurel lost on time and capitalised on a mistake in the second. A draw in the third game was enough to seal the championship.
+
+The victory also extended Carlsen's remarkable run to five consecutive World Blitz titles.
+
+His latest achievement further strengthens his reputation as one of the greatest chess players of all time. Despite missing out on the World Rapid Championship, which was won by India's Pranav Venkatesh, Carlsen finished the year with another major world title.
+
+**5). Arise, Sir Kane! New Zealand Honours Cricket Legend Williamson**
+
+New Zealand cricket legend Kane Williamson has received one of the country's highest honours after being named a Knight Companion of the New Zealand Order of Merit for his outstanding contribution to cricket.
+
+The recognition adds another remarkable chapter to the career of a player widely regarded as one of the finest batters New Zealand has ever produced.
+
+Williamson retired from international cricket in June 2026, bringing the curtain down on an illustrious 16-year career.
+
+The former New Zealand captain accumulated 19,346 international runs across formats, including 33 Test centuries. He also played a pivotal role in New Zealand's historic triumph at the inaugural World Test Championship in 2021.
+
+Under his leadership, the Black Caps also reached the 2019 ODI World Cup final, where they narrowly lost to England in a dramatic Super Over.
+
+Reacting to the honour, Williamson admitted that the recognition was unexpected and took some time to process.
+
+The knighthood places him among the most celebrated figures in New Zealand cricket history, alongside legendary Sir Richard Hadlee.
+
+**6). Tragedy Strikes Brazilian Football as Santos Goalkeeper Diogenes Vinicius Dies**
+
+Brazilian football has been left mourning following the tragic death of Santos goalkeeper Diogenes Vinicius, who died after a speedboat accident in Búzios, in the state of Rio de Janeiro.
+
+The 25-year-old goalkeeper was found dead following the incident, which also claimed the lives of his 11-month-old son, his mother and the child's nanny.
+
+The heartbreaking news sent shockwaves through Santos and the wider Brazilian football community.
+
+Diogenes had made 20 appearances for Santos after making his senior debut in October 2024. He had also stepped into the first-choice goalkeeper role when Gabriel Brazão was unavailable through injury, featuring in the final 12 matches of the previous season.
+
+Santos expressed its grief over the tragedy and announced three days of official mourning. The club also pledged support to the family during this difficult period.
+
+His death represents a devastating loss for the club and everyone associated with Brazilian football.
+
+---
+
+### Delhi traders expect Rs 1,000 crore business this New Year, 10,000 jobs likely
+*Ashutosh Mishra · general*
+
+## Delhi traders expect Rs 1,000 crore in New Year business, with over 18,000 celebrations likely to create 10,000 seasonal jobs across sectors.
+
+December sales hit by fog, New Year hopes to recover losses.
+
+New Dehi,Dec 31, 2026 11:50 IST
+
+Delhi's markets, hotels and restaurants are gearing up for a busy New Year's Eve, with traders expecting business activity worth around Rs 1,000 crore and seasonal employment opportunities for nearly 10,000 people across the national capital. The Chamber of Trade and Industry (CTI) has estimated that more than 18,000 events and celebrations planned across Delhi will provide a boost to retail, hospitality, food services, transport and other businesses.
+
+The expected rise in activity comes after a difficult December for several markets, where dense fog affected customer footfall and sales. CTI Chairman Brijesh Goyal said sales and customer visits had fallen by up to 50% in some markets during the month.
+
+"In December, fog caused huge losses to traders. In many markets, customers and sales had fallen by up to 50 per cent. But with New Year shopping and celebrations, hustle-bustle has returned to the markets," Goyal said.
+
+Traders are now hoping that the shopping activity and celebrations around December 31 will help recover some of the losses and provide a positive start to 2027.
+
+"Delhi traders are beginning the New Year with hope. If the year ends well, the new year will also begin well," Goyal said.
+
+### SHOPPING PICKS UP ACROSS DELHI MARKETS
+
+According to CTI, shopping activity has increased across 20 major markets in Delhi, including Kamla Nagar, Sarojini Nagar, Chandni Chowk, Sadar Bazar, Lajpat Nagar, Karol Bagh, Connaught Place, Khan Market, South Extension, Greater Kailash and Rajouri Garden.
+
+Consumers are purchasing clothes, footwear, gifts, decorative items, cakes, chocolates, party supplies, flowers and winter apparel ahead of New Year celebrations.
+
+Hotels, restaurants, banquet halls, clubs and bars are also preparing for increased business, with gala dinners, DJ nights, Sufi performances and countdown parties planned across the city.
+
+### CATERING, EVENTS AND DECORATION TO GENERATE MOST JOBS
+
+The expected business activity is also likely to create temporary work across several sectors, including catering, hospitality, event management, transport, retail and security.
+
+According to CTI's estimates, catering and food services are expected to account for the largest share, with around 2,500 people likely to find seasonal employment. Event management and decoration could provide work to another 1,500 people.
+
+The estimated employment opportunities across sectors are:
+
+Sector
+
+Expected seasonal employment
+
+Catering and food services
+
+2,500
+
+Event management and decoration
+
+1,500
+
+Flower sellers and floral decoration
+
+800
+
+Jewellery, apparel and gifts
+
+1,200
+
+Transport, cab and delivery services
+
+1,200
+
+DJs, artists, photographers and makeup professionals
+
+1,000
+
+Security, valet parking and housekeeping
+
+advertisement
+
+1,000
+
+Hotel, restaurant and bar staff
+
+800
+
+**Total**
+
+**10,000**
+
+The employment opportunities are expected to benefit a wide range of workers, including cooks, waiters, helpers, decorators, flower sellers, shop assistants, drivers, delivery personnel, photographers, artists, security guards and hospitality staff.
+
+CTI General Secretaries Gurmeet Arora and Ramesh Ahuja said New Year celebrations provided an important source of livelihood to thousands of workers, beyond the entertainment and festivities associated with the occasion.
+
+### TRADERS HOPE FOR A STRONG START TO 2027
+
+CTI Vice Presidents Rahul Adlakha and Pawan Garg said the celebrations created business opportunities for small traders, service providers and workers across several interconnected sectors.
+
+"New Year is not just a celebration, it is also important for Delhi's economy. One night of celebration gives seasonal work to thousands of people. Shopkeepers, artisans, drivers, waiters, decorators, flower sellers — everyone gets work," they said.
+
+The traders' body has appealed to residents to shop from local markets and support domestic businesses. It has also urged people to follow safety rules, remain cautious in crowded areas and cooperate with traffic authorities during celebrations.
+
+Special attention has been drawn to traffic restrictions around Connaught Place, where vehicle restrictions are scheduled to come into force from 7 PM on December 31.
+
+With more than 18,000 events planned and traders expecting business activity of around Rs 1,000 crore, the New Year celebrations are being seen as an opportunity to revive activity across Delhi's retail and services sectors after the December slowdown.
+
+\- Ends
+
+---
+
+### Why Shriram's Founder Is Unimpressed by India's Growth Story | The Quest
+*ET Online · business*
+
+Why Shriram's Founder Is Unimpressed by India's Growth Story | The Quest
+
+[Read full article](https://economictimes.indiatimes.com/news/short-videos/why-shrirams-founder-is-unimpressed-by-indias-growth-story-the-quest/videoshow/137190404.cms)
+
+
+---
+
 ## 30 December 2026
 
 ### whatsapp party popper animation 2027: How to Get the WhatsApp Disco Ball for 2027: WhatsApp rolls out special New Year animation; check steps to activate it on Android and iPhone - The Economic Times
