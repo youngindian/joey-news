@@ -1,8 +1,244 @@
 # Editorials
 
-_Last updated: 2026-12-31 08:26 UTC_
+_Last updated: 2027-01-01 08:49 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
+
+## 1 January 2027
+
+### A test of transparency: on the Delimitation Commission
+*The Hindu · Editorial*
+
+Constituting a Delimitation Commission is a procedural necessity after Parliament passed the Constitution (107th Amendment) Act, which provides for expanding the strength of the Lok Sabha to 850 seats and that of State Assemblies to 650 seats, besides reserving one-third of the seats for women. However, given the intense politics around the passage of the delimitation law, the formation of a new commission is far more than a technicality. The government could have used the appointment process as an opportunity to address the Opposition’s concerns about the fairness of the delimitation exercise. But the choice of members of the Delimitation Commission and the manner of its announcement, close to midnight on Wednesday, have only reinforced the Opposition’s fears about the intent of the government. Chief Election Commissioner (CEC) Gyanesh Kumar is an ex officio member of the commission by virtue of his office. His presence has already raised red flags among Opposition parties, which have questioned his neutrality. He has faced accusations of manipulating the electoral process through the Special Intensive Revision of electoral rolls. Former Supreme Court judge Justice Satish Chandra Sharma, who will head the commission, too, has been caught in a controversy over allegations of a conflict of interest in a case concerning the law governing the appointment of the Chief Election Commissioner and Election Commissioners.
+
+The composition of the Commission has been a major point of contention between the government and the Opposition. Congress president Mallikarjun Kharge alleged that the proposed exercise was designed to benefit the BJP and described the proposed commission as a potential “rubber-stamp” body. Leader of the Opposition in the Lok Sabha Rahul Gandhi has gone a step further, alleging that Prime Minister Narendra Modi and Home Minister Amit Shah have already prepared the delimitation report and describing the process of redrawing electoral boundaries as a fraud on the country. The government has rejected these arguments, pointing out that Lok Sabha members and MLAs from each State would be nominated as associate members to assist the commission — they will have neither voting rights nor the authority to sign the commission’s decisions. The Delimitation Commission is required to publish draft proposals, invite objections and suggestions, and hold public hearings before finalising its orders. The Indian election process has become increasingly opaque even as concerns about its functioning have grown. With the principal Opposition party raising questions about the fairness of the process, the commission needs to adopt a transparent and participative process of consultation during its two-year tenure to address the apprehensions of the Opposition and the public.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/a-test-of-transparency-on-the-delimitation-commission/article71876716.ece)
+
+---
+
+### Inadequate signals: on industrial production data for November 2026
+*The Hindu · Editorial*
+
+The industrial production data for November 2026 coming in at a 13-month low should not itself lead to alarming conclusions about India’s economy. While broader extrapolation from single-month data points should be avoided, the September-November period of any year is particularly problematic. The shifting nature of the festive calendar means that consumption and production swing wildly during these months. Typically, growth in the IIP accelerates in the month before the major consumption-linked festivals, then dips during the festive month due to holidays, and then picks up again as companies restock after sales. So, in 2025, September saw growth hit an eight-month high, followed by a nearly 1% contraction in October — the most festive period that year — only to swing back to a 16-month-high growth of 7% in November. These swings also distort the subsequent year’s data. In 2026, September saw reasonably strong growth of 6.3% as preparations began for the festive season, followed by a 14.2% jump in October on a low base, and now November’s growth has come in at 2.8% on a relatively high base. One way to even out these fluctuations is to see how the IIP fared on average across the September-November 2026 period. Industrial production has been quite robust in these months, with the IIP averaging 7.7% growth, the fastest during this period in three years. This performance extends to manufacturing, electricity generation, capital goods, and, notably, consumer goods. But infrastructure and construction slowed, which warrants attention, being an area that has been bolstering growth for a while now.
+
+A longer term analysis since April 2026 yields similar results: industrial growth has been robust, save for a few pockets of poor performance. However, while this data set highlights the resilience of the economy over the last few months, it has very little predictive power. The months ahead are unlikely to follow the trends of the past eight months. As higher interest rates percolate through the economy, they stand to compound weak wage growth and high inflation to dampen consumer demand. Exports have done well largely on higher global prices, although some sectors have seen volume growth as well. Trade deals that will come into effect in 2027 will provide opportunities for further export growth, but the onus lies on Indian exporters to level up their quality standards, a tough task for MSMEs. The Centre’s fiscal trends show that revenue is lagging its budget estimates, implying that government capital expenditure in 2027 might not be the growth driver it has been in the past.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/inadequate-signals-on-industrial-production-data-for-november-2026/article71876735.ece)
+
+---
+
+### A fractured world and the contest for supremacy
+*The Hindu · Opinion*
+
+The year 2027 promises to be more akin to a riddle wrapped in an enigma than anything else. Several scenarios are possible, but what is most likely is greater uncertainty with fewer answers being available. The decline of Europe is certain, leaving the field open for the United States, while options for China in Asia are many and considerable. Other countries, Russia included, do not seem to be very much in contention as of now.
+
+Positioning in the world order is to a large extent based on the capability to reorder world events, however pyrrhic the outcome might be. This helps buttress U.S. claims, while China, though not embarking on the kind of pyrotechnics adopted by the U.S., is set to see its influence grow. Despite possessing varying degrees of diplomatic and economic capabilities, most other countries across the world will hardly play a role in shaping the future global order in the near future. The comfortable post-1945 era of global politics is at an end, and no alternative is yet in sight.
+
+Secondary powers, meanwhile, are hoping to hold up not just ‘half the sky’, with some positioning themselves to handle an emergent power vacuum. Canadian Prime Minister Mark Carney heads the list of leaders seeking a third path in foreign policy, however, keeping clear of global rivalries while deepening cooperation among the ‘middle powers’. As a former central bank governor, he possibly believes the way forward best lies in balancing growth with equity in a world that is in chaos. It may not be unfair to say that in the process, he ‘misses the woods for the trees’. Many other alternatives exist, none of which, however, appear adequate.
+
+The fragmented nature of global politics does make it difficult to come up with a viable solution that can satisfy the majority of nations, and more importantly, can fit the requirements of the situation. The latest prescription of a G-2, viz., the U.S. and China, aimed at replicating the post-1945 Second World War order, that is being touted, is essentially a counsel of despair. The G-2 is a myth propagated in certain quarters. Still worse, it fails to recognise that the U.S. today is a pale shadow of what it was in 1945, while Xi Jinping’s China hides many frailties beneath the despotism of its supposedly omnipotent leader.
+
+This latter aspect needs far greater scrutiny, as the inscrutability of Chinese politics helps hide a multitude of sins, something that is often missed. Avoidance of direct military involvement in conflicts with countries in its vicinity and beyond has strengthened the belief in China’s ‘recessed deterrence’, leaving much to the imagination. China’s People’s Daily, a party mouthpiece, had only recently cautioned that China could be caught off balance when a real situation arises. It drew attention to the inherent problems afflicting China: inequalities between peoples, regions and industries, as well as demographic headwinds as China ages. In addition, it highlighted changes in the party’s ways of working and how greed was corrupting the Communist Party, undermining discipline and affecting unity.
+
+[Read full article](https://www.thehindu.com/opinion/lead/a-fractured-world-and-the-contest-for-supremacy/article71877329.ece)
+
+---
+
+### DC Edit | Concerns of 2026 Give Way To Fears Over 2027
+*Deccan Chronicle · Editorial*
+
+It was just chronologically convenient when the Gregorian calendar flipped from 2026 to 2027 at midnight. Given the many alarming projections and predictions surrounding the New Year that has just dawned, it is unlikely to be any better for humanity than 2026, the year of the great wars and aggravating conflicts. The sense of foreboding that things will remain much the same is unlikely to be dispelled anytime soon.
+
+There are two personalities and an entity, which is being increasingly equated with God, who may define how the year goes — Donald Trump, Gyanesh Kumar and Artificial Intelligence.
+
+The three forces defined the year that has gone by and their actions will determine how the year pans out in India and across the world.
+
+The White House occupant destroyed the peace of early 2026 by bombing Iran and the world’s markets and their linked supply chains have not been the same again. And the indications are that he is even more determined to resume his bombing campaign over Iran just as he states that a free and democratic Cuba tops his list of wishes for the New Year.
+
+Mr Trump’s foolish pursuit of the “Donroe doctrine” which, in his interpretation, asserts that the US has the right to do whatever it wants, is certain to weaken the perception that it is militarily the most powerful country in the world. Maybe, he is simply following the advice tendered in a meme that says — “If you cannot finish a war, start a new one”, which is exactly what he has done with the air strike on Cuba even as the Iran stalemate offers compelling evidence of failure.
+
+Not even the Democrats assuming control of Congress from today might serve to rein in the President who may continue to act more like an angry bird than a lame duck in reaching out to bomb some nation to assuage his own helplessness in wriggling out of the Iran war.
+
+Any further military action by the US in 2027 will only roil the oil markets more as even Cuba could embarrass the US with toy store drones aimed at shipping lanes.
+
+Diminished America might be, but it still holds the strongest hand to try and control what AI must not do. The world is in peril if AI continues to romp around without any controls as we saw in the few incidents which has stoked great anxiety among the architects of AI on what it can do if it goes rogue, worse what it can destroy if it falls in the wrong hands. It would be a pity if many, including Mr Trump, see AI only as an economic and civilisational force multiplier rather than a danger to its creators.
+
+Nearer home, 2027 will be a hotter and louder political year as besides poll battles in seven states — at least five of which will go to the polls in the first quarter — the fight over delimitation could get very intense. The ex-officio nomination of the Chief Election Commissioner Gyanesh Kumar, the dreaded bureaucrat blindly serving his political masters, bears a hint of the shape of gerrymandering to come as the re-engineering pundit of electoral rolls joins the panel.
+
+A close contest in the bellwether state of Uttar Pradesh will suffer the infirmities of a system that was tilted to exclude voters rather than include the last eligible one. Its result could have a huge bearing on the political map of India. And then there is the poll for a new President coming up. Get ready for fireworks all around this year even as the economy may also struggle if the wars of 2026 linger without a solution in sight.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-concerns-of-2026-give-way-to-fears-over-2027-2019046)
+
+---
+
+### DC Edit | Cyber Threats Test Consolidation
+*Deccan Chronicle · Editorial*
+
+A sharp rise in cybersecurity incidents across India’s financial sector should serve as a wake-up call for banks, regulators and the government. According to figures released by the finance ministry in Parliament, RBI-regulated entities reported 384 cyber incidents up to December 21, 2026, against 181 in 2025 and 91 in 2023. More alarming is the increase in reported financial losses, from Rs 16.33 crore in 2023 and Rs 76.08 crore in 2025 to Rs 419.23 crore in 2026.
+
+The disruption of ICICI Bank’s digital banking services on the last day of 2026, coming close on the heels of a technical outage at State Bank of India, has compounded concerns over the resilience of banking infrastructure. Though ICICI Bank and SBI have not attributed outages to cyberattacks, at least 11 banks — mostly small and mid-sized lenders — reported cybersecurity incidents or suspicious activity in December alone. The alleged diversion of Rs 92.54 crore through unauthorised transactions at Bank of Maharashtra illustrates the potential financial consequences of security failures.
+
+Artificial intelligence and automation are enabling criminals to scale up attacks. The growing dependence on third-party technology providers, cloud infrastructure and application programming interfaces has expanded the potential attack surface.
+
+Banks cannot afford to treat cybersecurity merely as a regulatory compliance requirement. A bank may have robust internal security systems, but a vulnerable technology partner could undermine its defences. Cybersecurity investments, therefore, must keep pace with the expansion of digital infrastructure.
+
+The RBI’s decision to mandate cybersecurity stress tests is, therefore, timely. However, the government and RBI need to review its banking policy, especially the intent to consolidate banks through mergers, in the wake of the new AI threat. It should examine whether its idea of too-big-to-fail banks still remains a prudent policy and explore plans to keep people’s money safe in the banks. If cyberattacks are not controlled, people may lose trust in banking and switch to a cash economy.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-cyber-threats-test-consolidation-2019050)
+
+---
+
+### Manipur: A Fragile Lull Ahead Of Election Storm?
+*Deccan Chronicle · Opinion*
+
+Manipur appears to be experiencing a relative lull in violence. Following the killings in November, December has, by and large, been more peaceful. Yet in a state where the fault lines of an ethnic conflict remain painfully exposed, a period without major bloodshed cannot be mistaken for peace. The December 19 shooting in Kangpokpi, in which people returning from Christmas shopping were attacked, was a grim reminder of how fragile the situation remains. The incident triggered a 48-hour shutdown in the district, bringing civilian security once again into sharp focus. Amid the continuing uncertainty, however, there have been developments that offer a measure of hope. Most significant was the coming together of Meitei, Kuki and Naga representatives at Hengbung in Kangpokpi district, where chief minister Yumnam Khemchand Singh inaugurated India’s first Integrated Solar-Micro Hydel Pumped Storage Power Plant on December 23. While significant as a renewable energy initiative, the symbolism of the occasion arguably outweighed the technological achievement. For the first time since the outbreak of ethnic violence in May 2023, members of these three communities gathered at Hengbung. In a state where geography has increasingly become a marker of ethnic separation, and physical movement across community lines remains fraught with apprehension, such a gathering cannot be dismissed as merely another official function. It demonstrated that engagement across the ethnic divide remains possible. Development could well provide a common meeting ground, as electricity, connectivity, investment, employment and economic opportunity are aspirations shared by all communities. Still, symbolism must translate into substance, because one gathering cannot undo years of mistrust, displacement and human suffering.
+
+The surrender of 153 cadres belonging to three factions of the proscribed Kangleipak Communist Party (KCP) in a major homecoming ceremony is another notable development, suggesting that the government’s outreach and security initiatives are yielding results on the insurgency front. Nevertheless, the continuing fallout of the ethnic violence remains the biggest obstacle to restoring normalcy. Thousands of internally displaced persons still live away from their homes, facing an uncertain future. The recent protest by displaced people in the Imphal Valley, demanding facilitation to vote from their places of origin, is particularly telling. For these citizens, voting is not merely about participating in an election; it is about reclaiming a connection with the constituencies, neighbourhoods and homes from which they were uprooted. Postal ballots and alternative polling arrangements may ensure electoral participation, but they cannot substitute for returning home.
+
+This brings us to the larger political question. Manipur is preparing for its first Assembly election since ethnic violence erupted in May 2023. The Election Commission’s visit to assess poll preparedness has formally set the electoral machinery in motion. With the 60-member Assembly’s term ending on March 13, 2027, speculation is that the poll schedule could be announced by January 10, with voting possibly taking place in February. The stakes are considerably higher because a verdict will be delivered against the backdrop of a prolonged ethnic rupture. For the BJP, leading the government under chief minister Khemchand Singh, the election will be an especially difficult test. The party cannot expect the electorate to assess its performance exclusively through conventional parameters of roads, infrastructure, welfare schemes and development, as the question of peace will inevitably dominate political discourse.
+
+However, the BJP has now introduced another potentially decisive issue into the electoral narrative: the National Register of Citizens (NRC). On December 23, BJP's Northeast in-charge Sambit Patra explicitly committed to implementing the NRC in Manipur constitutionally and lawfully, speaking of a “track, trace and deport” approach toward alleged illegal immigrants. The message was unmistakable: the NRC is set to become a major BJP election plank. This is not an incidental promise. The demand for an NRC has been longstanding among sections of the Meitei population, driven by concerns over alleged illegal immigration from Myanmar, demographic changes and protecting indigenous identity. The Manipur Assembly has repeatedly passed resolutions urging the Centre to update the NRC, most recently in September 2026.
+
+Politically, the BJP’s calculation is understandable. Faced with questions about its handling of the ethnic conflict, the party seeks to shift the conversation toward border security, indigenous identity and protecting Manipur’s demographic character. The NRC offers an opportunity to consolidate support among voters who have long advocated such an exercise. Yet the issue carries considerable political baggage. Kuki-Zo organisations have expressed reservations...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/manipur-a-fragile-lull-ahead-of-election-storm-2019048)
+
+---
+
+### Modi’s G20 Vision Of Human-centric Growth Advocates Optimal Regulation
+*Deccan Chronicle · Opinion*
+
+India’s deregulation agenda has travelled from its Economic Survey and Union Budget discussions to the G20 ring. At the Miami Summit this December, Prime Minister Narendra Modi proposed three initiatives under his visionary interpretation of Gross Domestic Product as ‘Growth that Delivers for People’. These include the Deregulation Exchange for Enterprise and Prosperity (DEEP), Fair and Accountable International Ratings (FAIR) and the Fast, Affordable and Secure Transfers Initiative (FAST). Together, they seek to improve enterprise conditions, facilitate affordable access to finance and strengthen household welfare. Mr Modi’s diplomacy gives India’s development priorities a wider global hearing. As argued in our earlier columns on Modi Restoration, sustaining this political momentum requires institutions capable of translating vision into lasting economic gains while guarding against institutional decay.
+
+India has already made significant strides in improving connectivity, with logistics costs declining from 8.84 per cent of GDP in FY23 to 7.97 per cent in FY24, per the Economic Survey 2025-26. Building on this progress, India’s growing network of Free Trade Agreements (FTAs) must be viewed as opportunity agreements that expand market access, attract investment and integrate into global value chains. Realising their full potential depends on improving domestic productivity and competitiveness through sustained, targeted reforms.
+
+The next frontier of economic reforms must focus on improving productivity through an efficient pro-market environment. Simplifying compliance, reducing transaction costs, facilitating efficient capital and labour allocation, alongside administrative and judicial reforms, can enable enterprises, particularly MSMEs, to scale, innovate and compete globally. Domestic regulatory reforms will complement India’s trade diplomacy and facilitate effective FTA implementation and utilisation, creating opportunities for higher incomes and employment.
+
+DEEP provides an opportunity to merge domestic and international reform experiences. India’s Jan Vishwas reforms have laid a strong foundation for trust-based governance. The next step should pursue optimal regulation, keeping with Modi Restoration’s mantra of ‘Minimum Government, Maximum Governance’. This entails removing unnecessary restrictions, making compliance proportionate to risk and retaining essential safeguards. Unnecessary obligations impose an implicit ‘regulatory tax’, particularly on smaller firms. Cutting regulatory cholesterol lets enterprises redirect resources towards production and marketing. Lower entry and expansion barriers strengthen competition, encourage innovation and improve productivity, creating room for higher real wages and more affordable goods and services.
+
+However, reducing compliance burdens is only the tip of the iceberg. The potential blind spot in deregulation lies in assuming productivity gains automatically translate into wider prosperity. Who captures these gains is equally important. Reform success must therefore be assessed on effective income redistribution, not merely through Ease of Doing Business, but also through improvements in Ease of Living. DEEP could enable countries to learn from each other on both dimensions.
+
+India already possesses institutional and technological foundations for such an exchange. NITI Aayog’s NITI for states platform facilitates cross-learning through policies, data and governance practices. PM Gati Shakti demonstrates how a common digital platform across government agencies improves interdepartmental coordination on logistics and project execution. Building on these experiences, India could introduce a dedicated regulatory reform component within NITI for states and connect it with DEEP. A live repository could capture regulatory changes, implementation challenges and their measurable effects on enterprises and households.
+
+Pursuing optimal regulation requires a systematic mechanism to distinguish unnecessary restrictions from essential safeguards. Here, Regulatory Impact Assessment (RIA) becomes indispensable. India should consider overarching legislation to institutionalise RIA, mandating proportionate assessment of significant regulatory proposals, stakeholder consultations and periodic reviews. An independent oversight authority could scrutinise assessment quality while ministries and regulators remain accountable for their decisions, preventing the gradual re-emergence of unnecessary burdens. South Korea’s Regulatory Reform Committee and Britain’s Regulatory Policy Committee offer useful lessons, which India can adapt while accounting for its federal structure and administrative capacities. A statutory mandate would also create sustained demand for RIA professionals, much as the insolvency framework built an insolvency resolution profession. Training alone cannot build a profession without institutional demand.
+
+While DEEP addresses regulatory barriers to growth,...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/modis-g20-vision-of-human-centric-growth-advocates-optimal-regulation-2019041)
+
+---
+
+### Conserve tribal rights
+*Deccan Herald · Editorial*
+
+The indefinite protest by Adivasis at the Nanachi Gate of Nagarahole Tiger Reserve raises serious questions about the Karnataka government's commitment to protecting tribal rights. Around 400 Adivasis from 15 villages in Kodagu and Mysuru districts have been staging a sit-in since December 19, demanding documents establishing whether statutory procedures were followed when Nagarahole was declared a national park and subsequently, a tiger reserve. Their demand for transparency deserves an unequivocal response. Camping near the reserve entrance under the banner of Nagarahole Adivasi Jamma Paale Hakku Sthapana Samithi, the protesters, including women and children, have refused to withdraw until certified records are furnished. Their persistence reflects frustration over repeated requests going unanswered for nearly two years.
+
+The documents sought include preliminary and final notifications, survey maps, public proclamations, and records concerning the settlement of existing rights under Section 35 of the Wild Life (Protection) Act, 1972. They also want evidence of compliance with Section 38V(5), which safeguards forest dwellers' rights and lays down conditions for relocation from critical tiger habitats. These records relate to the national park declaration in 1983, the tiger habitat notification in 2007, and the buffer zone declaration in 2012. They are crucial to establishing whether rights were recognised, affected communities consulted, and statutory safeguards fulfilled before access to ancestral forests was restricted. The protesters allege that provisions of the Forest Rights Act, 2006, have been violated, leaving individual and community forest-rights claims pending or rejected. These allegations warrant an independent examination, not dismissal.
+
+The Forest Department's initial contention that the records cannot be disclosed is difficult to accept. Officials subsequently claimed that the documents were available and would be furnished, but the protesters continue to wait for certified copies. The government must end this impasse by releasing the records immediately. A joint review by the tribal welfare, revenue, and forest departments should examine pending and rejected claims, land allotments, and past relocations, with Gram Sabhas involved. The human cost of the prolonged agitation, including the death of a 46-year-old Adivasi, should add urgency to the government's response. Conservation and tribal rights need not be competing objectives. Communities that have lived in Nagarahole for generations must be recognised as partners in protecting the forest, not treated as obstacles to conservation. They deserve neither indefinite uncertainty nor another round of empty assurances. Transparency is the first step towards trust; conservation cannot be pursued by disregarding the legal safeguards meant to protect forest dwellers.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/conserve-tribal-rights-4273904)
+
+---
+
+### Happy human year!
+*Deccan Herald · Editorial*
+
+The world grows old with all its past years and refreshes itself with new years, so the turning point that comes every year is both about passing and rebirth; an ending and a new beginning. Humans are bound to time, and the world is human experience in time. The burial and the renewal happen every day, every moment, but the calendar gives us a vantage for reflection. Everything goes into it: the joys and the miseries, the triumphs and the disappointments, the highs and the lows. Through them run the eternal human themes of freedom and unfreedom, love and hate, good and bad, and beauty and grossness. These play out in our lives and make us.
+
+Dictionaries have announced words of the year, ranging from mogging and slopaganda to agency and human. The world is made of words, shaped by them, and each word is a statement about the year gone by. It is debatable how human the world was in the past year, with Gaza, the wars, and the rise of AI. Other words preoccupied us last year, such as SIR and delimitation. These may shape our world this year and beyond. They should worry us, but it would be unwise to be judgmental or cynical on a day the national calendar turns. Keep the fears down and the hopes up. Other words, such as Gen Z and Jantar Mantar, lit up some days. There may be more in the folds of time. We do not know which words will delimit the future.
+
+Words are not mere markers. They are threads with which we weave our days. In the space between what has been and what might be, language comes alive with possibilities. To name a hope is to define it; to speak of renewal is an act of faith. The calendar’s turn tells us not to forecast the year’s lexicon, but to choose the words we shall speak – words of attention, of repair, of shared humanity. It tells us to listen to all words that come to us, and to go gentle into this good day. The world, often shattered by hate, is remade by the sentences we utter and the silences we break. All words, like arts, aspire to the state of silence. But silence happens, finally, only when the world is done. The future remains unwritten and silent, still open to the human voice. We have evolved to hope and to speak; let us hope human will remain the word of the year, brighter and with a better ring. Happy human year!
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/happy-human-year-4273907)
+
+---
+
+### Don’t give sleep the slip
+*Deccan Herald · Opinion*
+
+In Jonathan Franzen’s novel The Corrections, Alfred Lambert, an ageing patriarch, gradually discovers that sleep can be one of life’s most comforting refuges. For a man accustomed to discipline, control, and an unrelenting sense of duty in his professional life, an afternoon nap becomes almost a guilty pleasure, a clandestine affair with sleep that offers him an escape from the anxieties of everyday existence. German philosopher and cultural critic Walter Benjamin, too, cherished the childhood fantasy of being allowed to sleep as long as he pleased instead of having to wake up early for school. In Shakespeare’s Henry IV, Falstaff, the quintessential hedonist who delights in food, drink, and every earthly comfort, is found fast asleep, snoring like a horse, as though sleep itself were another of life’s pleasures to be savoured. These seemingly disparate references point to an enduring human truth: sleep is not merely a biological necessity but also a source of comfort, pleasure, and emotional replenishment.
+
+Across cultures, however, sleep has often been regarded as an indulgence that a hard-working person ought to resist. The ability to function on fewer hours of sleep is frequently celebrated as a mark of discipline, ambition and professional commitment. No wonder Tamil Nadu Chief Minister C Joseph Vijay drew criticism for dozing off during the Nobel Peace Prize ceremony in Oslo. The episode became an occasion for political jibes, as though falling asleep were an unforgivable breach of public conduct. The expectation seems to be that politicians must remain alert and energetic around the clock, almost like machines incapable of experiencing physical exhaustion. Such unreasonable expectations strip sleep of its emotional and psychological significance and deny the simple fact that public figures, too, are human beings governed by biological rhythms.
+
+In an increasingly competitive, dog-eat-dog world, human worth is often measured by the number of hours one devotes to work rather than by the quality of one’s life or even the quality of one’s work. Sleep-deprived professionals are sometimes celebrated as examples of extraordinary commitment, their willingness to work long into the night held up as a badge of honour. Insomniacs, too, can find themselves wearing their sleeplessness as a symbol of professional achievement. They are conditioned to believe that sleep is perhaps the most dispensable commodity in their lives because it brings neither promotions nor professional accolades. Those who have an uncomplicated fondness for sleep, on the other hand, are often dismissed as lazy, indolent, or lacking in ambition. In popular parlance, they are derisively compared to Kumbhakarna, Ravana’s younger brother in the Ramayana, who was destined to sleep for six months at a stretch. The mythological allusion, intended as a taunt, reinforces the notion that an excessive appetite for sleep is a character flaw rather than a perfectly natural human inclination.
+
+The conditioning begins remarkably early in life. From our school days, sleep is treated less as a restorative force of nature than as an obstacle to academic achievement. In classrooms, teachers routinely exhort children to sacrifice sleep at the altar of academic excellence, suggesting that success belongs to those who can study relentlessly while others are asleep. The same philosophy follows students into the intensely competitive world of entrance examinations and recruitment tests, where burning the midnight oil is frequently mistaken for a virtue in itself. The assumption that longer hours automatically translate into better performance goes largely unquestioned. The irony is that the very young minds expected to absorb, retain and reproduce enormous amounts of information are often deprived of one of the most important conditions necessary for learning.
+
+This is not to suggest that discipline, ambition and hard work are unimportant. They are indispensable to personal growth and collective progress. But ambition need not come at the cost of physical and emotional well-being. Poor sleep can affect brain chemistry and make a person more irritable. A person who sleeps adequately is not necessarily less ambitious or hard-working than someone who survives on a few hours of rest. On the contrary, adequate sleep can improve concentration, decision-making and productivity. Perhaps it is time we stopped treating sleep as an enemy of ambition. Rather, it allows us to return to our responsibilities with renewed energy and perspective.
+
+There is a need to challenge the moral hierarchy that glorifies those who sacrifice sleep for achievement while casting suspicion on those who prioritise rest. We have become so obsessed with optimising ourselves that we have forgotten the value of doing nothing, spending time with family, and surrendering to rest without feeling the need to justify it.
+
+(The writer is a Delhi-based journalist)
+
+[Read full article](https://www.deccanherald.com/opinion/dont-give-sleep-the-slip-4273916)
+
+---
+
+### Looking beyond the first glance
+*Deccan Herald · Opinion*
+
+First impressions are formed in seconds, yet they often shape how we treat someone for months or even years. Research suggests that people form initial impressions of strangers remarkably quickly. Once an early impression takes hold, the mind tends to seek information that confirms it while overlooking evidence that challenges it.
+
+Someone who speaks softly may be mistaken for timid when they are simply thoughtful. A person who seems distant might be carrying grief or exhaustion. These quick assumptions can turn an initial impression into a lasting judgement, preventing us from recognising the person behind the appearance.
+
+Looking beyond first impressions does not mean ignoring warning signs or abandoning caution. It means holding our early judgments lightly and giving people room to reveal who they truly are. Listening without rushing to label, asking sincere questions and staying curious allow us to replace guesswork with genuine understanding.
+
+At a time when many people saw only a feared disease such as leprosy and turned away from those affected, Baba Amte looked beyond the illness and recognised the human potential of those living with it. When he founded Anandwan in Maharashtra, he built a community where residents could work, learn skills and live with dignity. By refusing to let an initial label define a person’s worth, he demonstrated how much can flourish when we look beyond surface appearances.
+
+The bond between Helen Keller and her teacher, Anne Sullivan, offers another inspiring example. To many onlookers, a young child who was both deaf and blind appeared unreachable. Sullivan refused to accept that assumption. Through patience and close attention, she connected words with everyday experiences, famously spelling “water” into Keller’s hand while cool water flowed over it. Sullivan looked beyond what others perceived as limitations and recognised the child’s capacity to learn. Keller went on to become a celebrated writer and speaker.
+
+The same lesson applies in everyday life. A neighbour who seems reserved at first may become a trusted friend after a few warm conversations. Most people are far more complex than a single moment can ever capture.
+
+Meaningful relationships rarely emerge from instant judgments. First impressions may introduce us to people, but patience, openness and understanding help us discover who they really are.
+
+[Read full article](https://www.deccanherald.com/opinion/looking-beyond-the-first-glance-4273918)
+
+---
+
+### Tribal rights lost in semantic deflection in Parliament
+*Deccan Herald · Opinion*
+
+The year 2026 was when India announced the end of the Maoist insurgency in its tribal areas. It was also the year of an unprecedented demonstration of tribal anger, with protestors storming the Chhattisgarh Assembly and occupying the chambers of the speaker and the chief minister.
+
+On May 18, the government declared in Parliament that India had become Naxalite-free. However, the Chhattisgarh protest underlined the dissonance between the government’s claim of having eradicated the armed Maoist movement and the persistence of conditions that fuelled it.
+
+The last substantive debate of 2026 on tribal rights in Parliament proved that grievances can outlast insurgencies, and they can acquire a new political voice and throw up a new leadership.
+
+Rahul, Rijiju spar over tribal rights in Lok Sabha as Congress claims BJP handed over adivasi-owned land to AdaniThe debate was prompted by the tribal storming of the Chhattisgarh Assembly on December 15. The protest was different from the Naxalite agenda of wanting to grab State power through armed militancy. The December 15 protesters were, instead, demanding that the State implement their constitutional rights over resources — water, land, and forest (Jal, Jangal, Zameen) — and a voice in how these were transferred for development and mining projects. Occupying the Assembly was an act of desperation when their elected representatives refused to listen to them.
+
+The extent of tribal anger in Chhattisgarh shocked the political class into agreeing to a debate on tribal rights in Parliament. But the government nowhere acknowledged its failure to address the political, economic, and constitutional issues underlying tribal discontent. In fact, the predominantly tribal MPs who defended Narendra Modi’s government deflected what could have been a historical opportunity to address these issues. The prime minister, in fact, praised them on social media and criticised the Opposition.
+
+In one of his most significant parliamentary speeches, Rahul Gandhi argued that tribal identity was inseparable from tribal rights of ownership and control of natural resources. The meaning of ‘Adivasi’ or original inhabitants, he pointed out, was different from the descriptive term ‘Vanvasi’ or forest-dweller, used by the RSS and the BJP. The nomenclature ‘forest-dweller’, he pointed out, erased the historical claim of tribal communities as users and custodians of water, land, and forest resources.
+
+The Treasury Benches deflected this by converting it into a question of political representation of tribals, ignoring the question of whether tribal communities retain control over their resources. Minister for Parliamentary Affairs Kiren Rijiju, himself a tribal, converted the question of empowerment into that of legislative representations, arguing that his party’s tribal MPs had won with large majorities and Gandhi could not deny them their tribal status. However, merely electing a tribal MP is no guarantee that the rights of the community they represent are adequately protected. Electoral representation is no proof that land alienation is being done with tribal consent.
+
+Another BJP tribal MP, Jual Oram, argued that the Constitution recognises only the term Scheduled Tribes, suggesting that other descriptive terms, whether Adivasi or Vanvasi, and that he himself called himself a Vanvasi. Beyond such semantic deflection, the ruling party’s tribal MPs provided no evidence of tribal rights over resources being protected and constitutional and statutory safeguards being followed.
+
+Another strand of Gandhi’s argument was that the Modi government is facilitating corporate dispossession of tribal land and resources, especially to the Adani Group, alleging that nearly 1.5 lakh acres had been transferred. He compared the government’s exploitation of tribal resources to the government-business relationship under the East India Company and colonial rule.
+
+'Proud to be a Dimagi Naxal': Rahul Gandhi hits back at Chhattisgarh CM Deo's remarks over tribal protestThe government asked him to authenticate and establish the factual basis of this accusation in the House. Given the scale of the charge, this was arguably a legitimate demand, but the larger issue of corporate access to tribal resources is not reducible to a question of arithmetic.
+
+For good measure, the Adani Group subsequently disputed Rahul Gandhi’s calculations saying that Gandhi had collated the diverse footprint of 44 projects, some of which the group had no connection with. It also pointed out that mining concessions and operation rights were different from land ownership. While this may be correct, it is not as if the exploitation of resources and operational control of projects for commercial profits has no implications for tribal rights or their exclusion as beneficiaries from such projects.
+
+The Adani Group’s clarification is in the end no more than a clarification of its own legal and commercial relationship with the land and not about tribal rights. For example, even if the government owns the land and mining rights and the group only has Mine Developer and Operator’s (MDO) contracts, that is no proof that tribal and community rights have been settled. It does not establish that the consent of the affected gram sabhas was obtained where required, that displacement and rehabilitation safeguards were implemented adequately or that the affected communities have any meaningful influence over how resources are used. It is for the government, not the Adani Group, to protect tribal rights.
+
+The government’s counterattack included an expose of the Congress neglect of tribal rights. This familiar trading of counter charges deflects from answering criticism of the current policies of the government. Even if the Congress failed miserably when it was in power, the Modi government still has to answer for ineffective implementation of the provisions of Forest Rights Act, the Panchayat (Extension to Scheduled Areas) Act, or other measures to ensure that statutory safeguard for land acquisition and displacement in the last 12 years.
+
+The government presented the end of the armed Naxalite insurgency as self-evident proof of bringing security and development to tribal areas. But tribal communities can still have concerns about land acquisition, mining, dams, infrastructure projects that impact their livelihoods, and restrict access to forests without supporting the Maoists. The Chhattisgarh breach shows that at least those tribal communities still see these as existential concerns, which the government refuses to see.
+
+The restoration of government control over territories affected by the armed insurgency cannot be confused with the restoration of tribal control over their own lives and resources. If current conditions remain intact, they could well produce other forms of tribal resistance.
+
+Calling critics ‘Dimagi Naxals’ is an admission that unresolved political conflicts persist — and that opposition to the government’s policies in tribal areas and former insurgency zones may continue even without Maoist leadership or ideology. By extending the term Naxal to those who are not armed insurgents, the government risks delegitimising real grievances that should be addressed.
+
+Bharat Bhushan is a New Delhi-based senior journalist.
+
+(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
+
+[Read full article](https://www.deccanherald.com/opinion/tribal-rights-lost-in-semantic-deflection-in-parliament-4274186)
+
+---
 
 ## 31 December 2026
 
@@ -31,6 +267,35 @@ This asymmetrical emphasis on Chennai has come not only from historical reasons;
 Tamil Nadu’s advantage over many other States in distributed urbanisation and multiple centres of economic activity deserves attention. Cities such as Coimbatore, Tiruppur, Erode, Salem, Karur and Hosur have already developed specialised economic capabilities. Tiruppur is India’s largest textile-exporting district, and the Coimbatore-Tiruppur cluster accounts for nearly 55% of the country’s knitwear exports. Several other cities such as Ranipet and its region, known for leather exports, have similar potential but have not fully leveraged it. Fragmented labour markets, infrastructure, and institutional arrangements constrain the ability of these industrial towns to achieve greater scale and productivity.
 
 [Read full article](https://www.thehindu.com/opinion/lead/beyond-chennai-a-new-model-of-economic-regions/article71873659.ece)
+
+---
+
+### Viewpoint | Seven Wishes, Seven Hopes for 2027
+*Deccan Chronicle · Opinion*
+
+As we step into 2027 after a roller-coaster year marked by developments on several fronts that have significantly impacted our lives and livelihoods, here is a wishlist for the year ahead, starting today:Rain, rain come again: With monsoons letting our country down in general and namma Tamil Nadu in particular, due to El Nino and other factors, let us hope that southwest monsoon in June 2027 and northeast monsoon in October 2027 will keep their dates with the country and bring relief to parched lands and thirsty throats. May our dry water bodies get filled up.Crime and punishment:
+
+Brutal murders and sexual assaults continue to make headlines causing outrage and anguish. It is time the government took stringent measures to prevent such crimes, cracked down firmly on perpetrators and ensured quick investigation and timely punishment for those found guilty. Justice must prevail.Governance sans electoral compulsions:
+
+Political parties and politicians must stop playing with the religious sentiments of people. Let them rise above vote-bank politics,
+
+avoid appeasement and adopt a balanced and unbiased approach that respects the beliefs and sentiments of people.Growing pollution threat:
+
+Rising air pollution, with Chennai AQI also touching alarming levels, has become a major concern worldwide. The climate conference too failed to arrive at a consensus on addressing the issue. From a citizen’s perspective, opting for public transport, car-pooling and electric vehicles can help reduce air pollution to some extent.Scroll less for peace:
+
+Several countries have banned social media for the young ones.
+
+Screen time has been increasing by the day and doomscrolling becoming a habit, most of the people are glued to their phones 24x7. They must make conscious efforts to cut down on scrolling hours and devote more time to other creative pursuits and meaningful activities. This will help nurture creativity, restore mental calm
+
+and bring some peace amid these troubled timesGo green, ditch plastic:
+
+Despite repeated campaigns and concerted efforts made by the successive governments, proliferation of plastic bags continues unabated.
+
+Only people can put an end to this menace by switching to reusable cloth bags and shunning single-use plastics completely both inside and outside their homes. A cleaner environment starts with individual responsibility.Feel-good movies:
+
+Films, both big-budget and small ones, continue to make the cash registers ring. However, movies that combine entertainment, positivity and feel-good moments with a meaningful message are likely to strike a chord with moviegoers.
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/viewpoint-seven-wishes-seven-hopes-for-2027-2018947)
 
 ---
 
@@ -22010,470 +22275,6 @@ India’s rural water programme has moved fast on its own terms. That speed is r
 Institute of Liberal Arts, Amity University, Bengaluru)
 
 [Read full article](https://www.deccanherald.com/opinion/a-tap-is-not-a-right-rethinking-har-ghar-jal-4168647)
-
----
-
-## 2 October 2026
-
-### Other than outrage: On women, unsafe public spaces
-*The Hindu · Editorial*
-
-There is a sickening sense of déjà vu in last month’s headlines of sexual assaults against women and children. In the national capital alone, the gang-rape of a 17-year-old girl in Astha Kunj Park by three men posing as police personnel, the gang-rape and murder of a 16-year-old in Swaroop Nagar, and the gang-rape of another 17-year-old on a sleeper bus travelling from Greater Noida to Delhi have each shocked the nation briefly before giving way to a numb outrage. Little seems to have changed in the 14 years since the candlelight marches and commissions after the Nirbhaya case unleashed a slew of new schemes, laws and funds that vowed to protect women and girls from sexual violence, especially in public spaces. The latest report of the National Crime Records Bureau shows an 80% surge in crimes against women since Nirbhaya, from 2.4 lakh in 2012 to 4.4 lakh in 2024. Some of this can be attributed to higher reporting of crimes, facilitated by those new laws and schemes, but that is not sufficient to account for the vast number of them. In 2024, more than 50 crimes against women were reported every hour, with the highest rate of such crimes seen in the metro cities of Jaipur, Indore, Lucknow, and Delhi.
-
-The government has listed a slew of initiatives meant to deal with the problem, from the Safe City project to Mission Shakti, from a women’s helpline and emergency response support system to one-stop centres for survivors of sexual violence and fast-track courts, many of which have been financed through the Nirbhaya Fund. The recent crimes, however, put a question mark on the implementation of such schemes. A safe city cannot be created simply by installing lighting and CCTV cameras, if they are not functional, monitored, and connected to a response system. Police patrols and emergency numbers matter only if they result in prompt intervention from trained and sensitised personnel. It is important to move from scheme-based policing to preventive, and outcome-based policing, with public audits of vulnerable locations with deadlines and accountability to rectify deficiencies. The justice system must address the enormous backlog of cases; the promise of speedy investigation loses meaning if survivors spend years awaiting trial. The authorities must also resist the temptation to convert women’s safety into restrictions on women’s freedom. The answer to unsafe public spaces cannot be that women should avoid parks after dark, return home earlier, travel only with companions, or otherwise organise their lives around the possibility of male violence. Most importantly, there is a need to challenge the culture of sexual violence and toxic masculinity, enabled by age-old patriarchal traditions.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/other-than-outrage-on-women-unsafe-public-spaces/article71533047.ece)
-
----
-
-### Gandhiji’s many ways of understanding ‘genius’
-*The Hindu · Opinion*
-
-This column is not about Gandhi as a genius (which, with a laugh, he would say he certainly was not) or about the spectacularly original man I believe him to have been. It is about the place of the word ‘genius’ in Gandhi’s thought and in his writings.
-
-Why should that common word be picked up from Gandhi’s teeming English vocabulary for special attention? Because his use of that valuational word tells us a great deal about his assessment of persons and situations — a matter of interest in itself. And also because we can apply (or not apply) his yardsticks for evaluating persons and happenings in our contemporary times.
-
-Gandhiji’s unfinished work on the world stageThere is another non-Gandhi reason as well. Most users of the word do not know that ‘genius’ is a Latin word. Not just a word of Latin origin but a Latin word in its totality — in the way it is spelt, pronounced and meant. English has borrowed ‘genius’ from the language of Virgil, Horace, Ovid without any change whatsoever, somewhat like how C.V. Raman describes the journey of the diamond from its womb under the earth to human hands ‘…absolutely fresh…perfect from nature’s crucible.’ And so, reflecting on the word, one might also ponder its travel from one language register to another, admitting some variations in its action.
-
-Here are representative examples culled by Gandhi-researcher Murtaza Gandhi from The Collected Works of Mahatma Gandhi (CWMG).
-
-Pronounced in both Latin and English identically, as Jee-nee-us, its meaning in classical Latin is ‘divine inner power’. In modern English, when used as a noun, for example, ‘the genius S. Ramanujan…’, it denotes a person with exceptional intellectual or creative ability. When used as an adjective, for example, ‘the genius of India…, it refers to a singular or unique characteristic.
-
-The first encounterGandhi uses the word in both senses. His first recorded use of it is as a skill, a vision, an act of sheer dare. He talks about it as an achievement, not as the description of a person. The reference goes back to 1888, when he was 19 years old and when his English was unpolished. Travelling by the liner S.S. Clyde from Bombay to England to start his law studies, he was taken up by the sight of the Suez Canal. Cutting the slender isthmus of the Suez between Asia and Africa to save on journey time by several days, it was a marvel to behold.
-
-The young and the satyagraha | Gandhi’s motto was truth and non-violence, and so is Gen Z’sHe writes in what is now known as his London Diary: “The construction of the Suez Canal I am not able to understand. It is indeed marvellous. I cannot think of the genius of a man who invented it. I don’t know how he would have done it.” (CWMG, Vol.01, p.11). The ‘man who invented it’ is, of course, Ferdinand de Lesseps (1805-1894), a French diplomat and entrepreneur, who thought of and made the Canal with the help of two engineers — the Austrian Alois Negrelli and fellow Frenchman Linant de Bellefond.
-
-In this year, 2026, which marks the 70th anniversary of the 1956 Anglo-French-Israeli bombardment of Egypt, which aimed to take over the Suez Canal — which Egypt’s President Gamal Abdel Nasser had nationalised — Israel is using more lethal bombs with prodigal abandon in Palestine and Gaza and, with the United States joining the fire-play over Iran, causing the death, among others, of the Supreme Leader of the Iranian state, no less. So, today, we can reflect on Gandhi’s marvelling at the genius that went into the making of that oceanic passageway only with anxiety for the future of the area around that marvel.
-
-The dark sideThis brings one to a phrase which is twinned to ‘genius’: evil genius (or malignum genium). The earliest known use of that phrase as a concept is in French philosopher Rene Descartes’ use of it in his 1641 opus Meditations on First Philosophy. He posits in it the existence of a power that is the very opposite of the divine power that actuates ‘genius’ — evil genius, a malignant God or evil power.
-
-Revisit history with The Hindu’s special Gandhi Jayanthi editionBy 1893, Barrister M.K. Gandhi was in South Africa and soon became the spokesman and leader of the Indian community there in its strivings for the recognition of its rights and its dignity. Stung by the discriminations and humiliations that Indian South Africans were subjected to, particularly at the hands of the Asiatic Department, we see him use the word not just in its simple sense of a compliment but in its contrary avatar: “There seems to be somewhere in the Asiatic Department of the government an evil genius working through it.” (CWMG, Vol.04, p.26, 23. The Bazaars in The Transvaal).
-
-‘Evil genius’ occurs in Gandhi’s vocabulary again when he is back in India, where he uses it in the context of the Jallianwala Bagh massacre (April 13, 1919) but very pointedly for an individual: “General Dyer has been haltingly blamed, and his evil genius, Sir Michael O’Dwyer, entirely exonerated…” (CWMG, Vol.19, p.339). Just stopping short of using the phrase ‘evil genius’, he invokes the word witheringly with sarcasm, to describe the British Raj’s policy of ‘Divide and Rule’: “But just now I am speaking of the genius of the Government. It has not hesitated to divide Hindus from Muslims in order to be able to retain its hold on us.” (CWMG, Vol.19, p.398, Speech at Nankana Saheb — March 3, 1921).
-
-As a term of praiseThe earliest recorded reference by him of a person as a genius in a wholly complimentary sense, is for Lokamanya Bal Gangadhar Tilak, who, in 1916, in the town of Belgaum, famously declared (in Marathi) “Swaraj is my birthright, and I shall have it.” The ‘Father of Indian Unrest’ had been dead four years, but addressing the Indian National Congress’ session in the same town of Belgaum in December 1924 as Congress President, Gandhi could not but refer to him and said (in English): He was the genius of swaraj (CWMG, Vol.25, p.508, Concluding Speech at Belgaum Congress, December 27, 1924). Gandhi is doing something very interesting here. He is terming Tilak as a genius of and in something very singular, very specific — swaraj. He is using the term very precisely, very contextually, like he would be if he were to describe Einstein as a genius of the Theory of Relativity.
-
-What would Mahatma Gandhi do if he were alive today? We ask Gen ZThe next most notable use by him of the word as a personal tribute is for Rabindranath Tagore. Speaking of him in 1931, Gandhi says: “In common with thousands of his countrymen I owe much to one who by his poetic genius and singular purity of life has raised India in the estimation of the world.” (CWMG, Vol.45, p.125, Tribute to Rabindranath Tagore — January 26, 1931).
-
-He was to use the word for him again but again, not as a direct adjective but with a value added: “His creative genius has also given us Santiniketan, Sriniketan and Visvabharati” (CWMG, Vol.84, p.124, Speech at Prayer Meeting, May 8, 1946).
-
-There is one person for whom Gandhi uses the word ‘genius’ without any niche that encases ‘genius’. It is for his friend and almost-preceptor, the young Bombay-based jeweller, poet, Jaina ascetic Rajchandra or Raychandbhai as Gandhi called him: “Kavi Rajchandra was born in a place called Vavania in Kathiawar... His schooling was quite elementary. But he was a genius. He knew Sanskrit, Magadhi and, I believe, Pali” (CWMG, Vol.43, p.98, A Great Seer — March 18, 1930).
-
-Genius can do marvels and do evil. Remembering Gandhi’s awareness of that truth is today not a matter of language alone but of life and death.
-
-Gopalkrishna Gandhi is a teacher who has held administrative, diplomatic and constitutional positions.
-
-Collection - 11 stories GANDHI JAYANTHI, OCTOBER 2 Gandhiji’s many ways of understanding ‘genius’ Gopalkrishna GandhiYou're in this story Gandhi through the eye of the artist Neville TuliGANDHI JAYANTHI, OCTOBER 2 Gandhiji’s unfinished work on the world stage M. Kalyanaraman For ‘Gandhi’ Basappa’s family in Shivamogga, Gandhi Jayanthi is a family affair The Hindu Bureau A reflection on two songs and their nationalisms Sanjay Hegde Bengaluru’s upcoming Naturally Dyed Handmade Festival celebrates khadi and natural dyes Nidhi AdlakhaBinge Watch Column | Gandhi beyond the biopic Aditya Mani Jha The young and the satyagraha | Gandhi’s motto was truth and non-violence, and so is Gen Z’s Rohit Kumar What would Mahatma Gandhi do if he were alive today? We ask Gen Z Tanushree Ghosh,Maitri Porecha,Surya Praphulla Kumar,Julie Merin Varughese Excerpt from Ramachandra Guha’s Arguments with Gandhi Ramachandra Guha What does Mahatma Gandhi mean to you? The Hindu Bureau0 / 0
-
-[Read full article](https://www.thehindu.com/opinion/lead/gandhijis-many-ways-of-understanding-genius/article71533761.ece)
-
----
-
-### DC Edit | Longest Market Rout Calls For Reform
-*Deccan Chronicle · Editorial*
-
-Indian stock markets have acquired an unenviable distinction this week with the Sensex and Nifty falling for eight consecutive weeks — the longest weekly losing streak in 25 years, surpassing the seven-week rout witnessed at the beginning of the Covid pandemic.
-
-The Nifty has lost 8.7 per cent and the Sensex 8.4 per cent during this period. Though the decline is still in single digitals and not the kind of crash seen during earlier crises, the persistent fall points to a fundamental change in the investment environment caused by both global and domestic factors.
-
-The biggest pressure is coming from abroad. The US’s 10-year Treasury yield recently touched 5.34 per cent, its highest since 2002. Persistent inflation, expectations of tighter monetary policy and concerns over swelling government debt are forcing investors to demand higher returns on US government bonds.
-
-When supposedly risk-free US government debt offers such returns, emerging-market equities must promise considerably more to attract global capital. Due to higher US bond yields, global investors prefer them over stocks of the emerging markets. Other global factors affecting the Indian economy include higher crude oil prices, protectionist economic policies of major economies, and geopolitical uncertainties.
-
-The Indian economy too is experiencing pain points. A weak monsoon due to the El Niňo effect has raised concerns about rural consumption and food inflation, while jobless growth and rising prices are eating into the spending power of the middle class, which was the backbone of the Indian economy. India’s dependence on foreign goods such as crude oil, fertilisers, capital goods among others increases its reliance on the US dollar, adversely affecting the rupee.
-
-So when will bulls stage a comeback? Though the Indian economy may not collapse due to these factors, the return of achche din (good days) could be incredibly difficult as it will not be dependent on foreign capital alone. For which, India needs to restructure its economy to become agile, competitive, innovative and less dependent on foreign countries.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-longest-market-rout-calls-for-reform-1992579)
-
----
-
-### DC Edit | SC’s Balanced Stance On Crackers
-*Deccan Chronicle · Editorial*
-
-The Supreme Court has struck a pragmatic balance in dealing with the contentious question of firecrackers. Its observation that neither a total ban nor unrestricted bursting of crackers throughout the day is desirable recognises both the environmental consequences of fireworks and the practical difficulties involved in regulating a practice that crores of people have come to associate with Diwali.
-
-Firecrackers aggravate air and noise pollution and impose costs particularly on children, senior citizens, people with respiratory ailments and animals. Therefore, the argument against their indiscriminate use is compelling. However, the regulation must also pass the test of enforceability. A ban that cannot realistically be implemented risks diminishing respect for both environmental regulation and also the authority of the court. Previously, the Supreme Court’s prohibition on firecrackers was violated at many places in Delhi.
-
-The present approach — prescribing what kind of crackers may be used and restricting their use to specified hours — therefore offers a more workable path. The government’s proposal to permit joint firecrackers containing lower amounts of barium allows regulation to evolve with scientific evidence rather than treating every firecracker alike.
-
-Though the argument of environmentalists is sound, they must realise that courts cannot resolve cultural and religious issues, especially in a country like India, where religious hurt led to the First War of Independence in 1857.
-
-Bursting firecrackers has become deeply embedded in the popular celebration of Deepavali, though widespread use of firecrackers by people started after the British amended the Indian Explosive Rules in 1940. Such cultural practices cannot simply be erased by judicial fiat. Lasting change must come from society itself.
-
-Environmentalists must, therefore, move beyond litigation and engage religious leaders, spiritual organisations and influential cultural figures. They should convince them to disassociate modern firecrackers with the religious customs of Diwali. The objective should not be to diminish Diwali but to separate its enduring religious and cultural significance from practices that impose avoidable costs on others.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-scs-balanced-stance-on-crackers-1992409)
-
----
-
-### DC Edit | Supreme Court Must Rule Firmly On SIR, EC & CEC
-*Deccan Chronicle · Editorial*
-
-In an act of contrition, the Election Commission headed by chief election commissioner Gyanesh Kumar, has directed that in states and UTs where the SIR has been completed, a special drive will be undertaken for the enrolment of voters left out and of young and first-time eligible voters. Significantly, the Declaration Form 6 that placed so many obstacles in the path of voters to prove their eligibility through ‘mapping’ will not be used.
-
-The process of updating might be fairer and more inclusive than aiming to exclude eligible voters as it proceeds, but there is no taking away from the fact that the SIR was conducted in states and UTs that went to the polls in 2026 in an abominable way making apparent that the commission was hell bent on keeping out certain sections of voters, groups, communities, migrants, etc. ostensibly to please the masters of the ruling dispensation.
-
-As the agitation by a collective of Opposition parties to remove the CEC picks up momentum after beginning on Mahatma Gandhi’s birth anniversary, it is still the Supreme Court that must sit to ponder on what went on during SIR despite its interventions at various points, especially before the West Bengal polls, and decide on how to call out the various illegalities that have been pointed out in the updating of the poll rolls.
-
-There is no arguing against the principle of periodically flushing the rolls to purge the names of the deceased and the non-resident and including all those who may have become eligible by age or residence to vote. But how the exercise was carried out raised far too many questions and it is incumbent on the part of one important constitutional arm of Indian democracy, which is the Supreme Court, to pass judgment on and correct the ways of another.
-
-As on date, the misgivings of the voters and the Opposition parties which gathered their voices in protest and the way in which the CEC appears to have overridden the objections of his fellow commissioners appear to have cast serious doubts on the veracity of recent state polls. While reservations over the use of EVMs have run out of steam given the genuinely mixed results that state polls have thrown up, the SIR process has not been attacked without genuine grievances and impropriety in procedural matters which have been widely highlighted.
-
-To say 14 crore voters, or around 15 per cent of India’s voting population have been left out may be an exaggeration considering some 2.8 crores of voters may have passed on and nearly twice that number may have been unavailable at the place of their marked residence. However, the SIR process was fundamentally flawed as it followed algorithms that seem to have been slanted in certain ways to exclude voters and not to serve the principle that no eligible voter should be denied his/her right to cast his/her vote.
-
-The Supreme Court has a lot to rule on, including the significant question of whether the immunity granted to the EC itself is legal. Credibility of the polling process thanks to the ability of the EC to withstand most attacks on its sanctity has been a feature of Indian democracy. This is not to be compromised by the depredations of officials who are entrusted with the task of preserving the inviolability of the polling process. The sooner the Supreme Court rules on the path to follow the better for Indian democracy since the polls of 2027 onwards should be clean and above board.
-
-[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-supreme-court-must-rule-firmly-on-sir-ec-cec-1992586)
-
----
-
-### EC Dysfunctional Or Fit For A Fractured Polity?
-*Deccan Chronicle · Opinion*
-
-The Election Commission of India — a foundational constitutional body (Article 324) serves three primary functions. It is the apex body which oversees the maintenance of the electoral roll (list of registered voters), manages the elections for state legislatures, Parliament, the vice-president and the President of India, and registers political parties.
-
-Executive authority is vested in a triumvirate — the chief election commissioner and two election commissioners, all of whom are appointed by the President acting on the advice of a committee comprising the Prime Minister, another Union minister and the Leader of the Opposition. Being “smart” bureaucrats, one would expect a CEC not to rely on just his elevated status to push through a decision not acceptable to the other two commissioners. But that is exactly what seems to have transpired. Who then is responsible for the ECI’s inept screening technology, which disenfranchised 130 million voters, with an excessively high rate of false positives, in the small number of decided appeals?
-
-Curiously, the two aggrieved commissioners never approached the President of India for redressal. This reflects a lack of trust in grievance handling mechanisms within the ECI. Alternatively, it might reflect the absence of a spirit of habitual independence from government, within the ECI. Per the ECI September 26 Press note, they approached the Cabinet secretary about ECI staff ignoring them. Was this a government servant’s instinct to approach the head of their previous service — someone they could trust? Ideally commission decisions should be unanimous. In the event of a divide a simple majority of two vs one is legally sufficient to settle the matter. Since the CEC chairs the Commission, the administrative responsibility to discipline staff vests principally with him.
-
-Disciplining ECI staff, irrespective of where they come from, is for the Commission to accomplish, including by cutting short their deputation and returning them to their parent cadre. Has the ECI become effectively comatose because of a possible irreversible fracture and loss of trust within the Commission? What then are the prospects for its functionality?
-
-To whom is the ECI accountable? It is accountable to the government which appointed them and to Parliament whose approval is needed to impeach and remove any of the three commissioners as prescribed for Supreme Court judges because commissioners enjoy similar privileges. Impeachment by Parliament needs a simple majority in the Lok Sabha and the Rajya Sabha and two-thirds of the MPs present and voting in both Houses.
-
-Who appoints the Commission? Appointment of the commissioners is by a three-person committee comprising the Union government represented by the Prime Minister and a Union minister and Parliament by the Leader of the Opposition. This puts government in the driver’s seat for appointments. Adding the CJI to this committee would be fitting and in the interests of transparency. Asymmetry between the process of appointment and removal is also intentional to ensure some Parliamentary protection from executive pressure, for the Commission.
-
-Two primary flaws are clear. First, the appointments process relies overly on Union government largesse. Though the appointed commissioners have the rank of a Supreme Court judge, even the Chief Justice of India is not a member of the selection committee.
-
-Second, populating the Commission with retired bureaucrats is no longer a bulwark against politicisation of the Commission. The civil service is no longer bound by immutable, informal codes. Heterogeneity, whilst valuable for efficiency and inclusion in the civil service, comes at the cost of the earlier unity of purpose within a closed, entitled community.
-
-A rule for efficient institutional functioning is that form, functions, powers and finance must be aligned to ensure that executive responsibility is narrowly defined and accountability is enforceable, in a functioning democracy — holding timely and fair elections, ensuring that the voter lists correctly records all eligible voters and registering political parties. Two changes can help enhance effectiveness.
-
-First, remove the institutional link between the ECI and government and house it within Parliament. The task of appointing ECI commissioners should be done by an empowered joint parliamentary committee for elections (EJPCE) reflecting the proportional representation of all parties in Parliament. Based on their recommendation, the Prime Minister would endorse the appointment to the President of India for approval.
-
-Second, as suggested in a private member’s bill tabled in the Rajya Sabha in 2023, to give the same level of independence as the Comptroller and Auditor General the expenses of the ECI could be charged to the Consolidated Fund of India.
-
-Third, in the state legislatures, empowered committees for elections — cloned from the ECI pattern — could select the chief electoral officer of each...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/ec-dysfunctional-or-fit-for-a-fractured-polity-1992405)
-
----
-
-### New Ethnic Fault Line Worsens Security Scenario In Manipur
-*Deccan Chronicle · Opinion*
-
-Manipur’s ethnic crisis, now onto its fourth year, is no longer adequately described simply as a Meitei-Kuki conflict.
-
-That was the defining fault line when violence erupted on May 3, 2023. More than three years later, however, another and potentially consequential ethnic confrontation has opened up in the hills — between the Kuki-Zo and Naga communities.
-
-What began in February this year with a seemingly local altercation in Litan, in Ukhrul district, has evolved into a cycle of killings, arson, abductions, blockades and retaliatory attacks. The February 7 brawl between Tangkhul Naga and Kuki youths was followed by attacks on homes and escalating community mobilisation. The subsequent violence has exposed much deeper disputes over land, territorial claims, political influence and competing notions of ethnic homeland. What we are witnessing is a blistering turf war among communities.
-
-Human Rights Watch said in September that at least 34 people had been killed in Naga vs Kuki-Zo violence since February, with armed groups on both sides accused of burning homes, taking hostages, blocking highways and engaging in gunfire. That means the original conflict has acquired another layer — one that could make an already fragmented security landscape still more difficult to manage.
-
-The latest killings make the point starkly. On September 24, four Tangkhul Naga civilians were killed in an attack in Pilong, Kamjong district, near the Myanmar border. Two days later, two more Naga civilians were shot dead in Senapati, with two others injured; one of the injured subsequently died.
-
-It was against this backdrop that former chief minister N. Biren Singh took to X on September 26 with a stark warning: “More than 60 deaths since early this year, and the cycle of violence continues unchecked.” Condemning the killing of an individual each in Chaowainamai and Laii Shirafii village, he asked how long Manipur would continue “counting bodies” instead of holding perpetrators accountable and restoring law and order.
-
-The significance of Mr Biren Singh’s intervention lies less in his political provenance and more in what his remarks reveal about the changing nature of the crisis. His latest comments are directed at violence involving Naga civilians — a reminder that the security challenge is no longer confined to the original Meitei-Kuki theatre.
-
-Two days before his X post, Mr Singh had met governor Ajay Kumar Bhalla and called for identification and verification of cadres of Kuki rebel groups covered by the Suspension of Operations agreement and of groups involved in peace talks. He also called for a statewide combing operation against groups outside these arrangements.
-
-These are serious proposals, but they also underline the central problem: who exactly are the armed actors now operating in Manipur, under what political or ethnic banner, and who exercises influence over them?
-
-The answer is becoming increasingly complicated.
-
-The Naga-Kuki confrontation has its own history. Territorial claims overlap. Communities that had lived alongside one another in several areas are now increasingly separated by fear and suspicion. Roads have become strategic assets. Blockades have become instruments of pressure. Villages have become markers of ethnic control.
-
-This is how an ethnic conflict acquires permanence: not merely through the number of people killed, but through the gradual destruction of the conditions that once allowed communities to live, trade and travel together.
-
-There is another worrying dimension. The latest violence has occurred even as political and administrative efforts have been made to restore normalcy. The United Naga Council recently suspended its economic blockade after talks with the Centre and the Manipur government, while the Supreme Court was subsequently informed that the blockade on NH-2 had been removed and efforts were under way to clear other highways.
-
-Yet violence continues. And, that contradiction deserves greater attention. Opening roads is essential, but reopening highways does not by itself reopen trust between communities. A security response can suppress immediate violence, but it cannot settle competing territorial claims or erase the fear generated by months of killings and displacement.
-
-Nor can Manipur afford to view the Naga-Kuki confrontation as a secondary conflict simply because the original Meitei-Kuki war remains unresolved. That would be a dangerous misreading.
-
-The state is now facing multiple, overlapping fault lines. The Meitei-Kuki divide remains deeply entrenched. The Naga-Kuki confrontation has acquired its own momentum. The presence of armed groups, the porous international border, competing territorial claims and the proliferation of community-based security structures add further complexity.
-
-The danger is of a conflict becoming multi-centred rather than merely two-sided.
-
-That is perhaps the most important lesson from the developments of the past several months. Manipur's crisis...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/new-ethnic-fault-line-worsens-security-scenario-in-manipur-1992603)
-
----
-
-### PM Burnham’s Offering: In An Ageing Britain, Universal ‘Care’
-*Deccan Chronicle · Opinion*
-
-“How often did Narcissus return to the pool
-
-Did he fall for himself year after year?
-
-Was he then just an ageing fool?
-
-What message do we get from the mirror?”
-
-—From Hey Bhagwan, What About Trumpistan by Bachchoo
-
-This week the UK’s Labour Party holds its first annual conference since Andy Burnham assumed the leadership of the Party, ushering PM Keir Starmer out of the role and consequently being crowned Prime Minister, or as the satirist says, ‘King of the North’.
-
-Right-wing rumblers on social media harp on about his prime ministership not being legitimate as it didn’t come about through a general election.
-
-Britain doesn’t have a written constitution and it is accepted that the leader of the ruling party occupies 10 Downing Street — unless of course, like Andy Burnham, ex-mayor of Manchester, he passionately believes in his mission to devolve power to the North of Britain and to the regions away from ‘controlling’ London. He symbolically says he won’t use 10 Downing Street as his central home.
-
-As a consequence of the “constitutionally doubtful” perception about the legitimacy of his position, Andy has been repeatedly asked if he plans to hold a snap election before the designated date in 2029. He very firmly says there will be no such early election. He will set out what he intends to do in the years towards it, and then his Party’s manifesto for that election.
-
-The one policy Burnham has announced. and seems determined to implement, has committed him to a massive advance in the British state’s responsibility — as big a step as the introduction of compulsory education for all children, or the establishment of the Nation Health Service.
-
-Burnham has, perhaps strategically — though it might be cynical to see it that way — tied his announcement of this intention — a new state-paid, free-to-all ‘care’ service to the recent death of his aged father. Outlining his plan for this proposed service, and mentioning his father, tears came to his eyes.
-
-So what’s the new, historically-game-changing policy of universal ‘care’?
-
-Gentle reader, I hadn’t heard this particular ‘C’ word in this context till I arrived in Britain. In India it was assumed that the infirm and the old would be looked after by their families. There were no institutions to which the old and/or dependently disabled would be sent, or to which they could voluntarily go.
-
-In the household where I lived during school term time as a child and teenager, under the care of my mother’s two maiden sisters, my ‘maasis’ (because my army-officer father was posted to places families were not allowed — such as the frontier of Kashmir?)
-
-My grandfather, my maasi’s dad, lived with us, and my late grandmother’s much older, infirm sister had also been brought from her isolation in Bombay to live with us and be looked after.
-
-That was the norm in every family I knew of.
-
-In Britain, I became aware of three categories of ‘care’. The severely infirm senior citizens could be assigned a care worker to live with him or her and see to the cared-for’s needs. The second care format involves visiting carers who turn up to do what an old person or a disabled one can’t do for him or herself.
-
-The third is the recourse to the thousands of institutions, some run by outsourced capitalist companies, called ‘care homes’. These are for the elderly, and in a macabre way are accepted as places where you wait for the end.
-
-Or, as one friend says, you are “on the runway”.
-
-These care homes, and the other care services, very often entail hefty expenses, which mean the ones who go into care homes have to divest themselves of savings, assets and even their homes. Andy Buirnham wants to face this problem by instituting a national, state-paid care service, free for the steadily increasing proportion of aged people in Britain’s population.
-
-It will cost billions. How will Labour pay for it?
-
-By changing the regulations that today govern the state pension paid to old age pensioners — yes gentle reader, including Dinosaur Dhondy.
-
-Today, and for decades past, the pension paid by the state to senior citizens has been subject to the “triple-lock”. No, it’s not a very secure formula for incarceration, it’s a way of determining what the pension should be. The triple lock specifies that this pension keep pace with inflation, with a 2.5% annual increase or stay in line with increases in the average wage — whichever is the greatest. Burham says he will reduce this to a double lock: keep the inflation and 2,5% criteria, but not the staying-in-line with the average wage, which under Labour is probably set to increase year on year.
-
-Of course, the right-wing press is desperate to make electoral capital out of this change by harping on about ‘attacking’ pensioners.
-
-The proposal is designed to save billions, and the very small increments that millions of us oldies will be deprived of are absolutely fair targets for the massive ‘care service’ that Burnham plans.
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/pm-burnhams-offering-in-an-ageing-britain-universal-care-1992616)
-
----
-
-### UN’s journey: From Purpose To Pageantry
-*Deccan Chronicle · Opinion*
-
-There was a time when the United Nations was not merely a venue. It was a stage upon which the architecture of the world was contested, dismantled and occasionally reinvented. Its great speeches carried the weight of historical rupture, i.e., decolonisation, nuclear annihilation, revolution, sovereignty, racial equality and national liberation. Their protagonists arrived not merely to occupy a lectern but to announce that something in the world had changed.
-
-Jawaharlal Nehru's interventions at the UN in 1948 came from a newly independent India wrestling with sovereignty, peace and the end of imperial domination. In 1953, Dwight Eisenhower delivered “Atoms for Peace”, proposing an international framework for peaceful nuclear energy, an initiative that contributed to the creation of the IAEA.
-
-Then came 1960. The colonial empires were cracking, newly independent African and Asian states were entering the Assembly, and Washington and Moscow were competing for influence. Nikita Khrushchev put colonial independence squarely before the General Assembly. Fidel Castro then spoke for 269 minutes, the longest timed General Assembly speech in UN history, attacking imperialism and American interventionism. Patrice Lumumba embodied Africa's emergence as a political subject. In 1964, Che Guevara presented Cuba's revolutionary internationalism before the world.
-
-These were not speeches written to fill television slots. They were arguments about the world. In 1974, Yasser Arafat presented the Palestinian national cause directly before the international community. His appeal that he had come bearing an olive branch and a freedom fighter's gun became one of the defining rhetorical moments in the history of Palestine at the UN. And in 1988, Mikhail Gorbachev delivered perhaps the great UN speech of the dying Cold War, outlining a radically altered Soviet conception of international relations.
-
-The world order was changing, and the UN podium was where that change was being spoken aloud. And then something changed. The UN did not suddenly become irrelevant. It remained indispensable in humanitarian relief, peacekeeping, refugees, development, international law and diplomacy. But its institutional reach became increasingly misaligned with geopolitical power. The organisation was designed after the Second World War. Since then, came decolonisation, the nuclear revolution, China's rise, globalisation, technological disruption and renewed great-power rivalry. Yet its institutional skeleton remains remarkably familiar.
-
-The speeches changed. The world changed. The institutional bargain changed far less. So every September the ritual continues. Leaders arrive. Motorcades move. Flags rise. Speeches are delivered. Cameras flash. And then comes the choreography. A delegation walks out. Another applauds. A leader delivers a “thunderous” rebuttal. Cameras capture a gesture. Newsrooms dissect facial expressions, seating arrangements and who appeared to glare at whom. The spectacle becomes the story. The substance becomes the transcript. And the transcript disappears.
-
-The problem is not that nothing happens at the UN. It is that its capacity to compel the most powerful actors increasingly depends on those same actors accepting constraint.
-
-The vocabulary has become predictable e.g., “Deep concern”, “Strongly condemn”, “Call upon all parties”, “Reaffirm our commitment”, “Rules-based international order”, “Multilateral cooperation”, etc. None is meaningless. But endless repetition has drained such phrases of political voltage.
-
-The problem is not rhetoric. It is rhetoric divorced from consequence. The old UN speeches were powerful because they represented incompatible visions of the future. America and the Soviet Union contested rival systems. Newly independent nations demanded the destruction of colonialism. Revolutionary movements challenged existing states. Palestine demanded recognition. Africa demanded emancipation. Nuclear powers confronted the possibility of civilisation's destruction. There were stakes. Today, much diplomatic language is negotiated until nobody can object, and, in the process, nobody is particularly moved. Meanwhile, the world outside moves faster than the chamber itself. Wars do not wait for communiqués. Great powers do not necessarily wait for Security Council approval. Technology does not wait for conventions. Geopolitics certainly does not wait for the next General Assembly speech.
-
-And the media has discovered an easier product. Instead of asking what a speech changes, it asks what a leader looked like while delivering it.
-
-Instead of examining whether diplomacy alters power, it reports the walkout. Instead of asking whether a resolution will be implemented, it reports the applause. The UN becomes content. Delegations become performers. Domestic political machinery takes the footage home. Our leader “slammed” them! Their leader was “stumped”! The chamber erupted! The world is watching!
-
-Except that the world may ...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/uns-journey-from-purpose-to-pageantry-1992412)
-
----
-
-### MRPL blast: A call for stronger safeguards
-*Deccan Herald · Editorial*
-
-The blast at a Mangalore Refinery and Petrochemicals Ltd (MRPL) unit on Wednesday, which killed one person and injured 12, has renewed concerns about safety standards and regulatory oversight at industrial facilities. The explosion and fire at the refinery's coker hydrotreater unit in Phase III, triggered by the rupture of a high-pressure cold separator, damaged 54 houses in the surrounding areas. The impact on homes, places of worship, and neighbourhoods underlines the risks faced by communities living alongside major industrial installations. MRPL, a subsidiary of ONGC, must answer questions about the circumstances that led to the accident.
-
-Surathkal police have registered a case alleging negligence in the unit's maintenance and supervision, naming its head as an accused. The allegations must be investigated fairly. However, the recurrence of serious accidents makes it difficult to dismiss this as an isolated incident. In July 2025, two MRPL operators died after inhaling hydrogen sulphide gas while inspecting plant infrastructure, prompting criminal cases against six personnel. The latest incident raises legitimate questions about whether safety shortcomings identified after that tragedy were adequately addressed. Residents and civic groups have voiced concerns about pollution, industrial hazards, and the refinery's proximity to inhabited areas. These grievances are not proof of negligence in the present case, but they reflect a wider trust deficit between the refinery and its neighbours. Industrial accidents elsewhere reinforce the need for vigilance. The June 2025 explosion at Sigachi Industries in Telangana killed more than 50 people, while other factory, pharmaceutical, and chemical plant incidents have exposed the potentially devastating consequences of safety failures. Though differing in circumstances, these incidents highlight the need for rigorous enforcement of safety standards.
-
-Oversight responsibility at MRPL is distributed across several agencies. The Oil Industry Safety Directorate prescribes technical standards for petroleum installations, while the Petroleum and Explosives Safety Organisation, the Petroleum and Natural Gas Regulatory Board, and the state factories inspectorate have regulatory or enforcement responsibilities. The inquiry must establish whether these agencies adequately discharged their regulatory responsibilities and ensured compliance with the prescribed safety standards. An independent, comprehensive inquiry is essential to determine the immediate cause of the accident and establish accountability, as an internal review alone would not adequately address public concerns. It must also evaluate risks to nearby settlements, review emergency preparedness, and recommend enforceable corrective measures. The lives lost, the injured, and the affected communities deserve more than compensation and assurances. They deserve verifiable answers and protection against another disaster.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/mrpl-blast-a-call-for-stronger-safeguards-4167422)
-
----
-
-### Rural job loss signals a failing promise
-*Deccan Herald · Editorial*
-
-The Samyukta Kisan Morcha’s statement that 9.56 crore rural workdays were lost during July-August compared to the same period in 2025 confirms some fears about last year's revamp of the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA). A coalition of over 400 farmer unions, the Morcha said the revamped programme – Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission Gramin (VB-G RAM G) – generated only 20.21 crore person-days as against 29.77 crore in 2025. The data from the Ministry of Rural Development deflates the government’s projections. Notably, this fall in employment has come at a time marked by high rural distress.
-
-The downward trend could be traced to multiple reasons. One factor is the scheme's provision of a 60-day pause period, which halts employment during peak sowing and harvesting seasons. Problems with KYC requirements, such as biometric authentication and facial recognition, have also excluded labourers. These structural concerns were highlighted when VB-G RAM G was introduced, leading to apprehensions about a substantial reduction in the number of the scheme’s beneficiaries. The Narendra Modi government was critical of the MNREGA framework, though it retained the scheme after coming to power. The changes introduced last year were widely seen as an attempt to dismantle the original programme, a contention that appears increasingly credible.
-
-In the first sign of disruption, the structure of the original rights-based job guarantee scheme was altered, turning it into a centrally controlled plan where states bear substantial operational costs. The scheme now has a 60:40 Centre-state funding pattern, but many financially constrained states are finding it difficult to contribute their share and support the programme. While the new conditions have limited the scope of the programme, its significance has only increased amid economic uncertainties. This year has been particularly critical, as the southwest monsoon recorded deficit rainfall, leading multiple states to report drought and crop failures. Some states have demanded an expansion of the programme to benefit more sections of workers. The government had claimed that it aimed to increase the employment guarantee from 100 days to 125 days per rural household every year, but with the shrinking of the scheme, that objective stands unrealised. Early-stage operational issues are a given for any redesigned programme of this scale, but the government must now revisit the fundamentals of that new design. The important question is whether India can afford to dilute rightful rural employment by tying it to the State’s efficiency and resources.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/rural-job-loss-signals-a-failing-promise-4167423)
-
----
-
-### India’s paradox needs Gandhi’s experiments
-*Deccan Herald · Opinion*
-
-Mahatma Gandhi is typically known by the symbols: the spinning wheel, the Salt March, the simple and frugal ashram, and the weak man facing an empire. These symbols have kept him alive in India's national memory, but they have also locked him there.
-
-Gandhi is either treated as a saint who can never be criticised, or as an anachronism whose thoughts could not possibly survive in the modern world. Both readings, however, overlook the enduring relevance of his ideas and the need to engage with them critically in addressing the moral and democratic challenges of our times.
-
-Gandhi was not just a freedom fighter; he was a political experimenter who constantly challenged existing truths, updated his own beliefs, and tried to imbibe ethics into every public action. In this sense, he can be interpreted as a postmodern thinker — carefully, not so anachronistic to label him one.
-
-India lives in paradox. Armed with more information than ever, it struggles to agree on basic facts. Outrage fuels websites: ‘It's a reflection of what's wrong with us’. Politics hardens into identity; ‘truth’ is often ‘truth’ for the ideological camp. Public life is caught in a strangeness between two extremes, both dangerous: absolute certainty, which is immune to criticism, and absolute relativism, which sees each opinion as just as valid as any other. Gandhi provides a relief from both.
-
-His autobiography, The Story of My Experiments with Truth, was not a traditional autobiography or a proclamation of its author's unerring truth. The word ‘experiments’ is important. Gandhi lived his life as a continuous field of inquiry, where belief was to be put to the test of action. An experiment can go wrong; it is something that must be honestly observed and ready to change. Under Gandhi, self-criticism became a part of political thought.
-
-By no means should Gandhi's life be closed to examination. He has had sufficient and appropriate criticism for his opinions on caste, race, sex, and industrialisation. Some of his positions shifted, others were not satisfactory. A postmodern interpretation of Gandhi is not a way to canonise him. In contrast, it is his fault for being inconsistent. Gandhi matters not because he was right all the time, he matters because he made it acceptable to be wrong as a part of his public philosophy.
-
-This ethical direction is illuminated by his shift from ‘God is truth’ to ‘Truth is god’. Truth provides a standard that no community can claim, and religious certainty can be exclusionary, especially when it is backed by political power and given religious authorisation. On a philosophical level, Gandhi's saying inverted the usual association of divinity and truth, against the backdrop of Friedrich Nietzsche's assertion that ‘God is dead’.
-
-This notion is especially relevant in today's 'post-truth' era. For Gandhi, truth was never a slogan or a weapon against an opponent. His understanding of truth was firmly established and constantly developing, but never lacking in moral content.
-
-Mahatma Gandhi beyond the textbooksHe believed that there were no grand stories to tell, that no hierarchy was natural, and that ‘truth’ claims frequently mask relations of power, as do postmodern thinkers. Non-violence was not passive, but rather the result of recognising the fallibility of man. This insight manifested itself as Satyagraha in politics. The satyagrahi was determined to fight injustice without compromising the moral responsibility of the person who was responsible for it. This is a radical democratic proposition in contemporary politics where one’s opponent is packaged as an enemy and differences as treachery.
-
-The use of political symbols also gives the impression of a post-modern Gandhi. Salt, khadi, and the spinning wheel were no side-shows of nationalism. Gandhi knew that politics was not just an institutional and legal force, but also a force of bodies, habits, stories, and symbols. He made the national movement available to people in the clothes they wore, the salt they ate, and the work they did.
-
-His concept of swaraj also went beyond the transfer of power from the British to the Indians. Swaraj needed self-control over appetites, responsibility to neighbours, and the power of communities to run their own affairs. Gram Swaraj provided an alternative to unchecked capitalist urbanisation and too much centralised State socialism. Gandhi envisioned communities that were relatively autonomous and interdependent, with decision-making that was close to those impacted by decision-making. The ideal of the village that he cherishes in his mind is certainly suspect, and his greater problem lies in the fact that he cannot romanticise the presence of caste, patriarchy, and economic domination in the Indian village.
-
-Panchayati Raj was intended to give institutional expression to decentralised democracy, but its implementation reveals the distance between Gandhi’s ethical ideal and bureaucratic reality. Decentralisation becomes hollow when local bodies receive responsibilities without resources or when participation is reduced to procedural compliance.
-
-India does not need another ceremonial Gandhi, invoked on anniversaries and ignored in public conduct. It needs a Gandhi who can be argued with, an unfinished thinker whose failures remain visible and whose experiments can be resumed under altered conditions.
-
-Mahatma Gandhi is typically known by the symbols: the spinning wheel, the Salt March, the simple and frugal ashram, and the weak man facing an empire. These symbols have kept him alive in India's national memory, but they have also locked him there.
-
-Gandhi is either treated as a saint who can never be criticised, or as an anachronism whose thoughts could not possibly survive in the modern world. Both readings, however, overlook the enduring relevance of his ideas and the need to engage with them critically in addressing the moral and democratic challenges of our times.
-
-Gandhi was not just a freedom fighter; he was a political experimenter who constantly challenged existing truths, updated his own beliefs, and tried to imbibe ethics into every public action. In this sense, he can be interpreted as a postmodern thinker — carefully, not so anachronistic to label him one.
-
-India lives in paradox. Armed with more information than ever, it struggles to agree on basic facts. Outrage fuels websites: ‘It's a reflection of what's wrong with us’. Politics hardens into identity; ‘truth’ is often ‘truth’ for the ideological camp. Public life is caught in a strangeness between two extremes, both dangerous: absolute certainty, which is immune to criticism, and absolute relativism, which sees each opinion as just as valid as any other. Gandhi provides a relief from both.
-
-His autobiography, The Story of My Experiments with Truth, was not a traditional autobiography or a proclamation of its author's unerring truth. The word ‘experiments’ is important. Gandhi lived his life as a continuous field of inquiry, where belief was to be put to the test of action. An experiment can go wrong; it is something that must be honestly observed and ready to change. Under Gandhi, self-criticism became a part of political thought.
-
-He taught us never to bow before injustice: Congress pays tributes to Mahatma GandhiBy no means should Gandhi's life be closed to examination. He has had sufficient and appropriate criticism for his opinions on caste, race, sex, and industrialisation. Some of his positions shifted, others were not satisfactory. A postmodern interpretation of Gandhi is not a way to canonise him. In contrast, it is his fault for being inconsistent. Gandhi matters not because he was right all the time, he matters because he made it acceptable to be wrong as a part of his public philosophy.
-
-This ethical direction is illuminated by his shift from ‘God is truth’ to ‘Truth is god’. Truth provides a standard that no community can claim, and religious certainty can be exclusionary, especially when it is backed by political power and given religious authorisation. On a philosophical level, Gandhi's saying inverted the usual association of divinity and truth, against the backdrop of Friedrich Nietzsche's assertion that ‘God is dead’.
-
-This notion is especially relevant in today's 'post-truth' era. For Gandhi, truth was never a slogan or a weapon against an opponent. His understanding of truth was firmly established and constantly developing, but never lacking in moral content.
-
-He believed that there were no grand stories to tell, that no hierarchy was natural, and that ‘truth’ claims frequently mask relations of power, as do postmodern thinkers. Non-violence was not passive, but rather the result of recognising the fallibility of man. This insight manifested itself as Satyagraha in politics. The satyagrahi was determined to fight injustice without compromising the moral responsibility of the person who was responsible for it. This is a radical democratic proposition in contemporary politics where one’s opponent is packaged as an enemy and differences as treachery.
-
-The use of political symbols also gives the impression of a post-modern Gandhi. Salt, khadi, and the spinning wheel were no side-shows of nationalism. Gandhi knew that politics was not just an institutional and legal force, but also a force of bodies, habits, stories, and symbols. He made the national movement available to people in the clothes they wore, the salt they ate, and the work they did.
-
-His concept of swaraj also went beyond the transfer of power from the British to the Indians. Swaraj needed self-control over appetites, responsibility to neighbours, and the power of communities to run their own affairs. Gram Swaraj provided an alternative to unchecked capitalist urbanisation and too much centralised State socialism. Gandhi envisioned communities that were relatively autonomous and interdependent, with decision-making that was close to those impacted by decision-making. The ideal of the village that he cherishes in his mind is certainly suspect, and his greater problem lies in the fact that he cannot romanticise the presence of caste, patriarchy, and economic domination in the Indian village.
-
-Panchayati Raj was intended to give institutional expression to decentralised democracy, but its implementation reveals the distance between Gandhi’s ethical ideal and bureaucratic reality. Decentralisation becomes hollow when local bodies receive responsibilities without resources or when participation is reduced to procedural compliance.
-
-India does not need another ceremonial Gandhi, invoked on anniversaries and ignored in public conduct. It needs a Gandhi who can be argued with, an unfinished thinker whose failures remain visible and whose experiments can be resumed under altered conditions.
-
-Jisu Ketan Pattanaik is Assistant Professor of Sociology, and Sumit Kumar Singh is Research Assistant and student at the National University of Study and Research in Law, Ranchi. (Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/indias-paradox-needs-gandhis-experiments-4167891)
-
----
-
-### What about Gyanesh Kumar’s backroom collaborators?
-*Deccan Herald · Opinion*
-
-The legal plea of ‘just following orders’ (known as the Nuremberg defence) is untenable in modern criminal law. If a subordinate knowingly carries out a criminal order, he is equally liable as the superior who gave the order.
-
-This principle will most likely be tested in the context of some of the Election Commission of India (ECI)’s officials, including its Director General IT, Seema Khanna, and Senior Deputy Election Commissioner, Maneesh Garg.
-
-Trinamool Congress MP Mahua Moitra has filed a police complaint seeking an FIR against Khanna at Parliament Street Police Station in New Delhi. Moitra alleges that Khanna and Chief Election Commissioner Gyanesh Kumar manipulated voter rolls while restricting access to the software (ECINet and ERONet) for the local Electoral Registration Officers (EROs), who are legally authorised to revise the rolls.
-
-'Gyanesh Kumar, his bosses conducting illegal SIR': Ex-BJP Minister R K Singh calls for Oppn 'unity', criminal case against CECMoitra held Khanna’s actions significant in light of the objections raised by Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi. She also questioned Khanna’s complicity in adding a question on parentage/SIR history to the digital version of Form 6 for new voters, despite their objections.
-
-Additionally, Moitra cited the West Bengal Supervisory Controllers Association, which had raised concerns about back-end deletion of voters by the ECI, bypassing EROs and Booth Level Officers (BLOs) with whom the deletion process must originate. Similar allegations have now surfaced in some districts of Odisha — massive deletions in the name of BLOs while they were unaware of them.
-
-Garg figures in a separate Supreme Court proceeding seeking criminal action against him, Kumar, Khanna, and other ECI officers. As senior deputy election commissioner, he holds administrative authority for electoral-roll/SIR operations and co-ordination with state election machinery.
-
-The allegations against him concern centralisation of electoral-roll databases through ECINet/ERONet; restricting the EROs' ability to operate independently within the software; changes to the digital Form 6; failure to restore eligible voters despite the EROs determining their inclusion, and taking SIR decisions without the concurrence of the other two election commissioners. The petition seeks prosecution of Khanna, Garg, and the CEC, and a forensic audit of ECINet and ERONet.
-
-The strongest argument against them is that the IT architecture was allowed to override or frustrate decisions by the EROs who had statutory authority to decide voter eligibility. Under Section 22 of the Representation of the People Act 1950, correction or deletion of a roll entry is the function of the ERO or Assistant ERO of the constituency. The software was meant to be a channel for the EROs to do their job. Under Khanna, the software, or those with access to it in the IT division, usurped the statutory authority to make such decisions.
-
-This became evident in the case of 97 wrongly deleted voters in Goa. Despite the Goa ERO sending eight emails in seven days asking for access to the software to roll back the deletions, he received no response. The 97 were excluded from the final voters’ list.
-
-Goa: CEO says 88 of 97 left-out voters have filed Form 6, applications acceptedDespite repeated warnings, Khanna persisted in maintaining an architecture that restricted the powers Parliament gave to the EROs. The ECI announced a review of the voter-roll software only after public pressure grew following the Indian Express exposé of the objections raised by the two commissioners.
-
-Courts have recognised the role of the EROs in maintaining the rolls. On October 1, the Bombay High Court said "administrative software systems cannot supersede statutory laws", in a case where the software was unable to process the request of six family members for address change. The Court asked the ECI what in the Act empowered it to delete these names without a hearing.
-
-Another important allegation against Khanna concerns implementation of a change to the online version of Form 6 despite the two commissioners’ objections. An additional declaration is demanded of applicants in the online version whether they or specified relatives appeared in the 2003 rolls. Sandhu and Joshi pointed out that this could not be done legally without amending the Registration of Electors Rules. Sandhu recorded it as "illegal, unauthorised " and said it would create difficulties for young and would-be first-time voters.
-
-The change was made in July, immediately after the Gen Z anti-Narendra Modi government agitation of June. One cannot claim it was meant to keep younger voters out, but a structural hurdle was definitely created for them.
-
-The ECI has indirectly admitted this addition disadvantaged youth by now saying that those left out during or after SIR, including young and first-time voters, can seek inclusion through continuous updating. The digital version of Form 6 has also been removed for states that have already undergone SIR — it remains for others.
-
-Deleting an elector or making registration harder for young voters is no minor matter, at a time when the political preferences of the young are attempting to shape a new politics.
-
-Khanna enters the picture as head of ECI's IT architecture. The Indian Express investigation claims the IT division developed and implemented new modules and portals without the full commission's knowledge. A Supreme Court petition alleges the modified Form 6 was implemented on ECINet in July by the CEC, Garg, and Khanna in breach of their official duties.
-
-EC-SIR dissent row | Congress to take fight to streets; Mallikarjun Kharge says PM Modi should resign for 'pressuring' CECThese are only allegations as of now. The apex court will have to decide whether Khanna as head of IT personally ordered the change in Form 6 or acted on patently illegal orders.
-
-Garg’s role in bypassing procedures by centralising software has also come under question. On September 24, Maharashtra's Chief Electoral Officer wrote to Garg, Khanna, and two other ECI officials asking for four changes to ECINet to restore local officials' discretion, including greater ability for the EROs to deal with "logical discrepancies", and to act on their statutory decisions without being limited by the central software.
-
-This came after the two commissioners flagged the constraints as illegal. Yet Garg took no remedial measures.
-
-Garg’s role may be more consequential than it seems. While he reported directly to the CEC, he supervised Khanna, who oversaw ECINet/ERONet, the platform used to constrain the EROs’ statutory functioning. Only a forensic audit and a full inquiry can determine their level of administrative culpability in this massive exclusion of voters.
-
-Proving the culpability of CEC Gyanesh Kumar will not be easy. He enjoys absolute immunity from any suit or proceeding in any court or before any authority in respect of anything done in his official capacity. The Opposition also lacks the numbers to impeach him.
-
-Khanna and Garg do not enjoy such immunity. If found guilty of executing unconstitutional orders, they may be held personally liable under the ordinary criminal law for denying a citizen their fundamental right to vote.
-
-Bharat Bhushan is a New Delhi-based journalist.
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/what-about-gyanesh-kumars-backroom-collaborators-4167839)
-
----
-
-### Why isn’t Gandhi trending?
-*Deccan Herald · Opinion*
-
-‘Does the Mahatma inspire you?’
-
-‘Do you relate to Gandhiji at all?’
-
-Ahead of Gandhi Jayanti, while visiting rural Uttar Pradesh, I asked these two questions to the young people around me. The answer was a firm and unequivocal ‘No’.
-
-I had suspected this for some time now. Gen Z and Gen Alpha, the most connected generations India has ever raised, mostly meet Gandhi in fragments.
-
-A still in a 30-second reel, a round-spectacled sticker in a family WhatsApp group, or a meme that borrows his face for a joke he never made. He is everywhere and nowhere at once. He is so familiar that he has become invisible, and so revered that he has become remote. What gets lost is the man who argued, experimented, failed, and tried again, and whose ideas were meant to be lived, not framed.
-
-Quote of the day by Mahatma Gandhi: “Persistent questioning and healthy inquisitiveness are…”Among the founders of modern India, Gandhi was the most steadfast believer in the village. His first satyagraha on Indian soil was for the indigo farmers of Champaran. In Hind Swaraj, he imagined an India built from self-governing villages. He chose to live at Sevagram, among farmers and spinners, and made the charkha a symbol of what rural hands could produce.
-
-For Gandhi, India's freedom and its villages were never separate; they were part of the same equation.
-
-Across rural communities, these interconnections are visible in everyday ways.
-
-Women, for instance, have built strong networks of Self-Help Groups and, through them, gained greater economic and social independence. These groups often become spaces where women come together to address concerns beyond livelihoods, from household decisions to issues affecting their communities.
-
-Young people are bringing new ideas and aspirations into rural life, while farmers are finding ways to strengthen local economies, and respond to changing circumstances.
-
-This is gram swaraj as Gandhi envisaged it.
-
-Yet as we work towards a prosperous rural India, one question stands out more than any other: what will the young take from Gandhi, if they take anything at all?
-
-In an age where a lie can travel across India before the truth has found its feet, Gandhi's insistence that truth is a daily practice, not a slogan, is not old-fashioned. It is urgent. In a culture that rewards the loudest voice and the quickest outrage, his belief that lasting change comes from small, stubborn, consistent acts is quietly radical.
-
-At a time when work is ranked by how it looks on a screen, he reminds us that there is dignity in every kind of labour, including the work of the hand. Above all, there is his talisman, which asks more of us than any trend ever will: when in doubt, recall the face of the poorest person you have seen and ask whether your next step will be of any use to them.
-
-Mahatma Gandhi beyond the textbooksSome of his ideas also ask to be read afresh. Ahimsa can mean refusing violent language online, and his silence remains the most eloquent answer to a troll army. Swaraj now includes our digital rights alongside our civil liberties.
-
-Perhaps the medium itself is part of the answer. Gandhi was, among other things, a tireless editor. Young India and Harijan carried his ideas into homes across the country, week after week. The same reels and feeds that have flattened him into a sticker could just as easily carry his ideas to a new generation.
-
-"I have nothing new to teach the world," Gandhi said. "Truth and non-violence are as old as the hills." The ideas are old. What they need now is a new voice.
-
-Anish Kumar is Co-lead, Transform Rural India (TRI).
-
-(Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.)
-
-[Read full article](https://www.deccanherald.com/opinion/why-isnt-gandhi-trending-4167911)
 
 ---
 
