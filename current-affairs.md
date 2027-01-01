@@ -1,3 +1,568 @@
+## 1 January 2027
+
+### 'No Network, Villages Cut Off': Omar Abdullah Says Army Was Unaware Of Gurez Avalanche Situation
+*Meemansa Shekhawat · general*
+
+Jammu and Kashmir Chief Minister Omar Abdullah said on Friday that authorities were unaware of the exact location where the avalanche had struck in the Gurez Valley
+
+[Read full article](https://www.news18.com/india/no-network-villages-cut-off-omar-abdullah-says-army-was-unaware-of-gurez-avalanche-situation-ws-l-10491519.html)
+
+---
+
+### Centre To Monetise 17 Residential Properties In Delhi And Mumbai Through E-Auction, Sets Combined Reserve Price Of Rs 39 Crore
+*Swarajya Staff · politics*
+
+The National Land Monetisation Corporation (NLMC) will conduct an electronic auction of 17 government-owned residential properties in New Delhi and Mumbai on 4 February, with a combined reserve price of approximately Rs 39.05 crore.
+
+The properties include a three-bedroom multi-storey residence in South Delhi's Asian Games Village and 16 residential flats across seven housing societies in Mumbai's Kandivali East, Goregaon East and Juhu.
+
+The Ministry of Finance announced the auction on Thursday (31 December), with the Request for Proposal (RFP) scheduled for release today (1 January).
+
+The Asian Games Village property, spread across a 165-square-metre plot, carries a reserve price of Rs 16.89 crore.
+
+It features three bedrooms, a storeroom, a study, a servant quarter, a garden and a terrace.
+
+In Mumbai, nine residential flats in Kandivali East, measuring between 412.54 sq ft and 634.43 sq ft, will be offered at reserve prices ranging from Rs 77.14 lakh to Rs 1.19 crore.
+
+Another six flats in Goregaon East, measuring between 430 sq ft and 792 sq ft, carry reserve prices ranging from Rs 81.27 lakh to Rs 1.62 crore.
+
+A 930-sq-ft residential flat in Juhu's Ivory Tower Cooperative Housing Society will be auctioned at a reserve price of Rs 5.42 crore.
+
+The combined reserve price of the 16 Mumbai properties works out to approximately Rs 22.16 crore.
+
+Prospective bidders must complete registration and submit their earnest money deposits (EMDs) by 5 pm on 29 January.
+
+The EMD has been fixed at Rs 1 lakh for the Kandivali and Goregaon properties and Rs 5 lakh each for the Delhi and Juhu properties.
+
+Pre-bid meetings are scheduled for 19 January in Mumbai and 22 January in New Delhi, followed by a mock auction on 2 February.
+
+The forthcoming auctions will be NLMC's fifth and sixth during the 2026-27 financial year.
+
+Through four previous auctions this fiscal, the corporation facilitated the sale of 276 properties, attracting successful bids worth Rs 594.15 crore.
+
+Interested bidders can access the auction documents through the NLMC website and participate through the e-auction portal.
+
+NLMC is a wholly government-owned enterprise under the Department of Public Enterprises, Ministry of Finance, mandated to monetise surplus land and non-core assets held by central public sector enterprises and other government agencies.
+
+**Please click here to add** _**Swarajya**_ **as your preferred and trusted news source on Google**
+
+---
+
+### Blink And You'll Miss Her: India To Get First Woman CJI This Year, But Just For 36 Days
+*Apoorva Misra · general*
+
+Justice Nagarathna was a judge of the Karnataka High Court from 2008 to 2021, when she came to the Supreme Court
+
+[Read full article](https://www.news18.com/india/blink-and-youll-miss-her-india-to-get-first-woman-cji-this-year-but-just-for-36-days-ws-l-10491512.html)
+
+---
+
+### 10 stocks to buy for 2027: These companies could deliver up to 37% gains
+*India Today Business Desk · general*
+
+Investors looking for stock ideas in 2027 may want to keep an eye on companies across banking, manufacturing, financial services, consumption and exports. Motilal Oswal Wealth Management has identified 10 stocks for the year, with its price targets indicating potential upside of 14% to 37% from their December 23, 2026 closing prices.
+
+The brokerage's list includes Titan, Adani Ports, Tech Mahindra, BSE, Lenskart, RBL Bank, SPR Auto Technologies, Aarti Industries, Unimech Aerospace and Gokaldas Exports. The picks reflect its broader view that corporate earnings recovery, improving domestic demand, infrastructure spending and better access to overseas markets could support Indian equities in 2027.
+
+SPR Auto Technologies has the highest projected upside of 37%, followed by Aarti Industries at 34%. Tech Mahindra features with a potential upside of 24%, while Adani Ports and RBL Bank have projected upside of 19% each.
+
+The targets are based on Motilal Oswal Financial Services' estimates, with the valuation table using closing prices as of December 23, 2026.
+
+### 10 STOCKS ON MOTILAL OSWAL'S 2027 LIST
+
+Stock
+
+Target price (Rs)
+
+Potential upside
+
+SPR Auto Technologies
+
+6,150
+
+37%
+
+Aarti Industries
+
+600
+
+34%
+
+Tech Mahindra
+
+1,150
+
+24%
+
+Adani Ports
+
+2,170
+
+19%
+
+RBL Bank
+
+485
+
+19%
+
+Titan
+
+5,700
+
+18%
+
+5,100
+
+18%
+
+Lenskart
+
+815
+
+14%
+
+Unimech Aerospace
+
+2,316
+
+14%
+
+Gokaldas Exports
+
+1,060
+
+14%
+
+_Source: Motilal Oswal Wealth Management. Prices and targets as stated in the report; market price data as of December 23, 2026._
+
+### SPR AUTO TECHNOLOGIES: 37% UPSIDE
+
+SPR Auto Technologies is Motilal Oswal's top pick in terms of projected upside. The brokerage has set a target price of Rs 6,150, against a market price of Rs 4,504, implying a potential gain of 37%.
+
+The company is moving beyond its traditional piston manufacturing business to become a broader mobility components supplier. Its acquisitions, including Antolin, Takahata, TGPEL and EMFi, are expected to increase its content per vehicle potential to more than Rs 30,000.
+
+The brokerage expects the company's profit after tax to grow at a compound annual growth rate (CAGR) of 21% between FY26 and FY29. It also expects its core consolidated return on capital employed to improve from 20% to 28%, supported by the growth of its subsidiaries.
+
+### AARTI INDUSTRIES: 34% UPSIDE
+
+Aarti Industries is another major bet, with a target price of Rs 600 against a market price of Rs 448. This indicates a potential upside of 34%.
+
+The brokerage sees the specialty chemicals company benefiting from import substitution and global supply-chain diversification. Its expanded monomethylamine (MMA) capacity, dichlorobenzene (DCB) expansion and expected recovery in naphthalene-based chemicals are among the factors supporting its outlook.
+
+The company is also investing in its Zone IV facility, which is expected to support 25-30 product launches by FY28. Motilal Oswal estimates revenue, EBITDA and profit after tax to grow at CAGRs of 16%, 23% and 35%, respectively, between FY26 and FY29.
+
+### TECH MAHINDRA: 24% UPSIDE
+
+Tech Mahindra has a target price of Rs 1,150, compared with a market price of Rs 924, implying an upside of 24%.
+
+The brokerage believes the IT services company could benefit from demand for artificial intelligence-led transformation. It is embedding AI across its service lines and industry solutions through Project Helix, while its TechM Orion and Indus domain models are expected to strengthen its position in this area.
+
+Its margin recovery is another part of the investment case. Project Fortius has delivered 12 consecutive quarters of margin expansion, while the company has set an EBIT margin target of 15% for FY27.
+
+Motilal Oswal expects a US dollar revenue CAGR of around 7% between FY26 and FY28, supported by deal ramp-ups and improved execution.
+
+### ADANI PORTS: 19% UPSIDE
+
+Adani Ports and Special Economic Zone has a target price of Rs 2,170, against a market price of Rs 1,824, suggesting an upside of 19%.
+
+The brokerage's case rests on the company's integrated ports, logistics and marine business, as well as its domestic and international presence. Capacity additions, overseas port acquisitions and growth in value-added logistics are expected to support cargo volumes.
+
+The company is targeting cargo volumes of around one billion tonnes by FY31. Motilal Oswal expects cargo volumes to grow at a CAGR of 14% between FY26 and FY28, with revenue, EBITDA and profit after tax expected to grow at 17%, 18% and 21%, respectively.
+
+### RBL BANK: 19% UPSIDE
+
+RBL Bank has a target price of Rs 485, compared with a market price of Rs 409, indicating a potential upside of 19%.
+
+The report points to a capital infusion of around Rs 260 billion by Emirates NBD for a 60% stake, completed in June 2026. This has increased the bank's net worth to around Rs 420 billion, giving it additional capital to support growth.
+
+Management expects credit growth of 22-25%, led by wholesale banking, alongside measured expansion in unsecured lending and its branch network. The brokerage expects moderating loan slippages and a higher share of secured lending to bring credit costs down to around 1.5% by FY28.
+
+### TITAN: 18% UPSIDE
+
+Titan has a target price of Rs 5,700 against a market price of Rs 4,845, implying an upside of 18%.
+
+The brokerage sees the jewellery business benefiting from the company's established brands, including Tanishq, Mia, Zoya and CaratLane. Store expansion, a shift towards studded jewellery and the formalisation of the industry are expected to support growth.
+
+The expansion of its watches and eyewear businesses also provides additional growth opportunities. Motilal Oswal expects sales, EBITDA and adjusted profit after tax to grow at CAGRs of 15%, 23% and 24%, respectively, between FY26 and FY28.
+
+### BSE: 18% UPSIDE
+
+BSE has a target price of Rs 5,100, against a market price of Rs 4,312, indicating a potential upside of 18%.
+
+The brokerage expects the exchange to benefit from a 9.2% increase in Sensex and Bankex options charges, effective January 1, 2027. The change brings its pricing closer to that of the NSE and is expected to support revenue growth.
+
+It also expects improving market participation and changes to the cash allocation segment norms to support trading volumes. Motilal Oswal estimates revenue, EBITDA and profit after tax to grow at CAGRs of 25%, 30% and 31%, respectively, between FY26 and FY29.
+
+### LENSKART: 14% UPSIDE
+
+Lenskart has a target price of Rs 815, compared with a market price of Rs 716, indicating a potential upside of 14%.
+
+The brokerage is positive on its vertically integrated business model, which combines its own brands, in-house manufacturing and automated supply chains. Store expansion, premiumisation and overseas growth are expected to support its business.
+
+It also expects the company's upcoming 50-million-pair manufacturing facility in Hyderabad to strengthen backward integration and improve profitability over time. Motilal Oswal estimates revenue, pre-Ind AS EBITDA and adjusted profit after tax to grow at CAGRs of 27%, 45% and 57%, respectively, between FY26 and FY29.
+
+### UNIMECH AEROSPACE: 14% UPSIDE
+
+Unimech Aerospace has a target price of Rs 2,316, against a market price of Rs 2,038, implying an upside of 14%.
+
+The company is expected to benefit from demand in aerospace and defence, supported by an order book of Rs 850 crore and long-term agreements with global customers, including Honeywell Aerospace.
+
+Its expansion into precision manufacturing, semiconductor equipment and nuclear applications is expected to diversify its business. Motilal Oswal estimates revenue, EBITDA and adjusted profit after tax to grow at CAGRs of 75%, 95% and 69%, respectively, between FY26 and FY28.
+
+### GOKALDAS EXPORTS: 14% UPSIDE
+
+Gokaldas Exports has a target price of Rs 1,060, compared with a market price of Rs 929, suggesting a potential upside of 14%.
+
+The brokerage sees the company benefiting from changes in global apparel supply chains and its export relationships across markets. The integration of BTPL is expected to improve backward integration and fabric sourcing, while capacity in India is projected to reach around 59 million pieces by the end of FY27.
+
+Motilal Oswal expects revenue and EBITDA to grow at CAGRs of around 21% and 34%, respectively, between FY26 and FY28. Improved utilisation, margin recovery and better sourcing competitiveness following trade agreements with the UK and European Union are among the growth drivers.
+
+### WHAT INVESTORS SHOULD KEEP IN MIND
+
+While the list offers a range of stock ideas, the projected upside figures are based on the brokerage's target prices and are not assured returns. Actual performance will depend on earnings delivery, valuations, market conditions and company-specific developments.
+
+Motilal Oswal's broader 2027 outlook expects earnings to drive market returns. It estimates Nifty earnings per share to grow 17% in FY27 and 15% in FY28. The brokerage also flags global inflation, interest rate uncertainty, crude oil prices and geopolitical developments as risks to the market outlook.
+
+The report's stock recommendations are research estimates, not a guarantee of performance. Investors should assess their own financial goals, risk appetite and investment horizon before making decisions.
+
+_**(Disclaimer: The views, opinions, recommendations, and suggestions expressed by experts/brokerages in this article are their own and do not reflect the views of the India Today Group. It is advisable to consult a qualified broker or financial advisor before making any actual investment or trading choices.)**_
+
+\- Ends
+
+---
+
+### Coast Guard's First AI-Equipped Fast Patrol Vessels, Parakram And Prashast, Launched In Mumbai
+*Arun Dhital · politics*
+
+Two fast patrol vessels that can flag their own maintenance needs using artificial intelligence were launched for the Indian Coast Guard at Mazagon Dock Shipbuilders Limited (MDL) in Mumbai on 29 December.
+
+Parakram and Prashast are the lead ships in a series of 14 being constructed by the shipyard. No fast patrol vessel in the Coast Guard's fleet has previously carried an AI-based predictive maintenance system, which has been developed within the country.
+
+The system tracks the condition of machinery on board, so that servicing can be planned according to the actual health of the equipment. The Coast Guard expects this to keep more of its patrol fleet available for operations.
+
+Once deployed, the indigenously designed ships will mainly patrol the coast, safeguard fisheries and keep watch over island territories. Securing offshore assets and the country's Exclusive Economic Zone (EEZ) will also be part of their role, along with search and rescue missions and action against smuggling and piracy.
+
+Additional Director General Donny Michael, Coast Guard Commander (Eastern Seaboard), said the new ships would bolster the force's ability to protect island territories and offshore assets.The project also marks a first for Mazagon Dock.
+
+**Please click here to add** _**Swarajya**_ **as your preferred and trusted news source on Google**
+
+---
+
+### UPI transactions hit record Rs 32.4 lakh crore in December as year-end spending picks up
+*Shivanghi Payal · business*
+
+UPI recorded 25.85 billion transactions worth Rs 32.4 lakh crore in December, setting new monthly records. The total surpassed November figures and October’s transaction volume, with year-on-year growth in both volume and value. For 2026, UPI processed 281.27 billion transactions worth Rs 356.66 lak...
+
+[Read full article](https://timesofindia.indiatimes.com/business/india-business/upi-transactions-hit-record-rs-32-4-lakh-crore-in-december-as-year-end-spending-picks-up/articleshow/137217856.cms)
+
+---
+
+### Gurez Avalanche: Residents Protest, Allege No Warning Before Deadly Disaster | Raw Report
+*News · general*
+
+Residents of Gurez have staged a protest outside the Deputy Commissioner's office in Bandipora following the devastating avalanche in Jammu and Kashmir's Gurez Valley.Protesters allege they received no advance warning before the disaster and are questioning whether the early-warning systems were fun...
+
+[Read full article](https://www.news18.com/videos/breaking-news/gurez-avalanche-residents-protest-allege-no-warning-before-deadly-disaster-raw-report-10491541.html)
+
+---
+
+### Tea traders seek NUSUMIT platform comeback over glitches in new auction system
+*V Sajeev Kumar · business*
+
+The Tea Trade Association has renewed its demand for reinstating the earlier NUSUMIT platform, as the tea trade continues to face operational challenges with the new smart auction system.
+
+Voicing concern over technical glitches in the platform operated by TradeForge Technologies, the association said the tea trade could not afford continued experimentation at the expense of market confidence and the interests of stakeholders.
+
+Anil George Joseph, representing the association, said persistent system lags and buyers’ inability to place or increase bids had disrupted the auction process and eroded buyer confidence. The situation poses a serious threat to transparent price discovery and the interests of growers, manufacturers, brokers and buyers.
+
+Despite repeated representations by the association, no satisfactory solution has emerged, he added.
+
+The technical issues have become a serious concern, with traders alleging that adequate efforts are not being made by the authorities to resolve the crisis. The glitches should be addressed at the earliest to ensure smooth trading in the New Year, a trader said.
+
+Meanwhile, Sale 53 witnessed a significant setback, with weak demand and widespread price declines across categories. Auctioneers Forbes, Ewart & Figgis said the orthodox market declined by ₹6 per kg to ₹167, against ₹173.94 in the previous sale.
+
+Traders said unsold quantities of orthodox grades were rising, with only 68 per cent of the 2,19,886 kg offered being sold.
+
+They attributed the subdued performance to payment delays by overseas buyers, which had forced some to put purchases on hold. The Christmas and New Year holidays had also dampened demand in several overseas markets, they said.
+
+The quantity of CTC dust offered was 6,46,041 kg, with a sales percentage of 87.
+
+Published on January 1, 2027
+
+---
+
+### Dalal Street outlook 2027: 5 big trends that could drive the market
+*India Today Business Desk · general*
+
+Stock markets could be headed for another year of gains in 2027, but the rally may look very different from the one investors have become accustomed to. After a volatile 2026, market experts expect corporate earnings, rather than a rise in stock valuations, to determine how much the Nifty and broader markets can climb.
+
+Forecasts from wealth managers and market experts point to the Nifty potentially moving towards 28,000-29,500 by the end of 2027. The optimism comes from expectations of a recovery in corporate profits, more reasonable valuations in large-cap stocks and the possibility of foreign investors returning to Indian equities.
+
+However, the outlook is not without risks. High crude oil prices, global interest rate uncertainty, geopolitical tensions, a weaker rupee and disappointing corporate earnings could all put pressure on markets. Experts also expect stock selection to become increasingly important, particularly in mid-cap and small-cap segments where valuations remain stretched in several pockets.
+
+Nirav Karkera, Head of Research and Fund Manager at W by Groww, said the outlook for Indian equities remained positive, but returns would need to be supported by earnings growth rather than further valuation expansion.
+
+"We are constructive on Indian equities for 2027, but returns will need to come from earnings rather than further re-rating," Karkera said.
+
+He believes large-cap stocks are better placed, with valuations below their long-period averages and earnings estimates continuing to improve. Mid-cap companies, meanwhile, face a more challenging environment as earnings growth has slowed and estimates are being cut.
+
+### NIFTY MAY MOVE TOWARDS 29,500
+
+Market experts expect earnings recovery to be the main support for equities in 2027. Their projections suggest that the Nifty could deliver further gains if companies meet profit expectations and foreign investors return in larger numbers.
+
+Sonam Srivastava, Founder and CEO of Wright Research, said the Nifty could reach the 28,000-29,500 range by the end of 2027, assuming earnings grow by 12-14% and valuations remain around current levels.
+
+"The Nifty trades at about 21 times earnings, below its median since 2019. If earnings grow 12–14% next year, as most estimates suggest, and valuations stay where they are, that implies a Nifty in the 28,000–29,500 range by end-2027. That's an earnings story, not a re-rating story," she said.
+
+CA Anuj Jain, Co-founder and CIO of Green Portfolio, has a slightly more conservative target of 27,500-28,500 for the Nifty by December 2027. His projection assumes Brent crude stays below $100 a barrel, the India-US trade deal is resolved and interest rate increases by the US Federal Reserve and the Reserve Bank of India remain limited.
+
+Motilal Oswal Wealth Management also expects a positive year for Indian equities, with Nifty earnings projected to grow 17% in FY27 and 15% in FY28. It sees the index trading at around 18.6 times its 12-month forward earnings, an 11% discount to its 10-year average of 20.9 times.
+
+Ionic Wealth expects earnings growth of around 16% in 2027 and believes valuations will remain broadly in line with their long-term average. Its assessment puts the probability of a flat or negative year at around 22%, while the probability of returns exceeding the 10-year government bond yield is close to 80%.
+
+The common message across these projections is that the market's next phase will depend on companies delivering the profits investors are expecting. A broad rise in share prices without corresponding earnings growth may be difficult to sustain.
+
+### LARGE CAPS MAY LEAD
+
+One of the biggest themes for 2027 could be a shift towards large-cap stocks after a period in which several mid-cap and small-cap companies attracted significant investor interest.
+
+Karkera said large caps should remain the core of equity portfolios, while investors should approach mid and small caps more selectively.
+
+"Mid-caps look weaker. Earnings growth has slowed and estimates are being cut. Small caps trade well above their long-period average valuation, but this is at an aggregate level," he said.
+
+He added that the rally in these segments during 2026 was narrow, with a handful of stocks accounting for much of the gains. This makes stock selection particularly important.
+
+Anil Rego, Founder and Fund Manager at Right Horizons, also expects market leadership to become more balanced. He said large caps offer relatively better protection against downside risks, while selected mid-cap and small-cap companies could deliver stronger earnings growth.
+
+In the second quarter of FY27, mid-cap company profits rose 22% year-on-year, while small-cap profits increased 32%, according to data cited by Rego. However, he cautioned that the small-cap comparison benefited from a lower base.
+
+Jain also believes large caps offer a better risk-reward opportunity, even though there are opportunities in selected mid and small-cap companies.
+
+"Indian valuations are fair to full, not cheap, so 2027 returns will have to come from earnings, not higher multiples," he said.
+
+### WHICH SECTORS COULD DO WELL?
+
+Financials, manufacturing, capital goods, automobiles, consumption and export-oriented businesses feature prominently in experts' outlooks for 2027.
+
+Banks and financial companies are among the preferred sectors, supported by credit growth and improving economic activity. Motilal Oswal Wealth Management expects financials to benefit from strong lending growth, while capital market intermediaries could gain from rising retail participation and activity in the primary market.
+
+Rego also remains positive on banks and financial institutions, but said investors should focus on lenders with strong deposit bases, prudent lending practices and stable asset quality.
+
+Manufacturing is another area attracting attention. Experts see opportunities in electronics manufacturing, defence, aerospace, industrial components, auto parts and specialised engineering, supported by domestic investment and efforts to expand India's manufacturing capabilities.
+
+Jain believes export-oriented companies could benefit from India's expanding network of free trade agreements.
+
+"Investors should look closely at export-oriented companies because India's rapidly expanding Free Trade Agreement (FTA) ecosystem directly boosts profit margins, opens up massive zero-duty markets, and insulates businesses from single-country tariff shocks," he said.
+
+He identified electronics, engineering, auto components, precision equipment, chemicals, textiles and pharmaceutical intermediates as areas worth watching.
+
+Motilal Oswal Wealth Management also sees opportunities in pharmaceuticals, textiles and specialty chemicals as companies benefit from improved access to overseas markets and changes in global supply chains.
+
+Consumption could be another area to watch. A gradual improvement in household demand, employment growth, rural spending and the potential impact of the 8th Pay Commission could support selected consumer and automobile companies.
+
+Srivastava also expects domestic consumption to benefit from the Pay Commission and a busy wedding calendar. She identified large private banks, power and transmission equipment, pharmaceuticals and contract manufacturing as other themes with earnings support.
+
+However, experts caution against expecting every company in these sectors to perform well. Businesses with strong earnings visibility, pricing power and healthy cash flows are likely to be better placed.
+
+### FOREIGN INVESTORS COULD RETURN
+
+Foreign investor activity will remain an important factor for Indian markets in 2027. Sustained foreign selling weighed on equities for much of 2026, although November saw a strong return of overseas money.
+
+Ionic Wealth said foreign ownership of Indian equities had fallen to a 21-year low of 14.7%. It believes a sustained return of foreign flows could provide meaningful support to valuations.
+
+The firm also pointed to strong domestic participation, with domestic institutions investing Rs 6.65 lakh crore in 2026 and systematic investment plan (SIP) inflows continuing at around Rs 32,000 crore a month.
+
+Rego said foreign investment decisions in 2027 would depend on relative valuations, currency stability, global interest rates and India's earnings growth.
+
+"Foreign investors are not necessarily questioning India's long-term growth story; they are comparing the return potential available here with opportunities elsewhere, after accounting for currency depreciation and valuation premiums," he said.
+
+He cautioned against treating one strong month of foreign inflows as evidence of a sustained trend. Consistent earnings growth, stable economic conditions and reasonable valuations would be needed to attract longer-term foreign capital.
+
+Domestic institutional investors are expected to continue providing support. However, Rego believes the next phase of sustainable market performance must increasingly be backed by corporate earnings.
+
+### CRUDE, GLOBAL RATES AND GEOPOLITICS ARE KEY RISKS
+
+Despite the positive outlook, experts have identified several developments that could disrupt the market's recovery.
+
+Crude oil is among the biggest concerns for India, which depends heavily on imports to meet its energy requirements. A sharp increase in oil prices could push up inflation, put pressure on the rupee and increase costs for companies.
+
+Jain said crude oil would remain the biggest swing factor for Indian equities. He warned that if Brent stays above $90 a barrel, growth forecasts could come under pressure.
+
+Karkera also identified a return of Brent crude prices above $100 as a key risk, alongside inflation exceeding the RBI's projected path, wider earnings downgrades and renewed foreign investor selling.
+
+Global interest rates are another concern. If the US Federal Reserve keeps rates higher for longer or adopts a more restrictive stance than expected, global investors could prefer dollar-denominated assets over emerging-market equities.
+
+Geopolitical tensions could also trigger sudden changes in oil prices and foreign investment flows.
+
+Srivastava flagged the possibility of stress in global credit markets linked to artificial intelligence financing, a reversal in foreign flows and a large supply of new shares through IPOs and block deals.
+
+She also warned that domestic financial stress, including pressure in rural areas and gold loans, could affect the market.
+
+Rego said investors should also watch food inflation, weather-
+
+### WHAT SHOULD INVESTORS WATCH IN 2027?
+
+The broad consensus is that 2027 could reward investors who focus on company performance rather than chase sectors or stocks simply because they have risen sharply.
+
+Experts expect large caps to provide a relatively stable foundation, while selective mid-cap and small-cap companies could offer opportunities if earnings improve. Financials, manufacturing, capital goods, pharmaceuticals, auto components and export-oriented businesses are among the sectors they are tracking.
+
+Jain also highlighted the rapid expansion of margin trading facility (MTF) exposure as a risk, particularly in mid-cap and small-cap stocks. He said the MTF book had grown more than five-fold, from around Rs 28,200 crore in April 2022 to nearly Rs 1.5 lakh crore in November 2026.
+
+While he believes the overall risk to the market remains contained, he warned that concentrated margin-funded positions in less liquid stocks could trigger forced selling during a sharp correction.
+
+For investors, the message from experts is that a positive outlook for the Indian economy does not automatically mean every stock will deliver returns. Earnings performance, valuations, crude oil prices, interest rates and foreign flows will determine how the market moves through the year.
+
+As Karkera put it, large caps remain the preferred core, while exposure to mid and small caps should be built gradually and selectively.
+
+_**(Disclaimer: The views, opinions, recommendations, and suggestions expressed by experts/brokerages in this article are their own and do not reflect the views of the India Today Group. It is advisable to consult a qualified broker or financial advisor before making any actual investment or trading choices.)**_
+
+\- Ends
+
+---
+
+### M&M reports 29% growth in December sales at 1.11 lakh units
+*PTI · business*
+
+1.  Home 
+2.  Companies 
+
+## Domestic passenger vehicle sales rose 23% to 62,612 units from 50,946 a year earlier. Including exports, total passenger vehicle sales were 63,466 units
+
+Updated - January 01, 2027 at 12:15 PM.
+
+| New Delhi
+
+Mahindra & Mahindra Ltd on Friday reported a 28.9 per cent year-on-year growth in overall auto sales at 1.11 lakh vehicles during December 2026, compared to 86,090 units in the year-ago period.
+
+In the passenger vehicle segment, domestic sales rose 23 per cent to 62,612 units from 50,946 units a year earlier. Including exports, total passenger vehicle sales stood at 63,466 units, according to a press release.
+
+M&M noted that domestic commercial vehicle sales in the light commercial vehicle (LCV) segment below 3.5 tonnes grew 25 per cent to 30,859 units during the month.
+
+Sales of LCVs under 2 tonnes declined 8 per cent to 2,515 units, while their volume in the 2-3.5 tonne segment increased 28 per cent to 28,344 units.
+
+Three-wheeler sales, including electric models, jumped 63 per cent to 12,255 units.
+
+Total auto exports during the month rose 85 per cent to 5,214 units, compared with 2,820 units in the year-ago period.
+
+"The year ended on a very positive note as we clocked our highest-ever sales volume in the calendar year in both SUV and LCV (< 3.5T) segments, a significant milestone," said Mahindra & Mahindra's Automotive business President Velusamy R.
+
+"We look forward to positive momentum in 2027 and ushering in the new year with the unveiling of our flagship electric SUV, the Beacon, on 11th January 2027," he added.
+
+Published on January 1, 2027
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+---
+
+### New Year Crackdown: 32 Drunk Driving, 26 Dangerous Driving Challans In Delhi
+*Aanchal Sinha · general*
+
+According to Deputy Commissioner of Police (Traffic) Vikas Kumar, the drive began on the evening of December 31 and continued until late at night.
+
+[Read full article](https://www.news18.com/india/new-year-crackdown-32-drunk-driving-26-dangerous-driving-challans-in-delhi-ws-kl-10491489.html)
+
+---
+
+### Aadhaar free email update gets an extension, check the new deadline to save Rs 75
+*Divya Bhati · general*
+
+If you have been putting off updating your email address in Aadhaar, you now have another year to get it done without paying a fee. The Unique Identification Authority of India (UIDAI) has extended its free email update facility through the official Aadhaar mobile app until December 31, 2027. This means Aadhaar holders can add a new email address or update their existing one without paying the usual Rs 75 charge.
+
+The extension comes after UIDAI received an encouraging response to the fee waiver introduced last year. The facility was initially available from July 1 to December 31, 2026. However, following the positive response, the authority has decided to continue the waiver for another year, starting January 1, 2027.
+
+Announcing the decision on December 31, UIDAI described it as a New Year gift for Aadhaar holders. The authority said the free email add/update service would remain available through the Aadhaar mobile app until the end of 2027.
+
+So, if your Aadhaar is linked to an old email address that you no longer use, or you have never added one, this is a good time to get it updated. Just remember that the fee waiver applies specifically to updates made through the official Aadhaar App.
+
+### How to update your Aadhaar email address through the app
+
+You can complete the process using your smartphone without visiting an Aadhaar enrolment centre. Here are the steps:
+
+-   Download the official Aadhaar App from the Google Play Store or Apple App Store. If you already have it, make sure it is updated.
+-   Open the app and log in using your Aadhaar number and six-digit PIN or the available authentication method.
+-   Go to the Services section and select the Email Add/Update option.
+-   Enter the email address you want to add or link to your Aadhaar.
+-   Request an OTP and enter the code sent to your new email address to verify it.
+-   Review the details displayed on the screen and make sure the email address is correct.
+-   Complete face authentication using your smartphone's front camera.
+-   Submit the request and save the acknowledgement receipt or Update Request Number (URN). You can use it to track your request.
+
+### Update your Aadhaar email address through the UIDAI website
+
+Do note that the free email update offer is available only through the official Aadhaar App. While the UIDAI website provides access to several Aadhaar-
+
+If you do not want to use the app, you can visit an Aadhaar Seva Kendra or an enrolment and update centre to get your email address changed. However, it is not clear whether the update will be free there, as UIDAI has announced the fee waiver only for updates made through the Aadhaar app.
+
+You can visit the https://uidai.gov.in/ website to find Aadhaar services and locate an enrolment centre.
+
+### Why should you link your email address with Aadhaar?
+
+Adding an active email address to Aadhaar is useful beyond simply keeping your details up to date. It allows you to receive email notifications whenever your Aadhaar is used for authentication. These alerts can help you keep track of authentication activity and identify requests you do not recognise.
+
+The Aadhaar App also offers other services, including mobile number and address updates, biometric locking and unlocking, authentication history checks, e-Aadhaar downloads, contact card sharing and request tracking.
+
+\- Ends
+
+---
+
+### TotalEnergies to invest another ₹1,550 crore in JV with Adani Green
+*Reuters · business*
+
+1.  Home 
+2.  Companies 
+
+## The fresh investment will more than double the joint venture’s existing 1,150 MW capacity, as the two companies expand their partnership through 2031.
+
+Updated - January 01, 2027 at 12:12 PM.
+
+French energy firm TotalEnergies' Singapore unit will invest a further ​₹1,550 crore ($165.82 million) in its renewable ‌energy joint venture with Adani Green ​Energy, the Indian company ⁠said on Friday.
+
+Here are the details:
+
+\* TotalEnergies, which has identified India as a key ‌market for its natural gas and renewable energy businesses, invested $444 million ‌in September 2024 to ‌form ⁠the equally owned joint venture with ⁠Adani Green
+
+\* The latest agreement would more than double the venture's existing capacity of 1,150 ​megawatts (MW), with Adani ‌Green contributing an additional 1,250 MW of assets, split equally between operational projects and those under development
+
+\* The ‌two firms agreed to expand ​their partnership through 2031
+
+\* TotalEnergies will also fund half of ⁠the equity book value of the under-construction project once it begins commercial operations
+
+\* The ‌companies have separately agreed on a framework for investments in new renewable power projects with an expected additional capacity of around 7 gigawatts (GW), extending their collaboration beyond the existing portfolio
+
+\* ‌Adani Green will propose and contribute ​between 1,350 MW and 1,500 MW of assets annually to existing ⁠or new joint ventures through 2031, with ⁠TotalEnergies funding half of their equity value
+
+\* TotalEnergies also holds a ‌roughly 17.25% stake in Adani Green through its affiliates
+
+Published on January 1, 2027
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+---
+
+### Manipur Police Seize 2,246 Arms, Arrest 868 Militants: Here's A Look At 2026 Crackdown
+*Parishmita Saikia · general*
+
+From weapons and narcotics seizures to cyber fraud prevention and passenger movement, Manipur Police faced several challenges in 2026. Here's what its year-end figures reveal
+
+[Read full article](https://www.news18.com/cities/guwahati/manipur-police-seize-2246-arms-arrest-868-militants-heres-a-look-at-2026-crackdown-ws-l-10491432.html)
+
+---
+
+### 2026 Settled Karnataka's Leadership Question, But 2027 Could Test The Siddaramaiah-Shivakumar Truce
+*Apoorva Misra · general*
+
+As Karnataka heads towards the 2028 elections, Congress must demonstrate that two powerful political centres can coexist without turning every disagreement into battle for control
+
+[Read full article](https://www.news18.com/india/2026-settled-karnatakas-leadership-question-but-2027-could-test-the-siddaramaiah-shivakumar-truce-ws-kl-10491471.html)
+
+
+---
+
 ## 31 December 2026
 
 ### Bank holiday tomorrow, January 1, 2027: Check cities where banks will remain closed on New Year’s Day | Mint
