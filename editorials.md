@@ -1,8 +1,170 @@
 # Editorials
 
-_Last updated: 2027-01-01 08:49 UTC_
+_Last updated: 2027-01-02 08:14 UTC_
 
 Aggregated daily editorial / opinion feed for the Joey app's `joey.editorials` plugin. Regenerated daily at 7 AM IST by `.github/workflows/fetch-editorials.yml`.
+
+## 2 January 2027
+
+### Confront the bully: On the U.S. attack on Cuba
+*The Hindu · Editorial*
+
+It is now amply clear that the U.S. attack on Cuba on December 28, its first overt strike on its socialist neighbour after more than six decades of hostility, had no rationale. President Donald Trump’s claim that Cuba had accumulated offensive weapons to target the U.S. is unsubstantiated and the photographs released by Washington have shown nothing that amounts to an imminent threat. The attack must be seen, instead, in conjunction with the illegal fuel blockade imposed on Cuba after the U.S. attacked Venezuela in January 2026 and took de facto control of its oil trade. The U.S. wants a Venezuela-like outcome: a socialist government that capitulates and cedes control of economic assets. The blockade, a collective punishment of Cubans, was meant to force regime change. But despite a severe humanitarian crisis, Cuba’s leaders have refused to barter away their political system or resources, even while ushering in reforms to allow foreign investment. Washington even sanctioned importers of the Chinese solar panels that had offered Cubans limited relief. The Trump administration’s justification of these actions as a reassertion of U.S. primacy in the Western Hemisphere is a thin veneer for a rapacious pursuit of Latin America’s resources, to the benefit of Mr. Trump’s cronies, as the oil contracts in Venezuela show. It is bolstered by the far-right ideology of officials such as Secretary of State Marco Rubio, who have used inducements and threats to prop up right-wing governments in the region. The reactions in Latin America reflect this.
+
+Europe, which had closed ranks over Mr. Trump’s designs on Greenland and Russia’s invasion of Ukraine, has been hesitant. France called the strikes a violation of international law, but the European Union settled for urging restraint. Russia and China have condemned the attack. Moscow, in any case, lost the moral right to question Washington when it invaded Ukraine. India called for respect for sovereignty but did not distinguish the aggressor from the victim. It lacked the gumption to condemn an attack on a fellow founder of the Non-Aligned Movement. The failure of countries in the Global North and South to take a strong, principled position has allowed the U.S. to act as a rogue power, violating international norms and upending the global trading order. Former UN Secretary-General António Guterres has said the “force of law must prevail over the law of force”. International law was built painstakingly, after wars and humanitarian disasters. If the Global South does not stand in unison against this 21st-century neo-imperialism, powerful governments will be emboldened to break it at will. This is not Cuba’s problem alone.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/confront-the-bully-on-the-us-attack-on-cuba/article71880508.ece)
+
+---
+
+### Deadly slide: On the avalanches in Kashmir
+*The Hindu · Editorial*
+
+From around December 21, 2026, when the Kashmir Valley’s harshest winter period began, Jammu & Kashmir (J&K) and Ladakh have received exceptional levels of rain and snow. Over two dozen avalanches have already swept through several high-altitude zones. The avalanche in the Tulail valley in Gurez probably occurred on December 27 but came to light only on new year’s eve because foregoing storms had severed communications links and road routes. Seventy-two people were killed and another 10 are still missing. Another avalanche struck in Pahalgam on January 1 even as personnel searched for a worker missing since one on December 27, with casualties yet to be confirmed. Prior to December 31, snow avalanches had killed 11 people in the Gurez area alone. According to the India Meteorological Department (IMD), Gurez had received 302 cm of fresh snow between December 25 and 28. Snow being deposited in such a rush increases the risk of avalanches by loading the underlying snowpack faster than it can consolidate. The region has a history of lethal avalanches. The cause of the precipitation is a series of western disturbances laden with more moisture drawn from the Arabian Sea than usual, possibly compounded by El Niño. The IMD has also said a cyclonic circulation over north Pakistan and parts of J&K helped prolong the precipitation.
+
+Avalanches can strike within seconds, while consolidation of the ice mass at rest rapidly decreases survival chances. Climate change is altering rain and snow schedules. Acting before is thus more valuable than acting after, rendering early-warning systems indispensable. However, as of March 2025, the Defence Geoinformatics Research Establishment operated around 72 snow meteorological observatories and 45 automatic weather stations across the Himalaya — meagre coverage by area. Complementing the SACHET portal for targeted warnings, authorities should enforce protocols that combine forecasts with hazard maps to, say, preemptively evacuate a settlement if the local avalanche risk exceeds a threshold. Local administrative units could also circulate ‘rules of thumb’: for individuals to immediately perform certain actions, in the event of an alarm. A Parliamentary Standing Committee on Home Affairs report had warned in August that last-mile connectivity vis-à-vis early warnings sported major gaps in Bandipora, Kupwara, and Kishtwar. Finally, while India launched a nationwide cell broadcast system in May 2026, the events in Gurez demonstrate that this still requires infrastructure to survive disasters — as well as infrastructure that will not increase disaster risk or exacerbate their consequences, a fact the government has been reluctant to countenance vis-à-vis the Indian Himalaya.
+
+[Read full article](https://www.thehindu.com/opinion/editorial/deadly-slide-on-the-avalanches-in-kashmir/article71880531.ece)
+
+---
+
+### Composure and calculation, China’s posture in 2027
+*The Hindu · Opinion*
+
+As 2027 begins, China’s mood is harder to read. In late 2024, Chinese interlocutors in Track 2 dialogues voiced anxiety, bordering on paranoia, about American containment and economic difficulties. By mid-2025, after Beijing stood firm against Donald Trump’s tariffs and made him blink, confidence verged on hubris. Neither is much in evidence now. Instead, there is studied composure.
+
+Anxiety has eased as pressure has receded. Mr. Trump and Xi Jinping met four times in 2026, and Washington accepted China’s formula of a “constructive China-U.S. relationship of strategic stability”, amid the Iran war. Hubris, too, has subsided. With the great-power balance shifting its way, Beijing sees little point in gloating; composure contrasts favourably with an erratic Washington.
+
+Chinese strategists call this a “strategic stalemate”, borrowing from Mao Zedong’s On Protracted War. For Mao, stalemate was not peace but a prolonged middle stage in which the weaker side builds strength and the balance shifts. “Constructive strategic stability” is the diplomatic face of that stalemate.
+
+Mr. Xi’s authority faces no visible challenge, yet his purge of the People’s Liberation Army (PLA) continues. The Fifth Plenum in October expelled 33 Central Committee members, including Zhang Youxia, an old Xi associate. The Central Military Commission is down to two members from seven in 2022.
+
+The purge exposes a contradiction: Mr. Xi wants a professional military capable of winning wars, while demanding absolute personal loyalty. Fear breeds silence and acquiescence, particularly dangerous in the nuclear domain. China, with warheads in the 600s and growing, is moving towards “early warning counterstrike”, which leaves only minutes for decision, with launch authority effectively in Mr. Xi’s hands.
+
+[Read full article](https://www.thehindu.com/opinion/lead/composure-and-calculation-chinas-posture-in-2027/article71881039.ece)
+
+---
+
+### DC Edit | Gurez Tragedy Demands Action
+*Deccan Chronicle · Editorial*
+
+The devastating avalanche in Gurez, which has claimed dozens of precious lives and left several people missing, is more than a natural calamity. It is a painful indictment of the persistent shortcomings in disaster preparedness, emergency communication and rescue infrastructure in Jammu and Kashmir’s remote mountainous regions.
+
+The tragedy at Gund Gul Sheikh in Tulail valley has exposed an alarming reality: even in an era of technological advancement, entire settlements can remain isolated for days, with their cries for help unheard. Reports that information about the catastrophe reached authorities only after a resident trekked through deep snow to access mobile connectivity raise deeply disturbing questions.
+
+The Indian Army, Air Force, police, disaster response agencies and local volunteers deserve appreciation for their extraordinary rescue efforts under exceptionally challenging conditions. However, courage and commitment during emergencies cannot substitute for institutional preparedness.
+
+The fundamental question is whether adequate preventive measures existed before disaster struck. Successive avalanches, exceptionally heavy snowfall and official warnings should have triggered heightened vigilance, precautionary evacuations and advance deployment of emergency resources.
+
+Equally concerning is the reported delay in forest clearance for proposed protective infrastructure. The ordered investigation must establish facts, identify administrative lapses and ensure accountability wherever negligence is established.
+
+Political accusations cannot bring back lost lives. What Jammu and Kashmir urgently needs is an independent, transparent assessment of communication failures, evacuation planning, rescue delays and preventive infrastructure.
+
+Scientific avalanche-risk mapping, satellite-based emergency communication, permanent winter rescue facilities and properly equipped local response teams must become indispensable elements of disaster management. Vulnerable settlements facing recurring threats should be offered voluntary rehabilitation, with adequate housing, livelihood protection and community consent.
+
+Financial compensation is necessary, but it cannot replace loved ones or guarantee future safety. The cancellation of New Year celebrations across Kashmir appropriately reflects collective grief. Yet meaningful solidarity must extend beyond symbolic gestures.
+
+The greatest tribute to those who perished would be a decisive transition from reactive disaster relief to proactive prevention. For Kashmir’s mountain communities, geographical isolation must never mean abandonment. Their right to safety, connectivity and timely assistance is fundamental. Gurez must become a turning point in disaster governance, not another forgotten chapter of preventable human suffering.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-gurez-tragedy-demands-action-2019294)
+
+---
+
+### DC Edit | India’s Triple Threat: Debt, Cyberattacks and AI Stress
+*Deccan Chronicle · Editorial*
+
+India enters 2027 with a relatively strong economy, a well-capitalised banking system and healthy corporate balance sheets. It has free trade deals with 18 economies worth over $60 trillion. It aims for $1-trillion worth exports by the end of the current financial year. Yet, beneath these reassuring macroeconomic indicators, vulnerabilities are building that could undermine financial stability.
+
+According to two reports released by the Reserve Bank of India recently, the country faces three major challenges — growing household indebtedness, increasing cyber threats and the financial interconnectedness arising from the global artificial intelligence investment boom. Though they seem unrelated, these risks reflect the growing complexity of an economy, which is dependent on credit, technology and global capital.
+
+Household debt stood at 45.9 per cent of India’s gross domestic product in March 2026. While this remains relatively modest compared with several advanced economies, the composition of borrowing is a cause for concern. Nearly 59 per cent of new unsecured consumption loans went to borrowers who already had three or more loans. The proportion rose to 72.1 per cent in the case of personal loans of up to Rs 50,000.
+
+Borrowing to acquire productive assets is fundamentally different from borrowing to sustain consumption. While the former can generate wealth or future income, the latter creates repayment obligations without a corresponding increase in assets. The proliferation of digital lending platforms, instant credit facilities and attractive instalment schemes has made borrowing easier, but it has also lowered the psychological barriers to indebtedness.
+
+With inflationary pressures mounting, interest rates rising, salaries stagnating, job opportunities getting fewer, financially stretched households could face increasing repayment difficulties. India’s policymakers must recognise that consumption financed through excessive borrowing cannot be a sustainable engine of economic growth. Growth in disposable incomes, rather than the expansion of household credit alone, must fuel domestic demand.
+
+The second major challenge is cybersecurity. India’s rapid digitalisation of financial services has brought enormous benefits, but it has also expanded the economy’s exposure to cyber threats. Artificial intelligence is making fraudulent activities more sophisticated, scalable and difficult to detect. Recent disruptions in digital banking services underscore the extent to which everyday economic activity depends on the uninterrupted functioning of technological infrastructure.
+
+The third challenge emanates from the extraordinary global investment boom in artificial intelligence. Technology companies, financial institutions, private equity funds and infrastructure developers are committing enormous resources to AI-related ventures. The growing interconnectedness of these investments through equity holdings, debt financing and commercial arrangements creates channels through which financial distress could spread.
+
+India cannot remain insulated from a major correction in global AI investments. Its technology services industry, global capability centres, capital markets and employment prospects are increasingly linked to the fortunes of the international technology sector. A sharp reversal in investment sentiment could transmit economic stress through multiple channels.
+
+Though the RBI’s warnings could not be interpreted as predictions of an imminent crisis, the government should take required policy measures to prevent these issues from turning into crises. India must show the world that it has wisdom to manage the economy not only in favourable conditions, but also when faced with adverse situations.
+
+[Read full article](https://www.deccanchronicle.com/opinion/dc-comment/dc-edit-indias-triple-threat-debt-cyberattacks-and-ai-stress-2019288)
+
+---
+
+### Drought relief fails to meet reality
+*Deccan Herald · Editorial*
+
+The Centre has sanctioned drought relief for Karnataka after prolonged inaction, but the assistance of Rs 3,957.83 crore remains grossly inadequate. Worse, the figure is misleading. After deducting Rs 1,195.55 crore already available under the State Disaster Response Fund (SDRF), the net assistance from the National Disaster Response Fund (NDRF) is just Rs 2,762.27 crore, barely 12% of Karnataka’s demand of Rs 22,400.58 crore. The SDRF is an annual fund to which the Centre and the state contribute. New Delhi took over 100 days to act on the state’s memorandum, despite repeated appeals by Chief Minister D K Shivakumar, who pointed out that a central team had assessed the damage in October and submitted its report. That repeated appeals were necessary in the face of a humanitarian crisis reflects poorly on the Union government. Deputy Chief Minister G Parameshwara has described the calculation as financial juggling at the cost of distressed farmers. The opposition Bharatiya Janata Party (BJP)’s response is equally disappointing. Its MPs failed to exert pressure on their government at the Centre, and its leaders have instead welcomed the meagre allocation. BJP leaders had earlier expressed reluctance to join the proposed all-party delegation led by the Chief Minister to seek the Prime Minister’s intervention.
+
+The scale of the crisis makes the allocation even more disappointing. As many as 226 of Karnataka’s 240 taluks have been declared drought-affected, with crops damaged across 57.93 lakh hectares and estimated losses of Rs 62,481.88 crore. The northeast monsoon brought a 46% rainfall deficit, rising to 86% in North interior Karnataka. With groundwater sources drying up, the crisis threatens drinking water supplies, livestock, and rural livelihoods. The prolonged wait for assistance has compounded the suffering of farmers already struggling with crop failures and uncertainty. The state has disbursed Rs 2,125.95 crore from its resources to 42.51 lakh farmers, amounting to barely Rs 5,000 each.
+
+This is not the first time that Karnataka has faced a similar situation. In 2024, it approached the Supreme Court after the Centre failed to release drought relief. A portion of the assistance sought was sanctioned following the Court’s intervention. Such failures undermine cooperative federalism, which demands partnership between the Centre and states. Disaster relief is not a discretionary political favour. The Union government must reverse the SDRF adjustment, explain its assessment transparently, and provide assistance commensurate with the losses. When farmers face ruin, and communities struggle for water, humanity must prevail over politics.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/drought-relief-fails-to-meet-reality-4274789)
+
+---
+
+### The doctrine of imperial aggression
+*Deccan Herald · Editorial*
+
+The United States’ airstrike in Cuba earlier this week was the third American military action against a sovereign country in the past year, ordered by Donald Trump, who has claimed to be the ‘President of Peace’. The attack is the biggest US military action against Cuba since the Bay of Pigs invasion in 1961. American forces raided Venezuela on January 3, 2026, and captured President Nicolas Maduro, followed by a joint operation with Israel against Iran on February 28. Trump claimed US forces carried out “precision strikes” on a shipyard in Havana, where Cuba was “covertly building, developing, and testing” weapons that could threaten his country. He has since invoked a Cold War-era law targeting Communism to investigate individuals and organisations maintaining links with the Cuban regime. Secretary of State Marco Rubio has called for a “free” Cuba. The claims echo those made by President George Bush regarding regime change in Iraq and those used to justify US aggression against other countries.
+
+The attack is illegal as it has no congressional approval and is a violation of international laws. Trump may have decided to launch the attack before the Democrats take control of Congress. He has said that he is constrained only by his “own morality”. Trump has been threatening Cuba for many months, undeterred by warnings even from his own party. He had already ordered the stoppage of Venezuelan oil supplies to Cuba and imposed a trade embargo. A humanitarian crisis is emerging in Cuba, severely impacting the economy and people's lives. The 'Donroe Doctrine', which seeks to enforce US dominance in the Western hemisphere, is in operation.
+
+Four of the five veto-wielding permanent members of the United Nations Security Council (UNSC) have condemned or expressed reservations about the US action. António Guterres, former United Nations Secretary-General, said the attack violated international law and was “a dangerous escalation”. But neither the UN nor the international community is in a position to stop Trump in his tracks. His attacks on other countries and disregard for laws risk leading to a collapse of the rules-based global order, which even otherwise is under threat. No country will now need a reason other than self-interest to attack another and subjugate it. Such aggressors are also likely to find support. Notably, India has not condemned the US action, even though the country has long-standing friendly ties with Cuba.
+
+[Read full article](https://www.deccanherald.com/opinion/editorial/the-doctrine-of-imperial-aggression-4274790)
+
+---
+
+### A coffee story, in seven seeds blessed by a Sufi saint
+*Deccan Herald · Opinion*
+
+It happened over my first coffee of the day at a café in GK-2, Delhi. One sip of my Americano, and the coffee houses of mid-to-late 1970s’ Patna, Delhi, and Lucknow came streaming back. With the next came a jumble of coffee history that I had shared with a friend at another café a couple of days earlier, drawn from my explorations of the drink’s mystic past in Coorg and the Baba Budan hills of Chikkamagaluru.
+
+Then I looked around. Young Gen Z professionals, no doubt gifted in all things digital, sat gazing into laptops, nursing their drinks, neither talking nor listening. Could they imagine us spending four hours over a 30-paise cup, shouting about Marx, Nehru, Vietnam, and the price of dosa? Same beverage, different century: a longer menu, a new vocabulary of Arabicas and Robustas, and a much heftier bill.
+
+How did we get here? Where did the heat of argument and the warmth of company go? Somewhere along the way, the coffee house lost its “house” and became a café.
+
+Coffee’s story in India begins, as the best Indian stories do, with a legend and some doubtful footnotes. Yemen guarded its treasure jealously: beans left the country only roasted or baked, so that nobody could grow them elsewhere. Then, around 1670, a pilgrim named Baba Budan arrived. He slipped out of Mocha with seven live seeds, strapped, one telling insists, to his stomach, and planted them in the hills of Chikkamagaluru.
+
+Who was he really? As misty as his hills. But Baba Budan Giri still grows fine coffee, and Hindus and Muslims alike still revere the shrine. Sadly, not everyone likes this blend. Some fundamentalist political groups, happy enough to share the hills’ coffee, seem less keen to share the shrine, and their campaign to claim it as exclusively of one religious group has repeatedly stirred communal tension. Recent reports said communal tension around Datta Jayanti events barred tourists from the hill range.
+
+Coffee’s first devoted fans were mystics. One account credits Ali ibn Umar al-Shadhili, the patron saint of Mocha in the 15th century, with first brewing it. The first caffeinated all-nighters, then, were devotional. Today’s are about deadlines, but the principle holds.
+
+For generations, the saint’s plants remained something of a hill curiosity. Then, business arrived. Large plantations appeared from about 1830 in the Baba Budan hills and Wayanad, and under British rule, coffee marched across the Nilgiris and Shevaroys. It seemed unstoppable until leaf rust, detected by 1869, ravaged estates, and in many places, tea moved in.
+
+There is a bitterness here that no sugar can hide. Contractors toured villages recruiting destitute families, and many workers were indentured. Nor is this entirely history. Worker groups and journalists report that in Kodagu, mostly Dalit and Adivasi labourers, now joined by migrants from Assam and Bihar, still live in cramped estate “line houses”.
+
+In 1935, the government set up a Coffee Cess Committee to counter Kenyan competition in Britain and, brightly, to get Indians drinking the stuff. The first Coffee House opened in Bombay in 1936, and there were 14 by 1939. The Coffee Board, which took charge in 1942, had nearly 50 by the end of the decade.
+
+Then the plot thickened. In 1946, Calicut’s workers declared that “Coffee House labourers are also human beings.” When the Board moved to close or sell outlets in the 1950s, they struck, sat in, and, in 1957, went on hunger strike. They won.
+
+The waiters now ran the Indian Coffee House as cooperatives, jointly owning the business, sharing its profits, and earning a pension. Starting with ten locations and federating nationally in 1960, the network is said to have grown to about 400 outlets under 13 societies.
+
+What they brewed was India’s finest adda machine. At Connaught Place, politicians, poets, and journalists had their tables, and nobody was shown the door when the cup ran dry. That branch was demolished during the Emergency in 1976, politically, its regulars insisted. The revolution had a blind spot, too: the cooperative barred women until 2019.
+
+The 1990s brought liberalisation and a new idea. Café Coffee Day opened on Bangalore’s Brigade Road in 1996. Barista followed in 2000, then Costa, and in 2012, Starbucks landed in Mumbai with Tata as its partner. History enjoyed a quiet joke here: Tata’s coffee business has roots in colonial-era estates, which now help supply a global chain.
+
+Next came the third wave, with its single-origin beans and small-batch roasting. Blue Tokai began in Delhi in 2013, and Third Wave in Bengaluru in 2016, and investors soon poured in millions. Our tongues acquired an Italian accent. Latte, macchiato, and cappuccino are now ordered with great confidence, if not always with accuracy.
+
+The old coffee house drew regulars who came to argue; the new café courts people who come to work, meet briefly, or simply consume. Rent rules the table, and a chain must earn from every hour of it in a way the old cooperative rarely seemed to. Filter coffee has made room for espresso, and “just coffee” has become coffee with a backstory.
+
+The loss is real. Few cafés today keep a poets’ table or nurture a conspiracy against the government. But so is the gain: India has a lively new coffee culture, and some roasters work directly with its growers. Baba Budan would probably be amused. His seven seeds grew into a plantation economy, a state marketing scheme, a workers’ revolt, and a venture-funded industry. Yet the oldest habit survives. People still gather over a hot cup to stay awake and to talk. Or at least to stay awake, with very good Wi-Fi.
+
+And I listen to the famous Manna Dey’s Bangla song ‘Coffee Houser sei addata aaj aar nei’ (Those hangouts at the Coffee House are no more today).
+
+The author writes on social development and the environment.
+
+Disclaimer: The views expressed above are the author's own. They do not necessarily reflect the views of DH.
+
+[Read full article](https://www.deccanherald.com/opinion/a-coffee-story-in-seven-seeds-blessed-by-a-sufi-saint-4274807)
+
+---
 
 ## 1 January 2027
 
@@ -89,6 +251,85 @@ The RBI’s decision to mandate cybersecurity stress tests is, therefore, timely
 
 ---
 
+### Boogoo Strikes Back! How A Lifelong Sceptic Gulped Digital Snake Oil
+*Deccan Chronicle · Opinion*
+
+“Source for the booze
+
+— From The Proverbs of Aesop Goal
+
+Here, gentle reader, is an admission of which I should be thoroughly ashamed. I was scammed — and it happened as a consequence of my suspending my cynical or sceptical rejection of irrational or illogical views.
+
+These include a disbelief that God carves instructions or commandments in stone, that he impregnates virgins or dictates books. They also include a complete trust in the number thirteen, in a disbelief that crossed fingers will bring about a desired result, that knocking on wood only hurts one’s knuckles, that despite what grandmother insisted, leaving scissors open has no consequences… and so on.
+
+My super-rational outlook includes the fact that the constellations, which are imaginary human constructs of patterns
+
+and figures made by stars, which in turn are nucleating explosions of gases in space, don’t have any influence on the lives and fates of human beings.
+
+(OK, I’m an Aquarius, and now and then turn to the horoscope columns of newspapers — but of course I forget the predictions a minute after reading them — fd. Hypocrite lecteur — Ed.)
+
+So, to the admission:
+
+Leafing through messages on my mobile phone, I
+
+came across a persuasive
+
+advertisement for a biotic cure for stomach upsets. I watched the video which used some scientific testimony from a gut specialist doctor to say that the commonly diagnosed causes of stomach upsets, indigestion, constipation, etc., are all mistaken. This specialist doctor then
+
+recommended a cure he had discovered for all stomach and intestinal irregularities or ailments. He went on, assisted by the testimony of several characters, to say his formulated remedy was selling out and he was offering the pills at half price. The video went on to urge the viewer to press the button below and order a container of thirty pills.
+
+Discomfort is the mother of desperation and the grandmother of foolishness?
+
+checkout tab and ordered the pills. I paid through Pay Pal which uses my debit card’s details.
+
+The company that sells them, kept me informed through texts about the progress of my ‘package’. And then the pills arrived.
+
+I took one every day as prescribed. They had absolutely no effect on any stomach condition (these were not severe enough for me to go to my GP, so I just relied on this purportedly miraculous remedy) Nothing.
+
+Then I received a text from the company that sold me the pills asking me for my comments — they didn’t ask if I was cured. I replied, saying the pills had done absolutely nothing for me. A prompt text arrived telling me to stop taking the pills and their medical team would be in touch. The text also said that if I was suffering from any symptoms, I should immediately consult my doctor.
+
+Were they being cautious?
+
+Did they believe their ‘natural remedy’
+
+could have harmful side effects?
+
+In a couple of days, checking my phone banking account, I saw that the same company had, through PayPal, taken £30 out of my account. That was puzzling. I hadn’t asked them for any further snake oil remedy?
+
+I could only deduce that their “medical team” who was supposed to get in touch with me, had presumed to order these different health pills on my
+
+without asking for my intentions or consent. Scam or what???
+
+I reported the transaction as fraudulent to my bank. They said the payment of that sum was in a ‘pending list’ and they couldn’t do anything to retrieve the money until it had been withdrawn from my account. And yet the account
+
+showed a £30 deficit.
+
+At dinner at my daughter’s, I told her and the assembled guests the whole story.
+
+My daughter looked absolutely incredulous.
+
+“Dad, you didn’t go and buy snake oil. YOU??”
+
+Only she didn’t use the phrase ‘snake oil’! She used the word she, and the rest of the family, have picked up from me to refer to any superstitious or rationally suspect thing or practice.
+
+“Since when did you start believing in boogoo?”
+
+Yes, that was the word.
+
+my childhood scepticism,
+
+I regularly observed a street conman with an elaborately coated and decked-out bull, walking the pavements of Poona and gathering a crowd around him by announcing he was going to display his bull’s magic. When the crowd was sufficiently thick, he would point to some individual in the crowd, let’s say a young girl in her twenties, and he would ask the bull in how many months would her marriage take place. The bull would scrape its front foot six times and the madari would tell the crowd and the girl that it was predicted that she would be happily betrothed in six months
+
+The fellow would then target another individual with questions that the bull would indicate answers for.
+
+His young girl assistant would pass the begging bowl around and the madari would strike the string of a bow on the drum hanging from his shoulder and make the sound of “boogoo boogoo boogoo booo…”
+
+I used the word to describe any garbage of that ...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/boogoo-strikes-back-how-a-lifelong-sceptic-gulped-digital-snake-oil-2019271)
+
+---
+
 ### Manipur: A Fragile Lull Ahead Of Election Storm?
 *Deccan Chronicle · Opinion*
 
@@ -126,6 +367,45 @@ Pursuing optimal regulation requires a systematic mechanism to distinguish unnec
 While DEEP addresses regulatory barriers to growth,...
 
 [Read full article](https://www.deccanchronicle.com/opinion/columnists/modis-g20-vision-of-human-centric-growth-advocates-optimal-regulation-2019041)
+
+---
+
+### Silt To Steel: The Unlikely Triumph Of Kolkata Metro
+*Deccan Chronicle · Opinion*
+
+As the curtain falls on 2026 in Calcutta, it is worth reflecting that not only does the city boast South Asia’s very first rapid transit system, but that any such innovation was brusquely ruled out in the 1920s when first mooted by India’s British rulers. Not only is the Jai Hind metro station India’s largest despite the anarchic beginnings that Rudyard Kipling, the bard of empire lamented, it is one of the largest in Asia, catering to 300 daily trains carrying more than 8,00,000 passengers.
+
+Today, Calcutta’s Underground is not just a municipal convenience. It’s a vital link in the network of roads, air routes, shipping channels and sea lanes that make Calcutta an integral feature of east-west communications. That is surely something for a city that must be the only one in the world that betrays no trace of zoning in its lineage. Calcutta even took pride in the anarchic beginnings that Kipling, the city’s bard, regretted in a well-known poem,
+
+“as the fungus sprouts chaotic from its bed,
+
+Chance-directed, chance-erected, laid and built
+
+That anarchic spirit flourishes still.
+
+Anyone can build anything anywhere in Calcutta. Even if road and building restrictions do happen to exist on paper, they are seldom enforced.
+
+Near the area I live in used to be a trim and well-laid out precinct of modest bungalows until sharp-eyed entrepreneurs discovered that the lawns and flowerbeds surrounding the houses could be worth their weight in gold. The gardens soon went. The bungalows transformed themselves into high rise blocks. All semblance of playing fields vanished, and the classrooms reverberated to the monotonous echo of lessons learnt by rote for classes held in shifts.
+
+The metro project was originally planned in the 1920s but the French engineers that the visionary Dr Bidhan Chandra Roy, chief minister of the state of West Bengal of which the city of Calcutta (now Kolkata) is the administrative headquarters, feared that there was too much subsoil water for an underground transit system to operate safely. The committee set up by an English officer called W.E. Crum during an Imperial Legislative Council session in Shimla made one of the earliest proposals for a metro railway in Calcutta, including a tunnel under the Hooghly River, costing about Rs 36.4 crore (about £3.5 million) but did not move forward due to funding hurdles. It was shelved by 1923.
+
+Another British engineer, a man named Harley Dalrymple-Hay, proposed a similar East-West Tube Railway in 1921 but this, too, remained unrealised. Underground construction only began decades later — opening its first stretch in 1984 — before the East-West corridor finally linked Kolkata and Howrah beneath the Hooghly.
+
+The original estimated construction costs were £3,526,154, about Rs 36.4 crore
+
+based on current exchange rates, and the proposed deadline was 1925-1926. The proposed line was planned to extend to 10.4 km (6.5 mi) in length, and ambitiously connect with both the East Bengal Railway in Bagmari and East Indian Railway in Benaras Road. In the event, it took nearly 23 years to completely construct the 17 km (11 mi) underground railway.
+
+But it was a truly international effort with consultants from the Soviet Union, and technological inputs provided by M/s NIKEX Hungarian Co., Budapest, as well as reflecting the political nuances of Jyoti Basu’s Left Front regime in Calcutta and the Centre’s more staid pro-CPI thinking. Despite all the hurdles, services began on 24 October 1984, with the commissioning of a partial commercial service covering a distance of 3.4 km with five stations served between Esplanade and Bhowanipur.
+
+The first metro was driven by Tapan Kumar Nath and Sanjoy Kumar Sil. The service was quickly followed by commuter services on another 2.15 km (1.34 mi) stretch in the north between Dum Dum and Belgachhia on November 12, 1984. The commuter service was extended to Tollygunge on 29 April 1986, covering a further distance of 4.24 km (2.63 mi), making the service available over a distance of 9.79 km (6.08 mi) and covering 11 stations.
+
+After more than eight years, the 1.62 km (1.01 mi) Belgachhia–Shyambazaar section, along with the Dum Dum-Belgachhia stretch, was opened on 13 August 1994. Another 0.71 km (0.44 mi) stretch from Esplanade to Chandni Chowk was commissioned shortly afterward, on 2 October 1994. The Shyambazaar-Shobhabazar-Girish Park (1.93 km [1.20 mi]) and Chandni Chowk–Central (0.60 km [0.37 mi]) sections were opened on 19 February 1995. Services on the entire stretch of the Metro were introduced from 27 September 1995 by bridging the 1.80 km (1.12 mi) gap with Mahatma Gandhi Road metro station in the middle.
+
+In 1999–2000, the extension of Blue Line along an elevated corridor from Tollygunge to New Garia, with six stations, was sanctioned at a cost of Rs
+
+907 crore. The section was constructed and opened in two phases, in 2009 2010. In the north, the line was extended till Noapara from Dum Dum on 10...
+
+[Read full article](https://www.deccanchronicle.com/opinion/columnists/silt-to-steel-the-unlikely-triumph-of-kolkata-metro-2019254)
 
 ---
 
@@ -22102,179 +22382,6 @@ India's Parliament spent its monsoon session debating how many members the Lok S
 THE THIRD EYE | Author of The Gated Republic, Aadhaar: A Biometric History of India’s 12 Digit Revolution, and Accidental India
 
 [Read full article](https://www.newindianexpress.com/opinion/columns/shankkar-aiyar/2026/Oct/03/ai-reads-the-pink-slip-politicians-dont)
-
----
-
-## 3 October 2026
-
-### Obstacle race: On Special Intensive Revision exercise
-*The Hindu · Editorial*
-
-On Gandhiji’s birth anniversary, many Opposition parties, student groups and other citizens took to the streets in Delhi, Mumbai and elsewhere demanding the resignation of Chief Election Commissioner (CEC) Gyanesh Kumar. Their grievance was that Mr. Kumar has presided over a Special Intensive Revision (SIR) exercise meant to “clean” the electoral rolls, but in practice has become an exercise in the serial disenfranchisement of lakhs of Indian citizens. The BJP-led Union and State governments reacted predictably, refusing permission for the protest and imposing prohibitory orders. In Delhi, the government shut down the Internet in the Jantar Mantar area, closed 11 Metro stations and detained over 700 protesters. In Mumbai, the police denied permission for the gathering at Shivaji Park, but the protesters turned up anyway. The reason for the anger is plain. Emboldened by a deferential Supreme Court verdict upholding the SIR’s constitutional validity, the Election Commission of India (ECI) has taken the flawed method that it first adopted in Bihar, added a new exclusion criterion called “logical discrepancies” that it first implemented in West Bengal, and extended it from State to Union Territory (UT). The enumeration process puts the onus on electors to prove their eligibility, with many deleted first and verified later. Getting back onto the rolls after being struck off the draft is onerous, while dubious mass requests for deletion are easy to file and quick to process. Nearly 13.4 crore electors have been removed from the draft rolls across 30 States and UTs — about 14% of the electorate before the revision. Each phase has deleted more than the last: 8.3% in Bihar, 12.9% across the 12 States and UTs of Phase 2, and 17% in Phase 3.
-
-The ECI has said that deleted electors can return during the claims phase, but only as fresh applicants provided they find that they have been struck off. The ECI’s own members objected to the plainly illegal changes to procedure. Form 6 was altered without any amendment to the rules, asking applicants whether they, or their parents or grandparents, appeared on the roll of the last SIR. In West Bengal, 16.1 lakh requests were filed to remove electors whom judicial officers had already cleared. A centralised roll database in New Delhi helped make this possible. The ECI has now asked BLOs to restore deleted voters to the rolls; it is an implicit admission that the process disenfranchised many. The semi-corrective steps do not absolve the two Election Commissioners. As majority in the ECI, Sukhbir Singh Sandhu and Vivek Joshi could have overruled the CEC. The exercise, as it is being carried out now, is an obstacle not only to universal adult franchise but also to electoral democracy itself.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/obstacle-race-on-special-intensive-revision-exercise/article71537443.ece)
-
----
-
-### Rescue act: On tiger reintroduction in West Bengal’s Buxa
-*The Hindu · Editorial*
-
-The first tiger to be reintroduced in West Bengal represents a triumph of bureaucracy, not ecology. After the National Tiger Conservation Authority found no tigers in the Buxa, Dampa, and Palamau reserves by 2018, it mooted a programme with the Bengal Forest Department and the Wildlife Institute of India that has culminated with a royal Bengal tigress caught in Bihar to be released in Buxa. She is the first of seven to be relocated over two years. Buxa is dotted with settlements and surrounded by revenue villages and tea estates. The region already hosts an elephant population routinely threatened by a railway line, with the railways also planning to restore a route to Jainti. Commercial traffic on the Bhutan-West Bengal road through Buxa is another problem. Estates are also notorious for fragmenting the landscape, including migration corridors. The area’s forests have turned into dense woodland with a closed canopy, stifling the growth of grasses and causing herbivore populations to dwindle. The density of chitals, tigers’ prey, is dismal; goats, macaques and cattle have become more common in tiger diets in place of their preferred ungulates. Since 2018, the collaboration has reintroduced chitals; artificially opened some canopies to help revive grasslands; and relocated villagers from the reserve’s core to mitigate human-wildlife conflicts. This last measure is, however, also a window into the cynical character of the reintroduction programme.
-
-From 1973, India followed preventive conservation practices that protected source populations and their habitats, and maintained prey bases and corridors. Buxa, however, belongs to a more recent, more reactive tradition that also includes Sariska and Panna, where authorities intervened only after tiger populations crashed. A reintroduction programme showcases technical capabilities but is also more expensive and heavy-handed, and reflects Project Tiger’s problematic belief that the core habitat needs to be inviolate — one the state machinery has used to override the rights of Adivasis and forest-dwelling communities and disrupt incomes from ecotourism. The reserve is also part of an international wildlife corridor contiguous with Phibsoo in Bhutan, to the north, and Manas in Assam to the east. If these forests offer higher prey density or fewer disturbances, the tigers may disperse. Success at Buxa means introduced tigers establish territories and produce cubs, which survive and breed, with natural immigration maintaining genetic diversity. But success should also be an advance, rather than a rescue, and entails monitoring ecological deterioration such that the state does not wait for tigers to vanish to act and involving communities in and around Buxa in decisions about preventing conflicts and protecting livelihoods.
-
-[Read full article](https://www.thehindu.com/opinion/editorial/rescue-act-on-tiger-reintroduction-in-west-bengals-buxa/article71537248.ece)
-
----
-
-### A Court divided by its own architecture
-*The Hindu · Opinion*
-
-On September 23, a two-judge Bench of the Supreme Court of India, comprising Justices Dipankar Datta and Satish Chandra Sharma, delivered a split verdict on a set of petitions which assailed the validity of the Chief Election Commissioner and other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023. Remarkably, the judges were divided not on the merits of the challenge, but on whether a Bench of two was competent to decide the matter at all.
-
-Petitioner challenging CEC, ECI appointments law moves curative plea in Supreme CourtAn appointment frameworkThe statute, which was enacted in December 2023, provides that the Chief Election Commissioner and the Election Commissioners shall be appointed on the recommendation of a selection committee comprising the Prime Minister, the Leader of the Opposition in the Lok Sabha, and a Union Cabinet Minister nominated by the Prime Minister. This law replaced an interim arrangement that a Constitution Bench of five judges had put in place in Anoop Baranwal vs Union of India (2023). Under that arrangement, the Chief Justice of India (CJI) sat as the third member in place of a Minister.
-
-What does the law say about CEC’s removal? | ExplainedMidway through the hearings in the matter, which began in May, the Union government changed tack and argued that the case raised a substantial question of law as to the interpretation of the Constitution. It therefore claimed that the challenge, in terms of Article 145(3), ought to be heard by a Bench of at least five judges. Curiously, this plea was made even though it found no place in the Union’s counter-affidavit.
-
-While Justice Datta rejected the request, Justice Sharma accepted it. Ordinarily, a difference of opinion on a Bench of two is resolved by a Bench of three. But reasoning that a ruling on which of their opinions was correct would only delay matters further, both judges jointly placed the papers before the CJI asking him to consider constituting a Constitution Bench. The upshot is this: the petitioners, who came to court in early 2024, must now wait again.
-
-As Justice Datta rightly held, Article 145(3) merely prescribes that a case involving a substantial question of constitutional interpretation ought to be decided by a Bench comprising a minimum of five judges. It does not ask whether a case is important or whether a statute under challenge is new. As far back as in 1959, in State of Jammu and Kashmir vs Thakur Ganga Singh, the Court explained, albeit in a different context, what a question of constitutional interpretation entails. “The question of interpretation can arise only if two or more possible constructions are sought to be placed on a provision — one party suggesting one construction and the other a different one,” the Court had held. “But where the parties agree on the true interpretation of a provision or do not raise any question in respect thereof, it is not possible to hold that the case involves any question of law as to the interpretation of the Constitution.” A Bench of three judges later applied the same reasoning to Article 145(3) itself, in People’s Union for Civil Liberties vs Union of India (2003).
-
-A deeper institutional faultWhat, then, did Anoop Baranwal settle? Justices Datta and Sharma agreed that the committee the judgment had created was a stopgap, meant to last only until Parliament enacted a law. To that extent, the Union may well be right in claiming that the CJI’s place on the committee is by no means constitutionally entrenched. But the Constitution Bench also read Article 324 to require that appointments to the Election Commission be insulated from exclusive executive control. This was a clear declaration of law, binding on every court under Article 141. As Justice Datta held, whether a committee in which the executive holds two votes out of three meets that standard is merely a question of applying this settled rule to a new statute.
-
-Justice Sharma’s opinion adopted a different test. He held that since “there is no authoritative decision of this Court till date pronouncing upon the constitutional validity of the [2023] Act, the matter must be heard by a Constitution Bench of not less than five Judges.” But almost any challenge to a fresh statute would, in this sense, be the first of its kind. On such logic, Benches of two judges could not have decided Shreya Singhal vs Union of India (2015), which struck down Section 66A of the Information Technology Act or NALSA vs Union of India (2014), which affirmed the right of transgender persons to their self-identified gender. Each called for a searching analysis of the Constitution and its guarantees.
-
-Ultimately, though, a disagreement of this kind points to a deeper fault in the Court’s architecture.
-
-When the Court first sat, in January 1950, it had six judges (a sanctioned strength of eight judges). Article 145(3), with its minimum of five, assumed that the Court would, in the main, sit together to interpret the Constitution. Today the Court has a sanctioned strength of 38 judges. It functions largely in panels of two and spends most of its time on special leave petitions. A Constitution Bench is assembled only when the CJI can spare at least five judges from this daily churn. The result, as the scholar Nick Robinson has argued, is not one court but many, with each Bench speaking in its own voice.
-
-To be fair, the joint order signed by Justices Datta and Sharma recognises as much. Anoop Baranwal arose out of a petition instituted in 2015, was referred to a Constitution Bench in 2018, and was decided in 2023. The reference in State of Uttar Pradesh vs Jai Bir Singh, to decide what counts as an “industry”, lay dormant for 15 years from 2002, and took nine more to reach the nine-judge Bench that finally decided it. The judges themselves describe such delay as a source of “institutional embarrassment.”
-
-The need for clearer rulesDelay of this kind carries with it a corrosive consequence: it presents the Court with a fait accompli. Take the present challenge. By the time it is decided, Commissioners appointed under the law would have overseen multiple State elections and likely multiple general elections too. In their joint order, the judges ask the CJI to explore a permanent Constitution Bench to decide pure questions of constitutional law. The idea is far from new. The Law Commission, in its 229th report in 2009, proposed a Constitution Bench sitting in Delhi, with Benches in different regions of the country hearing ordinary appeals.
-
-A Bench of that form would need no constitutional amendment. The CJI, as the Master of the Roster, can create one tomorrow. But therein lies another difficulty. On a court of 38 judges, the power to decide who sits on which Bench is more than an administrative power. It can, and often does, shape outcomes. We might therefore ask ourselves whether such authority ought to be concentrated in a single office. For a permanent Bench to command confidence, it must be composed through a procedure that is transparent, settled in advance, and based on bright-line rules.
-
-There is, however, a further difficulty. India’s legal system is built on a supposed commitment to the principle of stare decisis, a promise to stand by things previously decided. Yet, there is little to suggest that the Court’s Benches, whatever their size, will consistently honour what earlier Benches have held. The present case shows as much. A Bench of two, albeit divided, has declined to apply a principle settled by a Bench of five, and has sent the case to a Constitution Bench simply because the statute under challenge is new.
-
-The Court, in its original conception, was seen as a guardian of the Constitution that would also hear appeals. Over time, though, it has become a forum that sits predominantly as a court of appeal rather than as a constitutional court. This inversion demands urgent correction. Otherwise, the gravest questions facing the republic will continue to be answered only once the answers have ceased to matter.
-
-Suhrith Parthasarathy is an advocate practising in the Madras High Court
-
-[Read full article](https://www.thehindu.com/opinion/lead/a-court-divided-by-its-own-architecture/article71537992.ece)
-
----
-
-### Manish Tewari |Kathmandu, Islamabad and a Decade of Silence
-*Deccan Chronicle · Opinion*
-
-A forum that cannot meet cannot fail, but it cannot succeed either. New Delhi has never been more present in the world’s councils, and never more absent from the only table its own neighbourhood has ever shared.As the last Brics motorcade cleared Bharat Mandapam on September 13, with the SCO summit a fortnight behind and the G20 ahead, one could be forgiven for asking an impertinent question. When did an India last sit at one table with all seven South Asian neighbours? It was November 27, 2014, in Kathmandu.
-
-Everything since has been a chronicle of the empty chair.The irony is sharp. The Prime Minister told the Brics leaders that the Global South sits in the front row of the world’s crises and the back row of its decisions, and that we must transform this “pyramid of privilege” into a “platform of partnership”. South Asia, a quarter of humanity, has no row at all. An estimate by The Peterson Institute for International Economics, based on GDP per capita, suggests, “The Global South represents 85 per cent of the world's population and nearly 39 per cent of global GDP.” Saarc has held no summit in 12 years, and its foreign ministers last met formally in March 2016.
-
-Door ke dhol suhavane lagte hain: distant drums sound sweet. The drum in the neighbourhood has been silent for a decade.Saarc was Bangladesh’s idea before it was anyone else’s, and its 1985 Charter made it, on paper, the most populous regional grouping on earth. On paper is where much of it has remained. Article III commits leaders to meet at least once a year. Article X requires unanimity at every level and excludes “bilateral and contentious issues”.
-
-India has roughly three-quarters of Saarc’s population and 75 to 80 per cent of its output.
-
-Unanimity, the price of admission, gave everyone a veto. The founders did not foresee that a veto held by everyone is a veto held by whoever is angriest. The forum was fragile long before it was paralysed: Eleven of its 18 summits were postponed, all of them before the terror attack on the administrative base of the 12th Infantry Brigade in Uri, Jammu & Kashmir, on September 18, 2016. Sri Lanka refused to host in the late 1980s until the Indian Peace Keeping Force (IPKF) withdrew; Maldives and Bhutan postponed due to infrastructure, financial, and political hurdles; and domestic instability across Pakistan, Bangladesh, and Nepal caused further disruptions.After the Uri terror attack, India told Nepal, the chair, that cross-border terrorism had made the Islamabad summit impossible, four other members followed within days, and Pakistan postponed it, promising new dates that never arrived. A summit cannot be held if one member opts out, and the agreements that matter need every signature. Uri was the Pakistan sponsored dastardly provocation. The charter supplied the lock.What survived was a shadow. Foreign ministers met informally at the General Assembly until 2021, when the question of who speaks for Kabul ended even that. Nepal has held the chair since 2014. Committees meet at joint-secretary level and dues are paid.New Delhi did what large powers do: it built around the forum. Within a month of Uri, India hosted the Bimstec Outreach Summit alongside the Brics summit in Goa. The Bay of Bengal grouping has five of Saarc’s eight members and not Pakistan.
-
-It cannot reach Kabul, Male or the Indus. Everyone found somewhere else to be. Nobody found a substitute.The neighbourhood has stopped waiting politely. Bangladesh, the forum’s author, has been its loudest mourner. Muhammad Yunus said in December he would have settled for a Saarc gathering “even if only for five minutes”.
-
-Tarique Rahman’s elected government calls revival a foreign policy objective and says Dhaka need not choose between Saarc and Bimstec.
-
-The Maldives President Mohamed Muizzu has twice called for revival, offering Male as mediator. New governments, battered economies and a tariff war have reminded small states that a bloc is their only bargaining chip.
-
-New Delhi’s reply is unchanged: Everyone in South Asia knows which country is stymying Saarc; it is Pakistan that refuses to abandon terror as an instrument of state policy. For Saarc to take off again it requires cooperation and that requires goodwill.
-
-India’s reply is accurate and is addressed to Islamabad. The people asking are in Dhaka and Male.Islamabad has begun shopping for alternatives. Pakistani, Chinese and Bangladeshi diplomats met in Kunming in June 2025, Pakistan has said regional groupings should not be “held hostage to anyone’s rigidity”, and Pakistani reporting describes an organisation, drawn up with Beijing, that could replace Saarc.
-
-Nature abhors a vacuum. Beijing in its current avatar is willing to fill it.The charter’s Article VII already allows action committees of the members concerned, the minus-X formula under which the willing proceed and the unwilling join later. India has utilised this mechanism: the Reserve Bank’s Saarc currency swaps have given the Maldives...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/manish-tewari-kathmandu-islamabad-and-a-decade-of-silence-1992846)
-
----
-
-### Shashi Warrier|The Silent Generation & the Grandparent App
-*Deccan Chronicle · Opinion*
-
-Raghavan showed up after a gap of nearly a month. When he did show up, he seemed downcast. “What’s up?” I asked, leading him into the drawing room to give him a bottle and a glass.“My father passed last month,” he replied. “He was nearly ninety, and his mind was going, but there’s still a gap in my life.”“Of course,” Prita said, bringing him a plate of his favourite samosas, fresh from the pot. “Condolences. Parents always leave a big hole in your life when they go, no matter how old and infirm they are, and how old and mature you are.”Raghavan was reaching for a tentative samosa when the doorbell rang, and, sure enough, it was Murthy and his nose. “Come in,” I said, “and help perk Raghavan up. Lost his father last month.”“Sure,” he said. Inside, he offered Raghavan his hand. “Sorry for your loss,” he said. He paused. Then, “What do you miss the most about him?”“A lot,” replied Raghavan, “but there’s one regret emerging.”“What?” asked Murthy.“That he didn’t get a chance to get close to my children,” replied Raghavan. “Unlike my kids, I spent plenty of time with my grandparents, not just the occasional holiday.”“What difference does that make?” asked Murthy.“You learn more about change,” replied Raghavan, “because your memory stretches back a generation beyond your parents. Another quarter century or even more.”“Give me an example,” said Murthy. “I don’t understand.”“Lots of things,” said Raghavan, his voiced tinged with nostalgia. “From my grandparents I know of times when all dairy was natural. When all we wore was cotton. When we didn’t have colourful clothes because we didn’t have synthetic dyes. When all paneer was from milk. When all honey was honey. When autoimmune diseases, heart disease, cancer, and obesity were all rare. When music was special.” Raghavan smiled. “When you had to wait in line to pay your electricity bill, and there was only one TV channel available, the government’s. When people used to wait for 8:30 pm on Wednesdays for Chitrahaar, a half-hour program of Hindi movie songs on national TV...”“So there were fewer options,” said Murthy, “and less convenience. Again, what difference does that make?”“You remember the early 1990s, when the economy opened up a little,” said Raghavan in a tone so solemn we didn’t think it appropriate to interrupt or question him. “When foreign things began to come into the country. Your children don’t. So they assume it was always like it is today. They can’t imagine that there was a system where you had to wait six years to get a new scooter, and you had a choice of just two or three brands. Or having a landline was a luxury, and you had to wait years for a gas connection.“If you go back to the 1980s, there a time when cement and steel were rationed, and were every builder’s nightmare. Or when newsprint — paper for newspapers and magazines — was rationed and the simplest way for the government to censor a publication was to cut off its supply of paper: and there was only one TV channel in the whole country, Doordarshan.“But I learnt about British India from my grandparents, and about the two world wars, and how Gandhi affected the morality of the general public. We know how common people burnt and boycotted British goods on the street, and women gave jewellery for the Independence movement.”We took a moment to absorb all this. Then Prita asked, “What brought this history to your mind?”“President Trump,” replied Raghavan. “He’s been ranting at the UN, he’s been courting Xi Jinping, he’s been backing the Pakistanis, and all the while sweeping inconvenient truths under the White House carpet.”“So what?” asked Murthy.“If you’d spent time with your grandparents, like I did, you wouldn’t find it all that surprising,” replied Raghavan.“What do you mean?” asked Murthy.“Back in 1960,” said Raghavan, “the head of the USSR’s government, Nikita Khrushchev, made a fiery speech in the UN General Assembly.
-
-They say he took off his shoe and thumped the table with it during that speech. That’s the gold standard for theatrics at the UN.“And the debate was about just the kind of thing we talk about these days: a heated debate on colonialism and the Congo. The USSR — you need your grandfather to tell you that there was such a country — introduced a resolution saying colonialism must go, and the Philippine delegate, one Lorenzo Sumulong, argued that the Soviets were doing what they were accusing colonists of doing.“That was pretty much the opposite of what Khrushchev wanted. He was furious, or at least he pretended to be so. They say he pounded the table with his shoe. The thing is, Westerners thought it meant that Soviets were crude. That’s exactly what most of the world thinks of Trump, more so now than during his first term. The boot — or shoe — is on the other foot now. Except that Khrushchev was much less crude than Trump. He acknowledged the next day that he might have offended Sumulong, but said that the Philippines’s statement had offended him as well.”“The history...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/shashi-warrierthe-silent-generation-the-grandparent-app-1992852)
-
----
-
-### Suman Sahai|98% Shortfall in Green Mission & Deforestation Amid Climate Change
-*Deccan Chronicle · Opinion*
-
-The Comptroller and Auditor General of India told Parliament in August 2026 that the government has failed to meet its targets to increase and improve forest cover in India, by nearly 98 per cent.South Asia is one of the regions most vulnerable to the global climate crisis. The World Bank’s South Asia Climate Change Roadmap warns that annual economic losses could hit $160 billion by 2030 in the region, heavily impacting poor families and worsening food insecurity. The Bank also estimates that over the past two decades more than 750 million people in South Asia have been affected by at least one climate-related disaster. For a region so vulnerable to climate change, forests, a crucial asset for any nation, should be at the centre of our adaptation strategies. They hold water, protect soil, moderate temperatures, store carbon and provide suitable habitats for an extraordinary range of plants animals, microbes. For millions of people, particularly forest-dependent communities, they are also a source of food, fuel, medicine and livelihoods. So, the obvious policy response should be to protect existing forests and increase green cover. Recognising the climate catastrophe staring at us, The Government of India formulated the National Action Plan on Climate Change (NAPCC) 18 years ago in 2008. Of the eight missions flagged for urgent action to cope with climate change, an important one was the Green India Mission (GIM). The focus of the GIM is on restoring, enhancing and protecting, the country’s diminishing forest and tree cover. Three specific targets were laid down: Increase forest and tree cover on five million hectares; Improve the quality of the forest and its species diversity on another five million hectares and Support and Supplement the forest-based livelihoods of the roughly three million households of forest dwelling communities.We are failing on all fronts of the Green India Mission. The Comptroller and Auditor General’s performance audit of the Green India Mission, tabled in Parliament in August 2026, shows just how large the gap is between stated goals and what has been achieved. The GIM had set a target of increasing forest cover by 1.4 million hectares between 2015-16 and 2024-25. The actual increase was only about 0.03 million hectares, a 97.57% shortfall. This embarrassing figure reveals the absolute and total failure on the part of those whose job it was to use the allotted funds to meet the targets of the National Mission to increase forest cover. The story is similar when it comes to improving the quality of existing forests. The CAG found a shortfall of nearly 92%. This is not just inefficiency; it is a catastrophic inability to recognise the gravity of the climate crisis and its consequences.Why did this happen? The CAG audit is scathing, pointing to the i) Failure to use available funds with states utilising just half of the money available; ii) Lack of convergence between programs and deficient monitoring leading to structural gaps; iii) Failure to secure the massive fund proposed for the second phase and inappropriate selection of landscapes for afforestation.In this backdrop, the scale of government sanctioned deforestation, the cutting down of large tracts of forest for so called ‘development’ is baffling. Government data shows that between April 2023, and March 2026, 71,023.30 hectares of forest land was approved for diversion to non-forestry purposes across India. Madhya Pradesh accounted for 19,432 hectares, Odisha 8,966 hectares, Arunachal Pradesh 7,335 hectares, Jharkhand 5,410 hectares and Chhattisgarh 4,219 hectares. Mining and stone quarrying accounted for the largest share of 16,463 hectares. Hydroelectric and irrigation projects accounted for another 14,294 hectares, while roads accounted for 12,715 hectares. These are not just numbers on a spreadsheet. Every hectare represents a piece of an ecosystem, and often a landscape that has taken decades, sometimes centuries, to evolve. Look at Hasdeo in Chhattisgarh. The Hasdeo-Arand forest in North Chhattisgarh is one of the most important forest patches of Central India, popularly referred to as the lungs of Central India. The Adani Parsa East and Kente Basan (PEKB) coal mine is located in this biodiversity-rich region. Approximately 4.48 lakh trees are slated to be cut down in phases. Around 1,013 hectares of closed canopy forest has already been cleared and the government has also given in-principle clearance for the felling of trees in 1,742.6 hectares for the Kente Extension coal block. In the misguided project to link the Ken and Betwa rivers in Madhya Pradesh, 9,000 hectares including 5,761 hectares of forest land will be submerged. This will involve killing approximately 215,875 trees. Not just that, the project will also claim over 4,000 hectares of the densely forested Panna Tiger Reserve and 1,314 hectares of its buffer zone. The highway widening construction activity linking the Char Dhams of Uttarakhand (Badrinath,...
-
-[Read full article](https://www.deccanchronicle.com/opinion/columnists/suman-sahai98-shortfall-in-green-mission-deforestation-amid-climate-change-1992849)
-
----
-
-### A long road to gender parity
-*Deccan Herald · Editorial*
-
-India’s consistently low ranking in the Global Gender Gap Index remains a concern. It has retained its 131st rank among 145 countries in the 2026 edition of the index, released by the World Economic Forum (WEF). This follows a fall in ranking for two consecutive years. The 14 countries that trail India include Saudi Arabia and Papua New Guinea. India’s score is 64.5% (indicating progress towards gender parity), a 0.4 percentage-point increase over last year, but this is below the global average of 69.2%. While India retains its score from 2014, the global figure moved up from 65% to 69.2% during the period. Most other South Asian countries, such as Bangladesh, Nepal, Bhutan, and Sri Lanka, rank higher than India. It is estimated that the world will take 120 years to close its gender gap; with India, that becomes a significantly taller ask.
-
-The index measures performance in four areas: economic participation and opportunity, education, health and survival, and political empowerment. India’s scores are high in educational achievement and health and survival, at around 96%. But the economic participation score is low at 41.2% due to low female labour force participation and an increasing income gap. The country ranks 67th in political representation, mainly drawing on women’s reservation in civic bodies. But representation at ministerial and higher parliamentary levels is very low. Indicators on education have shown progress among girls and women, but that growth is not translating into employment. Despite considerable improvement in the number of women professional and technical workers, labour force participation is reported at a low 44.1%.
-
-India’s low scores tend to be magnified because of its large population. Many schemes have been rolled out to improve women’s social, economic, and educational standing. Governments over the decades have framed women-centric policies, and political parties have steered electoral strategies around women. But the intent behind many of these outreach initiatives has remained suspect, with poor implementation of the schemes further deferring real benefits. These limitations are reflected in the global index, even as lesser economies continue to record credible incremental progress. For a country where the Constitution assures equal status and rights to women, and where democracy has functioned for over seven decades, these gaps are worrying. At a 4.3 percentage-point advance since 2006, India faces a long road to change, and its biggest challenge will be its deeply patriarchal social design.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/a-long-road-to-gender-parity-4168643)
-
----
-
-### Form 7 misuse: Missing urgency
-*Deccan Herald · Editorial*
-
-Form 7 misuse: Missing urgency
-
-When a Chief Minister is compelled to stage a dharna outside the Chief Electoral Officer (CEO)'s office to protect citizens’ right to vote, it signals a serious institutional failure. Flanked by ministers, MLAs, and MPs, D K Shivakumar demanded action against those allegedly filing Form 7 applications in bulk to delete voters, especially from minority and Dalit communities. The Congress alleges a systematic attempt to manipulate electoral rolls, with a Bharatiya Janata Party (BJP) functionary from Belagavi among those named in a police case. Shivakumar has alleged a conspiracy to delete another 50 lakh voters, while Karnataka Pradesh Congress Committee (KPCC) president B K Hariprasad claims to have written seven letters to the Election Commission flagging fraudulent applications. Given that the issue had been in the public domain for nearly a fortnight, why did the CEO wait until the protest to direct the registration of FIRs? The election authorities ought to have acted suo motu with far greater urgency.
-
-The scale of exclusions already reflected in the electoral roll magnifies these concerns. As many as 1.08 crore electors have been placed under the Absent, Shifted, Dead, Duplicate, Others (ASDDO) category in the state, with about 23 lakh accounting for deaths or duplicate entries. Another 43.8 lakh voters have received notices over logical discrepancies. However, the ruling Congress cannot entirely escape scrutiny. The ASDDO lists were shared with political parties. Did the Congress systematically verify the entries? Why was no dedicated helpline established to assist affected voters? Nor was there any need to wait for the Election Commission. The state government could have initiated criminal proceedings wherever evidence of fraud existed.
-
-Already, the Special Intensive Revision (SIR) – criticised as the biggest disenfranchisement exercise in democratic history – has excluded 13 crore voters nationwide, including the dead and duplicate entries. Citizens must now contend with the additional threat of fraudulent deletions. Those found responsible should face not only penalties under the Representation of the People Act but also prosecution for cheating, forgery, and impersonation. Had the Supreme Court intervened more decisively at the first warning sign, much of the present uncertainty might have been avoided. The Election Commission must investigate every credible complaint, ensure that wrongful deletions are reversed, and establish safeguards against the misuse of Form 7. A Chief Minister’s protest should not be the trigger for electoral authorities to discharge their statutory responsibilities. Electoral fraud is not merely a procedural lapse; it is the theft of a citizen's most fundamental democratic right.
-
-[Read full article](https://www.deccanherald.com/opinion/editorial/form-7-misuse-missing-urgency-4168644)
-
----
-
-### A tap is not a right: Rethinking Har Ghar Jal
-*Deccan Herald · Opinion*
-
-More than 80% of rural Indian households say they have a working tap connection as part of the Jal Jeevan Mission, an increase from just 17% when the programme started in 2019. The government calls this one of the most impactful rural infrastructure projects in the world. What the number does not show is how much of that water is actually safe to drink.
-
-This difference is important because Article 21 of the Constitution implies more than just a water connection. The Supreme Court said in Subhash Kumar v. State of Bihar in 1991 that the right to life includes the right to clean water. A tap meets a coverage goal; it alone does not fulfil a promise. As India gets closer to having taps in every home, the important question is whether the water reaching those homes is suitable for drinking.
-
-This pattern appears in different places across the country. In Tamil Nadu, testing done by the state Water Supply and Drainage Board in 2025 showed that groundwater in 25 villages near the Perundurai belt was unsafe to drink. This pollution was linked to waste being dumped into the environment. In Assam, naturally occurring high levels of fluoride in the ground are still affecting drinking water. Parts of Bihar’s plains have been found to have groundwater contaminated with arsenic. In Telangana, rural water sources have tested positive for both fluoride and nitrate. In Madhya Pradesh’s Balaghat district, a 2026 outbreak of illness among tribal children sparked concern. The investigation is ongoing. It has raised tough questions about how quickly the state can spot and act on water quality problems in faraway villages.
-
-None of these problems originates from the water source itself. One stems from factories, one from natural minerals underground, and one from farming practices. What connects them is the outcome. A household can be counted as having access to water under the Har Ghar Jal programme, yet receive water that is not safe to drink.
-
-The reason this distinction has slipped is that the mission was created as, and is still primarily measured as, a connections programme. The number of functional household tap connections is the headline in state dashboards and in Parliament. The Jal Jeevan Mission guidelines do specify quality parameters, but enforcement, testing frequency, and public disclosure vary sharply by state and are not part of the reported numbers. The connection is binary and easy to count. Water quality is continuous, contested, and expensive to monitor. Governments understandably gravitate toward the metric that’s simpler to report and easier to improve quickly.
-
-This dimension deserves more attention than it currently receives. A household with money can respond to contaminated groundwater by buying water, installing a reverse osmosis filter, or drilling a private borewell elsewhere. A poor rural or tribal household typically cannot. For that household, the public tap is not one option among several. It is the only source. When that source is compromised, poorer households absorb the cost in ways that wealthier ones do not, whether through illness, through time spent fetching water from a source, or through simply accepting what comes out of the tap. Water pollution, in words, is not a neutral technical failure. Water falls unevenly. Water falls hardest on households the State is least equipped to compensate.
-
-One could argue that expanding tap coverage was always meant to be phase one of a process, and that judging a scheme still being rolled out by the standard of universal water safety sets an unrealistic bar too early. There is something to this: building infrastructure across hundreds of thousands of villages is itself a significant administrative achievement. It was never going to solve water quality in the same stroke. The objection assumes a sequencing that the scheme’s own guidelines do not actually endorse. Jal Jeevan Mission was designed from the outset around the standard of water that’s adequate in quantity, safe in quality, and regular and sustainable in supply, not merely water that flows through a pipe.
-
-Transparency builds competence
-
-What follows from this is not a call to abandon the connections drive but to shift what we consider success. A state government that reports Har Ghar Jal completion could reasonably be asked to publish, along with its tap-coverage numbers, the proportion of households whose water has been tested against the required standards and the results of those tests at the village or block level.
-
-Where contamination comes from industry, as it does in Perundurai, responsibility must reach the polluting source through monitoring and remediation, not stop at installing a pipeline. Where contamination is geological, such as with fluoride and arsenic belts, the policy response must include treatment infrastructure, development of sources, and clear, regularly updated public information about which sources are safe. Combining these two types of problems into an infrastructure statistic hides both the cause and the right solution.
-
-An institutional fix is worth mentioning. The Ministry of Jal Shakti already runs a water-quality monitoring and surveillance framework that sets testing intervals for sources. If the results of that framework were made as visible, updated often, and as politically important as the tap-connection count, it would shift incentives without new laws or new constitutional changes. In a scheme that political stakeholders measure closely, visibility tends to change behaviour.
-
-India’s rural water programme has moved fast on its own terms. That speed is real and should not be dismissed. A constitutional right to pollution-free water is not fulfilled just by having a pipe. It is fulfilled by what flows through the pipe, by testing it, by disclosing the results, and by ensuring it is safe. Until that number is the thing the State reports, Har Ghar Jal will stay a promise about access rather than a fact about safety.
-
-(The writer is an assistant professor of Political Science at the Amity
-
-Institute of Liberal Arts, Amity University, Bengaluru)
-
-[Read full article](https://www.deccanherald.com/opinion/a-tap-is-not-a-right-rethinking-har-ghar-jal-4168647)
 
 ---
 
