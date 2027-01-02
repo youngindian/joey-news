@@ -1,3 +1,441 @@
+## 2 January 2027
+
+### Us military air strikes on iranian bases escalate tensions with operation epic fury amid information warfare
+*India Today Video Desk · general*
+
+This news report covers the US military air strikes on Iranian army bases conducted under Operation Epic Fury. The US Central Command released footage showing the air strikes, explosions, and aftermath at the targeted Iranian facilities. The operation marks a major escalation in tensions involving the US, Israel, and Iran, who are also engaged in information warfare via social media. Analysts discuss the political context including the timing before the congressional shift and clarify that hostilities remain a military operation rather than a formal war. The report also considers regional reactions from Gulf states and other Middle Eastern partners affected by the conflict. It highlights the complex mixture of military action and digital strategy amidst a tense geopolitical environment.
+
+---
+
+### Trade agreements will expand markets abroad and jobs at home: PM Modi in Rozgar Mela
+*India Today Education Desk · general*
+
+Prime Minister Narendra Modi on Saturday highlighted India's expanding global trade engagement and its potential to generate domestic employment, saying that trade agreements with developed economies would open up international markets for Indian businesses while creating new job opportunities within the country.
+
+Addressing the 21st Rozgar Mela, where he distributed appointment letters to more than 71,000 newly recruited candidates across various Central Government Ministries, Departments and Organisations, the Prime Minister said India was witnessing a new phase of economic growth and global recognition.
+
+### TRADE AGREEMENTS TO BOOST EMPLOYMENT OPPORTUNITIES
+
+"Today, developed countries of the world are entering into historic trade agreements with India," PM Modi said, highlighting the opportunities emerging from India's growing trade partnerships. He emphasised that these agreements would help Indian businesses access global markets and strengthen employment generation at home.
+
+The Prime Minister's remarks come amid India's expanding trade engagement with international economies, with greater market access expected to create opportunities for domestic industries, businesses and workers.
+
+### INDIA MAINTAINS OVER 7% GROWTH FOR 6 CONSECUTIVE YEARS
+
+Highlighting the country's economic performance, PM Modi said India had maintained a growth rate of over seven per cent for six consecutive years, while registering growth of nearly eight per cent in 2026. He described the past five to six years as the period of the fastest progress in independent India.
+
+He also pointed to India's record exports, the highest-ever foodgrain production and agricultural growth reaching its highest level since Independence as indicators of the country's growing economic strength.
+
+The Prime Minister said that despite global disruptions, India had managed to chart a distinct course for itself. He referred to the COVID-19 pandemic, the Russia-Ukraine war, the conflict in West Asia and the weaponisation of trade, which had triggered worldwide crises in food, fertiliser and fuel supplies.
+
+### NEARLY 50 CRORE INDIANS LIFTED OUT OF POVERTY: PM
+
+Referring to poverty alleviation, the Prime Minister said nearly 50 crore Indians had moved out of poverty over the past 10–12 years. He attributed this achievement to the government's focus on public welfare and nation-building, improved access to essential facilities, direct transfer of financial assistance into bank accounts and the creation of new employment opportunities.
+
+Modi further underlined the multiplier effect of poverty reduction and rising aspirations, saying that as more people participate in economic growth, demand increases, production expands and fresh employment opportunities are generated. He said this cycle would become a major strength in India's journey towards becoming a developed nation.
+
+### 71,000+ APPOINTMENT LETTERS DISTRIBUTED AT ROZGAR MELA
+
+At the 21st Rozgar Mela, the Prime Minister distributed more than 71,000 appointment letters to newly recruited candidates across various Central Government Ministries, Departments and Organisations.
+
+Addressing the newly appointed candidates, Modi said they would carry the responsibility of ensuring that government schemes and services reach the last person in society. He urged them to discharge their duties with honesty, sensitivity and dedication, reminding them that citizens often see the government through the conduct and work of its employees.
+
+The Prime Minister also highlighted reforms introduced in government recruitment processes, including the removal of interviews for Group C and Group B non-gazetted posts, computer-based examinations and measures to reduce recruitment timelines.
+
+### RS 3,900 CRORE DISBURSED UNDER PM-VBRY
+
+Alongside the appointment letter distribution, the Prime Minister disbursed around Rs 3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY).
+
+The incentives are aimed at benefiting nearly 16.6 lakh first-time employees and over one lakh employers in the private sector, recognising the creation of approximately 47 lakh additional jobs.
+
+Under the scheme, eligible first-time employees entering the formal workforce can receive financial assistance of up to Rs 15,000, while employers generating additional employment are eligible for incentives of up to Rs 3,000 per month for each eligible additional employee, subject to prescribed conditions.
+
+The scheme, implemented by the Ministry of Labour and Employment through the Employees' Provident Fund Organisation (EPFO), has a total outlay of Rs 99,446 crore and aims to incentivise the creation of over 3.5 crore jobs during its two-year implementation period.
+
+The 21st Rozgar Mela was organised simultaneously at around 250 locations across the country, reinforcing the government's focus on employment generation, formal workforce participation and youth empowerment as key pillars of the Viksit Bharat vision.
+
+\- Ends
+
+Tune In
+
+---
+
+### Us and israeli military strikes on iran raise concerns over regional stability and iran leadership
+*India Today Video Desk · world*
+
+UPDATED: Jan 2, 2027 12:17 IST
+
+This discussion focuses on recent US and Israeli military strikes against Iran and their effects on regional stability and geopolitical relations. It covers the ongoing Houthi attacks on Saudi Arabia and the challenges faced by the Trump administration in justifying the timing and nature of these operations. The coverage includes analyses of the targeting of senior Iranian leaders and the use of powerful munitions against Iranian nuclear and economic infrastructure. The report examines Iran's war readiness, economic conditions, and the broad implications for Middle East security and global energy.
+
+### VIDEOS FROM OTHER SECTIONS
+
+### LATEST VIDEOS
+
+---
+
+### Us intelligence alleges iran weeks away from chemical weapons amid regional tensions
+*India Today Video Desk · world*
+
+The United States has released a heavily redacted intelligence report claiming that Iran was weeks away from developing chemical weapons. The report states Iran had sufficient materials to arm missiles with agents such as sarin, anthrax, and nerve agent VX. Although Iran denies possessing such weapons, the report highlights potential threats including the risk of an attack on Tel Aviv. Senior officials from the US and Israel believe urgent coordinated military action may be needed to stop Iran's chemical weapons programme. This report recalls past intelligence controversies and underscores the ongoing security challenges in West Asia involving Iran, the US, and Israel.
+
+---
+
+### Greg Chappell Makes Bold Vaibhav Sooryavanshi Demand Ahead Of Border-Gavaskar Trophy
+*Abhishek Paul · sports, cricket*
+
+India's squad for the Border-Gavaskar Trophy is likely to be announced next week. There is much intrigue surrounding the bowling line-up, particularly the pacers. There might be some interesting calls in the batting unit too
+
+[Read full article](https://sports.ndtv.com/india-vs-australia-2027/greg-chappell-makes-bold-vaibhav-sooryavanshi-demand-ahead-of-border-gavaskar-trophy-12541073)
+
+---
+
+### US drops 'Mother of All Bombs' on Iranian island amid fresh strikes
+*Unknown · general*
+
+US drops Mother of All Bombs on Iranian island amid fresh strikes
+
+[Read full article](https://www.indiatoday.in/newsmo/short-videos/us-drops-mother-of-all-bombs-on-iranian-island-amid-fresh-strikes-3073675-2027-01-02)
+
+---
+
+### India targets 2 homegrown WhatsApp rivals in 2027, Govt promises full support
+*Kazi Nasir · general*
+
+As the new year begins, India aims to take a step towards greater self-reliance by rolling out two messaging apps as alternatives to WhatsApp. Union IT Minister Ashwini Vaishnaw recently said India needs to make its own efforts in the social media space rather than depend entirely on platforms developed elsewhere.
+
+Speaking to DD News, Vaishnaw set out an ambitious goal for the new year. “In 2027, we are setting a target to encourage the industry to bring at least two good, next-generation messaging apps to the country,” he said. This isn't starting from scratch. According to the minister, work has been under way for nearly one and a half years, and results are expected in 2027. His message was clear: “India should have its own efforts in the social media space.”
+
+And for companies and developers ready to take up the challenge, he offered encouragement. “We will support you completely,” he said, urging the industry to step forward and make a sustained effort.
+
+### Ashwini Vaishnaw wants India to become a product nation
+
+The minister also used the interview to make a broader appeal to India's technology industry. According to him, the country needs to move beyond being a major consumer of technology and focus on building products of its own.
+
+“India must become a product nation, and the industry needs to take the lead in this effort,” Vaishnaw said.
+
+He pointed to Zoho as an example, saying the company has developed its own suite of office productivity and email products. He also claimed that almost all email accounts of the Government of India have already shifted to Zoho's Indian email suite.
+
+“Several companies have already set good examples,” he said, adding that Zoho's alternatives to PowerPoint for presentations and Excel for spreadsheets are also of very good quality.
+
+### Can Indian apps take on WhatsApp?
+
+This is where things could get interesting. India already has homegrown messaging platforms such as Arattai, but getting people to switch from WhatsApp is a different challenge. A messaging app becomes useful when friends, family members and colleagues are also using it.
+
+The government's push could encourage more companies to enter this space. However, the real test will be whether these apps can offer the features, privacy protections and reliability that users expect from established platforms.
+
+As of now, 2027 is the target year set by the minister. Whether India gets two new messaging apps that can genuinely compete with global players remains to be seen.
+
+\- Ends
+
+---
+
+### Trump running out of time to wage war? What Iran, Cuba attack timings reveal
+*Shounak Sanyal · world*
+
+The US and Israel on Saturday (January 2), launched a fresh wave of strikes against Iran, marking a major escalation in the 10-month-old war. The attacks reportedly **targeted Iran's top military and civilian leadership** and strategic sites, including the Fordow uranium enrichment plant, according to the Associated Press (AP). The airstrikes come days after **US forces attacked Cuba's capital** Havana. Both the attacks come precede the January 3 convening of a Democrat-controlled Congress, raising questions about whether President Donald Trump is seeking to accomplish as much as possible militarily before Democrats gain the congressional leverage to challenge his actions.
+
+Trump has **justified the latest attacks on Iran**, which reignited a war that was languishing in cold storage for months, by claiming that Tehran had pursued assassination plots against American officials, developed chemical weapons, threatened international shipping and renewed its efforts to acquire a nuclear weapon.
+
+And in the **previous strike on Cuba on December 28** last year, Trump and other senior officials in Washington had claimed that the facilities struck in Havana were engaged in the manufacturing and storage of attack drones.
+
+The question now is whether Trump is seeking to accomplish as much as possible militarily before Democrats acquire the congressional power to challenge his actions.
+
+While Congress cannot automatically halt military operations simply by passing a war powers resolution, its control over legislation, funding and oversight gives Democrats significant avenues to challenge the administration.
+
+### SENATE, HOUSE DEMOCRATS PLEDGE TO REIN IN TRUMP
+
+The US midterm elections that were held in November 2026, were a major repudiation for Trump's Republicans, with the Democrats **winning a majority in both houses of the US Congress** – the House and the Senate.
+
+With this new Congress set to convene on Sunday (January 3), the Democrats have made clear their order of business.
+
+According to the Associated Press (AP), the House is expected to vote within its first 100 hours on a war powers resolution directing the "removal of United States Armed Forces from all hostilities against the Islamic Republic of Iran that have not been authorised by Congress."
+
+Senate Democrats are preparing a similar measure, while lawmakers are also considering resolutions to halt US military action against Cuba.
+
+Senate Democratic leader Chuck Schumer has vowed to use "every constitutional tool" to rein in Trump, while incoming House Foreign Affairs Committee chairperson Gregory Meeks has said Democrats will use Congress's power over government spending and other available measures.
+
+"The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in. This is a disastrous war and it must end immediately – as I told Sec. Rubio tonight," Schumer, the incoming Senate majority leader, wrote on X.
+
+The push to constrain Trump is part of a wider legislative agenda outlined by House Democratic leader Hakeem Jeffries, reported AP. His 15-point plan for the new Congress includes, among other things, ending the Iran war.
+
+Jeffries, the incoming House Speaker, has planned votes for next week on legislation aimed at ending the war in Iran, a January 2 Bloomberg report said.
+
+"House Democrats will advance binding legislation to end the reckless and costly war of choice in Iran. We will deploy every tool available to stop this endless war that has skyrocketed costs on everyday Americans," Jeffries wrote on X.
+
+Some Democrats in Congress have gone further, calling for Trump's impeachment over the strikes on Iran. Indian-origin Representative from California, Ro Khanna, has announced he **plans to introduce articles of impeachment on Sunday**.
+
+### CAN DEMS STOP TRUMP FROM ATTACKING IRAN, CUBA?
+
+So, can a Democrat-controlled Congress be able to rein in US President Donald Trump from continuing to wage wars and strikes across the world?
+
+Trump, for his part, has previously acknowledged that his options will be limited after January 2027. In an interview with The New York Post published on November 24, Trump predicted that the Democrats will "take a total win and make it a loss" in Iran, suggesting that any military action would have to take place before then or risk being curbed by Congress.
+
+"But up until really the end of January, pretty much, you know, we’re funded," he added, in response to a question about the window for a potential new offensive.
+
+The Democrats are expected to go all in to attempt to restrict Trump's power to authorise new strikes. But Congress has already tried that and failed. One war powers resolution cleared both chambers in June 2026, but the administration dismissed it, arguing that the law is unconstitutional, reported CBS News.
+
+Hence, the Democrats' ability to constrain Trump will ultimately depend on securing Republican support. Even if a resolution passes Congress, Trump could veto it, requiring a two-thirds majority in both chambers to override him.
+
+"That would mean at least 30 House Republicans and at least 11 Senate Republicans would have to join them if all lawmakers vote," according to the January 2 Bloomberg report.
+
+However, sustained bipartisan opposition could still make continued military action politically and financially more difficult for the administration.
+
+In any case, Trump faces a narrowing window to shape the outcomes of the wars in Iran and the situation in Cuba on his own terms, before a Democrat-controlled Congress gains greater power to challenge his military decisions. That could explain the timing of the strikes on Cuba and Iran.
+
+\- Ends
+
+---
+
+### Hyundai trails Tata, Mahindra in December as sales gap widens
+*Auto Today · general*
+
+Hyundai Motor India recorded its highest-ever annual sales in 2026, crossing the 8-lakh milestone for the first time. However, its December domestic sales remained behind Tata Motors and Mahindra, with the gap between the three manufacturers becoming increasingly significant.
+
+Hyundai Motor India Limited (HMIL) recorded total sales of 8,24,407 units in calendar year 2026, registering an 8.7% year-on-year (YoY) growth. The achievement marks the company's strongest-ever annual sales performance since commencing operations in India 30 years ago.
+
+The manufacturer's annual domestic sales stood at 6,32,457 units, representing a 10.6% YoY increase. Exports, including completely knocked down (CKD) units, contributed 1,91,950 units during the year, further strengthening India's position as a strategic manufacturing and export hub for Hyundai Motor Company.
+
+In December 2026, Hyundai recorded total sales of 66,129 units, registering a 12.7% YoY increase.
+
+However, Hyundai's December domestic sales stood at 46,084 units, registering an 8.6% YoY growth. This was considerably lower than Mahindra's domestic sales of 62,612 units and Tata Motors' 58,689 units during the same month.
+
+Hyundai trailed Mahindra by 16,528 units and Tata Motors by 12,605 units in December. The difference highlights the competitive pressure Hyundai faces in the domestic passenger vehicle market, particularly as both Indian manufacturers continue to strengthen their SUV portfolios.
+
+For the full calendar year, Hyundai's domestic sales of 6,32,457 units were higher than Mahindra's 5,50,516 units but remained behind Tata Motors' 7,68,524 units. Tata Motors maintained a lead of 1,36,067 units over Hyundai in CY2026.
+
+### SUVs continue to drive Hyundai's domestic sales
+
+SUVs remained the biggest contributor to Hyundai's domestic volumes in 2026. The company recorded its highest-ever annual domestic SUV sales of 4,29,303 units, accounting for 68% of its total domestic sales.
+
+Among individual models, the Hyundai Venue recorded its highest-ever annual domestic sales of 1,38,428 units. The Exter and Aura also achieved their highest-ever annual domestic sales, registering 85,577 units and 74,415 units, respectively.
+
+Hyundai also recorded its highest-ever annual CNG penetration of 19% in domestic sales, indicating growing customer preference for alternative fuel options.
+
+Another significant achievement was crossing the 10-million cumulative domestic sales milestone, marking an important chapter in the company's three-decade journey in India.
+
+Looking ahead, Hyundai plans to expand its portfolio with the upcoming Bayon CNG and a dedicated, locally developed electric SUV. The company also intends to strengthen India's position as a global manufacturing and export hub.
+
+****Subscribe to Auto Today Magazine****
+
+\- Ends
+
+---
+
+### PM Modi to chair key cabinet meet on Iran war today, India's security in focus
+*Marya Shakil · general*
+
+NewsIndiaPM Modi to chair key cabinet meet on Iran war today, India's security in focus
+
+## PM to chair urgent Cabinet meeting today to review Mideast situation, its impact on India and its nationals
+
+PM to chair urgent Cabinet meeting today to review Mideast situation, its impact on India and its nationals. (File image: PTI)
+
+New Delhi,Jan 2, 2027 12:17 IST
+
+PM to chair urgent Cabinet meeting today to review Mideast situation, its impact on India and its nationals
+
+_This is a developing story. It will be updated._
+
+\- Ends
+
+---
+
+### Renewed attacks on Iran put fresh upward pressure on oil prices - The Economic Times
+*Reuters Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print · economy*
+
+US and Israeli airstrikes on Iran mark a major escalation in the 10-month-old war, putting fresh upward pressure on oil prices after their surge in 2026, with markets closely watching for any Iranian attacks on regional energy infrastructure.
+
+West Texas Intermediate crude futures jumped nearly 8% in weekend trading on brokerage IG's platform, data on its website showed.
+
+Check out our 2026 year-end wraps: The big shifts, turning points and stories that shaped the year
+
+"The strike on Iran broke the state of 'no peace, no war' that the markets had been experiencing for the last few months," June Goh, senior crude analyst at Sparta Commodities in Singapore, said on Saturday.
+
+"All eyes will be on how Iran retaliates and which oil infrastructure gets affected, reminiscent of the March 2026 situation. The scale of escalation will determine how much oil price can rise when markets open on Monday," she said.
+
+The US and Israel launched airstrikes across Iran on Friday that included a targeted attack on its supreme leader, sparking a wave of warnings of missile attacks across the region. Iran has vowed to respond forcefully to any resumption of strikes.
+
+While Gulf supplies to markets had returned to near pre-war levels, inventories globally have yet to recover.
+
+Global benchmark Brent prices rose about 48% during 2026 while US crude gained 41% as the conflict damaged oil facilities and disrupted flows through the Strait of Hormuz, through which 20% of the world's oil flowed before the start of the conflict.
+
+"The supply chain remains fragile, inefficient and costly. Any further attacks that materially disrupt oil flows could lead to significant supply tightness, if not another major supply disruption, while driving up shipping risk premiums and freight rates," said Muyu Xu, principal crude analyst at Kpler.
+
+"Depending on the nature and scale of Iran's retaliation and Washington's next move, we could see renewed upward momentum in oil prices," she said.
+
+On Thursday, the last trading day of the year, Brent crude futures rose 7.1% to $90.33 a barrel, while US West Texas Intermediate futures gained 5.9% to $80.87, in anticipation of a possible renewed campaign against Iran.
+
+Both benchmarks notched their biggest annual gains since 2021.
+
+"The key concern now is whether this escalates into a broader regional conflict that could threaten energy infrastructure or further complicate tanker movements," said Tim Waterer, Sydney-based chief market analyst at KCM Trade.
+
+"Even the possibility of that scenario is enough to support prices in the near term," he said.
+
+---
+
+### Mahindra records 29% growth in December 2026 sales, sells 62,612 SUVs
+*Auto Today · general*
+
+Mahindra and Mahindra reported a 29% year-on-year growth in overall vehicle sales in December 2026, with total sales, including exports, standing at 1,10,940 units. The automaker also recorded its highest-ever calendar year sales in the SUV and light commercial vehicle (LCV) segments below 3.5 tonnes.
+
+The company sold 62,612 SUVs in the domestic market during December 2026, registering a 23% growth compared to 50,946 units sold in the same month last year. Including exports, total SUV sales stood at 63,466 units.
+
+For the calendar year 2026, Mahindra's domestic SUV sales reached 5,50,516 units, marking a 16% increase over the 4,76,476 units sold in 2025.
+
+### Mahindra commercial vehicle sales grow 25%
+
+Mahindra's domestic commercial vehicle sales stood at 30,859 units in December 2026, registering a 25% year-on-year growth. The LCV segment between 2 and 3.5 tonnes recorded sales of 28,344 units, up 28% from 22,066 units in December 2025.
+
+Meanwhile, sales of LCVs below 2 tonnes declined 8% to 2,515 units from 2,720 units a year ago.
+
+The three-wheeler segment, including electric three-wheelers, recorded a significant 63% growth, with sales increasing to 12,255 units from 7,538 units in December 2025.
+
+Mahindra's exports also witnessed strong growth, rising 85% year-on-year to 5,214 units in December 2026, compared to 2,820 units in the corresponding period last year.
+
+### Mahindra tractor sales decline 17.7%
+
+Mahindra's Farm Equipment Business reported domestic tractor sales of 24,850 units in December 2026, down 17.7% compared to 30,210 units sold in December 2025.
+
+Total tractor sales, including exports, stood at 27,238 units, registering a 14.5% decline from 31,859 units in the year-ago period. However, tractor exports increased 44.8% to 2,388 units.
+
+For the cumulative period ending December 2026, domestic tractor sales stood at 3,88,906 units, down 0.8% year-on-year. Total tractor sales, including exports, remained largely flat at 4,06,744 units.
+
+### Mahindra trucks and buses sales increase 36%
+
+Mahindra's Trucks and Buses Business, comprising the Mahindra Truck and Bus Division (MTBD) and SML Mahindra, recorded total sales of 3,081 units in December 2026, registering a 36% year-on-year increase.
+
+Cargo vehicle sales increased 59% to 2,144 units, while passenger vehicle sales grew 3% to 937 units.
+
+The Mahindra Truck and Bus Division recorded sales of 1,847 units, up 52% year-on-year. Meanwhile, SML Mahindra reported sales of 1,234 units, registering an 18% growth.
+
+### Mahindra Beacon electric SUV unveiling on January 11
+
+Looking ahead, Mahindra will begin 2027 with the unveiling of its flagship electric SUV, the Beacon, on January 11, 2027.
+
+According to Velusamy R, President, Automotive Business, Mahindra & Mahindra, the company is looking to carry its positive sales momentum into 2027 following its record calendar year performance in the SUV and LCV segments.
+
+****Subscribe to Auto Today Magazine****
+
+\- Ends
+
+---
+
+### Japan leads travel index as global tourism hits post-pandemic high: World Economic Forum
+*ANI · business*
+
+##### CRUDEOIL   7,619.00
+
++ 45.00
+
+##### SILVER   150,614.00
+
++ 394.00
+
+##### CRUDEOIL   7,619.00
+
++ 45.00
+
+##### CRUDEOIL   7,619.00
+
++ 45.00
+
+1.  Home 
+2.  News 
+3.  World 
+
+## The United States, Spain, Australia, France, Germany, the United Kingdom, China, Switzerland and Italy followed Japan in the top 10
+
+Updated - January 02, 2027 at 11:52 AM.
+
+| New Delhi
+
+Tourists take photos of blooming cherry blossoms in Kyoto, Japan, March 28, 2026. | Photo Credit: REUTERS
+
+Japan leads the Travel & Tourism Development Index (TTDI) 2026 rankings as global tourism development conditions reach their strongest level since the pandemic, according to the World Economic Forum’s Travel & Tourism Development Index report.
+
+The report points to a sector that moved past recovery, recording 1.5 billion international tourist arrivals in 2025. Between 2024 and 2026, 92 per cent of the 110 ranked economies improved their TTDI score, while average scores rose by 2.1 per cent, marking the fastest pace of improvement since 2019.
+
+Cultural attractions, tourism infrastructure and services, and air connectivity showed the strongest gains. "Tourism development conditions are at their strongest since the pandemic," the report stated.Advanced economies held nine of the top 10 spots, with China standing as the sole exception.
+
+The United States, Spain, Australia, France, Germany, the United Kingdom, China, Switzerland and Italy followed Japan in the top 10. Six of those economies are European, confirming Europe and Eurasia as the highest-performing region overall. Emerging markets gained momentum alongside established hubs.
+
+The largest emerging tourism economies improved their scores more than twice as fast as the top 20 since 2019, backed by competitive prices, natural assets and sustainable patterns. Asia-Pacific accounted for seven of the 10 fastest-improving performers, while Albania ranked as the most improved economy overall between 2024 and 2026.
+
+The report warned that growth faces rising operational hurdles. Travel and tourism prices climbed faster than inflation in many economies, reducing price competitiveness in three-quarters of ranked nations between 2024 and 2026. Tourism investment lagged behind activity since 2022, and workforce shortages limited service quality and digital adaptation.
+
+"Affordability is one of tourism's biggest constraints, while investment and workforce gaps persist," the report noted. Higher visitor numbers do not guarantee wider economic gains. Between 2024 and 2026, the economic and social value generated by tourism weakened, even as crowding and visitor concentration stayed above pre-pandemic levels. Destinations now face the task of spreading benefits more broadly while protecting local infrastructure and natural assets.
+
+"As a result, managing growth is equally as important as generating it," the report said.Climate, economic and geopolitical disruptions also tested the industry. Escalating conflict in the Middle East disrupted international aviation networks, while heatwaves and wildfires strained destinations in Europe and North America.
+
+"What singles out successful destinations is not only the strength of their tourism assets, but their ability to adapt and continue functioning during times of uncertainty," the report stated.
+
+Published on January 2, 2027
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+THIS AD SUPPORTS OUR JOURNALISM. SUBSCRIBE FOR MINIMAL ADS.
+
+---
+
+### Jynxzi Reacts To Hitting 1 Million Twitch Viewers With A Joke About Viewbots During Rainbow Six Siege Stream
+*NDTV Sports Desk · sports*
+
+Jynxzi's Twitch stream came close to 1 million concurrent viewers on New Year's Day, leaving the streamer visibly surprised. However, his unexpected viewbotting joke and hilarious speech thanking his pet gerbil made the moment even more memorable.
+
+[Read full article](https://sports.ndtv.com/us/us-streamers/jynxzi-reacts-to-hitting-1-million-twitch-viewers-with-a-joke-about-viewbots-during-rainbow-six-siege-stream-12541006)
+
+---
+
+### Manipur National People's Party MLA M Rameshwar Singh quits party ahead of polls
+*India Today News Desk · general*
+
+## NPP MLA M Rameshwar Singh has resigned from the party ahead of Manipur Assembly elections, citing the leadership's failure to fulfil people's aspirations. His exit follows the suspension of another party legislator, Sheikh Noorul Hassan, who later joined the BJP.
+
+Singh, who represents Kakching, resigned with immediate effect from all organisational posts, responsibilities and the primary membership of the NPP. (Photo: X)
+
+Imphal,Jan 2, 2027 11:48 IST
+
+National People's Party MLA M Rameshwar Singh resigned from the party ahead of the Manipur Assembly elections, citing the leadership's alleged failure to fulfil the aspirations of the people, news agency Press Trust of India reported.
+
+Singh, who represents Kakching, resigned with immediate effect from all organisational posts, responsibilities and the primary membership of the NPP.
+
+In a letter to NPP president and Meghalaya Chief Minister Conrad K Sangma, Singh said: "It is with profound disappointment, deep anguish and an overwhelming sense of responsibility towards the people of Manipur that I hereby tender my resignation from all organisational positions, offices, responsibilities and the primary membership of the National People's Party (NPP), with immediate effect."
+
+According to PTI, Singh said he had joined the NPP believing it would emerge as a strong, credible and progressive political platform committed to protecting the interests, dignity, constitutional rights and aspirations of the people of Northeast India, particularly Manipur.
+
+The legislator said he had expected the party to "provide visionary leadership capable of addressing the region's unique challenges while strengthening its political, social, economic and institutional integration with the national mainstream".
+
+"Regrettably, these expectations have remained substantially unfulfilled," he added.
+
+In December, the NPP suspended another Manipur MLA, Sheikh Noorul Hassan, over alleged "activities prejudicial to it". Hassan, who represents Kshetrigao, later joined the BJP.
+
+Manipur has been witnessing ethnic strife for nearly four years. The conflict between the valley-based Meitei and hill-based Kuki communities, which began in May 2023, has claimed at least 306 lives. Forty-nine people remain missing and thousands have been left homeless. Clashes between Kuki and Naga communities have also been reported in recent months.
+
+Singh's resignation comes ahead of the Assembly elections and follows the NPP's suspension of Hassan, amid continuing ethnic tensions in Manipur.
+
+\- Ends
+
+---
+
+### Collin Murray-Boyles Ties Raptors Record With 9 Steals, Then Makes A 'Bold' Admission About What He Really Wants
+*NDTV Sports Desk · sports*
+
+Collin Murray-Boyles scored a career-high 28 points and recorded nine steals in Toronto's 130-95 win over the Clippers before making a hilarious 'stocks' remark.
+
+[Read full article](https://sports.ndtv.com/us/nba/collin-murray-boyles-ties-raptors-record-with-9-steals-then-makes-a-bold-admission-about-what-he-really-wants-12540992)
+
+---
+
+### Rohit Sharma, Virat Kohli's Record vs Zimbabwe As India Start 2027 Campaign
+*NDTV Sports Desk · sports*
+
+As the two teams gear up for the series opener, all eyes will be on Virat Kohli and Rohit Sharma, who will be playing an ODI against Zimbabwe on home soil for the first time.
+
+[Read full article](https://sports.ndtv.com/india-vs-zimbabwe-2027/rohit-sharma-virat-kohlis-record-vs-zimbabwe-as-india-start-2027-campaign-12540986)
+
+
+---
+
 ## 1 January 2027
 
 ### 'No Network, Villages Cut Off': Omar Abdullah Says Army Was Unaware Of Gurez Avalanche Situation
